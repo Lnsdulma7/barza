@@ -4,6 +4,7 @@ import schema from '../content/schema/pack-3.schema.json' with { type: 'json' }
 import { ID_PREFIX, type ContentItem, type Pack } from '../src/engine/content-types.ts'
 import { LANGS, type LangCode } from '../src/engine/langs.ts'
 import { hasKanji, parseRuby, plainOf } from '../src/engine/ecritures-ja.ts'
+import { hasHanzi, parsePinyin, plainHanzi, stripTone } from '../src/engine/ecritures-zh.ts'
 
 export interface Problem {
   pack: string
@@ -24,6 +25,7 @@ const LANG_RULES: Partial<Record<LangCode, LangRule[]>> = {
   sw: [{ name: 'cyrillique', bad: /\p{Script=Cyrillic}|\p{Script=Greek}/u, why: 'lettre cyrillique ou grecque dans un texte swahili (alphabet latin seul)' }, { name: 'accent', bad: /[áàâãäéèêëíìîïóòôõöúùûüñç]/iu, why: 'lettre accentuée dans un texte swahili : l’orthographe courante n’emploie aucun accent' }],
   uk: [{ name: 'lettre russe', bad: /[ыэъёЫЭЪЁ]/u, why: 'lettre russe (ы э ъ ё) dans un texte ukrainien : utiliser і ї є ґ' }, { name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte ukrainien (cyrillique seul)' }],
   ja: [{ name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte japonais (kana et kanji seuls ; le romaji se calcule)' }, { name: 'ruby', bad: /\[[^\]]*[A-Za-z\p{Script=Han}][^\]]*\]/u, why: 'annotation [lecture] qui n’est pas en kana' }, { name: 'ponctuation', bad: /[.,!?]/, why: 'ponctuation latine dans un texte japonais : utiliser 。、！？' }],
+  zh: [{ name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte chinois (caractères seuls ; le pinyin se range dans « ruby »)' }, { name: 'ponctuation', bad: /[.,!?;:]/, why: 'ponctuation latine dans un texte chinois : utiliser ，。！？；：' }],
   ko: [{ name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte coréen (hangeul seul ; la romanisation se calcule)' }, { name: 'jamo isolé', bad: /[\u3131-\u318e]/, why: 'jamo isolé (ㄱ, ㅏ…) dans un texte coréen : écrire des syllabes complètes' }, { name: 'ponctuation', bad: /[。、！？]/, why: 'ponctuation japonaise dans un texte coréen : utiliser . , ! ?' }],
   es: [], de: [], it: [], en: [], fr: [],
 }
@@ -140,6 +142,7 @@ export function checkLanguages(pack: Pack): string[] {
     if (item.type !== 'vocab' && item.type !== 'phrase') continue
     rules(pack.lang, `${item.id}.text`, item.text)
     if (pack.lang === 'ja') out.push(...checkRubyJa(item))
+    if (pack.lang === 'zh') out.push(...checkPinyinZh(item))
     for (const [i, a] of (item.alt ?? []).entries()) rules(pack.lang, `${item.id}.alt[${i}].text`, a.text)
     for (const [i, e] of item.examples.entries()) rules(pack.lang, `${item.id}.examples[${i}].text`, e.text)
   }
@@ -183,6 +186,27 @@ export function checkMondeJa(contenu: unknown, nom: string): string[] {
     for (const [k, x] of Object.entries(o)) visite(x, `${chemin}.${k}`)
   }
   visite(contenu, nom)
+  return out
+}
+
+/** Syllabes du pinyin (sans ton) : initiale facultative + finale. `r` seul = suffixe -r (儿). */
+const SYLLABE_PINYIN = /^(?:r|(?:[bpmfdtnlgkhjqxrzcsyw]|zh|ch|sh)?(?:a|o|e|ai|ei|ao|ou|an|en|ang|eng|ong|er|i|ia|ie|iao|iu|ian|in|iang|ing|iong|u|ua|uo|uai|ui|uan|un|uang|ü|ue|üe|üan|ün))$/
+
+/** Chinois : `ruby` (pinyin annoté `你[nǐ]好[hǎo]`) redonne le texte, chaque caractère a une syllabe valide avec au plus un ton. */
+export function checkPinyinZh(item: { id: string; text: string; ruby?: string; examples?: { text: string; ruby?: string }[] }): string[] {
+  const out: string[] = []
+  const one = (path: string, text: string, ruby: string | undefined) => {
+    if (hasHanzi(text) && !ruby) { out.push(`${path} : caractères sans pinyin (champ « ruby » manquant)`); return }
+    if (!ruby) return
+    if (plainHanzi(ruby) !== text) out.push(`${path} : « ruby » (${plainHanzi(ruby)}) ne redonne pas le texte (${text})`)
+    for (const g of parsePinyin(ruby)) {
+      if (!g.reading) { if (hasHanzi(g.base)) out.push(`${path} : caractère non annoté dans « ruby » (${g.base})`); continue }
+      const marks = [...g.reading.normalize('NFC')].filter((c) => stripTone(c) !== c).length
+      if (marks > 1 || /[0-9A-Z]/.test(g.reading) || !SYLLABE_PINYIN.test(stripTone(g.reading))) out.push(`${path} : syllabe de pinyin invalide « ${g.reading} » pour ${g.base}`)
+    }
+  }
+  one(`${item.id}.text`, item.text, item.ruby)
+  for (const [i, e] of (item.examples ?? []).entries()) one(`${item.id}.examples[${i}].text`, e.text, e.ruby)
   return out
 }
 

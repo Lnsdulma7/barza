@@ -1,772 +1,1192 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b1.connecteurs-et-expressions-d-opinion",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Connecteurs et opinions",
-      "en": "Connectors and opinions"
-    },
-    "level": "B1",
-    "tags": [
-      "theme:connecteurs-et-expressions-d-opinion"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 35 entrées B1 (japonais standard). B1 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b1.connecteurs-et-expressions-d-opinion",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Connecteurs et opinions",
+   "en": "Connectors and opinions"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.shitagatte",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "したがって",
-      "fr": "par conséquent",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "雨が続いています。したがって、野菜の値段が上がっています。",
-          "ruby": "雨[あめ]が続[つづ]いています。したがって、野菜[やさい]の値段[ねだん]が上[あ]がっています。",
-          "fr": "Il pleut sans arrêt. Par conséquent, le prix des légumes augmente."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.sonotame",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "そのため",
-      "fr": "pour cette raison",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "電車が止まりました。そのため、遅刻しました。",
-          "ruby": "電車[でんしゃ]が止[と]まりました。そのため、遅刻[ちこく]しました。",
-          "fr": "Le train s'est arrêté. Pour cette raison, je suis arrivé en retard."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.sokode",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "そこで",
-      "fr": "alors, sur ce",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "友達が困っていました。そこで、私が手伝いました。",
-          "ruby": "友達[ともだち]が困[こま]っていました。そこで、私[わたし]が手伝[てつだ]いました。",
-          "fr": "Mon ami était en difficulté. Alors, je l'ai aidé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.sorenanoni",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "それなのに",
-      "fr": "et pourtant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "毎日練習しました。それなのに、負けてしまいました。",
-          "ruby": "毎日[まいにち]練習[れんしゅう]しました。それなのに、負[ま]けてしまいました。",
-          "fr": "Je me suis entraîné tous les jours. Et pourtant, j'ai perdu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.tokoroga",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "ところが",
-      "fr": "or, mais en fait",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "晴れると思っていました。ところが、午後から雨が降りました。",
-          "ruby": "晴[は]れると思[おも]っていました。ところが、午後[ごご]から雨[あめ]が降[ふ]りました。",
-          "fr": "Je pensais qu'il ferait beau. Mais l'après-midi, il s'est mis à pleuvoir."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.tsumari",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "つまり",
-      "fr": "autrement dit, c'est-à-dire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "彼は父の弟、つまり私のおじです。",
-          "ruby": "彼[かれ]は父[ちち]の弟[おとうと]、つまり私[わたし]のおじです。",
-          "fr": "C'est le petit frère de mon père, c'est-à-dire mon oncle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.yousuruni",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "要するに",
-      "ruby": "要[よう]するに",
-      "fr": "en somme, bref",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "要するに、お金が足りないということですね。",
-          "ruby": "要[よう]するに、お金[かね]が足[た]りないということですね。",
-          "fr": "En somme, cela veut dire qu'il manque de l'argent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.sonoue",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "その上",
-      "ruby": "その上[うえ]",
-      "fr": "de plus, en outre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "この店は安いです。その上、サービスもいいです。",
-          "ruby": "この店[みせ]は安[やす]いです。その上[うえ]、サービスもいいです。",
-          "fr": "Ce restaurant est bon marché. De plus, le service est bon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.tadashi",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "ただし",
-      "fr": "toutefois, à condition que",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "参加は自由です。ただし、予約が必要です。",
-          "ruby": "参加[さんか]は自由[じゆう]です。ただし、予約[よやく]が必要[ひつよう]です。",
-          "fr": "La participation est libre. Toutefois, il faut réserver."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.ippou",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "一方",
-      "ruby": "一方[いっぽう]",
-      "fr": "d'un autre côté, en revanche",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "都会は便利です。一方、家賃が高いです。",
-          "ruby": "都会[とかい]は便利[べんり]です。一方[いっぽう]、家賃[やちん]が高[たか]いです。",
-          "fr": "La ville est pratique. En revanche, les loyers y sont chers."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.gyakuni",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "逆に",
-      "ruby": "逆[ぎゃく]に",
-      "fr": "au contraire, inversement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "助けるつもりでしたが、逆に助けてもらいました。",
-          "ruby": "助[たす]けるつもりでしたが、逆[ぎゃく]に助[たす]けてもらいました。",
-          "fr": "Je voulais aider, mais au contraire, c'est moi qu'on a aidé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.mushiro",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "むしろ",
-      "fr": "plutôt",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "今日は暑いというより、むしろ蒸し暑いです。",
-          "ruby": "今日[きょう]は暑[あつ]いというより、むしろ蒸[む]し暑[あつ]いです。",
-          "fr": "Aujourd'hui, c'est plutôt étouffant que simplement chaud."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.yahari",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "やはり",
-      "fr": "comme prévu, après tout",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "やはり家が一番ほっとします。",
-          "ruby": "やはり家[いえ]が一番[いちばん]ほっとします。",
-          "fr": "Après tout, c'est chez soi qu'on se sent le mieux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.soredemo",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "それでも",
-      "fr": "malgré cela, quand même",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "疲れていましたが、それでも最後まで走りました。",
-          "ruby": "疲[つか]れていましたが、それでも最後[さいご]まで走[はし]りました。",
-          "fr": "J'étais fatigué, mais j'ai quand même couru jusqu'au bout."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.connecteurs-et-expressions-d-opinion.watashinokangaedeha",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "私の考えでは",
-      "ruby": "私[わたし]の考[かんが]えでは",
-      "fr": "selon moi, à mon avis",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "私の考えでは、この計画は難しいです。",
-          "ruby": "私[わたし]の考[かんが]えでは、この計画[けいかく]は難[むずか]しいです。",
-          "fr": "À mon avis, ce projet est difficile."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.connecteurs-et-expressions-d-opinion.shoujikiniiuto",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "正直に言うと",
-      "ruby": "正直[しょうじき]に言[い]うと",
-      "fr": "pour être honnête",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "正直に言うと、この映画はあまり好きではありません。",
-          "ruby": "正直[しょうじき]に言[い]うと、この映画[えいが]はあまり好[す]きではありません。",
-          "fr": "Pour être honnête, je n'aime pas trop ce film."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.connecteurs-et-expressions-d-opinion.watashitoshiteha",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "私としては",
-      "ruby": "私[わたし]としては",
-      "fr": "pour ma part, en ce qui me concerne",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "私としては、その案に賛成です。",
-          "ruby": "私[わたし]としては、その案[あん]に賛成[さんせい]です。",
-          "fr": "Pour ma part, je suis d'accord avec cette proposition."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.tashikani",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "確かに",
-      "ruby": "確[たし]かに",
-      "fr": "effectivement, certes",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "確かに、あなたの言うとおりです。",
-          "ruby": "確[たし]かに、あなたの言[い]うとおりです。",
-          "fr": "Effectivement, vous avez raison."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.iken",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "意見",
-      "ruby": "意見[いけん]",
-      "fr": "opinion, avis",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "私の意見を聞いてください。",
-          "ruby": "私[わたし]の意見[いけん]を聞[き]いてください。",
-          "fr": "Écoutez mon avis, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.kangaekata",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "考え方",
-      "ruby": "考[かんが]え方[かた]",
-      "fr": "façon de penser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "人によって考え方が違います。",
-          "ruby": "人[ひと]によって考[かんが]え方[かた]が違[ちが]います。",
-          "fr": "La façon de penser diffère selon les personnes."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.connecteurs-et-expressions-d-opinion.kigasuru",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "気がする",
-      "ruby": "気[き]がする",
-      "fr": "avoir l'impression que",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "何か忘れている気がします。",
-          "ruby": "何[なに]か忘[わす]れている気[き]がします。",
-          "fr": "J'ai l'impression d'oublier quelque chose."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.connecteurs-et-expressions-d-opinion.tohakagiranai",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "とは限らない",
-      "ruby": "とは限[かぎ]らない",
-      "fr": "ce n'est pas forcément",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "高い物がいいとは限らないと思います。",
-          "ruby": "高[たか]い物[もの]がいいとは限[かぎ]らないと思[おも]います。",
-          "fr": "Je pense que ce qui est cher n'est pas forcément bon."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.connecteurs-et-expressions-d-opinion.dochirakatoiuto",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "どちらかというと",
-      "fr": "plutôt, à choisir",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "どちらかというと、私は犬より猫が好きです。",
-          "ruby": "どちらかというと、私[わたし]は犬[いぬ]より猫[ねこ]が好[す]きです。",
-          "fr": "À choisir, je préfère les chats aux chiens."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.connecteurs-et-expressions-d-opinion.iumademonaku",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "言うまでもなく",
-      "ruby": "言[い]うまでもなく",
-      "fr": "inutile de dire que",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "言うまでもなく、健康が何より大切です。",
-          "ruby": "言[い]うまでもなく、健康[けんこう]が何[なに]より大切[たいせつ]です。",
-          "fr": "Inutile de dire que la santé est ce qu'il y a de plus important."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.osoraku",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "おそらく",
-      "fr": "probablement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "おそらく明日は雨でしょう。",
-          "ruby": "おそらく明日[あした]は雨[あめ]でしょう。",
-          "fr": "Il pleuvra probablement demain."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.moshikashitara",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "もしかしたら",
-      "fr": "peut-être, il se peut que",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "もしかしたら、彼は知っているかもしれません。",
-          "ruby": "もしかしたら、彼[かれ]は知[し]っているかもしれません。",
-          "fr": "Peut-être qu'il le sait."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.douyara",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "どうやら",
-      "fr": "apparemment",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "どうやら風邪をひいたようです。",
-          "ruby": "どうやら風邪[かぜ]をひいたようです。",
-          "fr": "Il semble que j'aie attrapé un rhume."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.nazenara",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "なぜなら",
-      "fr": "parce que, car",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "私は行きません。なぜなら、時間がないからです。",
-          "ruby": "私[わたし]は行[い]きません。なぜなら、時間[じかん]がないからです。",
-          "fr": "Je n'irai pas, car je n'ai pas le temps."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.sarani",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "さらに",
-      "fr": "en outre, de plus",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "さらに、来週も雨が続くそうです。",
-          "ruby": "さらに、来週[らいしゅう]も雨[あめ]が続[つづ]くそうです。",
-          "fr": "De plus, il paraît que la pluie continuera la semaine prochaine."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.koushite",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "こうして",
-      "fr": "ainsi, c'est comme ça que",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "こうして、私は日本に来ました。",
-          "ruby": "こうして、私[わたし]は日本[にほん]に来[き]ました。",
-          "fr": "C'est ainsi que je suis venu au Japon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.sekkaku",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "せっかく",
-      "fr": "exprès, en se donnant la peine de (souvent en vain)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "せっかく来たのに、店は休みでした。",
-          "ruby": "せっかく来[き]たのに、店[みせ]は休[やす]みでした。",
-          "fr": "Je suis venu spécialement, et le magasin était fermé."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.connecteurs-et-expressions-d-opinion.nimokakawarazu",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "にもかかわらず",
-      "fr": "malgré, en dépit de",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "雨にもかかわらず、大勢の人が来ました。",
-          "ruby": "雨[あめ]にもかかわらず、大勢[おおぜい]の人[ひと]が来[き]ました。",
-          "fr": "Malgré la pluie, beaucoup de gens sont venus."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.hanmen",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "反面",
-      "ruby": "反面[はんめん]",
-      "fr": "en revanche, d'un autre côté",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "便利な反面、値段が高いです。",
-          "ruby": "便利[べんり]な反面[はんめん]、値段[ねだん]が高[たか]いです。",
-          "fr": "C'est pratique, mais en revanche, c'est cher."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.tohaie",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "とはいえ",
-      "fr": "cela dit, néanmoins",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "日本語は難しいです。とはいえ、楽しいです。",
-          "ruby": "日本語[にほんご]は難[むずか]しいです。とはいえ、楽[たの]しいです。",
-          "fr": "Le japonais est difficile. Cela dit, c'est amusant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.connecteurs-et-expressions-d-opinion.shuchou",
-      "level": "B1",
-      "tags": [
-        "theme:connecteurs-et-expressions-d-opinion"
-      ],
-      "text": "主張",
-      "ruby": "主張[しゅちょう]",
-      "fr": "affirmation, thèse",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼女は自分の主張を変えません。",
-          "ruby": "彼女[かのじょ]は自分[じぶん]の主張[しゅちょう]を変[か]えません。",
-          "fr": "Elle ne change pas sa position."
-        }
-      ]
-    }
+  "level": "B1",
+  "tags": [
+   "theme:connecteurs-et-expressions-d-opinion"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 35 entrées B1 (japonais standard). B1 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.shitagatte",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "したがって",
+   "fr": "par conséquent",
+   "en": "therefore, consequently",
+   "es": "por consiguiente",
+   "de": "folglich",
+   "it": "di conseguenza",
+   "ru": "следовательно",
+   "pl": "w związku z tym",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "雨が続いています。したがって、野菜の値段が上がっています。",
+     "ruby": "雨[あめ]が続[つづ]いています。したがって、野菜[やさい]の値段[ねだん]が上[あ]がっています。",
+     "fr": "Il pleut sans arrêt. Par conséquent, le prix des légumes augmente.",
+     "en": "It keeps raining. Consequently, vegetable prices are rising.",
+     "es": "No deja de llover. Por consiguiente, sube el precio de las verduras.",
+     "de": "Es regnet ununterbrochen. Folglich steigt der Gemüsepreis.",
+     "it": "Piove ininterrottamente. Di conseguenza, il prezzo della verdura sale.",
+     "ru": "Дожди не прекращаются. Следовательно, цены на овощи растут.",
+     "pl": "Deszcz nie przestaje padać. W związku z tym rosną ceny warzyw."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.sonotame",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "そのため",
+   "fr": "pour cette raison",
+   "en": "for that reason",
+   "es": "por esa razón",
+   "de": "aus diesem Grund",
+   "it": "per questo motivo",
+   "ru": "по этой причине",
+   "pl": "z tego powodu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "電車が止まりました。そのため、遅刻しました。",
+     "ruby": "電車[でんしゃ]が止[と]まりました。そのため、遅刻[ちこく]しました。",
+     "fr": "Le train s'est arrêté. Pour cette raison, je suis arrivé en retard.",
+     "en": "The train stopped. For that reason, I was late.",
+     "es": "El tren se detuvo. Por esa razón, llegué tarde.",
+     "de": "Der Zug ist stehen geblieben. Aus diesem Grund bin ich zu spät gekommen.",
+     "it": "Il treno si è fermato. Per questo motivo, sono arrivato in ritardo.",
+     "ru": "Поезд остановился. По этой причине я опоздал.",
+     "pl": "Pociąg się zatrzymał. Z tego powodu się spóźniłem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.sokode",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "そこで",
+   "fr": "alors, sur ce",
+   "en": "so, thereupon",
+   "es": "entonces, por lo que",
+   "de": "daraufhin, da",
+   "it": "allora, a quel punto",
+   "ru": "поэтому, тогда",
+   "pl": "wobec tego, wtedy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "友達が困っていました。そこで、私が手伝いました。",
+     "ruby": "友達[ともだち]が困[こま]っていました。そこで、私[わたし]が手伝[てつだ]いました。",
+     "fr": "Mon ami était en difficulté. Alors, je l'ai aidé.",
+     "en": "My friend was in trouble. So, I helped him.",
+     "es": "Mi amigo estaba en apuros. Entonces, lo ayudé.",
+     "de": "Mein Freund steckte in Schwierigkeiten. Daraufhin habe ich ihm geholfen.",
+     "it": "Il mio amico era in difficoltà. Allora l'ho aiutato.",
+     "ru": "Другу было трудно. Тогда я ему помог.",
+     "pl": "Mój przyjaciel miał kłopoty. Wtedy mu pomogłem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.sorenanoni",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "それなのに",
+   "fr": "et pourtant",
+   "en": "and yet",
+   "es": "y sin embargo",
+   "de": "und trotzdem",
+   "it": "eppure",
+   "ru": "и всё же",
+   "pl": "a jednak",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "毎日練習しました。それなのに、負けてしまいました。",
+     "ruby": "毎日[まいにち]練習[れんしゅう]しました。それなのに、負[ま]けてしまいました。",
+     "fr": "Je me suis entraîné tous les jours. Et pourtant, j'ai perdu.",
+     "en": "I practiced every day. And yet, I lost.",
+     "es": "Entrené todos los días. Y sin embargo, perdí.",
+     "de": "Ich habe jeden Tag trainiert. Und trotzdem habe ich verloren.",
+     "it": "Mi sono allenato ogni giorno. Eppure ho perso.",
+     "ru": "Я тренировался каждый день. И всё же проиграл.",
+     "pl": "Trenowałem codziennie. A jednak przegrałem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.tokoroga",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "ところが",
+   "fr": "or, mais en fait",
+   "en": "but, in fact",
+   "es": "pues, pero en realidad",
+   "de": "doch, aber tatsächlich",
+   "it": "ma in realtà, invece",
+   "ru": "однако, а на самом деле",
+   "pl": "tymczasem, jednak",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "晴れると思っていました。ところが、午後から雨が降りました。",
+     "ruby": "晴[は]れると思[おも]っていました。ところが、午後[ごご]から雨[あめ]が降[ふ]りました。",
+     "fr": "Je pensais qu'il ferait beau. Mais l'après-midi, il s'est mis à pleuvoir.",
+     "en": "I thought it would be sunny. But in the afternoon, it started to rain.",
+     "es": "Pensaba que haría buen tiempo. Pero por la tarde se puso a llover.",
+     "de": "Ich dachte, es würde schön werden. Doch am Nachmittag fing es an zu regnen.",
+     "it": "Pensavo che sarebbe stato bel tempo. Invece nel pomeriggio si è messo a piovere.",
+     "ru": "Я думал, что будет ясно. Однако после обеда пошёл дождь.",
+     "pl": "Myślałem, że będzie ładna pogoda. Tymczasem po południu zaczął padać deszcz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.tsumari",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "つまり",
+   "fr": "autrement dit, c'est-à-dire",
+   "en": "in other words, that is to say",
+   "es": "es decir, o sea",
+   "de": "mit anderen Worten, das heißt",
+   "it": "in altre parole, cioè",
+   "ru": "иначе говоря, то есть",
+   "pl": "innymi słowy, czyli",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "彼は父の弟、つまり私のおじです。",
+     "ruby": "彼[かれ]は父[ちち]の弟[おとうと]、つまり私[わたし]のおじです。",
+     "fr": "C'est le petit frère de mon père, c'est-à-dire mon oncle.",
+     "en": "He is my father's younger brother, that is, my uncle.",
+     "es": "Es el hermano menor de mi padre, es decir, mi tío.",
+     "de": "Er ist der jüngere Bruder meines Vaters, das heißt mein Onkel.",
+     "it": "È il fratello minore di mio padre, cioè mio zio.",
+     "ru": "Это младший брат моего отца, то есть мой дядя.",
+     "pl": "To młodszy brat mojego ojca, czyli mój wujek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.yousuruni",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "要するに",
+   "ruby": "要[よう]するに",
+   "fr": "en somme, bref",
+   "en": "in short, to sum up",
+   "es": "en resumen, en suma",
+   "de": "kurz gesagt, zusammengefasst",
+   "it": "insomma, in breve",
+   "ru": "короче говоря, в общем",
+   "pl": "krótko mówiąc",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "要するに、お金が足りないということですね。",
+     "ruby": "要[よう]するに、お金[かね]が足[た]りないということですね。",
+     "fr": "En somme, cela veut dire qu'il manque de l'argent.",
+     "en": "In short, it means we don't have enough money.",
+     "es": "En resumen, quiere decir que falta dinero.",
+     "de": "Kurz gesagt heißt das, dass das Geld fehlt.",
+     "it": "In breve, vuol dire che mancano i soldi.",
+     "ru": "Короче говоря, это значит, что не хватает денег.",
+     "pl": "Krótko mówiąc, brakuje pieniędzy, prawda?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.sonoue",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "その上",
+   "ruby": "その上[うえ]",
+   "fr": "de plus, en outre",
+   "en": "moreover, in addition",
+   "es": "además, por si fuera poco",
+   "de": "außerdem, darüber hinaus",
+   "it": "inoltre, per di più",
+   "ru": "кроме того, к тому же",
+   "pl": "ponadto, w dodatku",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "この店は安いです。その上、サービスもいいです。",
+     "ruby": "この店[みせ]は安[やす]いです。その上[うえ]、サービスもいいです。",
+     "fr": "Ce restaurant est bon marché. De plus, le service est bon.",
+     "en": "This restaurant is cheap. What's more, the service is good.",
+     "es": "Este restaurante es barato. Además, el servicio es bueno.",
+     "de": "Dieses Restaurant ist günstig. Außerdem ist der Service gut.",
+     "it": "Questo ristorante è economico. Inoltre il servizio è buono.",
+     "ru": "Этот ресторан недорогой. К тому же там хорошее обслуживание.",
+     "pl": "Ta restauracja jest tania. Ponadto obsługa jest dobra."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.tadashi",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "ただし",
+   "fr": "toutefois, à condition que",
+   "en": "however, provided that",
+   "es": "sin embargo, a condición de que",
+   "de": "allerdings, unter der Bedingung, dass",
+   "it": "tuttavia, a condizione che",
+   "ru": "однако, при условии что",
+   "pl": "jednakże, pod warunkiem że",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "参加は自由です。ただし、予約が必要です。",
+     "ruby": "参加[さんか]は自由[じゆう]です。ただし、予約[よやく]が必要[ひつよう]です。",
+     "fr": "La participation est libre. Toutefois, il faut réserver.",
+     "en": "Participation is free. However, a reservation is required.",
+     "es": "La participación es libre. Sin embargo, hay que reservar.",
+     "de": "Die Teilnahme ist frei. Allerdings muss man reservieren.",
+     "it": "La partecipazione è libera. Tuttavia è necessario prenotare.",
+     "ru": "Участие свободное. Однако нужно забронировать.",
+     "pl": "Udział jest wolny. Jednakże trzeba zarezerwować miejsce."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.ippou",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "一方",
+   "ruby": "一方[いっぽう]",
+   "fr": "d'un autre côté, en revanche",
+   "en": "on the other hand",
+   "es": "por otro lado, en cambio",
+   "de": "andererseits, dagegen",
+   "it": "d'altra parte, invece",
+   "ru": "с другой стороны, зато",
+   "pl": "z drugiej strony, natomiast",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "都会は便利です。一方、家賃が高いです。",
+     "ruby": "都会[とかい]は便利[べんり]です。一方[いっぽう]、家賃[やちん]が高[たか]いです。",
+     "fr": "La ville est pratique. En revanche, les loyers y sont chers.",
+     "en": "The city is convenient. On the other hand, rents are high.",
+     "es": "La ciudad es práctica. En cambio, los alquileres son caros.",
+     "de": "Die Stadt ist praktisch. Dagegen sind die Mieten dort hoch.",
+     "it": "La città è comoda. D'altra parte gli affitti sono cari.",
+     "ru": "Жить в большом городе удобно. С другой стороны, аренда там дорогая.",
+     "pl": "Miasto jest wygodne. Z drugiej strony czynsze są tam wysokie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.gyakuni",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "逆に",
+   "ruby": "逆[ぎゃく]に",
+   "fr": "au contraire, inversement",
+   "en": "on the contrary, conversely",
+   "es": "al contrario, a la inversa",
+   "de": "im Gegenteil, umgekehrt",
+   "it": "al contrario, inversamente",
+   "ru": "наоборот, напротив",
+   "pl": "przeciwnie, odwrotnie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "助けるつもりでしたが、逆に助けてもらいました。",
+     "ruby": "助[たす]けるつもりでしたが、逆[ぎゃく]に助[たす]けてもらいました。",
+     "fr": "Je voulais aider, mais au contraire, c'est moi qu'on a aidé.",
+     "en": "I meant to help, but instead I was the one who got helped.",
+     "es": "Quería ayudar, pero, al contrario, me ayudaron a mí.",
+     "de": "Ich wollte helfen, aber stattdessen wurde mir geholfen.",
+     "it": "Volevo aiutare, ma al contrario sono stato aiutato io.",
+     "ru": "Я хотел помочь, но, наоборот, помогли мне.",
+     "pl": "Chciałem pomóc, ale było odwrotnie: to mnie pomożono."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.mushiro",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "むしろ",
+   "fr": "plutôt",
+   "en": "rather",
+   "es": "más bien",
+   "de": "eher, vielmehr",
+   "it": "piuttosto",
+   "ru": "скорее",
+   "pl": "raczej",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "今日は暑いというより、むしろ蒸し暑いです。",
+     "ruby": "今日[きょう]は暑[あつ]いというより、むしろ蒸[む]し暑[あつ]いです。",
+     "fr": "Aujourd'hui, c'est plutôt étouffant que simplement chaud.",
+     "en": "Today it's not so much hot as muggy.",
+     "es": "Hoy hace más bien un calor sofocante que simplemente calor.",
+     "de": "Heute ist es eher schwül als einfach nur heiß.",
+     "it": "Oggi più che caldo fa afoso.",
+     "ru": "Сегодня не столько жарко, сколько душно.",
+     "pl": "Dzisiaj jest raczej parno niż po prostu gorąco."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.yahari",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "やはり",
+   "fr": "comme prévu, après tout",
+   "en": "as expected, after all",
+   "es": "como se esperaba, después de todo",
+   "de": "wie erwartet, eben doch",
+   "it": "come previsto, dopotutto",
+   "ru": "как и ожидалось, всё-таки",
+   "pl": "jak można się było spodziewać, a jednak",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "やはり家が一番ほっとします。",
+     "ruby": "やはり家[いえ]が一番[いちばん]ほっとします。",
+     "fr": "Après tout, c'est chez soi qu'on se sent le mieux.",
+     "en": "After all, you feel most at ease at home.",
+     "es": "Después de todo, en casa es donde uno se siente mejor.",
+     "de": "Zu Hause fühlt man sich eben doch am wohlsten.",
+     "it": "Dopotutto, è a casa propria che ci si sente meglio.",
+     "ru": "Всё-таки дома лучше всего отдыхаешь.",
+     "pl": "Jednak najlepiej człowiek czuje się we własnym domu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.soredemo",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "それでも",
+   "fr": "malgré cela, quand même",
+   "en": "even so, all the same",
+   "es": "a pesar de eso, aun así",
+   "de": "trotzdem, dennoch",
+   "it": "nonostante ciò, comunque",
+   "ru": "несмотря на это, всё равно",
+   "pl": "mimo to, jednak",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "疲れていましたが、それでも最後まで走りました。",
+     "ruby": "疲[つか]れていましたが、それでも最後[さいご]まで走[はし]りました。",
+     "fr": "J'étais fatigué, mais j'ai quand même couru jusqu'au bout.",
+     "en": "I was tired, but I ran to the end all the same.",
+     "es": "Estaba cansado, pero aun así corrí hasta el final.",
+     "de": "Ich war müde, bin aber trotzdem bis zum Schluss gelaufen.",
+     "it": "Ero stanco, ma ho corso comunque fino alla fine.",
+     "ru": "Я устал, но всё равно добежал до конца.",
+     "pl": "Byłem zmęczony, ale mimo to pobiegłem do końca."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.connecteurs-et-expressions-d-opinion.watashinokangaedeha",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "私の考えでは",
+   "ruby": "私[わたし]の考[かんが]えでは",
+   "fr": "selon moi, à mon avis",
+   "en": "in my opinion, as I see it",
+   "es": "en mi opinión, a mi juicio",
+   "de": "meiner Meinung nach, nach meinem Dafürhalten",
+   "it": "secondo me, a mio parere",
+   "ru": "по-моему, на мой взгляд",
+   "pl": "moim zdaniem",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "私の考えでは、この計画は難しいです。",
+     "ruby": "私[わたし]の考[かんが]えでは、この計画[けいかく]は難[むずか]しいです。",
+     "fr": "À mon avis, ce projet est difficile.",
+     "en": "In my opinion, this plan is difficult.",
+     "es": "En mi opinión, este proyecto es difícil.",
+     "de": "Meiner Meinung nach ist dieses Vorhaben schwierig.",
+     "it": "A mio parere, questo progetto è difficile.",
+     "ru": "На мой взгляд, этот проект труден.",
+     "pl": "Moim zdaniem ten projekt jest trudny."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.connecteurs-et-expressions-d-opinion.shoujikiniiuto",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "正直に言うと",
+   "ruby": "正直[しょうじき]に言[い]うと",
+   "fr": "pour être honnête",
+   "en": "to be honest",
+   "es": "para ser sincero",
+   "de": "um ehrlich zu sein",
+   "it": "a dire il vero",
+   "ru": "если честно",
+   "pl": "szczerze mówiąc",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "正直に言うと、この映画はあまり好きではありません。",
+     "ruby": "正直[しょうじき]に言[い]うと、この映画[えいが]はあまり好[す]きではありません。",
+     "fr": "Pour être honnête, je n'aime pas trop ce film.",
+     "en": "To be honest, I don't like this movie very much.",
+     "es": "Para ser sincero, no me gusta mucho esta película.",
+     "de": "Um ehrlich zu sein, mag ich diesen Film nicht so sehr.",
+     "it": "A dire il vero, questo film non mi piace molto.",
+     "ru": "Если честно, этот фильм мне не очень нравится.",
+     "pl": "Szczerze mówiąc, ten film nie bardzo mi się podoba."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.connecteurs-et-expressions-d-opinion.watashitoshiteha",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "私としては",
+   "ruby": "私[わたし]としては",
+   "fr": "pour ma part, en ce qui me concerne",
+   "en": "as for me, for my part",
+   "es": "por mi parte, en lo que a mí respecta",
+   "de": "was mich betrifft, für mein Teil",
+   "it": "per quanto mi riguarda",
+   "ru": "что касается меня, с моей стороны",
+   "pl": "jeśli chodzi o mnie",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "私としては、その案に賛成です。",
+     "ruby": "私[わたし]としては、その案[あん]に賛成[さんせい]です。",
+     "fr": "Pour ma part, je suis d'accord avec cette proposition.",
+     "en": "For my part, I agree with that proposal.",
+     "es": "Por mi parte, estoy de acuerdo con esa propuesta.",
+     "de": "Was mich betrifft, stimme ich diesem Vorschlag zu.",
+     "it": "Per quanto mi riguarda, sono d'accordo con questa proposta.",
+     "ru": "Что касается меня, я согласен с этим предложением.",
+     "pl": "Jeśli chodzi o mnie, popieram tę propozycję."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.tashikani",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "確かに",
+   "ruby": "確[たし]かに",
+   "fr": "effectivement, certes",
+   "en": "indeed, certainly",
+   "es": "efectivamente, ciertamente",
+   "de": "tatsächlich, in der Tat",
+   "it": "effettivamente, certo",
+   "ru": "действительно, безусловно",
+   "pl": "rzeczywiście, owszem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "確かに、あなたの言うとおりです。",
+     "ruby": "確[たし]かに、あなたの言[い]うとおりです。",
+     "fr": "Effectivement, vous avez raison.",
+     "en": "Indeed, you are right.",
+     "es": "Efectivamente, tiene usted razón.",
+     "de": "In der Tat, Sie haben recht.",
+     "it": "Effettivamente, ha ragione.",
+     "ru": "Действительно, вы правы.",
+     "pl": "Rzeczywiście, ma Pan/Pani rację."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.iken",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "意見",
+   "ruby": "意見[いけん]",
+   "fr": "opinion, avis",
+   "en": "opinion, view",
+   "es": "opinión, parecer",
+   "de": "Meinung, Ansicht",
+   "it": "opinione, parere",
+   "ru": "мнение",
+   "pl": "opinia, zdanie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私の意見を聞いてください。",
+     "ruby": "私[わたし]の意見[いけん]を聞[き]いてください。",
+     "fr": "Écoutez mon avis, s'il vous plaît.",
+     "en": "Please listen to my opinion.",
+     "es": "Escuche mi opinión, por favor.",
+     "de": "Hören Sie bitte meine Meinung.",
+     "it": "Ascolti il mio parere, per favore.",
+     "ru": "Выслушайте моё мнение, пожалуйста.",
+     "pl": "Proszę wysłuchać mojej opinii."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.kangaekata",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "考え方",
+   "ruby": "考[かんが]え方[かた]",
+   "fr": "façon de penser",
+   "en": "way of thinking",
+   "es": "forma de pensar",
+   "de": "Denkweise",
+   "it": "modo di pensare",
+   "ru": "образ мыслей",
+   "pl": "sposób myślenia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "人によって考え方が違います。",
+     "ruby": "人[ひと]によって考[かんが]え方[かた]が違[ちが]います。",
+     "fr": "La façon de penser diffère selon les personnes.",
+     "en": "The way of thinking differs from person to person.",
+     "es": "La forma de pensar difiere según las personas.",
+     "de": "Die Denkweise ist von Mensch zu Mensch verschieden.",
+     "it": "Il modo di pensare differisce da persona a persona.",
+     "ru": "Образ мыслей у разных людей разный.",
+     "pl": "Sposób myślenia różni się w zależności od człowieka."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.connecteurs-et-expressions-d-opinion.kigasuru",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "気がする",
+   "ruby": "気[き]がする",
+   "fr": "avoir l'impression que",
+   "en": "to have a feeling that",
+   "es": "tener la impresión de que",
+   "de": "das Gefühl haben, dass",
+   "it": "avere l'impressione che",
+   "ru": "казаться, что; иметь ощущение, что",
+   "pl": "mieć wrażenie, że",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "何か忘れている気がします。",
+     "ruby": "何[なに]か忘[わす]れている気[き]がします。",
+     "fr": "J'ai l'impression d'oublier quelque chose.",
+     "en": "I have a feeling that I'm forgetting something.",
+     "es": "Tengo la impresión de que me olvido de algo.",
+     "de": "Ich habe das Gefühl, etwas zu vergessen.",
+     "it": "Ho l'impressione di dimenticare qualcosa.",
+     "ru": "У меня ощущение, что я что-то забыл.",
+     "pl": "Mam wrażenie, że o czymś zapomniałem."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.connecteurs-et-expressions-d-opinion.tohakagiranai",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "とは限らない",
+   "ruby": "とは限[かぎ]らない",
+   "fr": "ce n'est pas forcément",
+   "en": "not necessarily",
+   "es": "no es necesariamente",
+   "de": "nicht unbedingt",
+   "it": "non è detto che",
+   "ru": "не обязательно",
+   "pl": "niekoniecznie",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "高い物がいいとは限らないと思います。",
+     "ruby": "高[たか]い物[もの]がいいとは限[かぎ]らないと思[おも]います。",
+     "fr": "Je pense que ce qui est cher n'est pas forcément bon.",
+     "en": "I think that expensive things are not necessarily good.",
+     "es": "Creo que lo caro no es necesariamente bueno.",
+     "de": "Ich denke, dass das Teure nicht unbedingt gut ist.",
+     "it": "Penso che ciò che è caro non sia necessariamente buono.",
+     "ru": "Я думаю, что дорогое не обязательно хорошее.",
+     "pl": "Myślę, że to, co drogie, niekoniecznie jest dobre."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.connecteurs-et-expressions-d-opinion.dochirakatoiuto",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "どちらかというと",
+   "fr": "plutôt, à choisir",
+   "en": "rather, if I had to choose",
+   "es": "más bien, si hay que elegir",
+   "de": "eher, wenn man wählen muss",
+   "it": "piuttosto, a scegliere",
+   "ru": "скорее, если выбирать",
+   "pl": "raczej, jeśli już wybierać",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "どちらかというと、私は犬より猫が好きです。",
+     "ruby": "どちらかというと、私[わたし]は犬[いぬ]より猫[ねこ]が好[す]きです。",
+     "fr": "À choisir, je préfère les chats aux chiens.",
+     "en": "If I had to choose, I like cats more than dogs.",
+     "es": "Si tengo que elegir, prefiero los gatos a los perros.",
+     "de": "Wenn ich wählen muss, mag ich Katzen lieber als Hunde.",
+     "it": "Se devo scegliere, preferisco i gatti ai cani.",
+     "ru": "Если выбирать, я скорее люблю кошек, чем собак.",
+     "pl": "Jeśli już wybierać, wolę koty od psów."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.connecteurs-et-expressions-d-opinion.iumademonaku",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "言うまでもなく",
+   "ruby": "言[い]うまでもなく",
+   "fr": "inutile de dire que",
+   "en": "needless to say",
+   "es": "ni que decir tiene que",
+   "de": "es versteht sich von selbst, dass",
+   "it": "inutile dire che",
+   "ru": "нечего и говорить, что",
+   "pl": "nie trzeba dodawać, że",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "言うまでもなく、健康が何より大切です。",
+     "ruby": "言[い]うまでもなく、健康[けんこう]が何[なに]より大切[たいせつ]です。",
+     "fr": "Inutile de dire que la santé est ce qu'il y a de plus important.",
+     "en": "Needless to say, health is the most important thing.",
+     "es": "Ni que decir tiene que la salud es lo más importante.",
+     "de": "Es versteht sich von selbst, dass die Gesundheit das Wichtigste ist.",
+     "it": "Inutile dire che la salute è la cosa più importante.",
+     "ru": "Нечего и говорить, что здоровье важнее всего.",
+     "pl": "Nie trzeba dodawać, że zdrowie jest najważniejsze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.osoraku",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "おそらく",
+   "fr": "probablement",
+   "en": "probably",
+   "es": "probablemente",
+   "de": "wahrscheinlich",
+   "it": "probabilmente",
+   "ru": "вероятно",
+   "pl": "prawdopodobnie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "おそらく明日は雨でしょう。",
+     "ruby": "おそらく明日[あした]は雨[あめ]でしょう。",
+     "fr": "Il pleuvra probablement demain.",
+     "en": "It will probably rain tomorrow.",
+     "es": "Probablemente mañana llueva.",
+     "de": "Morgen regnet es wahrscheinlich.",
+     "it": "Domani probabilmente pioverà.",
+     "ru": "Завтра, вероятно, будет дождь.",
+     "pl": "Jutro prawdopodobnie będzie padać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.moshikashitara",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "もしかしたら",
+   "fr": "peut-être, il se peut que",
+   "en": "perhaps, it may be that",
+   "es": "quizá, puede ser que",
+   "de": "vielleicht, möglicherweise",
+   "it": "forse, può darsi che",
+   "ru": "возможно, может быть",
+   "pl": "być może, może się zdarzyć, że",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "もしかしたら、彼は知っているかもしれません。",
+     "ruby": "もしかしたら、彼[かれ]は知[し]っているかもしれません。",
+     "fr": "Peut-être qu'il le sait.",
+     "en": "Perhaps he knows.",
+     "es": "Quizá él lo sepa.",
+     "de": "Vielleicht weiß er es.",
+     "it": "Forse lui lo sa.",
+     "ru": "Возможно, он это знает.",
+     "pl": "Być może on to wie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.douyara",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "どうやら",
+   "fr": "apparemment",
+   "en": "apparently, it seems",
+   "es": "al parecer",
+   "de": "anscheinend",
+   "it": "a quanto pare",
+   "ru": "судя по всему",
+   "pl": "najwyraźniej",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "どうやら風邪をひいたようです。",
+     "ruby": "どうやら風邪[かぜ]をひいたようです。",
+     "fr": "Il semble que j'aie attrapé un rhume.",
+     "en": "It seems I've caught a cold.",
+     "es": "Parece que he cogido un resfriado.",
+     "de": "Anscheinend habe ich mich erkältet.",
+     "it": "A quanto pare ho preso il raffreddore.",
+     "ru": "Судя по всему, я простудился.",
+     "pl": "Najwyraźniej się przeziębiłem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.nazenara",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "なぜなら",
+   "fr": "parce que, car",
+   "en": "because, the reason is that",
+   "es": "porque, ya que",
+   "de": "denn, weil",
+   "it": "perché, poiché",
+   "ru": "потому что, ибо",
+   "pl": "ponieważ, gdyż",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "私は行きません。なぜなら、時間がないからです。",
+     "ruby": "私[わたし]は行[い]きません。なぜなら、時間[じかん]がないからです。",
+     "fr": "Je n'irai pas, car je n'ai pas le temps.",
+     "en": "I won't go. The reason is that I don't have time.",
+     "es": "No iré, porque no tengo tiempo.",
+     "de": "Ich gehe nicht, denn ich habe keine Zeit.",
+     "it": "Non ci andrò, perché non ho tempo.",
+     "ru": "Я не пойду, потому что у меня нет времени.",
+     "pl": "Nie pójdę, ponieważ nie mam czasu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.sarani",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "さらに",
+   "fr": "en outre, de plus",
+   "en": "furthermore, in addition",
+   "es": "además, y aún más",
+   "de": "außerdem, ferner",
+   "it": "inoltre, in aggiunta",
+   "ru": "кроме того, более того",
+   "pl": "ponadto, w dodatku",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "さらに、来週も雨が続くそうです。",
+     "ruby": "さらに、来週[らいしゅう]も雨[あめ]が続[つづ]くそうです。",
+     "fr": "De plus, il paraît que la pluie continuera la semaine prochaine.",
+     "en": "Furthermore, I hear the rain will continue next week.",
+     "es": "Además, dicen que la lluvia continuará la semana que viene.",
+     "de": "Außerdem soll es auch nächste Woche weiter regnen.",
+     "it": "Inoltre pare che la settimana prossima continuerà a piovere.",
+     "ru": "Кроме того, говорят, что и на следующей неделе дождь будет продолжаться.",
+     "pl": "Ponadto podobno w przyszłym tygodniu deszcz będzie nadal padał."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.koushite",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "こうして",
+   "fr": "ainsi, c'est comme ça que",
+   "en": "thus, in this way",
+   "es": "así, de este modo",
+   "de": "so, auf diese Weise",
+   "it": "così, è così che",
+   "ru": "так, вот так",
+   "pl": "w ten sposób, tak oto",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "こうして、私は日本に来ました。",
+     "ruby": "こうして、私[わたし]は日本[にほん]に来[き]ました。",
+     "fr": "C'est ainsi que je suis venu au Japon.",
+     "en": "This is how I came to Japan.",
+     "es": "Así fue como vine a Japón.",
+     "de": "So kam ich nach Japan.",
+     "it": "È così che sono venuto in Giappone.",
+     "ru": "Так я и приехал в Японию.",
+     "pl": "Tak oto przyjechałem do Japonii."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.sekkaku",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "せっかく",
+   "fr": "exprès, en se donnant la peine de (souvent en vain)",
+   "en": "going out of one's way (often in vain)",
+   "es": "expresamente, tomándose la molestia de (a menudo en vano)",
+   "de": "extra, mit großer Mühe (oft vergeblich)",
+   "it": "apposta, prendendosi il disturbo di (spesso invano)",
+   "ru": "специально, потрудившись (часто напрасно)",
+   "pl": "specjalnie, zadając sobie trud (często na próżno)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "せっかく来たのに、店は休みでした。",
+     "ruby": "せっかく来[き]たのに、店[みせ]は休[やす]みでした。",
+     "fr": "Je suis venu spécialement, et le magasin était fermé.",
+     "en": "I made a special trip, and the shop was closed.",
+     "es": "Vine expresamente y la tienda estaba cerrada.",
+     "de": "Ich bin extra gekommen, und das Geschäft war geschlossen.",
+     "it": "Sono venuto apposta, e il negozio era chiuso.",
+     "ru": "Я специально приехал, а магазин оказался закрыт.",
+     "pl": "Przyjechałem specjalnie, a sklep był zamknięty."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.connecteurs-et-expressions-d-opinion.nimokakawarazu",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "にもかかわらず",
+   "fr": "malgré, en dépit de",
+   "en": "despite, in spite of",
+   "es": "a pesar de, pese a",
+   "de": "trotz, ungeachtet",
+   "it": "nonostante, malgrado",
+   "ru": "несмотря на, вопреки",
+   "pl": "mimo, pomimo",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "雨にもかかわらず、大勢の人が来ました。",
+     "ruby": "雨[あめ]にもかかわらず、大勢[おおぜい]の人[ひと]が来[き]ました。",
+     "fr": "Malgré la pluie, beaucoup de gens sont venus.",
+     "en": "Despite the rain, many people came.",
+     "es": "A pesar de la lluvia, vino mucha gente.",
+     "de": "Trotz des Regens sind viele Menschen gekommen.",
+     "it": "Nonostante la pioggia, sono venute molte persone.",
+     "ru": "Несмотря на дождь, пришло много людей.",
+     "pl": "Pomimo deszczu przyszło wielu ludzi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.hanmen",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "反面",
+   "ruby": "反面[はんめん]",
+   "fr": "en revanche, d'un autre côté",
+   "en": "on the other hand, at the same time",
+   "es": "en cambio, por otro lado",
+   "de": "andererseits, auf der anderen Seite",
+   "it": "d'altro canto, in compenso",
+   "ru": "зато, с другой стороны",
+   "pl": "z drugiej strony, natomiast",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "便利な反面、値段が高いです。",
+     "ruby": "便利[べんり]な反面[はんめん]、値段[ねだん]が高[たか]いです。",
+     "fr": "C'est pratique, mais en revanche, c'est cher.",
+     "en": "It's convenient, but on the other hand, it's expensive.",
+     "es": "Es práctico, pero, en cambio, es caro.",
+     "de": "Es ist praktisch, aber andererseits teuer.",
+     "it": "È comodo, ma in compenso è caro.",
+     "ru": "Удобно, но зато дорого.",
+     "pl": "Jest wygodne, ale z drugiej strony drogie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.tohaie",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "とはいえ",
+   "fr": "cela dit, néanmoins",
+   "en": "that said, even so",
+   "es": "dicho esto, no obstante",
+   "de": "dennoch, allerdings",
+   "it": "detto ciò, tuttavia",
+   "ru": "тем не менее, впрочем",
+   "pl": "mimo to, niemniej jednak",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "日本語は難しいです。とはいえ、楽しいです。",
+     "ruby": "日本語[にほんご]は難[むずか]しいです。とはいえ、楽[たの]しいです。",
+     "fr": "Le japonais est difficile. Cela dit, c'est amusant.",
+     "en": "Japanese is difficult. That said, it's fun.",
+     "es": "El japonés es difícil. Dicho esto, es divertido.",
+     "de": "Japanisch ist schwierig. Dennoch macht es Spaß.",
+     "it": "Il giapponese è difficile. Detto ciò, è divertente.",
+     "ru": "Японский язык труден. Тем не менее, это интересно.",
+     "pl": "Japoński jest trudny. Mimo to jest fajny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.connecteurs-et-expressions-d-opinion.shuchou",
+   "level": "B1",
+   "tags": [
+    "theme:connecteurs-et-expressions-d-opinion"
+   ],
+   "text": "主張",
+   "ruby": "主張[しゅちょう]",
+   "fr": "affirmation, thèse",
+   "en": "claim, assertion",
+   "es": "afirmación, tesis",
+   "de": "Behauptung, These",
+   "it": "affermazione, tesi",
+   "ru": "утверждение, тезис",
+   "pl": "twierdzenie, teza",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼女は自分の主張を変えません。",
+     "ruby": "彼女[かのじょ]は自分[じぶん]の主張[しゅちょう]を変[か]えません。",
+     "fr": "Elle ne change pas sa position.",
+     "en": "She doesn't change her position.",
+     "es": "Ella no cambia su postura.",
+     "de": "Sie ändert ihren Standpunkt nicht.",
+     "it": "Lei non cambia la sua posizione.",
+     "ru": "Она не меняет своей позиции.",
+     "pl": "Ona nie zmienia swojego stanowiska."
+    }
+   ]
+  }
+ ]
 }

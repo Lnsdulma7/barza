@@ -1,800 +1,1220 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b2.technologie-et-industrie",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Technologie et industrie",
-      "en": "Technology and industry"
-    },
-    "level": "B2",
-    "tags": [
-      "theme:technologie-et-industrie"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 35 entrées B2 (japonais standard). B2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b2.technologie-et-industrie",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Technologie et industrie",
+   "en": "Technology and industry"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.seizousuru",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "製造する",
-      "ruby": "製造[せいぞう]する",
-      "fr": "fabriquer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この工場では自動車の部品を製造しています。",
-          "ruby": "この工場[こうじょう]では自動車[じどうしゃ]の部品[ぶひん]を製造[せいぞう]しています。",
-          "fr": "Cette usine fabrique des pièces automobiles."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.kakousuru",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "加工する",
-      "ruby": "加工[かこう]する",
-      "fr": "transformer, usiner",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "港の近くで魚を加工しています。",
-          "ruby": "港[みなと]の近[ちか]くで魚[さかな]を加工[かこう]しています。",
-          "fr": "Le poisson est transformé près du port."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.buhin",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "部品",
-      "ruby": "部品[ぶひん]",
-      "fr": "pièce (détachée), composant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "古い機械なので、部品がもう手に入りません。",
-          "ruby": "古[ふる]い機械[きかい]なので、部品[ぶひん]がもう手[て]に入[はい]りません。",
-          "fr": "La machine est ancienne et on ne trouve plus de pièces détachées."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.kinzoku",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "金属",
-      "ruby": "金属[きんぞく]",
-      "fr": "métal",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "金は柔らかい金属です。",
-          "ruby": "金[きん]は柔[やわ]らかい金属[きんぞく]です。",
-          "fr": "L'or est un métal mou."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.dou",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "銅",
-      "ruby": "銅[どう]",
-      "fr": "cuivre, bronze (médaille)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "十円玉は主に銅でできています。",
-          "ruby": "十円玉[じゅうえんだま]は主[おも]に銅[どう]でできています。",
-          "fr": "Les pièces de dix yens sont principalement en cuivre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.seni",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "繊維",
-      "ruby": "繊維[せんい]",
-      "fr": "fibre, textile",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "綿は天然の繊維です。",
-          "ruby": "綿[めん]は天然[てんねん]の繊維[せんい]です。",
-          "fr": "Le coton est une fibre naturelle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.handoutai",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "半導体",
-      "ruby": "半導体[はんどうたい]",
-      "fr": "semi-conducteur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "半導体が足りなくて、車の生産が遅れています。",
-          "ruby": "半導体[はんどうたい]が足[た]りなくて、車[くるま]の生産[せいさん]が遅[おく]れています。",
-          "fr": "La pénurie de semi-conducteurs retarde la production automobile."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.jouki",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "蒸気",
-      "ruby": "蒸気[じょうき]",
-      "fr": "vapeur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昔の汽車は蒸気の力で動いていました。",
-          "ruby": "昔[むかし]の汽車[きしゃ]は蒸気[じょうき]の力[ちから]で動[うご]いていました。",
-          "fr": "Autrefois, les trains fonctionnaient à la vapeur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.juuryou",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "重量",
-      "ruby": "重量[じゅうりょう]",
-      "fr": "poids",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この橋を渡れる車には重量の制限があります。",
-          "ruby": "この橋[はし]を渡[わた]れる車[くるま]には重量[じゅうりょう]の制限[せいげん]があります。",
-          "fr": "Le poids des véhicules pouvant emprunter ce pont est limité."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.kaitensuru",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "回転する",
-      "ruby": "回転[かいてん]する",
-      "fr": "tourner, pivoter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "このお寿司屋さんでは、皿がゆっくり回転しています。",
-          "ruby": "このお寿司屋[すしや]さんでは、皿[さら]がゆっくり回転[かいてん]しています。",
-          "fr": "Dans ce restaurant de sushis, les assiettes tournent lentement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.shindou",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "振動",
-      "ruby": "振動[しんどう]",
-      "fr": "vibration",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "電車が通ると、家に振動が伝わります。",
-          "ruby": "電車[でんしゃ]が通[とお]ると、家[いえ]に振動[しんどう]が伝[つた]わります。",
-          "fr": "Quand un train passe, la maison vibre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.tenkensuru",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "点検する",
-      "ruby": "点検[てんけん]する",
-      "fr": "inspecter, vérifier, réviser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "月に一度、エレベーターを点検します。",
-          "ruby": "月[つき]に一度[いちど]、エレベーターを点検[てんけん]します。",
-          "fr": "L'ascenseur est inspecté une fois par mois."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.mokei",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "模型",
-      "ruby": "模型[もけい]",
-      "fr": "maquette, modèle réduit",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "弟の趣味は飛行機の模型を作ることです。",
-          "ruby": "弟[おとうと]の趣味[しゅみ]は飛行機[ひこうき]の模型[もけい]を作[つく]ることです。",
-          "fr": "Le passe-temps de mon petit frère est de construire des maquettes d'avion."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.sekkeisuru",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "設計する",
-      "ruby": "設計[せっけい]する",
-      "fr": "concevoir, dessiner les plans de",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この美術館は有名な建築家が設計しました。",
-          "ruby": "この美術館[びじゅつかん]は有名[ゆうめい]な建築家[けんちくか]が設計[せっけい]しました。",
-          "fr": "Ce musée a été conçu par un architecte célèbre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.seinou",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "性能",
-      "ruby": "性能[せいのう]",
-      "fr": "performances (d'un appareil)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "新しいカメラは性能がとてもいいです。",
-          "ruby": "新[あたら]しいカメラは性能[せいのう]がとてもいいです。",
-          "fr": "Le nouvel appareil photo est très performant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.kensetsusuru",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "建設する",
-      "ruby": "建設[けんせつ]する",
-      "fr": "construire, bâtir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "駅前に高いビルを建設しています。",
-          "ruby": "駅前[えきまえ]に高[たか]いビルを建設[けんせつ]しています。",
-          "fr": "On construit un grand immeuble devant la gare."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.tokkyo",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "特許",
-      "ruby": "特許[とっきょ]",
-      "fr": "brevet",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼は新しい発明で特許を取りました。",
-          "ruby": "彼[かれ]は新[あたら]しい発明[はつめい]で特許[とっきょ]を取[と]りました。",
-          "fr": "Il a obtenu un brevet pour sa nouvelle invention."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.souko",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "倉庫",
-      "ruby": "倉庫[そうこ]",
-      "fr": "entrepôt",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "商品は倉庫に置いてあります。",
-          "ruby": "商品[しょうひん]は倉庫[そうこ]に置[お]いてあります。",
-          "fr": "Les marchandises sont stockées dans l'entrepôt."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.jinkoueisei",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "人工衛星",
-      "ruby": "人工衛星[じんこうえいせい]",
-      "fr": "satellite artificiel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "人工衛星から天気の情報が送られてきます。",
-          "ruby": "人工衛星[じんこうえいせい]から天気[てんき]の情報[じょうほう]が送[おく]られてきます。",
-          "fr": "Les données météo nous sont transmises par satellite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.yusousuru",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "輸送する",
-      "ruby": "輸送[ゆそう]する",
-      "fr": "transporter (marchandises)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "荷物を船で輸送すると、時間がかかります。",
-          "ruby": "荷物[にもつ]を船[ふね]で輸送[ゆそう]すると、時間[じかん]がかかります。",
-          "fr": "Le transport des marchandises par bateau prend du temps."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.hinshitsu",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "品質",
-      "ruby": "品質[ひんしつ]",
-      "fr": "qualité (d'un produit)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "このメーカーの製品は品質が高いです。",
-          "ruby": "このメーカーの製品[せいひん]は品質[ひんしつ]が高[たか]いです。",
-          "fr": "Les produits de ce fabricant sont de grande qualité."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.kairyousuru",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "改良する",
-      "ruby": "改良[かいりょう]する",
-      "fr": "améliorer, perfectionner",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "農家の人たちは長い時間をかけて米を改良してきました。",
-          "ruby": "農家[のうか]の人[ひと]たちは長[なが]い時間[じかん]をかけて米[こめ]を改良[かいりょう]してきました。",
-          "fr": "Les agriculteurs ont amélioré le riz au fil du temps."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.bunkaisuru",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "分解する",
-      "ruby": "分解[ぶんかい]する",
-      "fr": "démonter, décomposer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "古い時計を分解して直しました。",
-          "ruby": "古[ふる]い時計[とけい]を分解[ぶんかい]して直[なお]しました。",
-          "fr": "J'ai démonté la vieille horloge et je l'ai réparée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.denatsu",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "電圧",
-      "ruby": "電圧[でんあつ]",
-      "fr": "tension électrique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本とフランスでは電圧が違います。",
-          "ruby": "日本[にほん]とフランスでは電圧[でんあつ]が違[ちが]います。",
-          "fr": "La tension électrique n'est pas la même au Japon et en France."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.seimitsu",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "精密",
-      "ruby": "精密[せいみつ]",
-      "fr": "de précision, minutieux",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "時計の中には精密な部品がたくさんあります。",
-          "ruby": "時計[とけい]の中[なか]には精密[せいみつ]な部品[ぶひん]がたくさんあります。",
-          "fr": "Une montre contient de nombreuses pièces de précision."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.keikoutou",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "蛍光灯",
-      "ruby": "蛍光灯[けいこうとう]",
-      "fr": "tube fluorescent, néon",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "台所の蛍光灯が切れたので、新しいのを買いました。",
-          "ruby": "台所[だいどころ]の蛍光灯[けいこうとう]が切[き]れたので、新[あたら]しいのを買[か]いました。",
-          "fr": "Le néon de la cuisine a grillé, alors j'en ai acheté un neuf."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.kenchiku",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "建築",
-      "ruby": "建築[けんちく]",
-      "fr": "architecture, construction",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "大学で建築を学んでいます。",
-          "ruby": "大学[だいがく]で建築[けんちく]を学[まな]んでいます。",
-          "fr": "J'étudie l'architecture à l'université."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.kouzan",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "鉱山",
-      "ruby": "鉱山[こうざん]",
-      "fr": "mine (site minier)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この村には昔、銀の鉱山がありました。",
-          "ruby": "この村[むら]には昔[むかし]、銀[ぎん]の鉱山[こうざん]がありました。",
-          "fr": "Il y avait autrefois une mine d'argent dans ce village."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.kikaku",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "規格",
-      "ruby": "規格[きかく]",
-      "fr": "norme, standard (industriel)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "国によってコンセントの規格が違います。",
-          "ruby": "国[くに]によってコンセントの規格[きかく]が違[ちが]います。",
-          "fr": "La norme des prises électriques varie selon les pays."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.shisakuhin",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "試作品",
-      "ruby": "試作品[しさくひん]",
-      "fr": "prototype",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "来月までに試作品を完成させる予定です。",
-          "ruby": "来月[らいげつ]までに試作品[しさくひん]を完成[かんせい]させる予定[よてい]です。",
-          "fr": "Nous prévoyons d'achever le prototype d'ici le mois prochain."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.jidoukasuru",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "自動化する",
-      "ruby": "自動化[じどうか]する",
-      "fr": "automatiser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "工場の作業を自動化して、時間を短縮しました。",
-          "ruby": "工場[こうじょう]の作業[さぎょう]を自動化[じどうか]して、時間[じかん]を短縮[たんしゅく]しました。",
-          "fr": "Nous avons gagné du temps en automatisant le travail à l'usine."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.kiki",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "機器",
-      "ruby": "機器[きき]",
-      "fr": "appareil, équipement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この部屋には高価な機器が置いてあります。",
-          "ruby": "この部屋[へや]には高価[こうか]な機器[きき]が置[お]いてあります。",
-          "fr": "Des équipements coûteux se trouvent dans cette pièce."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.gouseisuru",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "合成する",
-      "ruby": "合成[ごうせい]する",
-      "fr": "synthétiser, combiner (des images)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "二枚の写真を合成して、面白い画像を作りました。",
-          "ruby": "二枚[にまい]の写真[しゃしん]を合成[ごうせい]して、面白[おもしろ]い画像[がぞう]を作[つく]りました。",
-          "fr": "J'ai combiné deux photos pour créer une image amusante."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.zousen",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "造船",
-      "ruby": "造船[ぞうせん]",
-      "fr": "construction navale",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この港町は造船で栄えました。",
-          "ruby": "この港町[みなとまち]は造船[ぞうせん]で栄[さか]えました。",
-          "fr": "Cette ville portuaire a prospéré grâce à la construction navale."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie.nenpi",
-      "level": "B2",
-      "tags": [
-        "theme:technologie-et-industrie"
-      ],
-      "text": "燃費",
-      "ruby": "燃費[ねんぴ]",
-      "fr": "consommation de carburant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この車は燃費がいいです。",
-          "ruby": "この車[くるま]は燃費[ねんぴ]がいいです。",
-          "fr": "Cette voiture consomme peu."
-        }
-      ]
-    }
+  "level": "B2",
+  "tags": [
+   "theme:technologie-et-industrie"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 35 entrées B2 (japonais standard). B2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.seizousuru",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "製造する",
+   "ruby": "製造[せいぞう]する",
+   "fr": "fabriquer",
+   "en": "to manufacture",
+   "es": "fabricar",
+   "de": "herstellen, fertigen",
+   "it": "fabbricare",
+   "ru": "изготавливать",
+   "pl": "wytwarzać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この工場では自動車の部品を製造しています。",
+     "ruby": "この工場[こうじょう]では自動車[じどうしゃ]の部品[ぶひん]を製造[せいぞう]しています。",
+     "fr": "Cette usine fabrique des pièces automobiles.",
+     "en": "This factory manufactures automobile parts.",
+     "es": "Esta fábrica fabrica piezas de automóvil.",
+     "de": "Diese Fabrik stellt Autoteile her.",
+     "it": "Questa fabbrica produce componenti per automobili.",
+     "ru": "Этот завод изготавливает автомобильные детали.",
+     "pl": "Ta fabryka produkuje części samochodowe."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.kakousuru",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "加工する",
+   "ruby": "加工[かこう]する",
+   "fr": "transformer, usiner",
+   "en": "to process, to work (materials)",
+   "es": "transformar, procesar",
+   "de": "verarbeiten, bearbeiten",
+   "it": "trasformare, lavorare",
+   "ru": "обрабатывать, перерабатывать",
+   "pl": "przetwarzać, obrabiać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "港の近くで魚を加工しています。",
+     "ruby": "港[みなと]の近[ちか]くで魚[さかな]を加工[かこう]しています。",
+     "fr": "Le poisson est transformé près du port.",
+     "en": "Fish is processed near the port.",
+     "es": "El pescado se procesa cerca del puerto.",
+     "de": "In der Nähe des Hafens wird Fisch verarbeitet.",
+     "it": "Il pesce viene lavorato vicino al porto.",
+     "ru": "Рыбу перерабатывают недалеко от порта.",
+     "pl": "Ryby są przetwarzane w pobliżu portu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.buhin",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "部品",
+   "ruby": "部品[ぶひん]",
+   "fr": "pièce (détachée), composant",
+   "en": "part (spare), component",
+   "es": "pieza (de recambio), componente",
+   "de": "Teil, Bauteil",
+   "it": "pezzo (di ricambio), componente",
+   "ru": "деталь, комплектующее",
+   "pl": "część (zamienna), element",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "古い機械なので、部品がもう手に入りません。",
+     "ruby": "古[ふる]い機械[きかい]なので、部品[ぶひん]がもう手[て]に入[はい]りません。",
+     "fr": "La machine est ancienne et on ne trouve plus de pièces détachées.",
+     "en": "The machine is old and spare parts are no longer available.",
+     "es": "La máquina es antigua y ya no se encuentran piezas de recambio.",
+     "de": "Die Maschine ist alt, Ersatzteile bekommt man nicht mehr.",
+     "it": "La macchina è vecchia e non si trovano più pezzi di ricambio.",
+     "ru": "Машина старая, и запчастей уже не достать.",
+     "pl": "To stara maszyna i nie można już dostać części zamiennych."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.kinzoku",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "金属",
+   "ruby": "金属[きんぞく]",
+   "fr": "métal",
+   "en": "metal",
+   "es": "metal",
+   "de": "Metall",
+   "it": "metallo",
+   "ru": "металл",
+   "pl": "metal",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "金は柔らかい金属です。",
+     "ruby": "金[きん]は柔[やわ]らかい金属[きんぞく]です。",
+     "fr": "L'or est un métal mou.",
+     "en": "Gold is a soft metal.",
+     "es": "El oro es un metal blando.",
+     "de": "Gold ist ein weiches Metall.",
+     "it": "L'oro è un metallo tenero.",
+     "ru": "Золото — мягкий металл.",
+     "pl": "Złoto jest miękkim metalem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.dou",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "銅",
+   "ruby": "銅[どう]",
+   "fr": "cuivre, bronze (médaille)",
+   "en": "copper, bronze (medal)",
+   "es": "cobre, bronce (medalla)",
+   "de": "Kupfer, Bronze (Medaille)",
+   "it": "rame, bronzo (medaglia)",
+   "ru": "медь, бронза (медаль)",
+   "pl": "miedź, brąz (medal)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "十円玉は主に銅でできています。",
+     "ruby": "十円玉[じゅうえんだま]は主[おも]に銅[どう]でできています。",
+     "fr": "Les pièces de dix yens sont principalement en cuivre.",
+     "en": "Ten-yen coins are made mainly of copper.",
+     "es": "Las monedas de diez yenes son principalmente de cobre.",
+     "de": "Die Zehn-Yen-Münzen bestehen hauptsächlich aus Kupfer.",
+     "it": "Le monete da dieci yen sono fatte principalmente di rame.",
+     "ru": "Монеты в десять иен в основном сделаны из меди.",
+     "pl": "Monety dziesięciojenowe są wykonane głównie z miedzi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.seni",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "繊維",
+   "ruby": "繊維[せんい]",
+   "fr": "fibre, textile",
+   "en": "fiber, textile",
+   "es": "fibra, textil",
+   "de": "Faser, Textil",
+   "it": "fibra, tessile",
+   "ru": "волокно, текстиль",
+   "pl": "włókno, tkanina",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "綿は天然の繊維です。",
+     "ruby": "綿[めん]は天然[てんねん]の繊維[せんい]です。",
+     "fr": "Le coton est une fibre naturelle.",
+     "en": "Cotton is a natural fiber.",
+     "es": "El algodón es una fibra natural.",
+     "de": "Baumwolle ist eine Naturfaser.",
+     "it": "Il cotone è una fibra naturale.",
+     "ru": "Хлопок — натуральное волокно.",
+     "pl": "Bawełna jest włóknem naturalnym."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.handoutai",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "半導体",
+   "ruby": "半導体[はんどうたい]",
+   "fr": "semi-conducteur",
+   "en": "semiconductor",
+   "es": "semiconductor",
+   "de": "Halbleiter",
+   "it": "semiconduttore",
+   "ru": "полупроводник",
+   "pl": "półprzewodnik",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "半導体が足りなくて、車の生産が遅れています。",
+     "ruby": "半導体[はんどうたい]が足[た]りなくて、車[くるま]の生産[せいさん]が遅[おく]れています。",
+     "fr": "La pénurie de semi-conducteurs retarde la production automobile.",
+     "en": "A shortage of semiconductors is delaying car production.",
+     "es": "La escasez de semiconductores retrasa la producción de automóviles.",
+     "de": "Der Mangel an Halbleitern verzögert die Autoproduktion.",
+     "it": "La carenza di semiconduttori ritarda la produzione di automobili.",
+     "ru": "Нехватка полупроводников замедляет производство автомобилей.",
+     "pl": "Niedobór półprzewodników opóźnia produkcję samochodów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.jouki",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "蒸気",
+   "ruby": "蒸気[じょうき]",
+   "fr": "vapeur",
+   "en": "steam",
+   "es": "vapor",
+   "de": "Dampf",
+   "it": "vapore",
+   "ru": "пар",
+   "pl": "para",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昔の汽車は蒸気の力で動いていました。",
+     "ruby": "昔[むかし]の汽車[きしゃ]は蒸気[じょうき]の力[ちから]で動[うご]いていました。",
+     "fr": "Autrefois, les trains fonctionnaient à la vapeur.",
+     "en": "In the past, trains ran on steam power.",
+     "es": "Antiguamente, los trenes funcionaban con vapor.",
+     "de": "Früher fuhren Züge mit Dampfkraft.",
+     "it": "Un tempo i treni funzionavano a vapore.",
+     "ru": "Раньше поезда приводились в движение паром.",
+     "pl": "Dawniej pociągi napędzała para."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.juuryou",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "重量",
+   "ruby": "重量[じゅうりょう]",
+   "fr": "poids",
+   "en": "weight",
+   "es": "peso",
+   "de": "Gewicht",
+   "it": "peso",
+   "ru": "вес",
+   "pl": "ciężar, waga",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この橋を渡れる車には重量の制限があります。",
+     "ruby": "この橋[はし]を渡[わた]れる車[くるま]には重量[じゅうりょう]の制限[せいげん]があります。",
+     "fr": "Le poids des véhicules pouvant emprunter ce pont est limité.",
+     "en": "There is a weight limit for vehicles that can cross this bridge.",
+     "es": "Hay un límite de peso para los vehículos que pueden cruzar este puente.",
+     "de": "Für Fahrzeuge, die diese Brücke befahren dürfen, gilt eine Gewichtsbeschränkung.",
+     "it": "I veicoli che possono attraversare questo ponte hanno un limite di peso.",
+     "ru": "Для машин, которым разрешено ездить по этому мосту, есть ограничение по весу.",
+     "pl": "Pojazdy przejeżdżające przez ten most podlegają ograniczeniu wagi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.kaitensuru",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "回転する",
+   "ruby": "回転[かいてん]する",
+   "fr": "tourner, pivoter",
+   "en": "to rotate, to revolve",
+   "es": "girar, rotar",
+   "de": "sich drehen, rotieren",
+   "it": "girare, ruotare",
+   "ru": "вращаться",
+   "pl": "obracać się, kręcić się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "このお寿司屋さんでは、皿がゆっくり回転しています。",
+     "ruby": "このお寿司屋[すしや]さんでは、皿[さら]がゆっくり回転[かいてん]しています。",
+     "fr": "Dans ce restaurant de sushis, les assiettes tournent lentement.",
+     "en": "In this sushi restaurant, the plates rotate slowly.",
+     "es": "En este restaurante de sushi, los platos giran lentamente.",
+     "de": "In diesem Sushi-Restaurant drehen sich die Teller langsam.",
+     "it": "In questo ristorante di sushi, i piatti girano lentamente.",
+     "ru": "В этом суши-ресторане тарелки медленно вращаются.",
+     "pl": "W tej restauracji sushi talerze powoli się obracają."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.shindou",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "振動",
+   "ruby": "振動[しんどう]",
+   "fr": "vibration",
+   "en": "vibration",
+   "es": "vibración",
+   "de": "Vibration, Erschütterung",
+   "it": "vibrazione",
+   "ru": "вибрация",
+   "pl": "drgania, wibracje",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "電車が通ると、家に振動が伝わります。",
+     "ruby": "電車[でんしゃ]が通[とお]ると、家[いえ]に振動[しんどう]が伝[つた]わります。",
+     "fr": "Quand un train passe, la maison vibre.",
+     "en": "When a train passes, the house vibrates.",
+     "es": "Cuando pasa un tren, la casa vibra.",
+     "de": "Wenn ein Zug vorbeifährt, vibriert das Haus.",
+     "it": "Quando passa un treno, la casa vibra.",
+     "ru": "Когда проезжает поезд, дом вибрирует.",
+     "pl": "Gdy przejeżdża pociąg, dom drży."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.tenkensuru",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "点検する",
+   "ruby": "点検[てんけん]する",
+   "fr": "inspecter, vérifier, réviser",
+   "en": "to inspect, to check, to service",
+   "es": "inspeccionar, comprobar, revisar",
+   "de": "prüfen, kontrollieren, warten",
+   "it": "ispezionare, controllare, revisionare",
+   "ru": "проверять, осматривать, проводить техосмотр",
+   "pl": "kontrolować, sprawdzać, przeglądać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "月に一度、エレベーターを点検します。",
+     "ruby": "月[つき]に一度[いちど]、エレベーターを点検[てんけん]します。",
+     "fr": "L'ascenseur est inspecté une fois par mois.",
+     "en": "The elevator is inspected once a month.",
+     "es": "El ascensor se revisa una vez al mes.",
+     "de": "Der Aufzug wird einmal im Monat gewartet.",
+     "it": "L'ascensore viene controllato una volta al mese.",
+     "ru": "Лифт проверяют раз в месяц.",
+     "pl": "Winda jest kontrolowana raz w miesiącu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.mokei",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "模型",
+   "ruby": "模型[もけい]",
+   "fr": "maquette, modèle réduit",
+   "en": "model, scale model",
+   "es": "maqueta, modelo a escala",
+   "de": "Modell, Maßstabsmodell",
+   "it": "modellino, modello in scala",
+   "ru": "макет, модель",
+   "pl": "makieta, model",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "弟の趣味は飛行機の模型を作ることです。",
+     "ruby": "弟[おとうと]の趣味[しゅみ]は飛行機[ひこうき]の模型[もけい]を作[つく]ることです。",
+     "fr": "Le passe-temps de mon petit frère est de construire des maquettes d'avion.",
+     "en": "My little brother's hobby is building model airplanes.",
+     "es": "La afición de mi hermano pequeño es construir maquetas de aviones.",
+     "de": "Das Hobby meines kleinen Bruders ist der Bau von Flugzeugmodellen.",
+     "it": "Il passatempo di mio fratello minore è costruire modellini di aerei.",
+     "ru": "Увлечение моего младшего брата — собирать модели самолётов.",
+     "pl": "Hobby mojego młodszego brata to budowanie modeli samolotów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.sekkeisuru",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "設計する",
+   "ruby": "設計[せっけい]する",
+   "fr": "concevoir, dessiner les plans de",
+   "en": "to design, to draw up plans for",
+   "es": "diseñar, trazar los planos de",
+   "de": "entwerfen, planen",
+   "it": "progettare, disegnare i piani di",
+   "ru": "проектировать",
+   "pl": "projektować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この美術館は有名な建築家が設計しました。",
+     "ruby": "この美術館[びじゅつかん]は有名[ゆうめい]な建築家[けんちくか]が設計[せっけい]しました。",
+     "fr": "Ce musée a été conçu par un architecte célèbre.",
+     "en": "This museum was designed by a famous architect.",
+     "es": "Este museo fue diseñado por un famoso arquitecto.",
+     "de": "Dieses Museum wurde von einem berühmten Architekten entworfen.",
+     "it": "Questo museo è stato progettato da un famoso architetto.",
+     "ru": "Этот музей спроектировал известный архитектор.",
+     "pl": "To muzeum zaprojektował znany architekt."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.seinou",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "性能",
+   "ruby": "性能[せいのう]",
+   "fr": "performances (d'un appareil)",
+   "en": "performance (of a device)",
+   "es": "prestaciones (de un aparato)",
+   "de": "Leistung (eines Geräts)",
+   "it": "prestazioni (di un apparecchio)",
+   "ru": "характеристики, производительность (прибора)",
+   "pl": "osiągi (urządzenia)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "新しいカメラは性能がとてもいいです。",
+     "ruby": "新[あたら]しいカメラは性能[せいのう]がとてもいいです。",
+     "fr": "Le nouvel appareil photo est très performant.",
+     "en": "The new camera performs very well.",
+     "es": "La cámara nueva tiene muy buenas prestaciones.",
+     "de": "Die neue Kamera ist sehr leistungsstark.",
+     "it": "La nuova fotocamera ha ottime prestazioni.",
+     "ru": "У нового фотоаппарата очень хорошие характеристики.",
+     "pl": "Nowy aparat ma bardzo dobre parametry."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.kensetsusuru",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "建設する",
+   "ruby": "建設[けんせつ]する",
+   "fr": "construire, bâtir",
+   "en": "to build, to construct",
+   "es": "construir, edificar",
+   "de": "bauen, errichten",
+   "it": "costruire, edificare",
+   "ru": "строить, возводить",
+   "pl": "budować, wznosić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "駅前に高いビルを建設しています。",
+     "ruby": "駅前[えきまえ]に高[たか]いビルを建設[けんせつ]しています。",
+     "fr": "On construit un grand immeuble devant la gare.",
+     "en": "A tall building is being constructed in front of the station.",
+     "es": "Están construyendo un gran edificio delante de la estación.",
+     "de": "Vor dem Bahnhof wird ein Hochhaus gebaut.",
+     "it": "Davanti alla stazione si sta costruendo un grande edificio.",
+     "ru": "Перед вокзалом строят высокое здание.",
+     "pl": "Przed dworcem budują wysoki budynek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.tokkyo",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "特許",
+   "ruby": "特許[とっきょ]",
+   "fr": "brevet",
+   "en": "patent",
+   "es": "patente",
+   "de": "Patent",
+   "it": "brevetto",
+   "ru": "патент",
+   "pl": "patent",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼は新しい発明で特許を取りました。",
+     "ruby": "彼[かれ]は新[あたら]しい発明[はつめい]で特許[とっきょ]を取[と]りました。",
+     "fr": "Il a obtenu un brevet pour sa nouvelle invention.",
+     "en": "He obtained a patent for his new invention.",
+     "es": "Obtuvo una patente por su nuevo invento.",
+     "de": "Er hat für seine neue Erfindung ein Patent erhalten.",
+     "it": "Ha ottenuto un brevetto per la sua nuova invenzione.",
+     "ru": "Он получил патент на своё новое изобретение.",
+     "pl": "Uzyskał patent na swój nowy wynalazek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.souko",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "倉庫",
+   "ruby": "倉庫[そうこ]",
+   "fr": "entrepôt",
+   "en": "warehouse",
+   "es": "almacén",
+   "de": "Lager, Lagerhaus",
+   "it": "magazzino",
+   "ru": "склад",
+   "pl": "magazyn",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "商品は倉庫に置いてあります。",
+     "ruby": "商品[しょうひん]は倉庫[そうこ]に置[お]いてあります。",
+     "fr": "Les marchandises sont stockées dans l'entrepôt.",
+     "en": "The goods are stored in the warehouse.",
+     "es": "Las mercancías están guardadas en el almacén.",
+     "de": "Die Waren sind im Lager untergebracht.",
+     "it": "Le merci sono conservate nel magazzino.",
+     "ru": "Товары хранятся на складе.",
+     "pl": "Towary są przechowywane w magazynie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.jinkoueisei",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "人工衛星",
+   "ruby": "人工衛星[じんこうえいせい]",
+   "fr": "satellite artificiel",
+   "en": "artificial satellite",
+   "es": "satélite artificial",
+   "de": "künstlicher Satellit",
+   "it": "satellite artificiale",
+   "ru": "искусственный спутник",
+   "pl": "sztuczny satelita",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "人工衛星から天気の情報が送られてきます。",
+     "ruby": "人工衛星[じんこうえいせい]から天気[てんき]の情報[じょうほう]が送[おく]られてきます。",
+     "fr": "Les données météo nous sont transmises par satellite.",
+     "en": "Weather information is sent to us from satellites.",
+     "es": "Los datos meteorológicos nos llegan por satélite.",
+     "de": "Die Wetterdaten werden uns per Satellit übermittelt.",
+     "it": "I dati meteorologici ci vengono trasmessi dal satellite.",
+     "ru": "Данные о погоде к нам поступают со спутника.",
+     "pl": "Dane pogodowe są przesyłane do nas z satelity."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.yusousuru",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "輸送する",
+   "ruby": "輸送[ゆそう]する",
+   "fr": "transporter (marchandises)",
+   "en": "to transport (goods)",
+   "es": "transportar (mercancías)",
+   "de": "transportieren (Waren)",
+   "it": "trasportare (merci)",
+   "ru": "перевозить (грузы)",
+   "pl": "transportować (towary)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "荷物を船で輸送すると、時間がかかります。",
+     "ruby": "荷物[にもつ]を船[ふね]で輸送[ゆそう]すると、時間[じかん]がかかります。",
+     "fr": "Le transport des marchandises par bateau prend du temps.",
+     "en": "Transporting goods by ship takes time.",
+     "es": "Transportar la carga en barco lleva tiempo.",
+     "de": "Der Transport von Waren per Schiff dauert lange.",
+     "it": "Trasportare le merci via nave richiede tempo.",
+     "ru": "Перевозка грузов на корабле занимает много времени.",
+     "pl": "Transport towarów statkiem zajmuje dużo czasu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.hinshitsu",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "品質",
+   "ruby": "品質[ひんしつ]",
+   "fr": "qualité (d'un produit)",
+   "en": "quality (of a product)",
+   "es": "calidad (de un producto)",
+   "de": "Qualität (eines Produkts)",
+   "it": "qualità (di un prodotto)",
+   "ru": "качество (товара)",
+   "pl": "jakość (produktu)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "このメーカーの製品は品質が高いです。",
+     "ruby": "このメーカーの製品[せいひん]は品質[ひんしつ]が高[たか]いです。",
+     "fr": "Les produits de ce fabricant sont de grande qualité.",
+     "en": "This manufacturer's products are of high quality.",
+     "es": "Los productos de este fabricante son de gran calidad.",
+     "de": "Die Produkte dieses Herstellers haben eine hohe Qualität.",
+     "it": "I prodotti di questo produttore sono di alta qualità.",
+     "ru": "Продукция этого производителя высокого качества.",
+     "pl": "Produkty tego producenta są wysokiej jakości."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.kairyousuru",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "改良する",
+   "ruby": "改良[かいりょう]する",
+   "fr": "améliorer, perfectionner",
+   "en": "to improve, to refine",
+   "es": "mejorar, perfeccionar",
+   "de": "verbessern, weiterentwickeln",
+   "it": "migliorare, perfezionare",
+   "ru": "улучшать, совершенствовать",
+   "pl": "ulepszać, udoskonalać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "農家の人たちは長い時間をかけて米を改良してきました。",
+     "ruby": "農家[のうか]の人[ひと]たちは長[なが]い時間[じかん]をかけて米[こめ]を改良[かいりょう]してきました。",
+     "fr": "Les agriculteurs ont amélioré le riz au fil du temps.",
+     "en": "Farmers have improved rice over a long period of time.",
+     "es": "Los agricultores han ido mejorando el arroz a lo largo del tiempo.",
+     "de": "Die Bauern haben den Reis im Lauf der Zeit züchterisch verbessert.",
+     "it": "Gli agricoltori hanno migliorato il riso nel corso del tempo.",
+     "ru": "Фермеры на протяжении долгого времени улучшали сорта риса.",
+     "pl": "Rolnicy z czasem udoskonalili ryż."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.bunkaisuru",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "分解する",
+   "ruby": "分解[ぶんかい]する",
+   "fr": "démonter, décomposer",
+   "en": "to take apart, to break down",
+   "es": "desmontar, descomponer",
+   "de": "zerlegen, auseinandernehmen",
+   "it": "smontare, scomporre",
+   "ru": "разбирать, раскладывать на части",
+   "pl": "rozmontowywać, rozkładać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "古い時計を分解して直しました。",
+     "ruby": "古[ふる]い時計[とけい]を分解[ぶんかい]して直[なお]しました。",
+     "fr": "J'ai démonté la vieille horloge et je l'ai réparée.",
+     "en": "I took the old clock apart and repaired it.",
+     "es": "Desmonté el viejo reloj y lo arreglé.",
+     "de": "Ich habe die alte Uhr auseinandergenommen und repariert.",
+     "it": "Ho smontato il vecchio orologio e l'ho riparato.",
+     "ru": "Я разобрал старые часы и починил их.",
+     "pl": "Rozebrałem stary zegar na części i go naprawiłem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.denatsu",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "電圧",
+   "ruby": "電圧[でんあつ]",
+   "fr": "tension électrique",
+   "en": "voltage",
+   "es": "tensión eléctrica",
+   "de": "elektrische Spannung",
+   "it": "tensione elettrica",
+   "ru": "электрическое напряжение",
+   "pl": "napięcie elektryczne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本とフランスでは電圧が違います。",
+     "ruby": "日本[にほん]とフランスでは電圧[でんあつ]が違[ちが]います。",
+     "fr": "La tension électrique n'est pas la même au Japon et en France.",
+     "en": "The voltage is different in Japan and France.",
+     "es": "La tensión eléctrica no es la misma en Japón que en Francia.",
+     "de": "In Japan und Frankreich ist die Netzspannung unterschiedlich.",
+     "it": "La tensione elettrica non è la stessa in Giappone e in Francia.",
+     "ru": "В Японии и во Франции разное напряжение.",
+     "pl": "W Japonii i we Francji napięcie elektryczne jest inne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.seimitsu",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "精密",
+   "ruby": "精密[せいみつ]",
+   "fr": "de précision, minutieux",
+   "en": "precision, meticulous",
+   "es": "de precisión, minucioso",
+   "de": "präzise, fein, genau",
+   "it": "di precisione, minuzioso",
+   "ru": "точный, прецизионный",
+   "pl": "precyzyjny, dokładny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "時計の中には精密な部品がたくさんあります。",
+     "ruby": "時計[とけい]の中[なか]には精密[せいみつ]な部品[ぶひん]がたくさんあります。",
+     "fr": "Une montre contient de nombreuses pièces de précision.",
+     "en": "A watch contains many precision parts.",
+     "es": "Un reloj contiene muchas piezas de precisión.",
+     "de": "In einer Uhr befinden sich viele Präzisionsteile.",
+     "it": "Un orologio contiene molti componenti di precisione.",
+     "ru": "Внутри часов много прецизионных деталей.",
+     "pl": "W zegarku jest wiele precyzyjnych części."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.keikoutou",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "蛍光灯",
+   "ruby": "蛍光灯[けいこうとう]",
+   "fr": "tube fluorescent, néon",
+   "en": "fluorescent light",
+   "es": "tubo fluorescente",
+   "de": "Leuchtstoffröhre, Neonröhre",
+   "it": "lampada fluorescente, neon",
+   "ru": "люминесцентная лампа",
+   "pl": "świetlówka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "台所の蛍光灯が切れたので、新しいのを買いました。",
+     "ruby": "台所[だいどころ]の蛍光灯[けいこうとう]が切[き]れたので、新[あたら]しいのを買[か]いました。",
+     "fr": "Le néon de la cuisine a grillé, alors j'en ai acheté un neuf.",
+     "en": "The fluorescent light in the kitchen burned out, so I bought a new one.",
+     "es": "Se fundió el fluorescente de la cocina, así que compré uno nuevo.",
+     "de": "Die Leuchtstoffröhre in der Küche war durchgebrannt, also habe ich eine neue gekauft.",
+     "it": "Il neon della cucina si è bruciato, così ne ho comprato uno nuovo.",
+     "ru": "Люминесцентная лампа на кухне перегорела, и я купил новую.",
+     "pl": "Świetlówka w kuchni się przepaliła, więc kupiłem nową."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.kenchiku",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "建築",
+   "ruby": "建築[けんちく]",
+   "fr": "architecture, construction",
+   "en": "architecture, construction",
+   "es": "arquitectura, construcción",
+   "de": "Architektur, Bau",
+   "it": "architettura, edilizia",
+   "ru": "архитектура, строительство",
+   "pl": "architektura, budownictwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大学で建築を学んでいます。",
+     "ruby": "大学[だいがく]で建築[けんちく]を学[まな]んでいます。",
+     "fr": "J'étudie l'architecture à l'université.",
+     "en": "I'm studying architecture at university.",
+     "es": "Estudio arquitectura en la universidad.",
+     "de": "Ich studiere an der Universität Architektur.",
+     "it": "Studio architettura all'università.",
+     "ru": "Я изучаю архитектуру в университете.",
+     "pl": "Studiuję architekturę na uniwersytecie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.kouzan",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "鉱山",
+   "ruby": "鉱山[こうざん]",
+   "fr": "mine (site minier)",
+   "en": "mine (mining site)",
+   "es": "mina (yacimiento minero)",
+   "de": "Bergwerk",
+   "it": "miniera (sito minerario)",
+   "ru": "рудник, шахта",
+   "pl": "kopalnia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この村には昔、銀の鉱山がありました。",
+     "ruby": "この村[むら]には昔[むかし]、銀[ぎん]の鉱山[こうざん]がありました。",
+     "fr": "Il y avait autrefois une mine d'argent dans ce village.",
+     "en": "There used to be a silver mine in this village.",
+     "es": "Antiguamente había una mina de plata en este pueblo.",
+     "de": "In diesem Dorf gab es früher ein Silberbergwerk.",
+     "it": "In questo villaggio c'era un tempo una miniera d'argento.",
+     "ru": "В этой деревне когда-то был серебряный рудник.",
+     "pl": "W tej wsi dawniej była kopalnia srebra."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.kikaku",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "規格",
+   "ruby": "規格[きかく]",
+   "fr": "norme, standard (industriel)",
+   "en": "standard, specification (industrial)",
+   "es": "norma, estándar (industrial)",
+   "de": "Norm, Standard (industriell)",
+   "it": "standard, norma (industriale)",
+   "ru": "стандарт, норма (промышленная)",
+   "pl": "norma, standard (przemysłowy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "国によってコンセントの規格が違います。",
+     "ruby": "国[くに]によってコンセントの規格[きかく]が違[ちが]います。",
+     "fr": "La norme des prises électriques varie selon les pays.",
+     "en": "The standard for electrical outlets differs from country to country.",
+     "es": "La norma de los enchufes varía según el país.",
+     "de": "Die Norm für Steckdosen ist von Land zu Land verschieden.",
+     "it": "Lo standard delle prese elettriche varia da paese a paese.",
+     "ru": "Стандарты розеток различаются в разных странах.",
+     "pl": "Standard gniazdek elektrycznych różni się w zależności od kraju."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.shisakuhin",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "試作品",
+   "ruby": "試作品[しさくひん]",
+   "fr": "prototype",
+   "en": "prototype",
+   "es": "prototipo",
+   "de": "Prototyp",
+   "it": "prototipo",
+   "ru": "опытный образец",
+   "pl": "prototyp",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "来月までに試作品を完成させる予定です。",
+     "ruby": "来月[らいげつ]までに試作品[しさくひん]を完成[かんせい]させる予定[よてい]です。",
+     "fr": "Nous prévoyons d'achever le prototype d'ici le mois prochain.",
+     "en": "We plan to complete the prototype by next month.",
+     "es": "Tenemos previsto terminar el prototipo antes del mes que viene.",
+     "de": "Wir planen, den Prototyp bis nächsten Monat fertigzustellen.",
+     "it": "Prevediamo di completare il prototipo entro il mese prossimo.",
+     "ru": "Мы планируем завершить опытный образец к следующему месяцу.",
+     "pl": "Planujemy ukończyć prototyp do przyszłego miesiąca."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.jidoukasuru",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "自動化する",
+   "ruby": "自動化[じどうか]する",
+   "fr": "automatiser",
+   "en": "to automate",
+   "es": "automatizar",
+   "de": "automatisieren",
+   "it": "automatizzare",
+   "ru": "автоматизировать",
+   "pl": "automatyzować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "工場の作業を自動化して、時間を短縮しました。",
+     "ruby": "工場[こうじょう]の作業[さぎょう]を自動化[じどうか]して、時間[じかん]を短縮[たんしゅく]しました。",
+     "fr": "Nous avons gagné du temps en automatisant le travail à l'usine.",
+     "en": "We saved time by automating the work at the factory.",
+     "es": "Ahorramos tiempo automatizando el trabajo de la fábrica.",
+     "de": "Wir haben durch die Automatisierung der Arbeit in der Fabrik Zeit gespart.",
+     "it": "Automatizzando il lavoro in fabbrica, abbiamo risparmiato tempo.",
+     "ru": "Автоматизировав работу на заводе, мы сэкономили время.",
+     "pl": "Zautomatyzowaliśmy pracę w fabryce i zaoszczędziliśmy czas."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.kiki",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "機器",
+   "ruby": "機器[きき]",
+   "fr": "appareil, équipement",
+   "en": "equipment, device",
+   "es": "aparato, equipo",
+   "de": "Gerät, Ausrüstung",
+   "it": "apparecchio, attrezzatura",
+   "ru": "прибор, оборудование",
+   "pl": "urządzenie, sprzęt",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この部屋には高価な機器が置いてあります。",
+     "ruby": "この部屋[へや]には高価[こうか]な機器[きき]が置[お]いてあります。",
+     "fr": "Des équipements coûteux se trouvent dans cette pièce.",
+     "en": "Expensive equipment is kept in this room.",
+     "es": "En esta sala hay equipos caros.",
+     "de": "In diesem Raum stehen teure Geräte.",
+     "it": "In questa stanza ci sono apparecchiature costose.",
+     "ru": "В этой комнате стоит дорогое оборудование.",
+     "pl": "W tym pokoju stoi drogi sprzęt."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.gouseisuru",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "合成する",
+   "ruby": "合成[ごうせい]する",
+   "fr": "synthétiser, combiner (des images)",
+   "en": "to composite, to combine (images)",
+   "es": "sintetizar, combinar (imágenes)",
+   "de": "zusammensetzen, kombinieren (Bilder)",
+   "it": "sintetizzare, combinare (immagini)",
+   "ru": "совмещать, объединять (изображения)",
+   "pl": "łączyć, montować (obrazy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "二枚の写真を合成して、面白い画像を作りました。",
+     "ruby": "二枚[にまい]の写真[しゃしん]を合成[ごうせい]して、面白[おもしろ]い画像[がぞう]を作[つく]りました。",
+     "fr": "J'ai combiné deux photos pour créer une image amusante.",
+     "en": "I combined two photos to make a funny image.",
+     "es": "Combiné dos fotos para crear una imagen divertida.",
+     "de": "Ich habe zwei Fotos kombiniert und ein lustiges Bild erstellt.",
+     "it": "Ho combinato due foto per creare un'immagine divertente.",
+     "ru": "Я совместил две фотографии и получил забавную картинку.",
+     "pl": "Połączyłem dwa zdjęcia, tworząc zabawny obrazek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.zousen",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "造船",
+   "ruby": "造船[ぞうせん]",
+   "fr": "construction navale",
+   "en": "shipbuilding",
+   "es": "construcción naval",
+   "de": "Schiffbau",
+   "it": "costruzione navale",
+   "ru": "судостроение",
+   "pl": "budownictwo okrętowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この港町は造船で栄えました。",
+     "ruby": "この港町[みなとまち]は造船[ぞうせん]で栄[さか]えました。",
+     "fr": "Cette ville portuaire a prospéré grâce à la construction navale.",
+     "en": "This port town prospered thanks to shipbuilding.",
+     "es": "Esta ciudad portuaria prosperó gracias a la construcción naval.",
+     "de": "Diese Hafenstadt ist durch den Schiffbau aufgeblüht.",
+     "it": "Questa città portuale è prosperata grazie alla costruzione navale.",
+     "ru": "Этот портовый город процветал благодаря судостроению.",
+     "pl": "To miasto portowe rozkwitło dzięki budownictwu okrętowemu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie.nenpi",
+   "level": "B2",
+   "tags": [
+    "theme:technologie-et-industrie"
+   ],
+   "text": "燃費",
+   "ruby": "燃費[ねんぴ]",
+   "fr": "consommation de carburant",
+   "en": "fuel efficiency",
+   "es": "consumo de combustible",
+   "de": "Treibstoffverbrauch",
+   "it": "consumo di carburante",
+   "ru": "расход топлива",
+   "pl": "zużycie paliwa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この車は燃費がいいです。",
+     "ruby": "この車[くるま]は燃費[ねんぴ]がいいです。",
+     "fr": "Cette voiture consomme peu.",
+     "en": "This car has good fuel efficiency.",
+     "es": "Este coche consume poco.",
+     "de": "Dieses Auto hat einen niedrigen Verbrauch.",
+     "it": "Questa auto consuma poco.",
+     "ru": "У этой машины небольшой расход топлива.",
+     "pl": "Ten samochód ma niskie zużycie paliwa."
+    }
+   ]
+  }
+ ]
 }

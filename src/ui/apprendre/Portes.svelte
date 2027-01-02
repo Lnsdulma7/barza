@@ -99,9 +99,9 @@
     </div>
   {/if}
 
-  {#if getTargetLang() === 'ja' || getTargetLang() === 'ko'}
+  {#if getTargetLang() === 'ja' || getTargetLang() === 'zh' || getTargetLang() === 'ko'}
     <div class="card list">
-      <Ligne icone="tableau" titre={t('ecritures.titre')} sous={getTargetLang() === 'ko' ? t('ecritures.hangeulSous') : t('ecritures.sous')} href="#/apprendre/ecritures" />
+      <Ligne icone="tableau" titre={t('ecritures.titre')} sous={getTargetLang() === 'zh' ? t('ecritures.sousZh') : getTargetLang() === 'ko' ? t('ecritures.hangeulSous') : t('ecritures.sous')} href="#/apprendre/ecritures" />
     </div>
   {/if}
 

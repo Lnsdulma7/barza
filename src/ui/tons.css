@@ -1,0 +1,21 @@
+/* Couleurs des quatre tons du chinois (choix de Léo, 2027-01-01) ; le ton neutre est en gris.
+   Thèmes sombres (défaut) : teintes claires ; thème ivoire (clair) : teintes foncées pour garder le contraste. */
+:root {
+  --ton1: #ff7a7a;
+  --ton2: #ffc24d;
+  --ton3: #6fd39a;
+  --ton4: #6fb1ff;
+  --ton5: #aaaaaa;
+}
+:root[data-theme='ivoire'], .theme-ivoire {
+  --ton1: #c4262e;
+  --ton2: #9a5b00;
+  --ton3: #1a7342;
+  --ton4: #1f5cb8;
+  --ton5: #666666;
+}
+.ton1 { color: var(--ton1); }
+.ton2 { color: var(--ton2); }
+.ton3 { color: var(--ton3); }
+.ton4 { color: var(--ton4); }
+.ton5 { color: var(--ton5); }

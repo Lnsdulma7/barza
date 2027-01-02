@@ -41,8 +41,4 @@ describe('leçons de japonais', () => {
     expect(niveaux).toEqual([...niveaux].sort())
   })
 
-  it('restent masquées : le japonais n’est pas dans les langues à apprendre', async () => {
-    const { LEARN_LANGS } = await import('../src/engine/langs')
-    expect(LEARN_LANGS.map((l) => l.code)).not.toContain('ja')
-  })
 })

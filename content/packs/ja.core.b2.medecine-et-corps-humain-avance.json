@@ -1,1014 +1,1554 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b2.medecine-et-corps-humain-avance",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Médecine et corps humain",
-      "en": "Medicine and the human body"
-    },
-    "level": "B2",
-    "tags": [
-      "theme:medecine-et-corps-humain-avance"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b2.medecine-et-corps-humain-avance",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Médecine et corps humain",
+   "en": "Medicine and the human body"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.naizou",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "内臓",
-      "ruby": "内臓[ないぞう]",
-      "fr": "organes internes, viscères",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "検査の結果、内臓には問題がありませんでした。",
-          "ruby": "検査[けんさ]の結果[けっか]、内臓[ないぞう]には問題[もんだい]がありませんでした。",
-          "fr": "D'après les examens, les organes internes ne présentent aucun problème."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.shinzou",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "心臓",
-      "ruby": "心臓[しんぞう]",
-      "fr": "cœur (organe)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "走ったので、心臓がどきどきしています。",
-          "ruby": "走[はし]ったので、心臓[しんぞう]がどきどきしています。",
-          "fr": "J'ai couru, alors j'ai le cœur qui bat fort."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.hai",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "肺",
-      "ruby": "肺[はい]",
-      "fr": "poumon",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "たばこは肺に悪い影響を与えます。",
-          "ruby": "たばこは肺[はい]に悪[わる]い影響[えいきょう]を与[あた]えます。",
-          "fr": "Le tabac a un effet nocif sur les poumons."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.kanzou",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "肝臓",
-      "ruby": "肝臓[かんぞう]",
-      "fr": "foie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "お酒の飲みすぎで肝臓を悪くしました。",
-          "ruby": "お酒[さけ]の飲[の]みすぎで肝臓[かんぞう]を悪[わる]くしました。",
-          "fr": "Il s'est abîmé le foie à force de trop boire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.chou",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "腸",
-      "ruby": "腸[ちょう]",
-      "fr": "intestin",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ヨーグルトは腸にいいと言われています。",
-          "ruby": "ヨーグルトは腸[ちょう]にいいと言[い]われています。",
-          "fr": "On dit que le yaourt est bon pour les intestins."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.nou",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "脳",
-      "ruby": "脳[のう]",
-      "fr": "cerveau",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "睡眠は脳を休ませるために大切です。",
-          "ruby": "睡眠[すいみん]は脳[のう]を休[やす]ませるために大切[たいせつ]です。",
-          "fr": "Le sommeil est important pour reposer le cerveau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.shinkei",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "神経",
-      "ruby": "神経[しんけい]",
-      "fr": "nerf",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "虫歯が神経まで進んでいます。",
-          "ruby": "虫歯[むしば]が神経[しんけい]まで進[すす]んでいます。",
-          "fr": "La carie a atteint le nerf."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.kansetsu",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "関節",
-      "ruby": "関節[かんせつ]",
-      "fr": "articulation (corps)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "熱があると、関節が痛くなることがあります。",
-          "ruby": "熱[ねつ]があると、関節[かんせつ]が痛[いた]くなることがあります。",
-          "fr": "Quand on a de la fièvre, il arrive que les articulations fassent mal."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.hifu",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "皮膚",
-      "ruby": "皮膚[ひふ]",
-      "fr": "peau",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "冬は皮膚が乾燥しやすいです。",
-          "ruby": "冬[ふゆ]は皮膚[ひふ]が乾燥[かんそう]しやすいです。",
-          "fr": "En hiver, la peau a tendance à se dessécher."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.kekkan",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "血管",
-      "ruby": "血管[けっかん]",
-      "fr": "vaisseau sanguin",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "年を取ると血管が硬くなります。",
-          "ruby": "年[とし]を取[と]ると血管[けっかん]が硬[かた]くなります。",
-          "fr": "Avec l'âge, les vaisseaux sanguins durcissent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.myaku",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "脈",
-      "ruby": "脈[みゃく]",
-      "fr": "pouls",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "看護師さんが患者の脈を測っています。",
-          "ruby": "看護師[かんごし]さんが患者[かんじゃ]の脈[みゃく]を測[はか]っています。",
-          "fr": "L'infirmière prend le pouls du patient."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.kokyuusuru",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "呼吸する",
-      "ruby": "呼吸[こきゅう]する",
-      "fr": "respirer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "緊張したときは、ゆっくり呼吸してください。",
-          "ruby": "緊張[きんちょう]したときは、ゆっくり呼吸[こきゅう]してください。",
-          "fr": "Quand vous êtes tendu, respirez lentement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.shoukasuru",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "消化する",
-      "ruby": "消化[しょうか]する",
-      "fr": "digérer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "肉を消化するには時間がかかります。",
-          "ruby": "肉[にく]を消化[しょうか]するには時間[じかん]がかかります。",
-          "fr": "Il faut du temps pour digérer la viande."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.kyuushuusuru",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "吸収する",
-      "ruby": "吸収[きゅうしゅう]する",
-      "fr": "absorber, assimiler",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "このタオルは水をよく吸収します。",
-          "ruby": "このタオルは水[みず]をよく吸収[きゅうしゅう]します。",
-          "fr": "Cette serviette absorbe bien l'eau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.haien",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "肺炎",
-      "ruby": "肺炎[はいえん]",
-      "fr": "pneumonie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "祖父は肺炎で一週間入院しました。",
-          "ruby": "祖父[そふ]は肺炎[はいえん]で一週間[いっしゅうかん]入院[にゅういん]しました。",
-          "fr": "Mon grand-père a été hospitalisé une semaine pour une pneumonie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.masui",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "麻酔",
-      "ruby": "麻酔[ますい]",
-      "fr": "anesthésie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "麻酔をするので、痛みは感じません。",
-          "ruby": "麻酔[ますい]をするので、痛[いた]みは感[かん]じません。",
-          "fr": "Comme on vous fait une anesthésie, vous ne sentirez pas la douleur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.shindansuru",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "診断する",
-      "ruby": "診断[しんだん]する",
-      "fr": "diagnostiquer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "医者は軽い風邪だと診断しました。",
-          "ruby": "医者[いしゃ]は軽[かる]い風邪[かぜ]だと診断[しんだん]しました。",
-          "fr": "Le médecin a diagnostiqué un léger rhume."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.kanja",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "患者",
-      "ruby": "患者[かんじゃ]",
-      "fr": "patient, malade",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "待合室には患者が大勢います。",
-          "ruby": "待合室[まちあいしつ]には患者[かんじゃ]が大勢[おおぜい]います。",
-          "fr": "Il y a beaucoup de patients dans la salle d'attente."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.iryou",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "医療",
-      "ruby": "医療[いりょう]",
-      "fr": "soins médicaux, médecine",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この島では医療を受けるのが難しいです。",
-          "ruby": "この島[しま]では医療[いりょう]を受[う]けるのが難[むずか]しいです。",
-          "fr": "Sur cette île, il est difficile d'accéder aux soins médicaux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.kanbyousuru",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "看病する",
-      "ruby": "看病[かんびょう]する",
-      "fr": "soigner, veiller (un malade)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "母は一晩中、熱のある弟を看病しました。",
-          "ruby": "母[はは]は一晩中[ひとばんじゅう]、熱[ねつ]のある弟[おとうと]を看病[かんびょう]しました。",
-          "fr": "Ma mère a veillé toute la nuit mon petit frère, qui avait de la fièvre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.oukyuuteate",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "応急手当",
-      "ruby": "応急手当[おうきゅうてあて]",
-      "fr": "premiers secours, premiers soins",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "けが人に応急手当をして、救急車を待ちました。",
-          "ruby": "けが人[にん]に応急手当[おうきゅうてあて]をして、救急車[きゅうきゅうしゃ]を待[ま]ちました。",
-          "fr": "J'ai donné les premiers soins au blessé en attendant l'ambulance."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.juushou",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "重症",
-      "ruby": "重症[じゅうしょう]",
-      "fr": "cas grave, état grave",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "重症の患者は大きい病院に運ばれます。",
-          "ruby": "重症[じゅうしょう]の患者[かんじゃ]は大[おお]きい病院[びょういん]に運[はこ]ばれます。",
-          "fr": "Les patients dans un état grave sont transportés dans un grand hôpital."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.gan",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "がん",
-      "fr": "cancer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "がんは早く見つければ治ることが多いです。",
-          "ruby": "がんは早[はや]く見[み]つければ治[なお]ることが多[おお]いです。",
-          "fr": "Détecté tôt, le cancer se guérit souvent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.tounyoubyou",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "糖尿病",
-      "ruby": "糖尿病[とうにょうびょう]",
-      "fr": "diabète",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "糖尿病なので、甘い物を控えています。",
-          "ruby": "糖尿病[とうにょうびょう]なので、甘[あま]い物[もの]を控[ひか]えています。",
-          "fr": "Comme je suis diabétique, je limite les sucreries."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.hitai",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "額",
-      "ruby": "額[ひたい]",
-      "fr": "front (visage)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "父は額の汗をタオルで拭きました。",
-          "ruby": "父[ちち]は額[ひたい]の汗[あせ]をタオルで拭[ふ]きました。",
-          "fr": "Mon père s'est essuyé la sueur du front avec une serviette."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.hoo",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "頬",
-      "ruby": "頬[ほお]",
-      "fr": "joue",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "寒さで子供の頬が赤くなっています。",
-          "ruby": "寒[さむ]さで子供[こども]の頬[ほお]が赤[あか]くなっています。",
-          "fr": "Le froid a rougi les joues de l'enfant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.kuchibiru",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "唇",
-      "ruby": "唇[くちびる]",
-      "fr": "lèvre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "冬は唇がすぐ荒れてしまいます。",
-          "ruby": "冬[ふゆ]は唇[くちびる]がすぐ荒[あ]れてしまいます。",
-          "fr": "En hiver, j'ai vite les lèvres gercées."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.tekubi",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "手首",
-      "ruby": "手首[てくび]",
-      "fr": "poignet",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "転んで手首を痛めました。",
-          "ruby": "転[ころ]んで手首[てくび]を痛[いた]めました。",
-          "fr": "Je suis tombé et je me suis fait mal au poignet."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.ashikubi",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "足首",
-      "ruby": "足首[あしくび]",
-      "fr": "cheville",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "走る前に足首をよく回してください。",
-          "ruby": "走[はし]る前[まえ]に足首[あしくび]をよく回[まわ]してください。",
-          "fr": "Avant de courir, faites bien tourner vos chevilles."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.kakato",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "かかと",
-      "fr": "talon",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "新しい靴でかかとが痛くなりました。",
-          "ruby": "新[あたら]しい靴[くつ]でかかとが痛[いた]くなりました。",
-          "fr": "Mes chaussures neuves m'ont fait mal aux talons."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.shisei",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "姿勢",
-      "ruby": "姿勢[しせい]",
-      "fr": "posture, attitude",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "姿勢が悪いと、肩がこります。",
-          "ruby": "姿勢[しせい]が悪[わる]いと、肩[かた]がこります。",
-          "fr": "Une mauvaise posture donne des tensions dans les épaules."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.ninshinsuru",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "妊娠する",
-      "ruby": "妊娠[にんしん]する",
-      "fr": "tomber enceinte, être enceinte",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "妻は今、妊娠しています。",
-          "ruby": "妻[つま]は今[いま]、妊娠[にんしん]しています。",
-          "fr": "Ma femme est enceinte en ce moment."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.shussansuru",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "出産する",
-      "ruby": "出産[しゅっさん]する",
-      "fr": "accoucher",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "姉は先月、女の子を出産しました。",
-          "ruby": "姉[あね]は先月[せんげつ]、女[おんな]の子[こ]を出産[しゅっさん]しました。",
-          "fr": "Ma grande sœur a accouché d'une fille le mois dernier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.jumyou",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "寿命",
-      "ruby": "寿命[じゅみょう]",
-      "fr": "durée de vie, longévité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本人の平均寿命は世界でも長いほうです。",
-          "ruby": "日本人[にほんじん]の平均[へいきん]寿命[じゅみょう]は世界[せかい]でも長[なが]いほうです。",
-          "fr": "L'espérance de vie des Japonais est parmi les plus longues au monde."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.hareru",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "腫れる",
-      "ruby": "腫[は]れる",
-      "fr": "enfler, gonfler",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "虫に刺されたところが腫れています。",
-          "ruby": "虫[むし]に刺[さ]されたところが腫[は]れています。",
-          "fr": "L'endroit où l'insecte m'a piqué est enflé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.shukketsusuru",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "出血する",
-      "ruby": "出血[しゅっけつ]する",
-      "fr": "saigner",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "転んで膝から出血しました。",
-          "ruby": "転[ころ]んで膝[ひざ]から出血[しゅっけつ]しました。",
-          "fr": "Je suis tombé et je saignais du genou."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.shibireru",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "しびれる",
-      "fr": "s'engourdir, avoir des fourmis",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "長い間正座していたので、足がしびれました。",
-          "ruby": "長[なが]い間[あいだ]正座[せいざ]していたので、足[あし]がしびれました。",
-          "fr": "Je suis resté longtemps assis sur les talons et j'ai des fourmis dans les jambes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.kayui",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "かゆい",
-      "fr": "qui démange",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "蚊に刺されて腕がかゆいです。",
-          "ruby": "蚊[か]に刺[さ]されて腕[うで]がかゆいです。",
-          "fr": "Un moustique m'a piqué et mon bras me démange."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.geri",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "下痢",
-      "ruby": "下痢[げり]",
-      "fr": "diarrhée",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昨日から下痢が続いています。",
-          "ruby": "昨日[きのう]から下痢[げり]が続[つづ]いています。",
-          "fr": "J'ai la diarrhée depuis hier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.shoudokusuru",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "消毒する",
-      "ruby": "消毒[しょうどく]する",
-      "fr": "désinfecter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "傷を水で洗ってから消毒します。",
-          "ruby": "傷[きず]を水[みず]で洗[あら]ってから消毒[しょうどく]します。",
-          "fr": "On lave la plaie à l'eau, puis on la désinfecte."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.houtai",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "包帯",
-      "ruby": "包帯[ほうたい]",
-      "fr": "bandage, bande",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "手をやけどして、包帯を巻いてもらいました。",
-          "ruby": "手[て]をやけどして、包帯[ほうたい]を巻[ま]いてもらいました。",
-          "fr": "Je me suis brûlé la main et on m'a mis un bandage."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.ketsuekigata",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "血液型",
-      "ruby": "血液型[けつえきがた]",
-      "fr": "groupe sanguin",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本では血液型で性格を占うことがあります。",
-          "ruby": "日本[にほん]では血液型[けつえきがた]で性格[せいかく]を占[うらな]うことがあります。",
-          "fr": "Au Japon, il arrive qu'on déduise le caractère du groupe sanguin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-corps-humain-avance.shiryoku",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "視力",
-      "ruby": "視力[しりょく]",
-      "fr": "acuité visuelle, vue",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "スマホの見すぎで視力が落ちました。",
-          "ruby": "スマホの見[み]すぎで視力[しりょく]が落[お]ちました。",
-          "fr": "Ma vue a baissé à force de regarder mon téléphone."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.medecine-et-corps-humain-avance.karadaokowasu",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "体を壊す",
-      "ruby": "体[からだ]を壊[こわ]す",
-      "fr": "s'abîmer la santé, tomber malade",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "働きすぎて体を壊してしまいました。",
-          "ruby": "働[はたら]きすぎて体[からだ]を壊[こわ]してしまいました。",
-          "fr": "J'ai trop travaillé et j'y ai laissé ma santé."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.medecine-et-corps-humain-avance.inochinibetsujouhanai",
-      "level": "B2",
-      "tags": [
-        "theme:medecine-et-corps-humain-avance"
-      ],
-      "text": "命に別状はない",
-      "ruby": "命[いのち]に別状[べつじょう]はない",
-      "fr": "la vie (du blessé) n'est pas en danger",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "運転手はけがをしましたが、命に別状はないそうです。",
-          "ruby": "運転手[うんてんしゅ]はけがをしましたが、命[いのち]に別状[べつじょう]はないそうです。",
-          "fr": "Le conducteur est blessé, mais ses jours ne seraient pas en danger."
-        }
-      ]
-    }
+  "level": "B2",
+  "tags": [
+   "theme:medecine-et-corps-humain-avance"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.naizou",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "内臓",
+   "ruby": "内臓[ないぞう]",
+   "fr": "organes internes, viscères",
+   "en": "internal organs, viscera",
+   "es": "órganos internos, vísceras",
+   "de": "innere Organe, Eingeweide",
+   "it": "organi interni, visceri",
+   "ru": "внутренние органы",
+   "pl": "narządy wewnętrzne, trzewia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "検査の結果、内臓には問題がありませんでした。",
+     "ruby": "検査[けんさ]の結果[けっか]、内臓[ないぞう]には問題[もんだい]がありませんでした。",
+     "fr": "D'après les examens, les organes internes ne présentent aucun problème.",
+     "en": "According to the tests, there was nothing wrong with my internal organs.",
+     "es": "Según los análisis, los órganos internos no presentan ningún problema.",
+     "de": "Die Untersuchungen haben ergeben, dass die inneren Organe in Ordnung sind.",
+     "it": "Secondo gli esami, gli organi interni non presentano alcun problema.",
+     "ru": "По результатам обследования с внутренними органами всё в порядке.",
+     "pl": "Badania wykazały, że narządy wewnętrzne są w porządku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.shinzou",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "心臓",
+   "ruby": "心臓[しんぞう]",
+   "fr": "cœur (organe)",
+   "en": "heart (organ)",
+   "es": "corazón (órgano)",
+   "de": "Herz (Organ)",
+   "it": "cuore (organo)",
+   "ru": "сердце (орган)",
+   "pl": "serce (narząd)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "走ったので、心臓がどきどきしています。",
+     "ruby": "走[はし]ったので、心臓[しんぞう]がどきどきしています。",
+     "fr": "J'ai couru, alors j'ai le cœur qui bat fort.",
+     "en": "I ran, so my heart is pounding.",
+     "es": "He corrido, así que me late fuerte el corazón.",
+     "de": "Ich bin gerannt, deshalb klopft mein Herz stark.",
+     "it": "Ho corso, perciò il cuore mi batte forte.",
+     "ru": "Я бежал, поэтому сердце сильно бьётся.",
+     "pl": "Biegałem, więc serce mocno mi wali."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.hai",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "肺",
+   "ruby": "肺[はい]",
+   "fr": "poumon",
+   "en": "lung",
+   "es": "pulmón",
+   "de": "Lunge",
+   "it": "polmone",
+   "ru": "лёгкое",
+   "pl": "płuco",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "たばこは肺に悪い影響を与えます。",
+     "ruby": "たばこは肺[はい]に悪[わる]い影響[えいきょう]を与[あた]えます。",
+     "fr": "Le tabac a un effet nocif sur les poumons.",
+     "en": "Tobacco has a harmful effect on the lungs.",
+     "es": "El tabaco tiene un efecto nocivo en los pulmones.",
+     "de": "Tabak wirkt sich schädlich auf die Lunge aus.",
+     "it": "Il tabacco ha un effetto nocivo sui polmoni.",
+     "ru": "Курение вредно влияет на лёгкие.",
+     "pl": "Tytoń szkodzi płucom."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.kanzou",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "肝臓",
+   "ruby": "肝臓[かんぞう]",
+   "fr": "foie",
+   "en": "liver",
+   "es": "hígado",
+   "de": "Leber",
+   "it": "fegato",
+   "ru": "печень",
+   "pl": "wątroba",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お酒の飲みすぎで肝臓を悪くしました。",
+     "ruby": "お酒[さけ]の飲[の]みすぎで肝臓[かんぞう]を悪[わる]くしました。",
+     "fr": "Il s'est abîmé le foie à force de trop boire.",
+     "en": "He damaged his liver by drinking too much.",
+     "es": "Se dañó el hígado por beber demasiado.",
+     "de": "Er hat sich durch übermäßiges Trinken die Leber ruiniert.",
+     "it": "Si è rovinato il fegato a forza di bere troppo.",
+     "ru": "Он испортил себе печень, слишком много выпивая.",
+     "pl": "Uszkodził sobie wątrobę zbyt dużym piciem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.chou",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "腸",
+   "ruby": "腸[ちょう]",
+   "fr": "intestin",
+   "en": "intestine",
+   "es": "intestino",
+   "de": "Darm",
+   "it": "intestino",
+   "ru": "кишечник",
+   "pl": "jelito",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ヨーグルトは腸にいいと言われています。",
+     "ruby": "ヨーグルトは腸[ちょう]にいいと言[い]われています。",
+     "fr": "On dit que le yaourt est bon pour les intestins.",
+     "en": "Yogurt is said to be good for the intestines.",
+     "es": "Dicen que el yogur es bueno para los intestinos.",
+     "de": "Man sagt, Joghurt sei gut für den Darm.",
+     "it": "Si dice che lo yogurt faccia bene all'intestino.",
+     "ru": "Говорят, что йогурт полезен для кишечника.",
+     "pl": "Mówi się, że jogurt jest dobry dla jelit."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.nou",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "脳",
+   "ruby": "脳[のう]",
+   "fr": "cerveau",
+   "en": "brain",
+   "es": "cerebro",
+   "de": "Gehirn",
+   "it": "cervello",
+   "ru": "мозг",
+   "pl": "mózg",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "睡眠は脳を休ませるために大切です。",
+     "ruby": "睡眠[すいみん]は脳[のう]を休[やす]ませるために大切[たいせつ]です。",
+     "fr": "Le sommeil est important pour reposer le cerveau.",
+     "en": "Sleep is important for resting the brain.",
+     "es": "El sueño es importante para descansar el cerebro.",
+     "de": "Schlaf ist wichtig, damit sich das Gehirn ausruhen kann.",
+     "it": "Il sonno è importante per far riposare il cervello.",
+     "ru": "Сон важен для того, чтобы мозг отдыхал.",
+     "pl": "Sen jest ważny, by dać odpocząć mózgowi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.shinkei",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "神経",
+   "ruby": "神経[しんけい]",
+   "fr": "nerf",
+   "en": "nerve",
+   "es": "nervio",
+   "de": "Nerv",
+   "it": "nervo",
+   "ru": "нерв",
+   "pl": "nerw",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "虫歯が神経まで進んでいます。",
+     "ruby": "虫歯[むしば]が神経[しんけい]まで進[すす]んでいます。",
+     "fr": "La carie a atteint le nerf.",
+     "en": "The cavity has reached the nerve.",
+     "es": "La caries ha llegado hasta el nervio.",
+     "de": "Die Karies ist bis zum Nerv vorgedrungen.",
+     "it": "La carie ha raggiunto il nervo.",
+     "ru": "Кариес дошёл до нерва.",
+     "pl": "Próchnica dotarła aż do nerwu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.kansetsu",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "関節",
+   "ruby": "関節[かんせつ]",
+   "fr": "articulation (corps)",
+   "en": "joint (body)",
+   "es": "articulación (cuerpo)",
+   "de": "Gelenk (Körper)",
+   "it": "articolazione (corpo)",
+   "ru": "сустав",
+   "pl": "staw (ciało)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "熱があると、関節が痛くなることがあります。",
+     "ruby": "熱[ねつ]があると、関節[かんせつ]が痛[いた]くなることがあります。",
+     "fr": "Quand on a de la fièvre, il arrive que les articulations fassent mal.",
+     "en": "When you have a fever, your joints may ache.",
+     "es": "Cuando se tiene fiebre, a veces duelen las articulaciones.",
+     "de": "Bei Fieber können die Gelenke wehtun.",
+     "it": "Quando si ha la febbre, a volte fanno male le articolazioni.",
+     "ru": "Когда поднимается температура, иногда болят суставы.",
+     "pl": "Gdy ma się gorączkę, czasem bolą stawy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.hifu",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "皮膚",
+   "ruby": "皮膚[ひふ]",
+   "fr": "peau",
+   "en": "skin",
+   "es": "piel",
+   "de": "Haut",
+   "it": "pelle",
+   "ru": "кожа",
+   "pl": "skóra",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "冬は皮膚が乾燥しやすいです。",
+     "ruby": "冬[ふゆ]は皮膚[ひふ]が乾燥[かんそう]しやすいです。",
+     "fr": "En hiver, la peau a tendance à se dessécher.",
+     "en": "In winter, skin tends to dry out.",
+     "es": "En invierno, la piel tiende a resecarse.",
+     "de": "Im Winter trocknet die Haut leicht aus.",
+     "it": "In inverno la pelle tende a seccarsi.",
+     "ru": "Зимой кожа склонна к сухости.",
+     "pl": "Zimą skóra łatwo się przesusza."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.kekkan",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "血管",
+   "ruby": "血管[けっかん]",
+   "fr": "vaisseau sanguin",
+   "en": "blood vessel",
+   "es": "vaso sanguíneo",
+   "de": "Blutgefäß",
+   "it": "vaso sanguigno",
+   "ru": "кровеносный сосуд",
+   "pl": "naczynie krwionośne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "年を取ると血管が硬くなります。",
+     "ruby": "年[とし]を取[と]ると血管[けっかん]が硬[かた]くなります。",
+     "fr": "Avec l'âge, les vaisseaux sanguins durcissent.",
+     "en": "With age, blood vessels harden.",
+     "es": "Con la edad, los vasos sanguíneos se endurecen.",
+     "de": "Mit dem Alter werden die Blutgefäße hart.",
+     "it": "Con l'età i vasi sanguigni si induriscono.",
+     "ru": "С возрастом кровеносные сосуды твердеют.",
+     "pl": "Z wiekiem naczynia krwionośne twardnieją."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.myaku",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "脈",
+   "ruby": "脈[みゃく]",
+   "fr": "pouls",
+   "en": "pulse",
+   "es": "pulso",
+   "de": "Puls",
+   "it": "polso (battito)",
+   "ru": "пульс",
+   "pl": "tętno",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "看護師さんが患者の脈を測っています。",
+     "ruby": "看護師[かんごし]さんが患者[かんじゃ]の脈[みゃく]を測[はか]っています。",
+     "fr": "L'infirmière prend le pouls du patient.",
+     "en": "The nurse is taking the patient's pulse.",
+     "es": "La enfermera le toma el pulso al paciente.",
+     "de": "Die Krankenschwester misst dem Patienten den Puls.",
+     "it": "L'infermiera misura il polso del paziente.",
+     "ru": "Медсестра измеряет пациенту пульс.",
+     "pl": "Pielęgniarka mierzy pacjentowi tętno."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.kokyuusuru",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "呼吸する",
+   "ruby": "呼吸[こきゅう]する",
+   "fr": "respirer",
+   "en": "to breathe",
+   "es": "respirar",
+   "de": "atmen",
+   "it": "respirare",
+   "ru": "дышать",
+   "pl": "oddychać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "緊張したときは、ゆっくり呼吸してください。",
+     "ruby": "緊張[きんちょう]したときは、ゆっくり呼吸[こきゅう]してください。",
+     "fr": "Quand vous êtes tendu, respirez lentement.",
+     "en": "When you are tense, breathe slowly.",
+     "es": "Cuando esté tenso, respire despacio.",
+     "de": "Wenn du angespannt bist, atme langsam.",
+     "it": "Quando è teso, respiri lentamente.",
+     "ru": "Когда волнуетесь, дышите медленно.",
+     "pl": "Kiedy jesteś spięty, oddychaj powoli."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.shoukasuru",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "消化する",
+   "ruby": "消化[しょうか]する",
+   "fr": "digérer",
+   "en": "to digest",
+   "es": "digerir",
+   "de": "verdauen",
+   "it": "digerire",
+   "ru": "переваривать",
+   "pl": "trawić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "肉を消化するには時間がかかります。",
+     "ruby": "肉[にく]を消化[しょうか]するには時間[じかん]がかかります。",
+     "fr": "Il faut du temps pour digérer la viande.",
+     "en": "It takes time to digest meat.",
+     "es": "Se tarda en digerir la carne.",
+     "de": "Fleisch zu verdauen dauert lange.",
+     "it": "Ci vuole tempo per digerire la carne.",
+     "ru": "Чтобы переварить мясо, нужно время.",
+     "pl": "Trawienie mięsa wymaga czasu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.kyuushuusuru",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "吸収する",
+   "ruby": "吸収[きゅうしゅう]する",
+   "fr": "absorber, assimiler",
+   "en": "to absorb",
+   "es": "absorber, asimilar",
+   "de": "aufnehmen, absorbieren",
+   "it": "assorbire, assimilare",
+   "ru": "впитывать, усваивать",
+   "pl": "wchłaniać, przyswajać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "このタオルは水をよく吸収します。",
+     "ruby": "このタオルは水[みず]をよく吸収[きゅうしゅう]します。",
+     "fr": "Cette serviette absorbe bien l'eau.",
+     "en": "This towel absorbs water well.",
+     "es": "Esta toalla absorbe bien el agua.",
+     "de": "Dieses Handtuch saugt Wasser gut auf.",
+     "it": "Questo asciugamano assorbe bene l'acqua.",
+     "ru": "Это полотенце хорошо впитывает воду.",
+     "pl": "Ten ręcznik dobrze wchłania wodę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.haien",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "肺炎",
+   "ruby": "肺炎[はいえん]",
+   "fr": "pneumonie",
+   "en": "pneumonia",
+   "es": "neumonía",
+   "de": "Lungenentzündung",
+   "it": "polmonite",
+   "ru": "пневмония, воспаление лёгких",
+   "pl": "zapalenie płuc",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祖父は肺炎で一週間入院しました。",
+     "ruby": "祖父[そふ]は肺炎[はいえん]で一週間[いっしゅうかん]入院[にゅういん]しました。",
+     "fr": "Mon grand-père a été hospitalisé une semaine pour une pneumonie.",
+     "en": "My grandfather was hospitalized for a week with pneumonia.",
+     "es": "Mi abuelo estuvo hospitalizado una semana por una neumonía.",
+     "de": "Mein Großvater lag wegen einer Lungenentzündung eine Woche im Krankenhaus.",
+     "it": "Mio nonno è stato ricoverato una settimana per una polmonite.",
+     "ru": "Мой дедушка неделю лежал в больнице с пневмонией.",
+     "pl": "Mój dziadek przez tydzień leżał w szpitalu z powodu zapalenia płuc."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.masui",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "麻酔",
+   "ruby": "麻酔[ますい]",
+   "fr": "anesthésie",
+   "en": "anesthesia",
+   "es": "anestesia",
+   "de": "Narkose, Betäubung",
+   "it": "anestesia",
+   "ru": "анестезия, наркоз",
+   "pl": "znieczulenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "麻酔をするので、痛みは感じません。",
+     "ruby": "麻酔[ますい]をするので、痛[いた]みは感[かん]じません。",
+     "fr": "Comme on vous fait une anesthésie, vous ne sentirez pas la douleur.",
+     "en": "You will be given anesthesia, so you won't feel any pain.",
+     "es": "Como se le pone anestesia, no sentirá dolor.",
+     "de": "Sie bekommen eine Narkose, deshalb spüren Sie keinen Schmerz.",
+     "it": "Poiché Le faremo l'anestesia, non sentirà dolore.",
+     "ru": "Вам сделают анестезию, поэтому боли вы не почувствуете.",
+     "pl": "Zostanie pan znieczulony, więc nie poczuje pan bólu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.shindansuru",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "診断する",
+   "ruby": "診断[しんだん]する",
+   "fr": "diagnostiquer",
+   "en": "to diagnose",
+   "es": "diagnosticar",
+   "de": "diagnostizieren",
+   "it": "diagnosticare",
+   "ru": "ставить диагноз",
+   "pl": "stawiać diagnozę, diagnozować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "医者は軽い風邪だと診断しました。",
+     "ruby": "医者[いしゃ]は軽[かる]い風邪[かぜ]だと診断[しんだん]しました。",
+     "fr": "Le médecin a diagnostiqué un léger rhume.",
+     "en": "The doctor diagnosed a mild cold.",
+     "es": "El médico diagnosticó un resfriado leve.",
+     "de": "Der Arzt diagnostizierte eine leichte Erkältung.",
+     "it": "Il medico ha diagnosticato un leggero raffreddore.",
+     "ru": "Врач поставил диагноз: лёгкая простуда.",
+     "pl": "Lekarz zdiagnozował lekkie przeziębienie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.kanja",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "患者",
+   "ruby": "患者[かんじゃ]",
+   "fr": "patient, malade",
+   "en": "patient",
+   "es": "paciente, enfermo",
+   "de": "Patient",
+   "it": "paziente, malato",
+   "ru": "пациент, больной",
+   "pl": "pacjent, chory",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "待合室には患者が大勢います。",
+     "ruby": "待合室[まちあいしつ]には患者[かんじゃ]が大勢[おおぜい]います。",
+     "fr": "Il y a beaucoup de patients dans la salle d'attente.",
+     "en": "There are many patients in the waiting room.",
+     "es": "Hay muchos pacientes en la sala de espera.",
+     "de": "Im Wartezimmer sind viele Patienten.",
+     "it": "Nella sala d'attesa ci sono molti pazienti.",
+     "ru": "В зале ожидания много пациентов.",
+     "pl": "W poczekalni jest wielu pacjentów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.iryou",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "医療",
+   "ruby": "医療[いりょう]",
+   "fr": "soins médicaux, médecine",
+   "en": "medical care, medicine",
+   "es": "atención médica, medicina",
+   "de": "medizinische Versorgung, Medizin",
+   "it": "cure mediche, medicina",
+   "ru": "медицинская помощь, медицина",
+   "pl": "opieka medyczna, medycyna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この島では医療を受けるのが難しいです。",
+     "ruby": "この島[しま]では医療[いりょう]を受[う]けるのが難[むずか]しいです。",
+     "fr": "Sur cette île, il est difficile d'accéder aux soins médicaux.",
+     "en": "On this island, it is hard to get medical care.",
+     "es": "En esta isla es difícil acceder a la atención médica.",
+     "de": "Auf dieser Insel ist es schwierig, medizinisch versorgt zu werden.",
+     "it": "Su quest'isola è difficile accedere alle cure mediche.",
+     "ru": "На этом острове трудно получить медицинскую помощь.",
+     "pl": "Na tej wyspie trudno o opiekę medyczną."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.kanbyousuru",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "看病する",
+   "ruby": "看病[かんびょう]する",
+   "fr": "soigner, veiller (un malade)",
+   "en": "to nurse, to care for (a sick person)",
+   "es": "cuidar, velar (a un enfermo)",
+   "de": "pflegen, (einen Kranken) versorgen",
+   "it": "curare, assistere (un malato)",
+   "ru": "ухаживать (за больным)",
+   "pl": "opiekować się chorym, czuwać przy chorym",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "母は一晩中、熱のある弟を看病しました。",
+     "ruby": "母[はは]は一晩中[ひとばんじゅう]、熱[ねつ]のある弟[おとうと]を看病[かんびょう]しました。",
+     "fr": "Ma mère a veillé toute la nuit mon petit frère, qui avait de la fièvre.",
+     "en": "My mother nursed my little brother, who had a fever, all night.",
+     "es": "Mi madre veló toda la noche a mi hermano pequeño, que tenía fiebre.",
+     "de": "Meine Mutter hat meinen fiebernden kleinen Bruder die ganze Nacht gepflegt.",
+     "it": "Mia madre ha vegliato tutta la notte mio fratello minore, che aveva la febbre.",
+     "ru": "Моя мама всю ночь ухаживала за младшим братом, у которого был жар.",
+     "pl": "Moja mama całą noc czuwała przy młodszym bracie, który miał gorączkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.oukyuuteate",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "応急手当",
+   "ruby": "応急手当[おうきゅうてあて]",
+   "fr": "premiers secours, premiers soins",
+   "en": "first aid",
+   "es": "primeros auxilios",
+   "de": "Erste Hilfe",
+   "it": "primo soccorso, prime cure",
+   "ru": "первая помощь, неотложная помощь",
+   "pl": "pierwsza pomoc",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "けが人に応急手当をして、救急車を待ちました。",
+     "ruby": "けが人[にん]に応急手当[おうきゅうてあて]をして、救急車[きゅうきゅうしゃ]を待[ま]ちました。",
+     "fr": "J'ai donné les premiers soins au blessé en attendant l'ambulance.",
+     "en": "I gave first aid to the injured person while waiting for the ambulance.",
+     "es": "Presté primeros auxilios al herido mientras esperaba la ambulancia.",
+     "de": "Ich habe dem Verletzten Erste Hilfe geleistet und auf den Krankenwagen gewartet.",
+     "it": "Ho prestato i primi soccorsi al ferito in attesa dell'ambulanza.",
+     "ru": "Я оказал пострадавшему первую помощь и стал ждать скорую.",
+     "pl": "Udzieliłem rannemu pierwszej pomocy i czekałem na karetkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.juushou",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "重症",
+   "ruby": "重症[じゅうしょう]",
+   "fr": "cas grave, état grave",
+   "en": "serious condition, severe case",
+   "es": "caso grave, estado grave",
+   "de": "schwere Erkrankung, schwerer Fall",
+   "it": "caso grave, stato grave",
+   "ru": "тяжёлое состояние, тяжёлый случай",
+   "pl": "ciężki przypadek, ciężki stan",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "重症の患者は大きい病院に運ばれます。",
+     "ruby": "重症[じゅうしょう]の患者[かんじゃ]は大[おお]きい病院[びょういん]に運[はこ]ばれます。",
+     "fr": "Les patients dans un état grave sont transportés dans un grand hôpital.",
+     "en": "Patients in serious condition are taken to a large hospital.",
+     "es": "Los pacientes en estado grave son trasladados a un hospital grande.",
+     "de": "Schwerkranke Patienten werden in ein großes Krankenhaus gebracht.",
+     "it": "I pazienti in condizioni gravi vengono trasportati in un grande ospedale.",
+     "ru": "Пациентов в тяжёлом состоянии доставляют в большую больницу.",
+     "pl": "Pacjenci w ciężkim stanie są przewożeni do dużego szpitala."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.gan",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "がん",
+   "fr": "cancer",
+   "en": "cancer",
+   "es": "cáncer",
+   "de": "Krebs",
+   "it": "cancro",
+   "ru": "рак",
+   "pl": "rak",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "がんは早く見つければ治ることが多いです。",
+     "ruby": "がんは早[はや]く見[み]つければ治[なお]ることが多[おお]いです。",
+     "fr": "Détecté tôt, le cancer se guérit souvent.",
+     "en": "If cancer is found early, it can often be cured.",
+     "es": "Detectado a tiempo, el cáncer suele curarse.",
+     "de": "Krebs ist oft heilbar, wenn er früh entdeckt wird.",
+     "it": "Se individuato in tempo, il cancro spesso guarisce.",
+     "ru": "Если рак обнаружить рано, его часто удаётся вылечить.",
+     "pl": "Wykryty wcześnie rak często daje się wyleczyć."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.tounyoubyou",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "糖尿病",
+   "ruby": "糖尿病[とうにょうびょう]",
+   "fr": "diabète",
+   "en": "diabetes",
+   "es": "diabetes",
+   "de": "Diabetes",
+   "it": "diabete",
+   "ru": "диабет",
+   "pl": "cukrzyca",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "糖尿病なので、甘い物を控えています。",
+     "ruby": "糖尿病[とうにょうびょう]なので、甘[あま]い物[もの]を控[ひか]えています。",
+     "fr": "Comme je suis diabétique, je limite les sucreries.",
+     "en": "Since I have diabetes, I cut back on sweets.",
+     "es": "Como soy diabético, limito los dulces.",
+     "de": "Ich habe Diabetes, deshalb schränke ich Süßes ein.",
+     "it": "Siccome sono diabetico, limito i dolci.",
+     "ru": "У меня диабет, поэтому я ограничиваю сладкое.",
+     "pl": "Mam cukrzycę, więc ograniczam słodycze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.hitai",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "額",
+   "ruby": "額[ひたい]",
+   "fr": "front (visage)",
+   "en": "forehead",
+   "es": "frente (rostro)",
+   "de": "Stirn (Gesicht)",
+   "it": "fronte (viso)",
+   "ru": "лоб",
+   "pl": "czoło (twarz)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "父は額の汗をタオルで拭きました。",
+     "ruby": "父[ちち]は額[ひたい]の汗[あせ]をタオルで拭[ふ]きました。",
+     "fr": "Mon père s'est essuyé la sueur du front avec une serviette.",
+     "en": "My father wiped the sweat from his forehead with a towel.",
+     "es": "Mi padre se secó el sudor de la frente con una toalla.",
+     "de": "Mein Vater wischte sich mit einem Handtuch den Schweiß von der Stirn.",
+     "it": "Mio padre si è asciugato il sudore della fronte con un asciugamano.",
+     "ru": "Отец вытер пот со лба полотенцем.",
+     "pl": "Mój ojciec otarł ręcznikiem pot z czoła."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.hoo",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "頬",
+   "ruby": "頬[ほお]",
+   "fr": "joue",
+   "en": "cheek",
+   "es": "mejilla",
+   "de": "Wange",
+   "it": "guancia",
+   "ru": "щека",
+   "pl": "policzek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "寒さで子供の頬が赤くなっています。",
+     "ruby": "寒[さむ]さで子供[こども]の頬[ほお]が赤[あか]くなっています。",
+     "fr": "Le froid a rougi les joues de l'enfant.",
+     "en": "The cold has turned the child's cheeks red.",
+     "es": "El frío ha enrojecido las mejillas del niño.",
+     "de": "Von der Kälte sind die Wangen des Kindes gerötet.",
+     "it": "Il freddo ha arrossato le guance del bambino.",
+     "ru": "От холода щёки у ребёнка покраснели.",
+     "pl": "Od zimna dziecku poczerwieniały policzki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.kuchibiru",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "唇",
+   "ruby": "唇[くちびる]",
+   "fr": "lèvre",
+   "en": "lip",
+   "es": "labio",
+   "de": "Lippe",
+   "it": "labbro",
+   "ru": "губа",
+   "pl": "warga",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "冬は唇がすぐ荒れてしまいます。",
+     "ruby": "冬[ふゆ]は唇[くちびる]がすぐ荒[あ]れてしまいます。",
+     "fr": "En hiver, j'ai vite les lèvres gercées.",
+     "en": "In winter, my lips get chapped easily.",
+     "es": "En invierno se me agrietan enseguida los labios.",
+     "de": "Im Winter werden meine Lippen schnell rissig.",
+     "it": "In inverno mi si screpolano subito le labbra.",
+     "ru": "Зимой у меня быстро обветриваются губы.",
+     "pl": "Zimą szybko pękają mi wargi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.tekubi",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "手首",
+   "ruby": "手首[てくび]",
+   "fr": "poignet",
+   "en": "wrist",
+   "es": "muñeca",
+   "de": "Handgelenk",
+   "it": "polso (articolazione)",
+   "ru": "запястье",
+   "pl": "nadgarstek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "転んで手首を痛めました。",
+     "ruby": "転[ころ]んで手首[てくび]を痛[いた]めました。",
+     "fr": "Je suis tombé et je me suis fait mal au poignet.",
+     "en": "I fell and hurt my wrist.",
+     "es": "Me caí y me hice daño en la muñeca.",
+     "de": "Ich bin hingefallen und habe mir das Handgelenk verletzt.",
+     "it": "Sono caduto e mi sono fatto male al polso.",
+     "ru": "Я упал и повредил запястье.",
+     "pl": "Przewróciłem się i zraniłem nadgarstek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.ashikubi",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "足首",
+   "ruby": "足首[あしくび]",
+   "fr": "cheville",
+   "en": "ankle",
+   "es": "tobillo",
+   "de": "Fußgelenk, Knöchel",
+   "it": "caviglia",
+   "ru": "щиколотка",
+   "pl": "kostka (u nogi)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "走る前に足首をよく回してください。",
+     "ruby": "走[はし]る前[まえ]に足首[あしくび]をよく回[まわ]してください。",
+     "fr": "Avant de courir, faites bien tourner vos chevilles.",
+     "en": "Before running, rotate your ankles well.",
+     "es": "Antes de correr, mueva bien los tobillos haciéndolos girar.",
+     "de": "Bevor du losläufst, kreise gut die Fußgelenke.",
+     "it": "Prima di correre, ruoti bene le caviglie.",
+     "ru": "Перед бегом хорошо разомните щиколотки.",
+     "pl": "Przed bieganiem dobrze porusz kostkami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.kakato",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "かかと",
+   "fr": "talon",
+   "en": "heel",
+   "es": "talón",
+   "de": "Ferse",
+   "it": "tallone",
+   "ru": "пятка",
+   "pl": "pięta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "新しい靴でかかとが痛くなりました。",
+     "ruby": "新[あたら]しい靴[くつ]でかかとが痛[いた]くなりました。",
+     "fr": "Mes chaussures neuves m'ont fait mal aux talons.",
+     "en": "My new shoes made my heels hurt.",
+     "es": "Los zapatos nuevos me hicieron daño en los talones.",
+     "de": "Von den neuen Schuhen tun mir die Fersen weh.",
+     "it": "Le scarpe nuove mi hanno fatto male ai talloni.",
+     "ru": "От новых туфель у меня разболелись пятки.",
+     "pl": "Nowe buty obtarły mi pięty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.shisei",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "姿勢",
+   "ruby": "姿勢[しせい]",
+   "fr": "posture, attitude",
+   "en": "posture, attitude",
+   "es": "postura, actitud",
+   "de": "Haltung",
+   "it": "postura, atteggiamento",
+   "ru": "осанка, поза",
+   "pl": "postawa, sylwetka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "姿勢が悪いと、肩がこります。",
+     "ruby": "姿勢[しせい]が悪[わる]いと、肩[かた]がこります。",
+     "fr": "Une mauvaise posture donne des tensions dans les épaules.",
+     "en": "Bad posture causes stiff shoulders.",
+     "es": "Una mala postura provoca tensión en los hombros.",
+     "de": "Bei schlechter Haltung verspannen sich die Schultern.",
+     "it": "Una cattiva postura provoca tensione alle spalle.",
+     "ru": "Если осанка плохая, напрягаются плечи.",
+     "pl": "Zła postawa powoduje napięcie w ramionach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.ninshinsuru",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "妊娠する",
+   "ruby": "妊娠[にんしん]する",
+   "fr": "tomber enceinte, être enceinte",
+   "en": "to become pregnant, to be pregnant",
+   "es": "quedarse embarazada, estar embarazada",
+   "de": "schwanger werden, schwanger sein",
+   "it": "rimanere incinta, essere incinta",
+   "ru": "забеременеть, быть беременной",
+   "pl": "zajść w ciążę, być w ciąży",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "妻は今、妊娠しています。",
+     "ruby": "妻[つま]は今[いま]、妊娠[にんしん]しています。",
+     "fr": "Ma femme est enceinte en ce moment.",
+     "en": "My wife is pregnant right now.",
+     "es": "Mi esposa está embarazada en este momento.",
+     "de": "Meine Frau ist gerade schwanger.",
+     "it": "Mia moglie in questo momento è incinta.",
+     "ru": "Моя жена сейчас беременна.",
+     "pl": "Moja żona jest teraz w ciąży."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.shussansuru",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "出産する",
+   "ruby": "出産[しゅっさん]する",
+   "fr": "accoucher",
+   "en": "to give birth",
+   "es": "dar a luz",
+   "de": "gebären, entbinden",
+   "it": "partorire",
+   "ru": "рожать",
+   "pl": "rodzić, urodzić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "姉は先月、女の子を出産しました。",
+     "ruby": "姉[あね]は先月[せんげつ]、女[おんな]の子[こ]を出産[しゅっさん]しました。",
+     "fr": "Ma grande sœur a accouché d'une fille le mois dernier.",
+     "en": "My older sister gave birth to a girl last month.",
+     "es": "Mi hermana mayor dio a luz a una niña el mes pasado.",
+     "de": "Meine große Schwester hat letzten Monat ein Mädchen zur Welt gebracht.",
+     "it": "Mia sorella maggiore il mese scorso ha partorito una bambina.",
+     "ru": "Моя старшая сестра в прошлом месяце родила дочку.",
+     "pl": "Moja starsza siostra w zeszłym miesiącu urodziła córkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.jumyou",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "寿命",
+   "ruby": "寿命[じゅみょう]",
+   "fr": "durée de vie, longévité",
+   "en": "lifespan, longevity",
+   "es": "duración de la vida, longevidad",
+   "de": "Lebensdauer, Lebenserwartung",
+   "it": "durata della vita, longevità",
+   "ru": "срок жизни, долголетие",
+   "pl": "długość życia, długowieczność",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本人の平均寿命は世界でも長いほうです。",
+     "ruby": "日本人[にほんじん]の平均[へいきん]寿命[じゅみょう]は世界[せかい]でも長[なが]いほうです。",
+     "fr": "L'espérance de vie des Japonais est parmi les plus longues au monde.",
+     "en": "The average life expectancy of Japanese people is among the longest in the world.",
+     "es": "La esperanza de vida de los japoneses es una de las más largas del mundo.",
+     "de": "Die durchschnittliche Lebenserwartung der Japaner gehört zu den höchsten der Welt.",
+     "it": "L'aspettativa di vita dei giapponesi è tra le più lunghe al mondo.",
+     "ru": "Средняя продолжительность жизни японцев — одна из самых высоких в мире.",
+     "pl": "Średnia długość życia Japończyków należy do najdłuższych na świecie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.hareru",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "腫れる",
+   "ruby": "腫[は]れる",
+   "fr": "enfler, gonfler",
+   "en": "to swell",
+   "es": "hincharse, inflamarse",
+   "de": "anschwellen, geschwollen sein",
+   "it": "gonfiarsi",
+   "ru": "опухать, вспухать",
+   "pl": "puchnąć, opuchnąć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "虫に刺されたところが腫れています。",
+     "ruby": "虫[むし]に刺[さ]されたところが腫[は]れています。",
+     "fr": "L'endroit où l'insecte m'a piqué est enflé.",
+     "en": "The spot where the insect bit me is swollen.",
+     "es": "El lugar donde me picó el insecto está hinchado.",
+     "de": "Die Stelle, an der mich das Insekt gestochen hat, ist geschwollen.",
+     "it": "Il punto in cui mi ha punto l'insetto è gonfio.",
+     "ru": "Место, где меня укусило насекомое, опухло.",
+     "pl": "Miejsce, w którym ugryzł mnie owad, jest opuchnięte."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.shukketsusuru",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "出血する",
+   "ruby": "出血[しゅっけつ]する",
+   "fr": "saigner",
+   "en": "to bleed",
+   "es": "sangrar",
+   "de": "bluten",
+   "it": "sanguinare",
+   "ru": "кровоточить, истекать кровью",
+   "pl": "krwawić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "転んで膝から出血しました。",
+     "ruby": "転[ころ]んで膝[ひざ]から出血[しゅっけつ]しました。",
+     "fr": "Je suis tombé et je saignais du genou.",
+     "en": "I fell and my knee bled.",
+     "es": "Me caí y me sangraba la rodilla.",
+     "de": "Ich bin hingefallen und habe am Knie geblutet.",
+     "it": "Sono caduto e mi sanguinava il ginocchio.",
+     "ru": "Я упал, и из колена пошла кровь.",
+     "pl": "Przewróciłem się i z kolana leciała mi krew."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.shibireru",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "しびれる",
+   "fr": "s'engourdir, avoir des fourmis",
+   "en": "to go numb, to have pins and needles",
+   "es": "entumecerse, tener hormigueo",
+   "de": "einschlafen, taub werden (Glied)",
+   "it": "intorpidirsi, avere il formicolio",
+   "ru": "неметь, затекать",
+   "pl": "drętwieć, mieć mrówki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "長い間正座していたので、足がしびれました。",
+     "ruby": "長[なが]い間[あいだ]正座[せいざ]していたので、足[あし]がしびれました。",
+     "fr": "Je suis resté longtemps assis sur les talons et j'ai des fourmis dans les jambes.",
+     "en": "I sat in the formal kneeling position for a long time, and my legs went numb.",
+     "es": "Estuve mucho tiempo sentado sobre los talones y se me durmieron las piernas.",
+     "de": "Ich habe lange im Fersensitz gesessen, und mir sind die Beine eingeschlafen.",
+     "it": "Sono rimasto a lungo seduto sui talloni e ho le gambe intorpidite.",
+     "ru": "Я долго сидел на пятках, и ноги затекли.",
+     "pl": "Długo siedziałem w pozycji seiza i zdrętwiały mi nogi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.kayui",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "かゆい",
+   "fr": "qui démange",
+   "en": "itchy",
+   "es": "que pica",
+   "de": "juckend",
+   "it": "che prude",
+   "ru": "зудящий, чешущийся",
+   "pl": "swędzący",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "蚊に刺されて腕がかゆいです。",
+     "ruby": "蚊[か]に刺[さ]されて腕[うで]がかゆいです。",
+     "fr": "Un moustique m'a piqué et mon bras me démange.",
+     "en": "A mosquito bit me and my arm is itchy.",
+     "es": "Me picó un mosquito y me pica el brazo.",
+     "de": "Eine Mücke hat mich gestochen, und mein Arm juckt.",
+     "it": "Mi ha punto una zanzara e il braccio mi prude.",
+     "ru": "Меня укусил комар, и рука чешется.",
+     "pl": "Ugryzł mnie komar i swędzi mnie ręka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.geri",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "下痢",
+   "ruby": "下痢[げり]",
+   "fr": "diarrhée",
+   "en": "diarrhea",
+   "es": "diarrea",
+   "de": "Durchfall",
+   "it": "diarrea",
+   "ru": "понос",
+   "pl": "biegunka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昨日から下痢が続いています。",
+     "ruby": "昨日[きのう]から下痢[げり]が続[つづ]いています。",
+     "fr": "J'ai la diarrhée depuis hier.",
+     "en": "I've had diarrhea since yesterday.",
+     "es": "Tengo diarrea desde ayer.",
+     "de": "Ich habe seit gestern Durchfall.",
+     "it": "Ho la diarrea da ieri.",
+     "ru": "У меня понос со вчерашнего дня.",
+     "pl": "Mam biegunkę od wczoraj."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.shoudokusuru",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "消毒する",
+   "ruby": "消毒[しょうどく]する",
+   "fr": "désinfecter",
+   "en": "to disinfect",
+   "es": "desinfectar",
+   "de": "desinfizieren",
+   "it": "disinfettare",
+   "ru": "дезинфицировать",
+   "pl": "dezynfekować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "傷を水で洗ってから消毒します。",
+     "ruby": "傷[きず]を水[みず]で洗[あら]ってから消毒[しょうどく]します。",
+     "fr": "On lave la plaie à l'eau, puis on la désinfecte.",
+     "en": "Wash the wound with water, then disinfect it.",
+     "es": "Se lava la herida con agua y luego se desinfecta.",
+     "de": "Man wäscht die Wunde mit Wasser und desinfiziert sie dann.",
+     "it": "Si lava la ferita con l'acqua, poi la si disinfetta.",
+     "ru": "Рану промывают водой, а затем дезинфицируют.",
+     "pl": "Ranę przemywa się wodą, a potem dezynfekuje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.houtai",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "包帯",
+   "ruby": "包帯[ほうたい]",
+   "fr": "bandage, bande",
+   "en": "bandage",
+   "es": "venda",
+   "de": "Verband, Binde",
+   "it": "benda, fasciatura",
+   "ru": "бинт, повязка",
+   "pl": "bandaż, opatrunek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "手をやけどして、包帯を巻いてもらいました。",
+     "ruby": "手[て]をやけどして、包帯[ほうたい]を巻[ま]いてもらいました。",
+     "fr": "Je me suis brûlé la main et on m'a mis un bandage.",
+     "en": "I burned my hand and had it bandaged.",
+     "es": "Me quemé la mano y me pusieron una venda.",
+     "de": "Ich habe mir die Hand verbrannt und einen Verband angelegt bekommen.",
+     "it": "Mi sono scottato la mano e mi hanno messo una benda.",
+     "ru": "Я обжёг руку, и мне наложили повязку.",
+     "pl": "Oparzyłem rękę i założono mi bandaż."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.ketsuekigata",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "血液型",
+   "ruby": "血液型[けつえきがた]",
+   "fr": "groupe sanguin",
+   "en": "blood type",
+   "es": "grupo sanguíneo",
+   "de": "Blutgruppe",
+   "it": "gruppo sanguigno",
+   "ru": "группа крови",
+   "pl": "grupa krwi",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本では血液型で性格を占うことがあります。",
+     "ruby": "日本[にほん]では血液型[けつえきがた]で性格[せいかく]を占[うらな]うことがあります。",
+     "fr": "Au Japon, il arrive qu'on déduise le caractère du groupe sanguin.",
+     "en": "In Japan, people sometimes judge personality by blood type.",
+     "es": "En Japón, a veces se deduce el carácter a partir del grupo sanguíneo.",
+     "de": "In Japan schließt man manchmal von der Blutgruppe auf den Charakter.",
+     "it": "In Giappone a volte si deduce il carattere dal gruppo sanguigno.",
+     "ru": "В Японии иногда судят о характере по группе крови.",
+     "pl": "W Japonii czasem przepowiada się charakter na podstawie grupy krwi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-corps-humain-avance.shiryoku",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "視力",
+   "ruby": "視力[しりょく]",
+   "fr": "acuité visuelle, vue",
+   "en": "eyesight, visual acuity",
+   "es": "agudeza visual, vista",
+   "de": "Sehkraft",
+   "it": "acuità visiva, vista",
+   "ru": "острота зрения, зрение",
+   "pl": "ostrość wzroku, wzrok",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "スマホの見すぎで視力が落ちました。",
+     "ruby": "スマホの見[み]すぎで視力[しりょく]が落[お]ちました。",
+     "fr": "Ma vue a baissé à force de regarder mon téléphone.",
+     "en": "My eyesight got worse from looking at my phone too much.",
+     "es": "Mi vista ha empeorado de tanto mirar el móvil.",
+     "de": "Meine Sehkraft hat nachgelassen, weil ich zu viel auf mein Handy geschaut habe.",
+     "it": "La mia vista è calata a furia di guardare lo smartphone.",
+     "ru": "Зрение упало из-за того, что я слишком много смотрю в телефон.",
+     "pl": "Pogorszył mi się wzrok od ciągłego patrzenia w telefon."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.medecine-et-corps-humain-avance.karadaokowasu",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "体を壊す",
+   "ruby": "体[からだ]を壊[こわ]す",
+   "fr": "s'abîmer la santé, tomber malade",
+   "en": "to ruin one's health, to fall ill",
+   "es": "arruinarse la salud, enfermar",
+   "de": "sich gesundheitlich ruinieren, krank werden",
+   "it": "rovinarsi la salute, ammalarsi",
+   "ru": "испортить здоровье, заболеть",
+   "pl": "rujnować sobie zdrowie, zachorować",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "働きすぎて体を壊してしまいました。",
+     "ruby": "働[はたら]きすぎて体[からだ]を壊[こわ]してしまいました。",
+     "fr": "J'ai trop travaillé et j'y ai laissé ma santé.",
+     "en": "I worked too much and ruined my health.",
+     "es": "Trabajé demasiado y me arruiné la salud.",
+     "de": "Ich habe zu viel gearbeitet und mir die Gesundheit ruiniert.",
+     "it": "Ho lavorato troppo e mi sono rovinato la salute.",
+     "ru": "Я слишком много работал и подорвал здоровье.",
+     "pl": "Za dużo pracowałem i zrujnowałem sobie zdrowie."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.medecine-et-corps-humain-avance.inochinibetsujouhanai",
+   "level": "B2",
+   "tags": [
+    "theme:medecine-et-corps-humain-avance"
+   ],
+   "text": "命に別状はない",
+   "ruby": "命[いのち]に別状[べつじょう]はない",
+   "fr": "la vie (du blessé) n'est pas en danger",
+   "en": "one's life is not in danger",
+   "es": "la vida (del herido) no corre peligro",
+   "de": "keine Lebensgefahr bestehen (bei einem Verletzten)",
+   "it": "la vita (del ferito) non è in pericolo",
+   "ru": "жизни ничего не угрожает",
+   "pl": "życiu (rannego) nic nie zagraża",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "運転手はけがをしましたが、命に別状はないそうです。",
+     "ruby": "運転手[うんてんしゅ]はけがをしましたが、命[いのち]に別状[べつじょう]はないそうです。",
+     "fr": "Le conducteur est blessé, mais ses jours ne seraient pas en danger.",
+     "en": "The driver is injured, but his life is reportedly not in danger.",
+     "es": "El conductor está herido, pero dicen que su vida no corre peligro.",
+     "de": "Der Fahrer wurde verletzt, schwebt aber Berichten zufolge nicht in Lebensgefahr.",
+     "it": "Il conducente è ferito, ma pare che non sia in pericolo di vita.",
+     "ru": "Водитель ранен, но, как говорят, его жизни ничего не угрожает.",
+     "pl": "Kierowca został ranny, ale podobno jego życiu nic nie zagraża."
+    }
+   ]
+  }
+ ]
 }

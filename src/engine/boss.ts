@@ -13,6 +13,7 @@ import { RU_GRAM_BOSSES } from './boss-ru'
 import { PL_GRAM_BOSSES } from './boss-pl'
 import { UK_GRAM_BOSSES } from './boss-uk'
 import { EL_GRAM_BOSSES } from './boss-el'
+import { ZH_GRAM_BOSSES } from './boss-zh'
 import { SW_GRAM_BOSSES } from './boss-sw'
 import { JA_GRAM_BOSSES } from './boss-ja'
 import { KO_GRAM_BOSSES } from './boss-ko'
@@ -56,6 +57,7 @@ export const GRAM_BOSSES: GramBoss[] = [
   ...PL_GRAM_BOSSES,
   ...UK_GRAM_BOSSES,
   ...EL_GRAM_BOSSES,
+  ...ZH_GRAM_BOSSES,
   ...SW_GRAM_BOSSES,
   ...JA_GRAM_BOSSES,
   ...KO_GRAM_BOSSES,

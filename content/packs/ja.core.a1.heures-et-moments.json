@@ -1,900 +1,1380 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a1.heures-et-moments",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Heures et moments",
-      "en": "Time and moments"
-    },
-    "level": "A1",
-    "tags": [
-      "theme:heures-et-moments"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 40 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a1.heures-et-moments",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Heures et moments",
+   "en": "Time and moments"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.ji",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "時",
-      "ruby": "時[じ]",
-      "fr": "heure (suffixe, pour l'heure)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "七時に起きます。",
-          "ruby": "七時[しちじ]に起[お]きます。",
-          "fr": "Je me lève à sept heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.nanji",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "何時",
-      "ruby": "何時[なんじ]",
-      "fr": "quelle heure",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今、何時ですか。",
-          "ruby": "今[いま]、何時[なんじ]ですか。",
-          "fr": "Quelle heure est-il maintenant ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.fun",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "分",
-      "ruby": "分[ふん]",
-      "fr": "minute (suffixe, la lecture varie selon le nombre)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "駅まで五分です。",
-          "ruby": "駅[えき]まで五分[ごふん]です。",
-          "fr": "La gare est à cinq minutes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.han",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "半",
-      "ruby": "半[はん]",
-      "fr": "demi, et demie (heure)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今、三時半です。",
-          "ruby": "今[いま]、三時[さんじ]半[はん]です。",
-          "fr": "Il est trois heures et demie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.ima",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "今",
-      "ruby": "今[いま]",
-      "fr": "maintenant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "今、家にいます。",
-          "ruby": "今[いま]、家[いえ]にいます。",
-          "fr": "Je suis à la maison maintenant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.asa",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "朝",
-      "ruby": "朝[あさ]",
-      "fr": "matin",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "朝、コーヒーを飲みます。",
-          "ruby": "朝[あさ]、コーヒーを飲[の]みます。",
-          "fr": "Le matin, je bois du café."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.hiru",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "昼",
-      "ruby": "昼[ひる]",
-      "fr": "midi, journée",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昼に友達と食事します。",
-          "ruby": "昼[ひる]に友達[ともだち]と食事[しょくじ]します。",
-          "fr": "À midi, je mange avec un ami."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.yoru",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "夜",
-      "ruby": "夜[よる]",
-      "fr": "soir, nuit",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夜はテレビを見ます。",
-          "ruby": "夜[よる]はテレビを見[み]ます。",
-          "fr": "Le soir, je regarde la télévision."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.yuugata",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "夕方",
-      "ruby": "夕方[ゆうがた]",
-      "fr": "fin d'après-midi, début de soirée",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夕方に買い物をします。",
-          "ruby": "夕方[ゆうがた]に買[か]い物[もの]をします。",
-          "fr": "En fin d'après-midi, je fais les courses."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.gozen",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "午前",
-      "ruby": "午前[ごぜん]",
-      "fr": "matin (avant midi, a.m.)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "午前九時に始まります。",
-          "ruby": "午前[ごぜん]九時[くじ]に始[はじ]まります。",
-          "fr": "Ça commence à neuf heures du matin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.gogo",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "午後",
-      "ruby": "午後[ごご]",
-      "fr": "après-midi (p.m.)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "午後は仕事があります。",
-          "ruby": "午後[ごご]は仕事[しごと]があります。",
-          "fr": "Cet après-midi, j'ai du travail."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.kesa",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "今朝",
-      "ruby": "今朝[けさ]",
-      "fr": "ce matin",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今朝は六時に起きました。",
-          "ruby": "今朝[けさ]は六時[ろくじ]に起[お]きました。",
-          "fr": "Ce matin, je me suis levé à six heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.konban",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "今晩",
-      "ruby": "今晩[こんばん]",
-      "fr": "ce soir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今晩は何を食べますか。",
-          "ruby": "今晩[こんばん]は何[なに]を食[た]べますか。",
-          "fr": "Que mangez-vous ce soir ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.maiasa",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "毎朝",
-      "ruby": "毎朝[まいあさ]",
-      "fr": "tous les matins",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "毎朝、パンを食べます。",
-          "ruby": "毎朝[まいあさ]、パンを食[た]べます。",
-          "fr": "Tous les matins, je mange du pain."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.maiban",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "毎晩",
-      "ruby": "毎晩[まいばん]",
-      "fr": "tous les soirs",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "毎晩、十一時に寝ます。",
-          "ruby": "毎晩[まいばん]、十一時[じゅういちじ]に寝[ね]ます。",
-          "fr": "Tous les soirs, je me couche à onze heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.yuube",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "昨夜",
-      "ruby": "昨夜[ゆうべ]",
-      "fr": "hier soir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昨夜は早く寝ました。",
-          "ruby": "昨夜[ゆうべ]は早[はや]く寝[ね]ました。",
-          "fr": "Hier soir, je me suis couché tôt."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.shuumatsu",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "週末",
-      "ruby": "週末[しゅうまつ]",
-      "fr": "week-end",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "週末は何をしますか。",
-          "ruby": "週末[しゅうまつ]は何[なに]をしますか。",
-          "fr": "Que faites-vous ce week-end ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.jikan",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "時間",
-      "ruby": "時間[じかん]",
-      "fr": "temps, durée ; heure (durée)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "時間がありません。",
-          "ruby": "時間[じかん]がありません。",
-          "fr": "Je n'ai pas le temps."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.tokei",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "時計",
-      "ruby": "時計[とけい]",
-      "fr": "montre, horloge",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この時計は安いです。",
-          "ruby": "この時計[とけい]は安[やす]いです。",
-          "fr": "Cette montre est bon marché."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.mae",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "前",
-      "ruby": "前[まえ]",
-      "fr": "avant, devant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "食事の前に手を洗います。",
-          "ruby": "食事[しょくじ]の前[まえ]に手[て]を洗[あら]います。",
-          "fr": "Je me lave les mains avant le repas."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.ato",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "後",
-      "ruby": "後[あと]",
-      "fr": "après",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "仕事の後で映画を見ます。",
-          "ruby": "仕事[しごと]の後[あと]で映画[えいが]を見[み]ます。",
-          "fr": "Après le travail, je regarde un film."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.haru",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "春",
-      "ruby": "春[はる]",
-      "fr": "printemps",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "春は花がきれいです。",
-          "ruby": "春[はる]は花[はな]がきれいです。",
-          "fr": "Au printemps, les fleurs sont belles."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.natsu",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "夏",
-      "ruby": "夏[なつ]",
-      "fr": "été",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夏は暑いです。",
-          "ruby": "夏[なつ]は暑[あつ]いです。",
-          "fr": "L'été est chaud."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.aki",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "秋",
-      "ruby": "秋[あき]",
-      "fr": "automne",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "秋は天気がいいです。",
-          "ruby": "秋[あき]は天気[てんき]がいいです。",
-          "fr": "En automne, il fait beau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.fuyu",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "冬",
-      "ruby": "冬[ふゆ]",
-      "fr": "hiver",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "冬は寒いです。",
-          "ruby": "冬[ふゆ]は寒[さむ]いです。",
-          "fr": "L'hiver est froid."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.mousugu",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "もうすぐ",
-      "fr": "bientôt, dans un instant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "もうすぐ電車が来ます。",
-          "ruby": "もうすぐ電車[でんしゃ]が来[き]ます。",
-          "fr": "Le train arrive bientôt."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.sugu",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "すぐ",
-      "fr": "tout de suite",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "すぐ行きます。",
-          "ruby": "すぐ行[い]きます。",
-          "fr": "J'arrive tout de suite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.hayai",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "早い",
-      "ruby": "早[はや]い",
-      "fr": "tôt, matinal",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "今日は朝が早いです。",
-          "ruby": "今日[きょう]は朝[あさ]が早[はや]いです。",
-          "fr": "Aujourd'hui, je commence tôt."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.osoi",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "遅い",
-      "ruby": "遅[おそ]い",
-      "fr": "tard ; lent",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "今はもう遅いです。",
-          "ruby": "今[いま]はもう遅[おそ]いです。",
-          "fr": "Il est déjà tard maintenant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.itsumo",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "いつも",
-      "fr": "toujours, d'habitude",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "いつも七時に起きます。",
-          "ruby": "いつも七時[しちじ]に起[お]きます。",
-          "fr": "Je me lève toujours à sept heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.tokidoki",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "時々",
-      "ruby": "時々[ときどき]",
-      "fr": "parfois",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "時々映画を見ます。",
-          "ruby": "時々[ときどき]映画[えいが]を見[み]ます。",
-          "fr": "Je regarde parfois un film."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.yoku",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "よく",
-      "fr": "souvent ; bien",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "よくこの店に来ます。",
-          "ruby": "よくこの店[みせ]に来[き]ます。",
-          "fr": "Je viens souvent dans ce restaurant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.itsu",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "いつ",
-      "fr": "quand",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "いつ日本に行きますか。",
-          "ruby": "いつ日本[にほん]に行[い]きますか。",
-          "fr": "Quand allez-vous au Japon ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.mou",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "もう",
-      "fr": "déjà ; encore (un de plus)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "もう朝ご飯を食べました。",
-          "ruby": "もう朝[あさ]ご飯[はん]を食[た]べました。",
-          "fr": "J'ai déjà pris mon petit-déjeuner."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.mada",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "まだ",
-      "fr": "pas encore ; encore",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "まだ昼ご飯を食べていません。",
-          "ruby": "まだ昼[ひる]ご飯[はん]を食[た]べていません。",
-          "fr": "Je n'ai pas encore déjeuné."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.ichijikan",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "一時間",
-      "ruby": "一時間[いちじかん]",
-      "fr": "une heure (durée)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "駅まで一時間かかります。",
-          "ruby": "駅[えき]まで一時間[いちじかん]かかります。",
-          "fr": "Il faut une heure pour aller à la gare."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.heures-et-moments.konya",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "今夜",
-      "ruby": "今夜[こんや]",
-      "fr": "cette nuit, ce soir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今夜は友達と会います。",
-          "ruby": "今夜[こんや]は友達[ともだち]と会[あ]います。",
-          "fr": "Ce soir, je retrouve des amis."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.heures-et-moments.ima-nanjidesuka",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "今、何時ですか",
-      "ruby": "今[いま]、何時[なんじ]ですか",
-      "fr": "quelle heure est-il ?",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "すみません、今、何時ですか。",
-          "ruby": "すみません、今[いま]、何時[なんじ]ですか。",
-          "fr": "Excusez-moi, quelle heure est-il ?"
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.heures-et-moments.chottomattekudasai",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "ちょっと待ってください",
-      "ruby": "ちょっと待[ま]ってください",
-      "fr": "attendez un instant, s'il vous plaît",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "ちょっと待ってください。すぐ行きます。",
-          "ruby": "ちょっと待[ま]ってください。すぐ行[い]きます。",
-          "fr": "Attendez un instant, s'il vous plaît. J'arrive tout de suite."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.heures-et-moments.nanjikaradesuka",
-      "level": "A1",
-      "tags": [
-        "theme:heures-et-moments"
-      ],
-      "text": "何時からですか",
-      "ruby": "何時[なんじ]からですか",
-      "fr": "à partir de quelle heure ?",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "映画は何時からですか。",
-          "ruby": "映画[えいが]は何時[なんじ]からですか。",
-          "fr": "À quelle heure commence le film ?"
-        }
-      ]
-    }
+  "level": "A1",
+  "tags": [
+   "theme:heures-et-moments"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 40 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.ji",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "時",
+   "ruby": "時[じ]",
+   "fr": "heure (suffixe, pour l'heure)",
+   "en": "o'clock (suffix, for the hour)",
+   "es": "hora (sufijo, para la hora)",
+   "de": "Uhr (Suffix, für die Uhrzeit)",
+   "it": "ora (suffisso, per l'ora)",
+   "ru": "час (суффикс, для времени)",
+   "pl": "godzina (przyrostek, do podawania godziny)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "七時に起きます。",
+     "ruby": "七時[しちじ]に起[お]きます。",
+     "fr": "Je me lève à sept heures.",
+     "en": "I get up at seven o'clock.",
+     "es": "Me levanto a las siete.",
+     "de": "Ich stehe um sieben Uhr auf.",
+     "it": "Mi alzo alle sette.",
+     "ru": "Я встаю в семь часов.",
+     "pl": "Wstaję o siódmej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.nanji",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "何時",
+   "ruby": "何時[なんじ]",
+   "fr": "quelle heure",
+   "en": "what time",
+   "es": "qué hora",
+   "de": "wie viel Uhr",
+   "it": "che ora",
+   "ru": "который час",
+   "pl": "która godzina",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今、何時ですか。",
+     "ruby": "今[いま]、何時[なんじ]ですか。",
+     "fr": "Quelle heure est-il maintenant ?",
+     "en": "What time is it now?",
+     "es": "¿Qué hora es ahora?",
+     "de": "Wie viel Uhr ist es jetzt?",
+     "it": "Che ora è adesso?",
+     "ru": "Который сейчас час?",
+     "pl": "Która jest teraz godzina?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.fun",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "分",
+   "ruby": "分[ふん]",
+   "fr": "minute (suffixe, la lecture varie selon le nombre)",
+   "en": "minute (suffix, the reading varies with the number)",
+   "es": "minuto (sufijo, la lectura varía según el número)",
+   "de": "Minute (Suffix, die Lesung variiert je nach Zahl)",
+   "it": "minuto (suffisso, la lettura varia secondo il numero)",
+   "ru": "минута (суффикс, чтение меняется в зависимости от числа)",
+   "pl": "minuta (przyrostek, czytanie zmienia się zależnie od liczby)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "駅まで五分です。",
+     "ruby": "駅[えき]まで五分[ごふん]です。",
+     "fr": "La gare est à cinq minutes.",
+     "en": "The station is five minutes away.",
+     "es": "La estación está a cinco minutos.",
+     "de": "Bis zum Bahnhof sind es fünf Minuten.",
+     "it": "La stazione è a cinque minuti.",
+     "ru": "До вокзала пять минут.",
+     "pl": "Do dworca jest pięć minut."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.han",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "半",
+   "ruby": "半[はん]",
+   "fr": "demi, et demie (heure)",
+   "en": "half, half past (hour)",
+   "es": "media, y media (hora)",
+   "de": "halb, und eine halbe (Stunde)",
+   "it": "mezzo, e mezza (ora)",
+   "ru": "половина, половина (часа)",
+   "pl": "pół, wpół (godzina)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今、三時半です。",
+     "ruby": "今[いま]、三時[さんじ]半[はん]です。",
+     "fr": "Il est trois heures et demie.",
+     "en": "It is half past three now.",
+     "es": "Ahora son las tres y media.",
+     "de": "Es ist halb vier.",
+     "it": "Sono le tre e mezza.",
+     "ru": "Сейчас половина четвёртого.",
+     "pl": "Jest wpół do czwartej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.ima",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "今",
+   "ruby": "今[いま]",
+   "fr": "maintenant",
+   "en": "now",
+   "es": "ahora",
+   "de": "jetzt",
+   "it": "adesso",
+   "ru": "сейчас",
+   "pl": "teraz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "今、家にいます。",
+     "ruby": "今[いま]、家[いえ]にいます。",
+     "fr": "Je suis à la maison maintenant.",
+     "en": "I am at home now.",
+     "es": "Ahora estoy en casa.",
+     "de": "Ich bin jetzt zu Hause.",
+     "it": "Adesso sono a casa.",
+     "ru": "Сейчас я дома.",
+     "pl": "Teraz jestem w domu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.asa",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "朝",
+   "ruby": "朝[あさ]",
+   "fr": "matin",
+   "en": "morning",
+   "es": "mañana (parte del día)",
+   "de": "Morgen",
+   "it": "mattina",
+   "ru": "утро",
+   "pl": "rano",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "朝、コーヒーを飲みます。",
+     "ruby": "朝[あさ]、コーヒーを飲[の]みます。",
+     "fr": "Le matin, je bois du café.",
+     "en": "In the morning, I drink coffee.",
+     "es": "Por la mañana bebo café.",
+     "de": "Morgens trinke ich Kaffee.",
+     "it": "La mattina bevo il caffè.",
+     "ru": "Утром я пью кофе.",
+     "pl": "Rano piję kawę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.hiru",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "昼",
+   "ruby": "昼[ひる]",
+   "fr": "midi, journée",
+   "en": "noon, daytime",
+   "es": "mediodía, día",
+   "de": "Mittag, Tag (tagsüber)",
+   "it": "mezzogiorno, giorno",
+   "ru": "день, полдень",
+   "pl": "południe, dzień",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昼に友達と食事します。",
+     "ruby": "昼[ひる]に友達[ともだち]と食事[しょくじ]します。",
+     "fr": "À midi, je mange avec un ami.",
+     "en": "At noon, I eat with a friend.",
+     "es": "Al mediodía como con un amigo.",
+     "de": "Mittags esse ich mit einem Freund.",
+     "it": "A mezzogiorno pranzo con un amico.",
+     "ru": "В обед я ем с другом.",
+     "pl": "W południe jem posiłek z przyjacielem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.yoru",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "夜",
+   "ruby": "夜[よる]",
+   "fr": "soir, nuit",
+   "en": "evening, night",
+   "es": "tarde-noche, noche",
+   "de": "Abend, Nacht",
+   "it": "sera, notte",
+   "ru": "вечер, ночь",
+   "pl": "wieczór, noc",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夜はテレビを見ます。",
+     "ruby": "夜[よる]はテレビを見[み]ます。",
+     "fr": "Le soir, je regarde la télévision.",
+     "en": "In the evening, I watch television.",
+     "es": "Por la noche veo la televisión.",
+     "de": "Abends sehe ich fern.",
+     "it": "La sera guardo la televisione.",
+     "ru": "Вечером я смотрю телевизор.",
+     "pl": "Wieczorem oglądam telewizję."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.yuugata",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "夕方",
+   "ruby": "夕方[ゆうがた]",
+   "fr": "fin d'après-midi, début de soirée",
+   "en": "late afternoon, early evening",
+   "es": "atardecer, principio de la noche",
+   "de": "später Nachmittag, früher Abend",
+   "it": "tardo pomeriggio, inizio serata",
+   "ru": "вечер (ближе к закату)",
+   "pl": "późne popołudnie, wczesny wieczór",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夕方に買い物をします。",
+     "ruby": "夕方[ゆうがた]に買[か]い物[もの]をします。",
+     "fr": "En fin d'après-midi, je fais les courses.",
+     "en": "In the late afternoon, I go shopping.",
+     "es": "Al atardecer hago la compra.",
+     "de": "Am späten Nachmittag gehe ich einkaufen.",
+     "it": "Nel tardo pomeriggio faccio la spesa.",
+     "ru": "Ближе к вечеру я хожу за покупками.",
+     "pl": "Pod wieczór robię zakupy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.gozen",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "午前",
+   "ruby": "午前[ごぜん]",
+   "fr": "matin (avant midi, a.m.)",
+   "en": "morning (before noon, a.m.)",
+   "es": "de la mañana (antes del mediodía, a. m.)",
+   "de": "vormittags (a.m.)",
+   "it": "mattina (prima di mezzogiorno, a.m.)",
+   "ru": "утро (до полудня, a.m.)",
+   "pl": "przed południem (a.m.)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "午前九時に始まります。",
+     "ruby": "午前[ごぜん]九時[くじ]に始[はじ]まります。",
+     "fr": "Ça commence à neuf heures du matin.",
+     "en": "It starts at nine a.m.",
+     "es": "Empieza a las nueve de la mañana.",
+     "de": "Es beginnt um neun Uhr vormittags.",
+     "it": "Comincia alle nove di mattina.",
+     "ru": "Начинается в девять часов утра.",
+     "pl": "Zaczyna się o dziewiątej rano."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.gogo",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "午後",
+   "ruby": "午後[ごご]",
+   "fr": "après-midi (p.m.)",
+   "en": "afternoon (p.m.)",
+   "es": "de la tarde (p. m.)",
+   "de": "nachmittags (p.m.)",
+   "it": "pomeriggio (p.m.)",
+   "ru": "вторая половина дня (p.m.)",
+   "pl": "po południu (p.m.)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "午後は仕事があります。",
+     "ruby": "午後[ごご]は仕事[しごと]があります。",
+     "fr": "Cet après-midi, j'ai du travail.",
+     "en": "This afternoon, I have work.",
+     "es": "Esta tarde tengo trabajo.",
+     "de": "Nachmittags habe ich Arbeit.",
+     "it": "Questo pomeriggio ho da lavorare.",
+     "ru": "Во второй половине дня у меня работа.",
+     "pl": "Po południu mam pracę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.kesa",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "今朝",
+   "ruby": "今朝[けさ]",
+   "fr": "ce matin",
+   "en": "this morning",
+   "es": "esta mañana",
+   "de": "heute Morgen",
+   "it": "stamattina",
+   "ru": "сегодня утром",
+   "pl": "dziś rano",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今朝は六時に起きました。",
+     "ruby": "今朝[けさ]は六時[ろくじ]に起[お]きました。",
+     "fr": "Ce matin, je me suis levé à six heures.",
+     "en": "This morning, I got up at six o'clock.",
+     "es": "Esta mañana me levanté a las seis.",
+     "de": "Heute Morgen bin ich um sechs Uhr aufgestanden.",
+     "it": "Stamattina mi sono alzato alle sei.",
+     "ru": "Сегодня утром я встал в шесть часов.",
+     "pl": "Dziś rano wstałem o szóstej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.konban",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "今晩",
+   "ruby": "今晩[こんばん]",
+   "fr": "ce soir",
+   "en": "tonight, this evening",
+   "es": "esta noche",
+   "de": "heute Abend",
+   "it": "stasera",
+   "ru": "сегодня вечером",
+   "pl": "dziś wieczorem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今晩は何を食べますか。",
+     "ruby": "今晩[こんばん]は何[なに]を食[た]べますか。",
+     "fr": "Que mangez-vous ce soir ?",
+     "en": "What are you eating tonight?",
+     "es": "¿Qué va a comer esta noche?",
+     "de": "Was essen Sie heute Abend?",
+     "it": "Che cosa mangia stasera?",
+     "ru": "Что вы едите сегодня вечером?",
+     "pl": "Co zjesz dziś wieczorem?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.maiasa",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "毎朝",
+   "ruby": "毎朝[まいあさ]",
+   "fr": "tous les matins",
+   "en": "every morning",
+   "es": "todas las mañanas",
+   "de": "jeden Morgen",
+   "it": "ogni mattina",
+   "ru": "каждое утро",
+   "pl": "co rano",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "毎朝、パンを食べます。",
+     "ruby": "毎朝[まいあさ]、パンを食[た]べます。",
+     "fr": "Tous les matins, je mange du pain.",
+     "en": "Every morning, I eat bread.",
+     "es": "Todas las mañanas como pan.",
+     "de": "Jeden Morgen esse ich Brot.",
+     "it": "Ogni mattina mangio il pane.",
+     "ru": "Каждое утро я ем хлеб.",
+     "pl": "Co rano jem chleb."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.maiban",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "毎晩",
+   "ruby": "毎晩[まいばん]",
+   "fr": "tous les soirs",
+   "en": "every evening",
+   "es": "todas las noches",
+   "de": "jeden Abend",
+   "it": "ogni sera",
+   "ru": "каждый вечер",
+   "pl": "co wieczór",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "毎晩、十一時に寝ます。",
+     "ruby": "毎晩[まいばん]、十一時[じゅういちじ]に寝[ね]ます。",
+     "fr": "Tous les soirs, je me couche à onze heures.",
+     "en": "Every evening, I go to bed at eleven o'clock.",
+     "es": "Todas las noches me acuesto a las once.",
+     "de": "Jeden Abend gehe ich um elf Uhr schlafen.",
+     "it": "Ogni sera vado a letto alle undici.",
+     "ru": "Каждый вечер я ложусь спать в одиннадцать часов.",
+     "pl": "Co wieczór kładę się spać o jedenastej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.yuube",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "昨夜",
+   "ruby": "昨夜[ゆうべ]",
+   "fr": "hier soir",
+   "en": "last night",
+   "es": "anoche",
+   "de": "gestern Abend",
+   "it": "ieri sera",
+   "ru": "вчера вечером",
+   "pl": "wczoraj wieczorem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昨夜は早く寝ました。",
+     "ruby": "昨夜[ゆうべ]は早[はや]く寝[ね]ました。",
+     "fr": "Hier soir, je me suis couché tôt.",
+     "en": "Last night, I went to bed early.",
+     "es": "Anoche me acosté temprano.",
+     "de": "Gestern Abend bin ich früh schlafen gegangen.",
+     "it": "Ieri sera sono andato a letto presto.",
+     "ru": "Вчера вечером я рано лёг спать.",
+     "pl": "Wczoraj wieczorem położyłem się wcześnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.shuumatsu",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "週末",
+   "ruby": "週末[しゅうまつ]",
+   "fr": "week-end",
+   "en": "weekend",
+   "es": "fin de semana",
+   "de": "Wochenende",
+   "it": "fine settimana",
+   "ru": "выходные",
+   "pl": "weekend",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "週末は何をしますか。",
+     "ruby": "週末[しゅうまつ]は何[なに]をしますか。",
+     "fr": "Que faites-vous ce week-end ?",
+     "en": "What are you doing this weekend?",
+     "es": "¿Qué hace este fin de semana?",
+     "de": "Was machen Sie am Wochenende?",
+     "it": "Che cosa fa questo fine settimana?",
+     "ru": "Что вы делаете в выходные?",
+     "pl": "Co robisz w ten weekend?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.jikan",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "時間",
+   "ruby": "時間[じかん]",
+   "fr": "temps, durée ; heure (durée)",
+   "en": "time, duration; hour (duration)",
+   "es": "tiempo, duración; hora (duración)",
+   "de": "Zeit, Dauer; Stunde (Dauer)",
+   "it": "tempo, durata; ora (durata)",
+   "ru": "время, продолжительность; час (продолжительность)",
+   "pl": "czas, czas trwania; godzina (czas trwania)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "時間がありません。",
+     "ruby": "時間[じかん]がありません。",
+     "fr": "Je n'ai pas le temps.",
+     "en": "I don't have time.",
+     "es": "No tengo tiempo.",
+     "de": "Ich habe keine Zeit.",
+     "it": "Non ho tempo.",
+     "ru": "У меня нет времени.",
+     "pl": "Nie mam czasu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.tokei",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "時計",
+   "ruby": "時計[とけい]",
+   "fr": "montre, horloge",
+   "en": "watch, clock",
+   "es": "reloj",
+   "de": "Uhr, Armbanduhr",
+   "it": "orologio",
+   "ru": "часы (наручные, настенные)",
+   "pl": "zegarek, zegar",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この時計は安いです。",
+     "ruby": "この時計[とけい]は安[やす]いです。",
+     "fr": "Cette montre est bon marché.",
+     "en": "This watch is cheap.",
+     "es": "Este reloj es barato.",
+     "de": "Diese Uhr ist billig.",
+     "it": "Questo orologio costa poco.",
+     "ru": "Эти часы недорогие.",
+     "pl": "Ten zegarek jest tani."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.mae",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "前",
+   "ruby": "前[まえ]",
+   "fr": "avant, devant",
+   "en": "before, in front of",
+   "es": "antes, delante",
+   "de": "vor, davor",
+   "it": "prima, davanti",
+   "ru": "перед, впереди",
+   "pl": "przed",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "食事の前に手を洗います。",
+     "ruby": "食事[しょくじ]の前[まえ]に手[て]を洗[あら]います。",
+     "fr": "Je me lave les mains avant le repas.",
+     "en": "I wash my hands before the meal.",
+     "es": "Me lavo las manos antes de la comida.",
+     "de": "Vor dem Essen wasche ich mir die Hände.",
+     "it": "Mi lavo le mani prima del pasto.",
+     "ru": "Перед едой я мою руки.",
+     "pl": "Przed posiłkiem myję ręce."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.ato",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "後",
+   "ruby": "後[あと]",
+   "fr": "après",
+   "en": "after",
+   "es": "después",
+   "de": "nach, danach",
+   "it": "dopo",
+   "ru": "после",
+   "pl": "po",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "仕事の後で映画を見ます。",
+     "ruby": "仕事[しごと]の後[あと]で映画[えいが]を見[み]ます。",
+     "fr": "Après le travail, je regarde un film.",
+     "en": "After work, I watch a movie.",
+     "es": "Después del trabajo veo una película.",
+     "de": "Nach der Arbeit sehe ich einen Film.",
+     "it": "Dopo il lavoro guardo un film.",
+     "ru": "После работы я смотрю фильм.",
+     "pl": "Po pracy oglądam film."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.haru",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "春",
+   "ruby": "春[はる]",
+   "fr": "printemps",
+   "en": "spring",
+   "es": "primavera",
+   "de": "Frühling",
+   "it": "primavera",
+   "ru": "весна",
+   "pl": "wiosna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "春は花がきれいです。",
+     "ruby": "春[はる]は花[はな]がきれいです。",
+     "fr": "Au printemps, les fleurs sont belles.",
+     "en": "In spring, the flowers are beautiful.",
+     "es": "En primavera las flores son bonitas.",
+     "de": "Im Frühling sind die Blumen schön.",
+     "it": "In primavera i fiori sono belli.",
+     "ru": "Весной цветы красивые.",
+     "pl": "Wiosną kwiaty są piękne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.natsu",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "夏",
+   "ruby": "夏[なつ]",
+   "fr": "été",
+   "en": "summer",
+   "es": "verano",
+   "de": "Sommer",
+   "it": "estate",
+   "ru": "лето",
+   "pl": "lato",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夏は暑いです。",
+     "ruby": "夏[なつ]は暑[あつ]いです。",
+     "fr": "L'été est chaud.",
+     "en": "Summer is hot.",
+     "es": "El verano es caluroso.",
+     "de": "Der Sommer ist heiß.",
+     "it": "L'estate è calda.",
+     "ru": "Лето жаркое.",
+     "pl": "Lato jest gorące."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.aki",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "秋",
+   "ruby": "秋[あき]",
+   "fr": "automne",
+   "en": "autumn",
+   "es": "otoño",
+   "de": "Herbst",
+   "it": "autunno",
+   "ru": "осень",
+   "pl": "jesień",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "秋は天気がいいです。",
+     "ruby": "秋[あき]は天気[てんき]がいいです。",
+     "fr": "En automne, il fait beau.",
+     "en": "In autumn, the weather is nice.",
+     "es": "En otoño hace buen tiempo.",
+     "de": "Im Herbst ist das Wetter schön.",
+     "it": "In autunno il tempo è bello.",
+     "ru": "Осенью хорошая погода.",
+     "pl": "Jesienią jest ładna pogoda."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.fuyu",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "冬",
+   "ruby": "冬[ふゆ]",
+   "fr": "hiver",
+   "en": "winter",
+   "es": "invierno",
+   "de": "Winter",
+   "it": "inverno",
+   "ru": "зима",
+   "pl": "zima",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "冬は寒いです。",
+     "ruby": "冬[ふゆ]は寒[さむ]いです。",
+     "fr": "L'hiver est froid.",
+     "en": "Winter is cold.",
+     "es": "El invierno es frío.",
+     "de": "Der Winter ist kalt.",
+     "it": "L'inverno è freddo.",
+     "ru": "Зима холодная.",
+     "pl": "Zima jest zimna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.mousugu",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "もうすぐ",
+   "fr": "bientôt, dans un instant",
+   "en": "soon, in a moment",
+   "es": "pronto, dentro de un momento",
+   "de": "bald, gleich",
+   "it": "presto, tra poco",
+   "ru": "скоро, через минуту",
+   "pl": "wkrótce, za chwilę",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "もうすぐ電車が来ます。",
+     "ruby": "もうすぐ電車[でんしゃ]が来[き]ます。",
+     "fr": "Le train arrive bientôt.",
+     "en": "The train is arriving soon.",
+     "es": "El tren llega pronto.",
+     "de": "Der Zug kommt gleich.",
+     "it": "Il treno arriva tra poco.",
+     "ru": "Скоро придёт поезд.",
+     "pl": "Pociąg zaraz przyjedzie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.sugu",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "すぐ",
+   "fr": "tout de suite",
+   "en": "right away",
+   "es": "enseguida",
+   "de": "sofort",
+   "it": "subito",
+   "ru": "сейчас же, немедленно",
+   "pl": "od razu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "すぐ行きます。",
+     "ruby": "すぐ行[い]きます。",
+     "fr": "J'arrive tout de suite.",
+     "en": "I'm coming right away.",
+     "es": "Voy enseguida.",
+     "de": "Ich komme sofort.",
+     "it": "Arrivo subito.",
+     "ru": "Я сейчас приду.",
+     "pl": "Zaraz przyjdę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.hayai",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "早い",
+   "ruby": "早[はや]い",
+   "fr": "tôt, matinal",
+   "en": "early",
+   "es": "temprano, madrugador",
+   "de": "früh",
+   "it": "presto, mattiniero",
+   "ru": "ранний, рано",
+   "pl": "wczesny, ranny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "今日は朝が早いです。",
+     "ruby": "今日[きょう]は朝[あさ]が早[はや]いです。",
+     "fr": "Aujourd'hui, je commence tôt.",
+     "en": "Today, I start early.",
+     "es": "Hoy empiezo temprano.",
+     "de": "Heute fange ich morgens früh an.",
+     "it": "Oggi comincio presto.",
+     "ru": "Сегодня я начинаю рано.",
+     "pl": "Dzisiaj zaczynam wcześnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.osoi",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "遅い",
+   "ruby": "遅[おそ]い",
+   "fr": "tard ; lent",
+   "en": "late; slow",
+   "es": "tarde; lento",
+   "de": "spät; langsam",
+   "it": "tardi; lento",
+   "ru": "поздний, позднее; медленный",
+   "pl": "późny; wolny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "今はもう遅いです。",
+     "ruby": "今[いま]はもう遅[おそ]いです。",
+     "fr": "Il est déjà tard maintenant.",
+     "en": "It is already late now.",
+     "es": "Ahora ya es tarde.",
+     "de": "Jetzt ist es schon spät.",
+     "it": "Ormai è tardi.",
+     "ru": "Сейчас уже поздно.",
+     "pl": "Jest już późno."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.itsumo",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "いつも",
+   "fr": "toujours, d'habitude",
+   "en": "always, usually",
+   "es": "siempre, normalmente",
+   "de": "immer, gewöhnlich",
+   "it": "sempre, di solito",
+   "ru": "всегда, обычно",
+   "pl": "zawsze, zwykle",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "いつも七時に起きます。",
+     "ruby": "いつも七時[しちじ]に起[お]きます。",
+     "fr": "Je me lève toujours à sept heures.",
+     "en": "I always get up at seven o'clock.",
+     "es": "Siempre me levanto a las siete.",
+     "de": "Ich stehe immer um sieben Uhr auf.",
+     "it": "Mi alzo sempre alle sette.",
+     "ru": "Я всегда встаю в семь часов.",
+     "pl": "Zawsze wstaję o siódmej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.tokidoki",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "時々",
+   "ruby": "時々[ときどき]",
+   "fr": "parfois",
+   "en": "sometimes",
+   "es": "a veces",
+   "de": "manchmal",
+   "it": "a volte",
+   "ru": "иногда",
+   "pl": "czasami",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "時々映画を見ます。",
+     "ruby": "時々[ときどき]映画[えいが]を見[み]ます。",
+     "fr": "Je regarde parfois un film.",
+     "en": "I sometimes watch a movie.",
+     "es": "A veces veo una película.",
+     "de": "Manchmal sehe ich einen Film.",
+     "it": "A volte guardo un film.",
+     "ru": "Иногда я смотрю фильм.",
+     "pl": "Czasami oglądam film."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.yoku",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "よく",
+   "fr": "souvent ; bien",
+   "en": "often; well",
+   "es": "a menudo; bien",
+   "de": "oft; gut",
+   "it": "spesso; bene",
+   "ru": "часто; хорошо",
+   "pl": "często; dobrze",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "よくこの店に来ます。",
+     "ruby": "よくこの店[みせ]に来[き]ます。",
+     "fr": "Je viens souvent dans ce restaurant.",
+     "en": "I often come to this restaurant.",
+     "es": "Vengo a menudo a este restaurante.",
+     "de": "Ich komme oft in dieses Restaurant.",
+     "it": "Vengo spesso in questo ristorante.",
+     "ru": "Я часто прихожу в этот ресторан.",
+     "pl": "Często przychodzę do tej restauracji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.itsu",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "いつ",
+   "fr": "quand",
+   "en": "when",
+   "es": "cuándo",
+   "de": "wann",
+   "it": "quando",
+   "ru": "когда",
+   "pl": "kiedy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "いつ日本に行きますか。",
+     "ruby": "いつ日本[にほん]に行[い]きますか。",
+     "fr": "Quand allez-vous au Japon ?",
+     "en": "When are you going to Japan?",
+     "es": "¿Cuándo va a Japón?",
+     "de": "Wann fahren Sie nach Japan?",
+     "it": "Quando va in Giappone?",
+     "ru": "Когда вы поедете в Японию?",
+     "pl": "Kiedy jedziesz do Japonii?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.mou",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "もう",
+   "fr": "déjà ; encore (un de plus)",
+   "en": "already; more (another)",
+   "es": "ya; otro más",
+   "de": "schon; noch (einer mehr)",
+   "it": "già; ancora (un altro)",
+   "ru": "уже; ещё (одно)",
+   "pl": "już; jeszcze (jeden)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "もう朝ご飯を食べました。",
+     "ruby": "もう朝[あさ]ご飯[はん]を食[た]べました。",
+     "fr": "J'ai déjà pris mon petit-déjeuner.",
+     "en": "I have already had breakfast.",
+     "es": "Ya desayuné.",
+     "de": "Ich habe schon gefrühstückt.",
+     "it": "Ho già fatto colazione.",
+     "ru": "Я уже позавтракал.",
+     "pl": "Zjadłem już śniadanie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.mada",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "まだ",
+   "fr": "pas encore ; encore",
+   "en": "not yet; still",
+   "es": "todavía no; aún",
+   "de": "noch nicht; noch",
+   "it": "non ancora; ancora",
+   "ru": "ещё не; всё ещё",
+   "pl": "jeszcze nie; jeszcze",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "まだ昼ご飯を食べていません。",
+     "ruby": "まだ昼[ひる]ご飯[はん]を食[た]べていません。",
+     "fr": "Je n'ai pas encore déjeuné.",
+     "en": "I haven't had lunch yet.",
+     "es": "Todavía no he almorzado.",
+     "de": "Ich habe noch nicht zu Mittag gegessen.",
+     "it": "Non ho ancora pranzato.",
+     "ru": "Я ещё не обедал.",
+     "pl": "Jeszcze nie jadłem obiadu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.ichijikan",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "一時間",
+   "ruby": "一時間[いちじかん]",
+   "fr": "une heure (durée)",
+   "en": "one hour (duration)",
+   "es": "una hora (duración)",
+   "de": "eine Stunde (Dauer)",
+   "it": "un'ora (durata)",
+   "ru": "один час (продолжительность)",
+   "pl": "jedna godzina (czas trwania)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "駅まで一時間かかります。",
+     "ruby": "駅[えき]まで一時間[いちじかん]かかります。",
+     "fr": "Il faut une heure pour aller à la gare.",
+     "en": "It takes one hour to get to the station.",
+     "es": "Se tarda una hora en llegar a la estación.",
+     "de": "Bis zum Bahnhof braucht man eine Stunde.",
+     "it": "Ci vuole un'ora per arrivare alla stazione.",
+     "ru": "До вокзала добираться один час.",
+     "pl": "Dojście na dworzec zajmuje godzinę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.heures-et-moments.konya",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "今夜",
+   "ruby": "今夜[こんや]",
+   "fr": "cette nuit, ce soir",
+   "en": "tonight",
+   "es": "esta noche",
+   "de": "heute Nacht, heute Abend",
+   "it": "stanotte, stasera",
+   "ru": "сегодня ночью, сегодня вечером",
+   "pl": "dziś w nocy, dziś wieczorem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今夜は友達と会います。",
+     "ruby": "今夜[こんや]は友達[ともだち]と会[あ]います。",
+     "fr": "Ce soir, je retrouve des amis.",
+     "en": "Tonight, I am meeting friends.",
+     "es": "Esta noche quedo con amigos.",
+     "de": "Heute Abend treffe ich Freunde.",
+     "it": "Stasera vedo degli amici.",
+     "ru": "Сегодня вечером я встречаюсь с друзьями.",
+     "pl": "Dziś wieczorem spotykam się z przyjaciółmi."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.heures-et-moments.ima-nanjidesuka",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "今、何時ですか",
+   "ruby": "今[いま]、何時[なんじ]ですか",
+   "fr": "quelle heure est-il ?",
+   "en": "what time is it?",
+   "es": "¿qué hora es?",
+   "de": "wie viel Uhr ist es?",
+   "it": "che ore sono?",
+   "ru": "который сейчас час?",
+   "pl": "która jest godzina?",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "すみません、今、何時ですか。",
+     "ruby": "すみません、今[いま]、何時[なんじ]ですか。",
+     "fr": "Excusez-moi, quelle heure est-il ?",
+     "en": "Excuse me, what time is it?",
+     "es": "Disculpe, ¿qué hora es?",
+     "de": "Entschuldigung, wie viel Uhr ist es jetzt?",
+     "it": "Mi scusi, che ore sono?",
+     "ru": "Извините, который сейчас час?",
+     "pl": "Przepraszam, która jest teraz godzina?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.heures-et-moments.chottomattekudasai",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "ちょっと待ってください",
+   "ruby": "ちょっと待[ま]ってください",
+   "fr": "attendez un instant, s'il vous plaît",
+   "en": "please wait a moment",
+   "es": "espere un momento, por favor",
+   "de": "warten Sie bitte einen Moment",
+   "it": "aspetti un momento, per favore",
+   "ru": "подождите минутку, пожалуйста",
+   "pl": "proszę chwilę poczekać",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "ちょっと待ってください。すぐ行きます。",
+     "ruby": "ちょっと待[ま]ってください。すぐ行[い]きます。",
+     "fr": "Attendez un instant, s'il vous plaît. J'arrive tout de suite.",
+     "en": "Please wait a moment. I'm coming right away.",
+     "es": "Espere un momento, por favor. Voy enseguida.",
+     "de": "Warten Sie bitte einen Moment. Ich komme sofort.",
+     "it": "Aspetti un momento, per favore. Arrivo subito.",
+     "ru": "Подождите минутку, пожалуйста. Я сейчас приду.",
+     "pl": "Proszę chwilę poczekać. Zaraz przyjdę."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.heures-et-moments.nanjikaradesuka",
+   "level": "A1",
+   "tags": [
+    "theme:heures-et-moments"
+   ],
+   "text": "何時からですか",
+   "ruby": "何時[なんじ]からですか",
+   "fr": "à partir de quelle heure ?",
+   "en": "from what time?",
+   "es": "¿a partir de qué hora?",
+   "de": "ab wie viel Uhr?",
+   "it": "a partire da che ora?",
+   "ru": "с какого часа?",
+   "pl": "od której godziny?",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "映画は何時からですか。",
+     "ruby": "映画[えいが]は何時[なんじ]からですか。",
+     "fr": "À quelle heure commence le film ?",
+     "en": "What time does the movie start?",
+     "es": "¿A qué hora empieza la película?",
+     "de": "Um wie viel Uhr beginnt der Film?",
+     "it": "A che ora comincia il film?",
+     "ru": "Во сколько начинается фильм?",
+     "pl": "O której zaczyna się film?"
+    }
+   ]
+  }
+ ]
 }

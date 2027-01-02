@@ -1,728 +1,1112 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a1.adjectifs",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Adjectifs courants",
-      "en": "Common adjectives"
-    },
-    "level": "A1",
-    "tags": [
-      "theme:adjectifs"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 32 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a1.adjectifs",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Adjectifs courants",
+   "en": "Common adjectives"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.ookii",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "大きい",
-      "ruby": "大[おお]きい",
-      "fr": "grand",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "大きい犬がいます。",
-          "ruby": "大[おお]きい犬[いぬ]がいます。",
-          "fr": "Il y a un grand chien."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.chiisai",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "小さい",
-      "ruby": "小[ちい]さい",
-      "fr": "petit",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "小さいかばんを買いました。",
-          "ruby": "小[ちい]さいかばんを買[か]いました。",
-          "fr": "J'ai acheté un petit sac."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.hikui",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "低い",
-      "ruby": "低[ひく]い",
-      "fr": "bas, petit (hauteur)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "あの山は低いです。",
-          "ruby": "あの山[やま]は低[ひく]いです。",
-          "fr": "Cette montagne-là est basse."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.nagai",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "長い",
-      "ruby": "長[なが]い",
-      "fr": "long",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この道は長いです。",
-          "ruby": "この道[みち]は長[なが]いです。",
-          "fr": "Ce chemin est long."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.mijikai",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "短い",
-      "ruby": "短[みじか]い",
-      "fr": "court",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "このスカートは短いです。",
-          "ruby": "このスカートは短[みじか]いです。",
-          "fr": "Cette jupe est courte."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.atarashii",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "新しい",
-      "ruby": "新[あたら]しい",
-      "fr": "nouveau, neuf",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "新しい車がほしいです。",
-          "ruby": "新[あたら]しい車[くるま]がほしいです。",
-          "fr": "Je voudrais une voiture neuve."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.furui",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "古い",
-      "ruby": "古[ふる]い",
-      "fr": "vieux, ancien (chose)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この家は古いです。",
-          "ruby": "この家[いえ]は古[ふる]いです。",
-          "fr": "Cette maison est vieille."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.omoi",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "重い",
-      "ruby": "重[おも]い",
-      "fr": "lourd",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "このかばんは重いです。",
-          "ruby": "このかばんは重[おも]いです。",
-          "fr": "Ce sac est lourd."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.karui",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "軽い",
-      "ruby": "軽[かる]い",
-      "fr": "léger",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この本は軽いです。",
-          "ruby": "この本[ほん]は軽[かる]いです。",
-          "fr": "Ce livre est léger."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.ooi",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "多い",
-      "ruby": "多[おお]い",
-      "fr": "nombreux, beaucoup",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "東京は人が多いです。",
-          "ruby": "東京[とうきょう]は人[ひと]が多[おお]いです。",
-          "fr": "Il y a beaucoup de monde à Tokyo."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.sukunai",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "少ない",
-      "ruby": "少[すく]ない",
-      "fr": "peu nombreux, peu",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "ここは車が少ないです。",
-          "ruby": "ここは車[くるま]が少[すく]ないです。",
-          "fr": "Il y a peu de voitures ici."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.hiroi",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "広い",
-      "ruby": "広[ひろ]い",
-      "fr": "spacieux, large",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この部屋は広いです。",
-          "ruby": "この部屋[へや]は広[ひろ]いです。",
-          "fr": "Cette pièce est spacieuse."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.semai",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "狭い",
-      "ruby": "狭[せま]い",
-      "fr": "étroit, exigu",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "私の部屋は狭いです。",
-          "ruby": "私[わたし]の部屋[へや]は狭[せま]いです。",
-          "fr": "Ma chambre est petite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.tsuyoi",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "強い",
-      "ruby": "強[つよ]い",
-      "fr": "fort",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "弟は私より強いです。",
-          "ruby": "弟[おとうと]は私[わたし]より強[つよ]いです。",
-          "fr": "Mon petit frère est plus fort que moi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.yowai",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "弱い",
-      "ruby": "弱[よわ]い",
-      "fr": "faible",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "私は体が弱いです。",
-          "ruby": "私[わたし]は体[からだ]が弱[よわ]いです。",
-          "fr": "Je suis de constitution fragile."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.hayai",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "速い",
-      "ruby": "速[はや]い",
-      "fr": "rapide",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "新幹線は速いです。",
-          "ruby": "新幹線[しんかんせん]は速[はや]いです。",
-          "fr": "Le Shinkansen est rapide."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.ii",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "いい",
-      "fr": "bon, bien",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "これはいい本です。",
-          "ruby": "これはいい本[ほん]です。",
-          "fr": "C'est un bon livre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.warui",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "悪い",
-      "ruby": "悪[わる]い",
-      "fr": "mauvais",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "天気が悪いです。",
-          "ruby": "天気[てんき]が悪[わる]いです。",
-          "fr": "Il fait mauvais."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.mazui",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "まずい",
-      "fr": "mauvais (goût), pas bon (familier)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "このコーヒーはまずいです。",
-          "fr": "Ce café n'est pas bon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.muzukashii",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "難しい",
-      "ruby": "難[むずか]しい",
-      "fr": "difficile",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "日本語は難しいです。",
-          "ruby": "日本語[にほんご]は難[むずか]しいです。",
-          "fr": "Le japonais est difficile."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.isogashii",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "忙しい",
-      "ruby": "忙[いそが]しい",
-      "fr": "occupé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "今日は忙しいです。",
-          "ruby": "今日[きょう]は忙[いそが]しいです。",
-          "fr": "Je suis occupé aujourd'hui."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.hima",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "暇",
-      "ruby": "暇[ひま]",
-      "fr": "libre, sans occupation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "今日は暇です。",
-          "ruby": "今日[きょう]は暇[ひま]です。",
-          "fr": "Je suis libre aujourd'hui."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.tanoshii",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "楽しい",
-      "ruby": "楽[たの]しい",
-      "fr": "amusant, agréable",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "旅行は楽しいです。",
-          "ruby": "旅行[りょこう]は楽[たの]しいです。",
-          "fr": "Voyager, c'est amusant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.tsumaranai",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "つまらない",
-      "fr": "ennuyeux, sans intérêt",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この映画はつまらないです。",
-          "ruby": "この映画[えいが]はつまらないです。",
-          "fr": "Ce film est ennuyeux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.omoshiroi",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "面白い",
-      "ruby": "面白[おもしろ]い",
-      "fr": "intéressant, drôle",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この本は面白いです。",
-          "ruby": "この本[ほん]は面白[おもしろ]いです。",
-          "fr": "Ce livre est intéressant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.kirei",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "きれい",
-      "fr": "joli, propre, beau",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この町はきれいです。",
-          "ruby": "この町[まち]はきれいです。",
-          "fr": "Cette ville est jolie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.shizuka",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "静か",
-      "ruby": "静[しず]か",
-      "fr": "calme, silencieux",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この町は静かです。",
-          "ruby": "この町[まち]は静[しず]かです。",
-          "fr": "Cette ville est calme."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.urusai",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "うるさい",
-      "fr": "bruyant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "隣の人はうるさいです。",
-          "ruby": "隣[となり]の人[ひと]はうるさいです。",
-          "fr": "Mon voisin est bruyant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.suki",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "好き",
-      "ruby": "好[す]き",
-      "fr": "aimé, qui plaît",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "私は魚が好きです。",
-          "ruby": "私[わたし]は魚[さかな]が好[す]きです。",
-          "fr": "J'aime le poisson."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.kirai",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "嫌い",
-      "ruby": "嫌[きら]い",
-      "fr": "détesté, ne pas aimer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "私は虫が嫌いです。",
-          "ruby": "私[わたし]は虫[むし]が嫌[きら]いです。",
-          "fr": "Je déteste les insectes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.jouzu",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "上手",
-      "ruby": "上手[じょうず]",
-      "fr": "doué, habile",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "田中さんは歌が上手です。",
-          "ruby": "田中[たなか]さんは歌[うた]が上手[じょうず]です。",
-          "fr": "Monsieur Tanaka chante bien."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs.heta",
-      "level": "A1",
-      "tags": [
-        "theme:adjectifs"
-      ],
-      "text": "下手",
-      "ruby": "下手[へた]",
-      "fr": "maladroit, mauvais (en)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "私は絵が下手です。",
-          "ruby": "私[わたし]は絵[え]が下手[へた]です。",
-          "fr": "Je suis nul en dessin."
-        }
-      ]
-    }
+  "level": "A1",
+  "tags": [
+   "theme:adjectifs"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 32 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.ookii",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "大きい",
+   "ruby": "大[おお]きい",
+   "fr": "grand",
+   "en": "big",
+   "es": "grande",
+   "de": "groß",
+   "it": "grande",
+   "ru": "большой",
+   "pl": "duży",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "大きい犬がいます。",
+     "ruby": "大[おお]きい犬[いぬ]がいます。",
+     "fr": "Il y a un grand chien.",
+     "en": "There is a big dog.",
+     "es": "Hay un perro grande.",
+     "de": "Da ist ein großer Hund.",
+     "it": "C'è un grande cane.",
+     "ru": "Там большая собака.",
+     "pl": "Jest tu duży pies."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.chiisai",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "小さい",
+   "ruby": "小[ちい]さい",
+   "fr": "petit",
+   "en": "small",
+   "es": "pequeño",
+   "de": "klein",
+   "it": "piccolo",
+   "ru": "маленький",
+   "pl": "mały",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "小さいかばんを買いました。",
+     "ruby": "小[ちい]さいかばんを買[か]いました。",
+     "fr": "J'ai acheté un petit sac.",
+     "en": "I bought a small bag.",
+     "es": "Compré un bolso pequeño.",
+     "de": "Ich habe eine kleine Tasche gekauft.",
+     "it": "Ho comprato una borsa piccola.",
+     "ru": "Я купил маленькую сумку.",
+     "pl": "Kupiłem małą torbę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.hikui",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "低い",
+   "ruby": "低[ひく]い",
+   "fr": "bas, petit (hauteur)",
+   "en": "low, short (height)",
+   "es": "bajo (altura)",
+   "de": "niedrig, klein (Höhe)",
+   "it": "basso (altezza), piccolo",
+   "ru": "низкий, невысокий",
+   "pl": "niski, mały (wysokość)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "あの山は低いです。",
+     "ruby": "あの山[やま]は低[ひく]いです。",
+     "fr": "Cette montagne-là est basse.",
+     "en": "That mountain over there is low.",
+     "es": "Aquella montaña es baja.",
+     "de": "Jener Berg dort ist niedrig.",
+     "it": "Quella montagna è bassa.",
+     "ru": "Та гора низкая.",
+     "pl": "Tamta góra jest niska."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.nagai",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "長い",
+   "ruby": "長[なが]い",
+   "fr": "long",
+   "en": "long",
+   "es": "largo",
+   "de": "lang",
+   "it": "lungo",
+   "ru": "длинный",
+   "pl": "długi",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この道は長いです。",
+     "ruby": "この道[みち]は長[なが]いです。",
+     "fr": "Ce chemin est long.",
+     "en": "This road is long.",
+     "es": "Este camino es largo.",
+     "de": "Dieser Weg ist lang.",
+     "it": "Questa strada è lunga.",
+     "ru": "Эта дорога длинная.",
+     "pl": "Ta droga jest długa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.mijikai",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "短い",
+   "ruby": "短[みじか]い",
+   "fr": "court",
+   "en": "short",
+   "es": "corto",
+   "de": "kurz",
+   "it": "corto",
+   "ru": "короткий",
+   "pl": "krótki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "このスカートは短いです。",
+     "ruby": "このスカートは短[みじか]いです。",
+     "fr": "Cette jupe est courte.",
+     "en": "This skirt is short.",
+     "es": "Esta falda es corta.",
+     "de": "Dieser Rock ist kurz.",
+     "it": "Questa gonna è corta.",
+     "ru": "Эта юбка короткая.",
+     "pl": "Ta spódnica jest krótka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.atarashii",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "新しい",
+   "ruby": "新[あたら]しい",
+   "fr": "nouveau, neuf",
+   "en": "new",
+   "es": "nuevo",
+   "de": "neu",
+   "it": "nuovo",
+   "ru": "новый",
+   "pl": "nowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "新しい車がほしいです。",
+     "ruby": "新[あたら]しい車[くるま]がほしいです。",
+     "fr": "Je voudrais une voiture neuve.",
+     "en": "I would like a new car.",
+     "es": "Quiero un coche nuevo.",
+     "de": "Ich möchte ein neues Auto.",
+     "it": "Vorrei una macchina nuova.",
+     "ru": "Я хочу новую машину.",
+     "pl": "Chciałbym nowy samochód."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.furui",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "古い",
+   "ruby": "古[ふる]い",
+   "fr": "vieux, ancien (chose)",
+   "en": "old (thing)",
+   "es": "viejo, antiguo (cosa)",
+   "de": "alt (Sache)",
+   "it": "vecchio, antico (cosa)",
+   "ru": "старый (о вещи)",
+   "pl": "stary (o rzeczy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この家は古いです。",
+     "ruby": "この家[いえ]は古[ふる]いです。",
+     "fr": "Cette maison est vieille.",
+     "en": "This house is old.",
+     "es": "Esta casa es vieja.",
+     "de": "Dieses Haus ist alt.",
+     "it": "Questa casa è vecchia.",
+     "ru": "Этот дом старый.",
+     "pl": "Ten dom jest stary."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.omoi",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "重い",
+   "ruby": "重[おも]い",
+   "fr": "lourd",
+   "en": "heavy",
+   "es": "pesado",
+   "de": "schwer",
+   "it": "pesante",
+   "ru": "тяжёлый",
+   "pl": "ciężki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "このかばんは重いです。",
+     "ruby": "このかばんは重[おも]いです。",
+     "fr": "Ce sac est lourd.",
+     "en": "This bag is heavy.",
+     "es": "Este bolso pesa mucho.",
+     "de": "Diese Tasche ist schwer.",
+     "it": "Questa borsa è pesante.",
+     "ru": "Эта сумка тяжёлая.",
+     "pl": "Ta torba jest ciężka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.karui",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "軽い",
+   "ruby": "軽[かる]い",
+   "fr": "léger",
+   "en": "light",
+   "es": "ligero",
+   "de": "leicht",
+   "it": "leggero",
+   "ru": "лёгкий",
+   "pl": "lekki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この本は軽いです。",
+     "ruby": "この本[ほん]は軽[かる]いです。",
+     "fr": "Ce livre est léger.",
+     "en": "This book is light.",
+     "es": "Este libro es ligero.",
+     "de": "Dieses Buch ist leicht.",
+     "it": "Questo libro è leggero.",
+     "ru": "Эта книга лёгкая.",
+     "pl": "Ta książka jest lekka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.ooi",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "多い",
+   "ruby": "多[おお]い",
+   "fr": "nombreux, beaucoup",
+   "en": "many, a lot",
+   "es": "numeroso, mucho",
+   "de": "zahlreich, viel",
+   "it": "numeroso, molto",
+   "ru": "многочисленный, много",
+   "pl": "liczny, dużo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "東京は人が多いです。",
+     "ruby": "東京[とうきょう]は人[ひと]が多[おお]いです。",
+     "fr": "Il y a beaucoup de monde à Tokyo.",
+     "en": "There are a lot of people in Tokyo.",
+     "es": "Hay mucha gente en Tokio.",
+     "de": "In Tokyo gibt es viele Menschen.",
+     "it": "A Tokyo c'è molta gente.",
+     "ru": "В Токио много людей.",
+     "pl": "W Tokio jest dużo ludzi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.sukunai",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "少ない",
+   "ruby": "少[すく]ない",
+   "fr": "peu nombreux, peu",
+   "en": "few, little",
+   "es": "poco numeroso, poco",
+   "de": "wenig, gering",
+   "it": "poco numeroso, poco",
+   "ru": "немногочисленный, мало",
+   "pl": "nieliczny, mało",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "ここは車が少ないです。",
+     "ruby": "ここは車[くるま]が少[すく]ないです。",
+     "fr": "Il y a peu de voitures ici.",
+     "en": "There are few cars here.",
+     "es": "Aquí hay pocos coches.",
+     "de": "Hier gibt es wenige Autos.",
+     "it": "Qui ci sono poche macchine.",
+     "ru": "Здесь мало машин.",
+     "pl": "Jest tu mało samochodów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.hiroi",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "広い",
+   "ruby": "広[ひろ]い",
+   "fr": "spacieux, large",
+   "en": "spacious, wide",
+   "es": "espacioso, amplio",
+   "de": "geräumig, weit",
+   "it": "spazioso, ampio",
+   "ru": "просторный, широкий",
+   "pl": "przestronny, szeroki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この部屋は広いです。",
+     "ruby": "この部屋[へや]は広[ひろ]いです。",
+     "fr": "Cette pièce est spacieuse.",
+     "en": "This room is spacious.",
+     "es": "Esta habitación es amplia.",
+     "de": "Dieses Zimmer ist geräumig.",
+     "it": "Questa stanza è spaziosa.",
+     "ru": "Эта комната просторная.",
+     "pl": "Ten pokój jest przestronny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.semai",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "狭い",
+   "ruby": "狭[せま]い",
+   "fr": "étroit, exigu",
+   "en": "narrow, cramped",
+   "es": "estrecho, reducido",
+   "de": "eng, schmal",
+   "it": "stretto, angusto",
+   "ru": "тесный, узкий",
+   "pl": "wąski, ciasny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "私の部屋は狭いです。",
+     "ruby": "私[わたし]の部屋[へや]は狭[せま]いです。",
+     "fr": "Ma chambre est petite.",
+     "en": "My room is small.",
+     "es": "Mi habitación es pequeña.",
+     "de": "Mein Zimmer ist klein.",
+     "it": "La mia camera è piccola.",
+     "ru": "Моя комната тесная.",
+     "pl": "Mój pokój jest mały."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.tsuyoi",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "強い",
+   "ruby": "強[つよ]い",
+   "fr": "fort",
+   "en": "strong",
+   "es": "fuerte",
+   "de": "stark",
+   "it": "forte",
+   "ru": "сильный",
+   "pl": "silny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "弟は私より強いです。",
+     "ruby": "弟[おとうと]は私[わたし]より強[つよ]いです。",
+     "fr": "Mon petit frère est plus fort que moi.",
+     "en": "My little brother is stronger than me.",
+     "es": "Mi hermano pequeño es más fuerte que yo.",
+     "de": "Mein kleiner Bruder ist stärker als ich.",
+     "it": "Mio fratello minore è più forte di me.",
+     "ru": "Мой младший брат сильнее меня.",
+     "pl": "Mój młodszy brat jest silniejszy ode mnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.yowai",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "弱い",
+   "ruby": "弱[よわ]い",
+   "fr": "faible",
+   "en": "weak",
+   "es": "débil",
+   "de": "schwach",
+   "it": "debole",
+   "ru": "слабый",
+   "pl": "słaby",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "私は体が弱いです。",
+     "ruby": "私[わたし]は体[からだ]が弱[よわ]いです。",
+     "fr": "Je suis de constitution fragile.",
+     "en": "I have a weak constitution.",
+     "es": "Soy de constitución frágil.",
+     "de": "Ich bin von schwacher Konstitution.",
+     "it": "Ho una costituzione fragile.",
+     "ru": "У меня слабое здоровье.",
+     "pl": "Jestem słabego zdrowia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.hayai",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "速い",
+   "ruby": "速[はや]い",
+   "fr": "rapide",
+   "en": "fast",
+   "es": "rápido",
+   "de": "schnell",
+   "it": "veloce",
+   "ru": "быстрый",
+   "pl": "szybki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "新幹線は速いです。",
+     "ruby": "新幹線[しんかんせん]は速[はや]いです。",
+     "fr": "Le Shinkansen est rapide.",
+     "en": "The Shinkansen is fast.",
+     "es": "El Shinkansen es rápido.",
+     "de": "Der Shinkansen ist schnell.",
+     "it": "Lo Shinkansen è veloce.",
+     "ru": "Синкансэн быстрый.",
+     "pl": "Shinkansen jest szybki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.ii",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "いい",
+   "fr": "bon, bien",
+   "en": "good",
+   "es": "bueno, bien",
+   "de": "gut",
+   "it": "buono, bene",
+   "ru": "хороший",
+   "pl": "dobry",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "これはいい本です。",
+     "ruby": "これはいい本[ほん]です。",
+     "fr": "C'est un bon livre.",
+     "en": "This is a good book.",
+     "es": "Es un buen libro.",
+     "de": "Das ist ein gutes Buch.",
+     "it": "È un bel libro.",
+     "ru": "Это хорошая книга.",
+     "pl": "To dobra książka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.warui",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "悪い",
+   "ruby": "悪[わる]い",
+   "fr": "mauvais",
+   "en": "bad",
+   "es": "malo",
+   "de": "schlecht",
+   "it": "cattivo",
+   "ru": "плохой",
+   "pl": "zły",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "天気が悪いです。",
+     "ruby": "天気[てんき]が悪[わる]いです。",
+     "fr": "Il fait mauvais.",
+     "en": "The weather is bad.",
+     "es": "Hace mal tiempo.",
+     "de": "Das Wetter ist schlecht.",
+     "it": "Il tempo è brutto.",
+     "ru": "Погода плохая.",
+     "pl": "Pogoda jest zła."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.mazui",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "まずい",
+   "fr": "mauvais (goût), pas bon (familier)",
+   "en": "bad (taste), not good (informal)",
+   "es": "malo (sabor), no bueno (coloquial)",
+   "de": "schlecht (Geschmack), nicht gut (umgangssprachlich)",
+   "it": "cattivo (sapore), non buono (colloquiale)",
+   "ru": "невкусный (о вкусе), нехороший (разг.)",
+   "pl": "niesmaczny, niedobry (potocznie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "このコーヒーはまずいです。",
+     "fr": "Ce café n'est pas bon.",
+     "en": "This coffee tastes bad.",
+     "es": "Este café no está bueno.",
+     "de": "Dieser Kaffee schmeckt nicht.",
+     "it": "Questo caffè non è buono.",
+     "ru": "Этот кофе невкусный.",
+     "pl": "Ta kawa jest niedobra."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.muzukashii",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "難しい",
+   "ruby": "難[むずか]しい",
+   "fr": "difficile",
+   "en": "difficult",
+   "es": "difícil",
+   "de": "schwierig",
+   "it": "difficile",
+   "ru": "трудный",
+   "pl": "trudny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "日本語は難しいです。",
+     "ruby": "日本語[にほんご]は難[むずか]しいです。",
+     "fr": "Le japonais est difficile.",
+     "en": "Japanese is difficult.",
+     "es": "El japonés es difícil.",
+     "de": "Japanisch ist schwierig.",
+     "it": "Il giapponese è difficile.",
+     "ru": "Японский язык трудный.",
+     "pl": "Japoński jest trudny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.isogashii",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "忙しい",
+   "ruby": "忙[いそが]しい",
+   "fr": "occupé",
+   "en": "busy",
+   "es": "ocupado",
+   "de": "beschäftigt",
+   "it": "occupato",
+   "ru": "занятой",
+   "pl": "zajęty",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "今日は忙しいです。",
+     "ruby": "今日[きょう]は忙[いそが]しいです。",
+     "fr": "Je suis occupé aujourd'hui.",
+     "en": "I am busy today.",
+     "es": "Hoy estoy ocupado.",
+     "de": "Ich bin heute beschäftigt.",
+     "it": "Oggi sono occupato.",
+     "ru": "Сегодня я занят.",
+     "pl": "Dzisiaj jestem zajęty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.hima",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "暇",
+   "ruby": "暇[ひま]",
+   "fr": "libre, sans occupation",
+   "en": "free, with nothing to do",
+   "es": "libre, sin ocupaciones",
+   "de": "frei, ohne Verpflichtungen",
+   "it": "libero, senza impegni",
+   "ru": "свободный, не занятый делами",
+   "pl": "wolny, niezajęty",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "今日は暇です。",
+     "ruby": "今日[きょう]は暇[ひま]です。",
+     "fr": "Je suis libre aujourd'hui.",
+     "en": "I am free today.",
+     "es": "Hoy estoy libre.",
+     "de": "Ich habe heute Zeit.",
+     "it": "Oggi sono libero.",
+     "ru": "Сегодня я свободен.",
+     "pl": "Dzisiaj mam wolne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.tanoshii",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "楽しい",
+   "ruby": "楽[たの]しい",
+   "fr": "amusant, agréable",
+   "en": "fun, enjoyable",
+   "es": "divertido, agradable",
+   "de": "lustig, angenehm",
+   "it": "divertente, piacevole",
+   "ru": "весёлый, приятный",
+   "pl": "zabawny, przyjemny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "旅行は楽しいです。",
+     "ruby": "旅行[りょこう]は楽[たの]しいです。",
+     "fr": "Voyager, c'est amusant.",
+     "en": "Traveling is fun.",
+     "es": "Viajar es divertido.",
+     "de": "Reisen macht Spaß.",
+     "it": "Viaggiare è divertente.",
+     "ru": "Путешествовать — это весело.",
+     "pl": "Podróżowanie jest przyjemne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.tsumaranai",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "つまらない",
+   "fr": "ennuyeux, sans intérêt",
+   "en": "boring, uninteresting",
+   "es": "aburrido, sin interés",
+   "de": "langweilig, uninteressant",
+   "it": "noioso, senza interesse",
+   "ru": "скучный, неинтересный",
+   "pl": "nudny, nieciekawy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この映画はつまらないです。",
+     "ruby": "この映画[えいが]はつまらないです。",
+     "fr": "Ce film est ennuyeux.",
+     "en": "This movie is boring.",
+     "es": "Esta película es aburrida.",
+     "de": "Dieser Film ist langweilig.",
+     "it": "Questo film è noioso.",
+     "ru": "Этот фильм скучный.",
+     "pl": "Ten film jest nudny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.omoshiroi",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "面白い",
+   "ruby": "面白[おもしろ]い",
+   "fr": "intéressant, drôle",
+   "en": "interesting, funny",
+   "es": "interesante, gracioso",
+   "de": "interessant, witzig",
+   "it": "interessante, buffo",
+   "ru": "интересный, забавный",
+   "pl": "ciekawy, zabawny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この本は面白いです。",
+     "ruby": "この本[ほん]は面白[おもしろ]いです。",
+     "fr": "Ce livre est intéressant.",
+     "en": "This book is interesting.",
+     "es": "Este libro es interesante.",
+     "de": "Dieses Buch ist interessant.",
+     "it": "Questo libro è interessante.",
+     "ru": "Эта книга интересная.",
+     "pl": "Ta książka jest ciekawa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.kirei",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "きれい",
+   "fr": "joli, propre, beau",
+   "en": "pretty, clean, beautiful",
+   "es": "bonito, limpio, hermoso",
+   "de": "hübsch, sauber, schön",
+   "it": "carino, pulito, bello",
+   "ru": "красивый, чистый, симпатичный",
+   "pl": "ładny, czysty, piękny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この町はきれいです。",
+     "ruby": "この町[まち]はきれいです。",
+     "fr": "Cette ville est jolie.",
+     "en": "This town is pretty.",
+     "es": "Esta ciudad es bonita.",
+     "de": "Diese Stadt ist hübsch.",
+     "it": "Questa città è carina.",
+     "ru": "Этот город красивый.",
+     "pl": "To miasto jest ładne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.shizuka",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "静か",
+   "ruby": "静[しず]か",
+   "fr": "calme, silencieux",
+   "en": "quiet, silent",
+   "es": "tranquilo, silencioso",
+   "de": "ruhig, still",
+   "it": "tranquillo, silenzioso",
+   "ru": "тихий, спокойный",
+   "pl": "spokojny, cichy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この町は静かです。",
+     "ruby": "この町[まち]は静[しず]かです。",
+     "fr": "Cette ville est calme.",
+     "en": "This town is quiet.",
+     "es": "Esta ciudad es tranquila.",
+     "de": "Diese Stadt ist ruhig.",
+     "it": "Questa città è tranquilla.",
+     "ru": "Этот город тихий.",
+     "pl": "To miasto jest spokojne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.urusai",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "うるさい",
+   "fr": "bruyant",
+   "en": "noisy",
+   "es": "ruidoso",
+   "de": "laut",
+   "it": "rumoroso",
+   "ru": "шумный",
+   "pl": "hałaśliwy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "隣の人はうるさいです。",
+     "ruby": "隣[となり]の人[ひと]はうるさいです。",
+     "fr": "Mon voisin est bruyant.",
+     "en": "My neighbor is noisy.",
+     "es": "Mi vecino es ruidoso.",
+     "de": "Mein Nachbar ist laut.",
+     "it": "Il mio vicino è rumoroso.",
+     "ru": "Мой сосед шумный.",
+     "pl": "Mój sąsiad jest hałaśliwy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.suki",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "好き",
+   "ruby": "好[す]き",
+   "fr": "aimé, qui plaît",
+   "en": "liked, pleasing",
+   "es": "que gusta, apreciado",
+   "de": "gemocht, beliebt",
+   "it": "amato, che piace",
+   "ru": "любимый, нравящийся",
+   "pl": "lubiany, który się podoba",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "私は魚が好きです。",
+     "ruby": "私[わたし]は魚[さかな]が好[す]きです。",
+     "fr": "J'aime le poisson.",
+     "en": "I like fish.",
+     "es": "Me gusta el pescado.",
+     "de": "Ich mag Fisch.",
+     "it": "Mi piace il pesce.",
+     "ru": "Я люблю рыбу.",
+     "pl": "Lubię ryby."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.kirai",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "嫌い",
+   "ruby": "嫌[きら]い",
+   "fr": "détesté, ne pas aimer",
+   "en": "disliked, to dislike",
+   "es": "detestado, no gustar",
+   "de": "verhasst, nicht mögen",
+   "it": "detestato, non piacere",
+   "ru": "нелюбимый, не любить",
+   "pl": "znienawidzony, nie lubić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "私は虫が嫌いです。",
+     "ruby": "私[わたし]は虫[むし]が嫌[きら]いです。",
+     "fr": "Je déteste les insectes.",
+     "en": "I hate insects.",
+     "es": "Odio los insectos.",
+     "de": "Ich mag keine Insekten.",
+     "it": "Detesto gli insetti.",
+     "ru": "Я терпеть не могу насекомых.",
+     "pl": "Nie cierpię owadów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.jouzu",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "上手",
+   "ruby": "上手[じょうず]",
+   "fr": "doué, habile",
+   "en": "skilled, good at",
+   "es": "hábil, bueno (en)",
+   "de": "geschickt, gut (in)",
+   "it": "bravo, abile",
+   "ru": "умелый, искусный",
+   "pl": "zdolny, biegły",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "田中さんは歌が上手です。",
+     "ruby": "田中[たなか]さんは歌[うた]が上手[じょうず]です。",
+     "fr": "Monsieur Tanaka chante bien.",
+     "en": "Mr. Tanaka is good at singing.",
+     "es": "El señor Tanaka canta bien.",
+     "de": "Herr Tanaka singt gut.",
+     "it": "Il signor Tanaka canta bene.",
+     "ru": "Танака-сан хорошо поёт.",
+     "pl": "Pan Tanaka dobrze śpiewa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs.heta",
+   "level": "A1",
+   "tags": [
+    "theme:adjectifs"
+   ],
+   "text": "下手",
+   "ruby": "下手[へた]",
+   "fr": "maladroit, mauvais (en)",
+   "en": "unskilled, bad at",
+   "es": "torpe, malo (en)",
+   "de": "ungeschickt, schlecht (in)",
+   "it": "maldestro, scarso (in)",
+   "ru": "неумелый, плохо (что-либо делающий)",
+   "pl": "niezdarny, słaby (w czymś)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "私は絵が下手です。",
+     "ruby": "私[わたし]は絵[え]が下手[へた]です。",
+     "fr": "Je suis nul en dessin.",
+     "en": "I am bad at drawing.",
+     "es": "Soy malo dibujando.",
+     "de": "Ich bin schlecht im Zeichnen.",
+     "it": "Sono negato nel disegno.",
+     "ru": "Я плохо рисую.",
+     "pl": "Jestem kiepski w rysowaniu."
+    }
+   ]
+  }
+ ]
 }

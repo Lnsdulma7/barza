@@ -1,0 +1,34 @@
+// Ouverture du cours de chinois : A1 à C2 en ligne (C1 et C2 ouverts à la demande de Léo, 2027-01-02).
+import { readdirSync, readFileSync } from 'node:fs'
+import { describe, expect, it } from 'vitest'
+import type { Pack } from '../src/engine/content-types'
+import { LEARN_LANGS } from '../src/engine/langs'
+import { cardsToCreate, estRetenu } from '../src/engine/packs'
+
+const packs = readdirSync('content/packs')
+  .filter((f) => f.startsWith('zh.'))
+  .map((f) => JSON.parse(readFileSync(`content/packs/${f}`, 'utf8')) as Pack)
+
+describe('ouverture du chinois', () => {
+  it('le chinois fait partie des langues à apprendre', () => {
+    expect(LEARN_LANGS.map((l) => l.code)).toContain('zh')
+  })
+  it('les six niveaux, de A1 à C2, sont en ligne et donnent des cartes', () => {
+    for (const niveau of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
+      const pack = packs.find((p) => p.pack.level === niveau && p.items.some((i) => i.type === 'vocab'))!
+      expect(estRetenu(pack), pack.pack.id).toBe(false)
+      expect(cardsToCreate(pack, new Set(), new Date()).length, pack.pack.id).toBeGreaterThan(0)
+    }
+  })
+  it('tout le contenu chinois est traduit en anglais, espagnol, allemand, italien, russe et polonais', () => {
+    const manque: string[] = []
+    const visiter = (n: unknown, ou: string) => {
+      if (!n || typeof n !== 'object') return
+      const o = n as Record<string, unknown>
+      if (typeof o.fr === 'string' && o.fr) for (const l of ['en', 'es', 'de', 'it', 'ru', 'pl']) if (!o[l]) manque.push(`${ou}.${l}`)
+      for (const [c, v] of Object.entries(o)) visiter(v, `${ou}.${c}`)
+    }
+    for (const p of packs) visiter(p.items, p.pack.id)
+    expect(manque).toEqual([])
+  })
+})

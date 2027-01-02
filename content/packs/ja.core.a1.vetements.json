@@ -1,582 +1,894 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a1.vetements",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Vêtements",
-      "en": "Clothes"
-    },
-    "level": "A1",
-    "tags": [
-      "theme:vetements"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 26 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a1.vetements",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Vêtements",
+   "en": "Clothes"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.youfuku",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "洋服",
-      "ruby": "洋服[ようふく]",
-      "fr": "vêtements (à l'occidentale)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "洋服を買います。",
-          "ruby": "洋服[ようふく]を買[か]います。",
-          "fr": "J'achète des vêtements."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.zubon",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "ズボン",
-      "fr": "pantalon",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ズボンを買いました。",
-          "ruby": "ズボンを買[か]いました。",
-          "fr": "J'ai acheté un pantalon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.sukaato",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "スカート",
-      "fr": "jupe",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "姉はスカートをはいています。",
-          "ruby": "姉[あね]はスカートをはいています。",
-          "fr": "Ma grande sœur porte une jupe."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.seetaa",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "セーター",
-      "fr": "pull",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "冬はセーターを着ます。",
-          "ruby": "冬[ふゆ]はセーターを着[き]ます。",
-          "fr": "L'hiver, je mets un pull."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.kooto",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "コート",
-      "fr": "manteau",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "寒いのでコートを着ます。",
-          "ruby": "寒[さむ]いのでコートを着[き]ます。",
-          "fr": "Il fait froid, alors je mets un manteau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.jaketto",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "ジャケット",
-      "fr": "veste",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ジャケットを脱ぎます。",
-          "ruby": "ジャケットを脱[ぬ]ぎます。",
-          "fr": "J'enlève ma veste."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.wanpiisu",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "ワンピース",
-      "fr": "robe",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "このワンピースはかわいいです。",
-          "fr": "Cette robe est mignonne."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.boushi",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "帽子",
-      "ruby": "帽子[ぼうし]",
-      "fr": "chapeau, casquette",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "帽子をかぶります。",
-          "ruby": "帽子[ぼうし]をかぶります。",
-          "fr": "Je mets un chapeau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.kutsushita",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "靴下",
-      "ruby": "靴下[くつした]",
-      "fr": "chaussettes",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "靴下をはきます。",
-          "ruby": "靴下[くつした]をはきます。",
-          "fr": "Je mets des chaussettes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.surippa",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "スリッパ",
-      "fr": "chaussons, pantoufles",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "スリッパをはいてください。",
-          "fr": "Mettez des chaussons, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.megane",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "めがね",
-      "fr": "lunettes",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "めがねをかけます。",
-          "fr": "Je mets des lunettes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.tebukuro",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "手袋",
-      "ruby": "手袋[てぶくろ]",
-      "fr": "gants",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "冬は手袋をします。",
-          "ruby": "冬[ふゆ]は手袋[てぶくろ]をします。",
-          "fr": "L'hiver, je mets des gants."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.mafuraa",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "マフラー",
-      "fr": "écharpe",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "マフラーをします。",
-          "fr": "Je mets une écharpe."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.nekutai",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "ネクタイ",
-      "fr": "cravate",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "父はネクタイをします。",
-          "ruby": "父[ちち]はネクタイをします。",
-          "fr": "Mon père met une cravate."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.beruto",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "ベルト",
-      "fr": "ceinture",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ベルトを買います。",
-          "ruby": "ベルトを買[か]います。",
-          "fr": "J'achète une ceinture."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.shitagi",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "下着",
-      "ruby": "下着[したぎ]",
-      "fr": "sous-vêtements",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "下着を洗います。",
-          "ruby": "下着[したぎ]を洗[あら]います。",
-          "fr": "Je lave mes sous-vêtements."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.kimono",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "着物",
-      "ruby": "着物[きもの]",
-      "fr": "kimono, vêtement traditionnel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "着物を着ます。",
-          "ruby": "着物[きもの]を着[き]ます。",
-          "fr": "Je mets un kimono."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.pajama",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "パジャマ",
-      "fr": "pyjama",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "パジャマを着て寝ます。",
-          "ruby": "パジャマを着[き]て寝[ね]ます。",
-          "fr": "Je dors en pyjama."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.mizugi",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "水着",
-      "ruby": "水着[みずぎ]",
-      "fr": "maillot de bain",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "水着を持っていきます。",
-          "ruby": "水着[みずぎ]を持[も]っていきます。",
-          "fr": "J'emporte un maillot de bain."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.saizu",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "サイズ",
-      "fr": "taille (de vêtement)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "サイズはいくつですか。",
-          "fr": "Quelle est votre taille ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.kiru",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "着る",
-      "ruby": "着[き]る",
-      "fr": "mettre, porter (haut du corps)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "シャツを着ます。",
-          "ruby": "シャツを着[き]ます。",
-          "fr": "Je mets une chemise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.haku",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "はく",
-      "fr": "mettre, porter (bas du corps, chaussures)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "靴をはきます。",
-          "ruby": "靴[くつ]をはきます。",
-          "fr": "Je mets des chaussures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.kaburu",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "かぶる",
-      "fr": "mettre sur la tête, se coiffer de",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "父は帽子をかぶっています。",
-          "ruby": "父[ちち]は帽子[ぼうし]をかぶっています。",
-          "fr": "Mon père porte un chapeau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.nugu",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "脱ぐ",
-      "ruby": "脱[ぬ]ぐ",
-      "fr": "enlever (un vêtement)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "靴を脱いでください。",
-          "ruby": "靴[くつ]を脱[ぬ]いでください。",
-          "fr": "Enlevez vos chaussures, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.saifu",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "財布",
-      "ruby": "財布[さいふ]",
-      "fr": "portefeuille, porte-monnaie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "財布にお金がありません。",
-          "ruby": "財布[さいふ]にお金[かね]がありません。",
-          "fr": "Il n'y a pas d'argent dans mon portefeuille."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vetements.yubiwa",
-      "level": "A1",
-      "tags": [
-        "theme:vetements"
-      ],
-      "text": "指輪",
-      "ruby": "指輪[ゆびわ]",
-      "fr": "bague",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "指輪をしています。",
-          "ruby": "指輪[ゆびわ]をしています。",
-          "fr": "Je porte une bague."
-        }
-      ]
-    }
+  "level": "A1",
+  "tags": [
+   "theme:vetements"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 26 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.youfuku",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "洋服",
+   "ruby": "洋服[ようふく]",
+   "fr": "vêtements (à l'occidentale)",
+   "en": "clothes (Western-style)",
+   "es": "ropa (de estilo occidental)",
+   "de": "Kleidung (westlich)",
+   "it": "abiti (all'occidentale)",
+   "ru": "одежда (западного покроя)",
+   "pl": "ubrania (w stylu zachodnim)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "洋服を買います。",
+     "ruby": "洋服[ようふく]を買[か]います。",
+     "fr": "J'achète des vêtements.",
+     "en": "I buy clothes.",
+     "es": "Compro ropa.",
+     "de": "Ich kaufe Kleidung.",
+     "it": "Compro dei vestiti.",
+     "ru": "Я покупаю одежду.",
+     "pl": "Kupuję ubrania."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.zubon",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "ズボン",
+   "fr": "pantalon",
+   "en": "trousers",
+   "es": "pantalones",
+   "de": "Hose",
+   "it": "pantaloni",
+   "ru": "брюки",
+   "pl": "spodnie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ズボンを買いました。",
+     "ruby": "ズボンを買[か]いました。",
+     "fr": "J'ai acheté un pantalon.",
+     "en": "I bought trousers.",
+     "es": "Compré unos pantalones.",
+     "de": "Ich habe eine Hose gekauft.",
+     "it": "Ho comprato dei pantaloni.",
+     "ru": "Я купил(а) брюки.",
+     "pl": "Kupiłem(-am) spodnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.sukaato",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "スカート",
+   "fr": "jupe",
+   "en": "skirt",
+   "es": "falda",
+   "de": "Rock",
+   "it": "gonna",
+   "ru": "юбка",
+   "pl": "spódnica",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "姉はスカートをはいています。",
+     "ruby": "姉[あね]はスカートをはいています。",
+     "fr": "Ma grande sœur porte une jupe.",
+     "en": "My older sister is wearing a skirt.",
+     "es": "Mi hermana mayor lleva falda.",
+     "de": "Meine große Schwester trägt einen Rock.",
+     "it": "Mia sorella maggiore porta una gonna.",
+     "ru": "Моя старшая сестра носит юбку.",
+     "pl": "Moja starsza siostra ma na sobie spódnicę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.seetaa",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "セーター",
+   "fr": "pull",
+   "en": "sweater",
+   "es": "jersey",
+   "de": "Pullover",
+   "it": "maglione",
+   "ru": "свитер",
+   "pl": "sweter",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "冬はセーターを着ます。",
+     "ruby": "冬[ふゆ]はセーターを着[き]ます。",
+     "fr": "L'hiver, je mets un pull.",
+     "en": "In winter, I wear a sweater.",
+     "es": "En invierno me pongo un jersey.",
+     "de": "Im Winter ziehe ich einen Pullover an.",
+     "it": "In inverno metto un maglione.",
+     "ru": "Зимой я надеваю свитер.",
+     "pl": "Zimą zakładam sweter."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.kooto",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "コート",
+   "fr": "manteau",
+   "en": "coat",
+   "es": "abrigo",
+   "de": "Mantel",
+   "it": "cappotto",
+   "ru": "пальто",
+   "pl": "płaszcz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "寒いのでコートを着ます。",
+     "ruby": "寒[さむ]いのでコートを着[き]ます。",
+     "fr": "Il fait froid, alors je mets un manteau.",
+     "en": "It's cold, so I wear a coat.",
+     "es": "Hace frío, así que me pongo un abrigo.",
+     "de": "Es ist kalt, also ziehe ich einen Mantel an.",
+     "it": "Fa freddo, quindi metto il cappotto.",
+     "ru": "Холодно, поэтому я надеваю пальто.",
+     "pl": "Jest zimno, więc zakładam płaszcz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.jaketto",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "ジャケット",
+   "fr": "veste",
+   "en": "jacket",
+   "es": "chaqueta",
+   "de": "Jacke, Sakko",
+   "it": "giacca",
+   "ru": "пиджак, куртка",
+   "pl": "marynarka, kurtka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ジャケットを脱ぎます。",
+     "ruby": "ジャケットを脱[ぬ]ぎます。",
+     "fr": "J'enlève ma veste.",
+     "en": "I take off my jacket.",
+     "es": "Me quito la chaqueta.",
+     "de": "Ich ziehe meine Jacke aus.",
+     "it": "Mi tolgo la giacca.",
+     "ru": "Я снимаю пиджак.",
+     "pl": "Zdejmuję marynarkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.wanpiisu",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "ワンピース",
+   "fr": "robe",
+   "en": "dress",
+   "es": "vestido",
+   "de": "Kleid",
+   "it": "vestito",
+   "ru": "платье",
+   "pl": "sukienka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "このワンピースはかわいいです。",
+     "fr": "Cette robe est mignonne.",
+     "en": "This dress is cute.",
+     "es": "Este vestido es muy bonito.",
+     "de": "Dieses Kleid ist niedlich.",
+     "it": "Questo vestito è carino.",
+     "ru": "Это платье милое.",
+     "pl": "Ta sukienka jest urocza."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.boushi",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "帽子",
+   "ruby": "帽子[ぼうし]",
+   "fr": "chapeau, casquette",
+   "en": "hat, cap",
+   "es": "sombrero, gorra",
+   "de": "Hut, Mütze",
+   "it": "cappello, berretto",
+   "ru": "шляпа, кепка",
+   "pl": "kapelusz, czapka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "帽子をかぶります。",
+     "ruby": "帽子[ぼうし]をかぶります。",
+     "fr": "Je mets un chapeau.",
+     "en": "I put on a hat.",
+     "es": "Me pongo un sombrero.",
+     "de": "Ich setze einen Hut auf.",
+     "it": "Metto un cappello.",
+     "ru": "Я надеваю шляпу.",
+     "pl": "Zakładam kapelusz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.kutsushita",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "靴下",
+   "ruby": "靴下[くつした]",
+   "fr": "chaussettes",
+   "en": "socks",
+   "es": "calcetines",
+   "de": "Socken",
+   "it": "calzini",
+   "ru": "носки",
+   "pl": "skarpetki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "靴下をはきます。",
+     "ruby": "靴下[くつした]をはきます。",
+     "fr": "Je mets des chaussettes.",
+     "en": "I put on socks.",
+     "es": "Me pongo calcetines.",
+     "de": "Ich ziehe Socken an.",
+     "it": "Metto i calzini.",
+     "ru": "Я надеваю носки.",
+     "pl": "Zakładam skarpetki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.surippa",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "スリッパ",
+   "fr": "chaussons, pantoufles",
+   "en": "slippers",
+   "es": "zapatillas de casa, pantuflas",
+   "de": "Hausschuhe, Pantoffeln",
+   "it": "pantofole, ciabatte",
+   "ru": "тапочки",
+   "pl": "kapcie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "スリッパをはいてください。",
+     "fr": "Mettez des chaussons, s'il vous plaît.",
+     "en": "Please put on slippers.",
+     "es": "Póngase las zapatillas, por favor.",
+     "de": "Bitte ziehen Sie Hausschuhe an.",
+     "it": "Metta le pantofole, per favore.",
+     "ru": "Наденьте тапочки, пожалуйста.",
+     "pl": "Proszę założyć kapcie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.megane",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "めがね",
+   "fr": "lunettes",
+   "en": "glasses",
+   "es": "gafas",
+   "de": "Brille",
+   "it": "occhiali",
+   "ru": "очки",
+   "pl": "okulary",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "めがねをかけます。",
+     "fr": "Je mets des lunettes.",
+     "en": "I put on glasses.",
+     "es": "Me pongo las gafas.",
+     "de": "Ich setze eine Brille auf.",
+     "it": "Metto gli occhiali.",
+     "ru": "Я надеваю очки.",
+     "pl": "Zakładam okulary."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.tebukuro",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "手袋",
+   "ruby": "手袋[てぶくろ]",
+   "fr": "gants",
+   "en": "gloves",
+   "es": "guantes",
+   "de": "Handschuhe",
+   "it": "guanti",
+   "ru": "перчатки",
+   "pl": "rękawiczki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "冬は手袋をします。",
+     "ruby": "冬[ふゆ]は手袋[てぶくろ]をします。",
+     "fr": "L'hiver, je mets des gants.",
+     "en": "In winter, I wear gloves.",
+     "es": "En invierno me pongo guantes.",
+     "de": "Im Winter trage ich Handschuhe.",
+     "it": "In inverno metto i guanti.",
+     "ru": "Зимой я ношу перчатки.",
+     "pl": "Zimą noszę rękawiczki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.mafuraa",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "マフラー",
+   "fr": "écharpe",
+   "en": "scarf",
+   "es": "bufanda",
+   "de": "Schal",
+   "it": "sciarpa",
+   "ru": "шарф",
+   "pl": "szalik",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "マフラーをします。",
+     "fr": "Je mets une écharpe.",
+     "en": "I wear a scarf.",
+     "es": "Me pongo una bufanda.",
+     "de": "Ich trage einen Schal.",
+     "it": "Metto una sciarpa.",
+     "ru": "Я надеваю шарф.",
+     "pl": "Zakładam szalik."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.nekutai",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "ネクタイ",
+   "fr": "cravate",
+   "en": "tie",
+   "es": "corbata",
+   "de": "Krawatte",
+   "it": "cravatta",
+   "ru": "галстук",
+   "pl": "krawat",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "父はネクタイをします。",
+     "ruby": "父[ちち]はネクタイをします。",
+     "fr": "Mon père met une cravate.",
+     "en": "My father wears a tie.",
+     "es": "Mi padre se pone corbata.",
+     "de": "Mein Vater trägt eine Krawatte.",
+     "it": "Mio padre porta la cravatta.",
+     "ru": "Мой отец носит галстук.",
+     "pl": "Mój ojciec nosi krawat."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.beruto",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "ベルト",
+   "fr": "ceinture",
+   "en": "belt",
+   "es": "cinturón",
+   "de": "Gürtel",
+   "it": "cintura",
+   "ru": "ремень",
+   "pl": "pasek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ベルトを買います。",
+     "ruby": "ベルトを買[か]います。",
+     "fr": "J'achète une ceinture.",
+     "en": "I buy a belt.",
+     "es": "Compro un cinturón.",
+     "de": "Ich kaufe einen Gürtel.",
+     "it": "Compro una cintura.",
+     "ru": "Я покупаю ремень.",
+     "pl": "Kupuję pasek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.shitagi",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "下着",
+   "ruby": "下着[したぎ]",
+   "fr": "sous-vêtements",
+   "en": "underwear",
+   "es": "ropa interior",
+   "de": "Unterwäsche",
+   "it": "biancheria intima",
+   "ru": "нижнее бельё",
+   "pl": "bielizna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "下着を洗います。",
+     "ruby": "下着[したぎ]を洗[あら]います。",
+     "fr": "Je lave mes sous-vêtements.",
+     "en": "I wash my underwear.",
+     "es": "Lavo mi ropa interior.",
+     "de": "Ich wasche meine Unterwäsche.",
+     "it": "Lavo la biancheria intima.",
+     "ru": "Я стираю нижнее бельё.",
+     "pl": "Piorę bieliznę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.kimono",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "着物",
+   "ruby": "着物[きもの]",
+   "fr": "kimono, vêtement traditionnel",
+   "en": "kimono, traditional garment",
+   "es": "kimono, vestimenta tradicional",
+   "de": "Kimono, traditionelle Kleidung",
+   "it": "kimono, abito tradizionale",
+   "ru": "кимоно, традиционная одежда",
+   "pl": "kimono, strój tradycyjny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "着物を着ます。",
+     "ruby": "着物[きもの]を着[き]ます。",
+     "fr": "Je mets un kimono.",
+     "en": "I put on a kimono.",
+     "es": "Me pongo un kimono.",
+     "de": "Ich ziehe einen Kimono an.",
+     "it": "Indosso un kimono.",
+     "ru": "Я надеваю кимоно.",
+     "pl": "Zakładam kimono."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.pajama",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "パジャマ",
+   "fr": "pyjama",
+   "en": "pajamas",
+   "es": "pijama",
+   "de": "Schlafanzug, Pyjama",
+   "it": "pigiama",
+   "ru": "пижама",
+   "pl": "piżama",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "パジャマを着て寝ます。",
+     "ruby": "パジャマを着[き]て寝[ね]ます。",
+     "fr": "Je dors en pyjama.",
+     "en": "I sleep in pajamas.",
+     "es": "Duermo con pijama.",
+     "de": "Ich schlafe im Schlafanzug.",
+     "it": "Dormo in pigiama.",
+     "ru": "Я сплю в пижаме.",
+     "pl": "Śpię w piżamie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.mizugi",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "水着",
+   "ruby": "水着[みずぎ]",
+   "fr": "maillot de bain",
+   "en": "swimsuit",
+   "es": "traje de baño",
+   "de": "Badeanzug, Badekleidung",
+   "it": "costume da bagno",
+   "ru": "купальник, плавки",
+   "pl": "strój kąpielowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "水着を持っていきます。",
+     "ruby": "水着[みずぎ]を持[も]っていきます。",
+     "fr": "J'emporte un maillot de bain.",
+     "en": "I bring a swimsuit.",
+     "es": "Llevo un traje de baño.",
+     "de": "Ich nehme einen Badeanzug mit.",
+     "it": "Porto con me un costume da bagno.",
+     "ru": "Я беру с собой купальник.",
+     "pl": "Zabieram strój kąpielowy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.saizu",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "サイズ",
+   "fr": "taille (de vêtement)",
+   "en": "size (of clothing)",
+   "es": "talla (de ropa)",
+   "de": "Größe (Kleidung)",
+   "it": "taglia (di un indumento)",
+   "ru": "размер (одежды)",
+   "pl": "rozmiar (ubrania)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "サイズはいくつですか。",
+     "fr": "Quelle est votre taille ?",
+     "en": "What size are you?",
+     "es": "¿Qué talla tiene usted?",
+     "de": "Welche Größe haben Sie?",
+     "it": "Che taglia porta?",
+     "ru": "Какой у вас размер?",
+     "pl": "Jaki ma Pan/Pani rozmiar?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.kiru",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "着る",
+   "ruby": "着[き]る",
+   "fr": "mettre, porter (haut du corps)",
+   "en": "to put on, to wear (upper body)",
+   "es": "ponerse, llevar (parte superior del cuerpo)",
+   "de": "anziehen, tragen (Oberkörper)",
+   "it": "mettere, indossare (parte superiore del corpo)",
+   "ru": "надевать, носить (верхнюю часть тела)",
+   "pl": "zakładać, nosić (górna część ciała)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "シャツを着ます。",
+     "ruby": "シャツを着[き]ます。",
+     "fr": "Je mets une chemise.",
+     "en": "I put on a shirt.",
+     "es": "Me pongo una camisa.",
+     "de": "Ich ziehe ein Hemd an.",
+     "it": "Indosso una camicia.",
+     "ru": "Я надеваю рубашку.",
+     "pl": "Zakładam koszulę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.haku",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "はく",
+   "fr": "mettre, porter (bas du corps, chaussures)",
+   "en": "to wear (lower body, shoes)",
+   "es": "ponerse, llevar (parte inferior del cuerpo, calzado)",
+   "de": "anziehen, tragen (Unterkörper, Schuhe)",
+   "it": "mettere, indossare (parte inferiore del corpo, scarpe)",
+   "ru": "надевать, носить (нижнюю часть тела, обувь)",
+   "pl": "zakładać, nosić (dolna część ciała, buty)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "靴をはきます。",
+     "ruby": "靴[くつ]をはきます。",
+     "fr": "Je mets des chaussures.",
+     "en": "I put on shoes.",
+     "es": "Me pongo los zapatos.",
+     "de": "Ich ziehe Schuhe an.",
+     "it": "Metto le scarpe.",
+     "ru": "Я надеваю обувь.",
+     "pl": "Zakładam buty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.kaburu",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "かぶる",
+   "fr": "mettre sur la tête, se coiffer de",
+   "en": "to wear on the head",
+   "es": "ponerse en la cabeza, cubrirse con",
+   "de": "aufsetzen, sich etwas über den Kopf ziehen",
+   "it": "mettere in testa, coprirsi il capo con",
+   "ru": "надевать на голову",
+   "pl": "nakładać na głowę",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "父は帽子をかぶっています。",
+     "ruby": "父[ちち]は帽子[ぼうし]をかぶっています。",
+     "fr": "Mon père porte un chapeau.",
+     "en": "My father is wearing a hat.",
+     "es": "Mi padre lleva sombrero.",
+     "de": "Mein Vater trägt einen Hut.",
+     "it": "Mio padre porta un cappello.",
+     "ru": "Мой отец носит шляпу.",
+     "pl": "Mój ojciec nosi kapelusz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.nugu",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "脱ぐ",
+   "ruby": "脱[ぬ]ぐ",
+   "fr": "enlever (un vêtement)",
+   "en": "to take off (clothing)",
+   "es": "quitarse (una prenda)",
+   "de": "ausziehen (ein Kleidungsstück)",
+   "it": "togliere (un indumento)",
+   "ru": "снимать (одежду)",
+   "pl": "zdejmować (ubranie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "靴を脱いでください。",
+     "ruby": "靴[くつ]を脱[ぬ]いでください。",
+     "fr": "Enlevez vos chaussures, s'il vous plaît.",
+     "en": "Please take off your shoes.",
+     "es": "Quítese los zapatos, por favor.",
+     "de": "Bitte ziehen Sie Ihre Schuhe aus.",
+     "it": "Si tolga le scarpe, per favore.",
+     "ru": "Снимите обувь, пожалуйста.",
+     "pl": "Proszę zdjąć buty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.saifu",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "財布",
+   "ruby": "財布[さいふ]",
+   "fr": "portefeuille, porte-monnaie",
+   "en": "wallet, purse",
+   "es": "cartera, monedero",
+   "de": "Geldbeutel, Portemonnaie",
+   "it": "portafoglio, portamonete",
+   "ru": "кошелёк, портмоне",
+   "pl": "portfel",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "財布にお金がありません。",
+     "ruby": "財布[さいふ]にお金[かね]がありません。",
+     "fr": "Il n'y a pas d'argent dans mon portefeuille.",
+     "en": "There is no money in my wallet.",
+     "es": "No hay dinero en mi cartera.",
+     "de": "In meinem Geldbeutel ist kein Geld.",
+     "it": "Non ci sono soldi nel mio portafoglio.",
+     "ru": "В моём кошельке нет денег.",
+     "pl": "W moim portfelu nie ma pieniędzy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vetements.yubiwa",
+   "level": "A1",
+   "tags": [
+    "theme:vetements"
+   ],
+   "text": "指輪",
+   "ruby": "指輪[ゆびわ]",
+   "fr": "bague",
+   "en": "ring",
+   "es": "anillo",
+   "de": "Ring",
+   "it": "anello",
+   "ru": "кольцо",
+   "pl": "pierścionek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "指輪をしています。",
+     "ruby": "指輪[ゆびわ]をしています。",
+     "fr": "Je porte une bague.",
+     "en": "I am wearing a ring.",
+     "es": "Llevo un anillo.",
+     "de": "Ich trage einen Ring.",
+     "it": "Porto un anello.",
+     "ru": "Я ношу кольцо.",
+     "pl": "Noszę pierścionek."
+    }
+   ]
+  }
+ ]
 }

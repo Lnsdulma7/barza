@@ -1,1018 +1,1558 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b2.affaires-et-negociation",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Affaires et négociation",
-      "en": "Business and negotiation"
-    },
-    "level": "B2",
-    "tags": [
-      "theme:affaires-et-negociation"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b2.affaires-et-negociation",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Affaires et négociation",
+   "en": "Business and negotiation"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.koushousuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "交渉する",
-      "ruby": "交渉[こうしょう]する",
-      "fr": "négocier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "値段について相手の会社と交渉しています。",
-          "ruby": "値段[ねだん]について相手[あいて]の会社[かいしゃ]と交渉[こうしょう]しています。",
-          "fr": "Nous négocions le prix avec l'autre société."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.shoudan",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "商談",
-      "ruby": "商談[しょうだん]",
-      "fr": "négociation commerciale, rendez-vous d'affaires",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "午後は大事な商談があります。",
-          "ruby": "午後[ごご]は大事[だいじ]な商談[しょうだん]があります。",
-          "fr": "J'ai un important rendez-vous d'affaires cet après-midi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.teiansuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "提案する",
-      "ruby": "提案[ていあん]する",
-      "fr": "proposer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "会議で新しい方法を提案しました。",
-          "ruby": "会議[かいぎ]で新[あたら]しい方法[ほうほう]を提案[ていあん]しました。",
-          "fr": "J'ai proposé une nouvelle méthode en réunion."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.dakyousuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "妥協する",
-      "ruby": "妥協[だきょう]する",
-      "fr": "faire un compromis, transiger",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "品質については妥協したくありません。",
-          "ruby": "品質[ひんしつ]については妥協[だきょう]したくありません。",
-          "fr": "Je ne veux pas transiger sur la qualité."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.gouisuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "合意する",
-      "ruby": "合意[ごうい]する",
-      "fr": "se mettre d'accord",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "両社は契約の内容に合意しました。",
-          "ruby": "両社[りょうしゃ]は契約[けいやく]の内容[ないよう]に合意[ごうい]しました。",
-          "fr": "Les deux sociétés se sont mises d'accord sur le contenu du contrat."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.shouchisuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "承知する",
-      "ruby": "承知[しょうち]する",
-      "fr": "être d'accord, prendre note (poli)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ご希望の件、承知しました。",
-          "ruby": "ご希望[きぼう]の件[けん]、承知[しょうち]しました。",
-          "fr": "C'est entendu pour votre demande."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.kyohisuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "拒否する",
-      "ruby": "拒否[きょひ]する",
-      "fr": "refuser, rejeter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "相手はこちらの条件を拒否しました。",
-          "ruby": "相手[あいて]はこちらの条件[じょうけん]を拒否[きょひ]しました。",
-          "fr": "La partie adverse a rejeté nos conditions."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.mitsumorisho",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "見積書",
-      "ruby": "見積書[みつもりしょ]",
-      "fr": "devis (document)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今週中に見積書を送ってください。",
-          "ruby": "今週中[こんしゅうちゅう]に見積書[みつもりしょ]を送[おく]ってください。",
-          "fr": "Envoyez-moi le devis dans la semaine, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.mitsumoru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "見積もる",
-      "ruby": "見積[みつ]もる",
-      "fr": "estimer, évaluer (un coût)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "工事の費用を三百万円と見積もりました。",
-          "ruby": "工事[こうじ]の費用[ひよう]を三百万円[さんびゃくまんえん]と見積[みつ]もりました。",
-          "fr": "Nous avons estimé le coût des travaux à trois millions de yens."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.hatchuusuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "発注する",
-      "ruby": "発注[はっちゅう]する",
-      "fr": "passer commande (entreprise)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "足りない部品を工場に発注しました。",
-          "ruby": "足[た]りない部品[ぶひん]を工場[こうじょう]に発注[はっちゅう]しました。",
-          "fr": "J'ai commandé à l'usine les pièces manquantes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.nouhinsuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "納品する",
-      "ruby": "納品[のうひん]する",
-      "fr": "livrer (une commande)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "商品は金曜日までに納品します。",
-          "ruby": "商品[しょうひん]は金曜日[きんようび]までに納品[のうひん]します。",
-          "fr": "Nous livrerons la marchandise d'ici vendredi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.shukkasuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "出荷する",
-      "ruby": "出荷[しゅっか]する",
-      "fr": "expédier (des marchandises)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この工場から全国に製品を出荷しています。",
-          "ruby": "この工場[こうじょう]から全国[ぜんこく]に製品[せいひん]を出荷[しゅっか]しています。",
-          "fr": "Nos produits sont expédiés dans tout le pays depuis cette usine."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.shiireru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "仕入れる",
-      "ruby": "仕入[しい]れる",
-      "fr": "s'approvisionner en, acheter en gros",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この店は毎朝市場で魚を仕入れています。",
-          "ruby": "この店[みせ]は毎朝[まいあさ]市場[いちば]で魚[さかな]を仕入[しい]れています。",
-          "fr": "Ce restaurant s'approvisionne en poisson au marché chaque matin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.ureyuki",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "売れ行き",
-      "ruby": "売[う]れ行[ゆ]き",
-      "fr": "ventes, écoulement (d'un produit)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "新しい商品の売れ行きは順調です。",
-          "ruby": "新[あたら]しい商品[しょうひん]の売[う]れ行[ゆ]きは順調[じゅんちょう]です。",
-          "fr": "Le nouveau produit se vend bien."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.shoubai",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "商売",
-      "ruby": "商売[しょうばい]",
-      "fr": "commerce, affaires",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "祖父は若いときに商売を始めました。",
-          "ruby": "祖父[そふ]は若[わか]いときに商売[しょうばい]を始[はじ]めました。",
-          "fr": "Mon grand-père a lancé son commerce quand il était jeune."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.yakuin",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "役員",
-      "ruby": "役員[やくいん]",
-      "fr": "dirigeant, membre de la direction",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "来週、役員の前で発表します。",
-          "ruby": "来週[らいしゅう]、役員[やくいん]の前[まえ]で発表[はっぴょう]します。",
-          "fr": "La semaine prochaine, je fais une présentation devant la direction."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.daihyousha",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "代表者",
-      "ruby": "代表者[だいひょうしゃ]",
-      "fr": "représentant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "各社の代表者が東京に集まりました。",
-          "ruby": "各社[かくしゃ]の代表者[だいひょうしゃ]が東京[とうきょう]に集[あつ]まりました。",
-          "fr": "Les représentants de chaque société se sont réunis à Tokyo."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.tantousha",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "担当者",
-      "ruby": "担当者[たんとうしゃ]",
-      "fr": "personne en charge, responsable",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "担当者に代わりますので、少々お待ちください。",
-          "ruby": "担当者[たんとうしゃ]に代[か]わりますので、少々[しょうしょう]お待[ま]ちください。",
-          "fr": "Je vous passe la personne en charge, veuillez patienter."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.bumon",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "部門",
-      "ruby": "部門[ぶもん]",
-      "fr": "département, secteur (d'une entreprise)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼女は海外部門の責任者です。",
-          "ruby": "彼女[かのじょ]は海外[かいがい]部門[ぶもん]の責任者[せきにんしゃ]です。",
-          "fr": "Elle est responsable du département international."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.kogaisha",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "子会社",
-      "ruby": "子会社[こがいしゃ]",
-      "fr": "filiale",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "来月から子会社で働くことになりました。",
-          "ruby": "来月[らいげつ]から子会社[こがいしゃ]で働[はたら]くことになりました。",
-          "fr": "À partir du mois prochain, je vais travailler dans une filiale."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.keiyakusho",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "契約書",
-      "ruby": "契約書[けいやくしょ]",
-      "fr": "contrat (document)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "契約書をよく読んでからサインしてください。",
-          "ruby": "契約書[けいやくしょ]をよく読[よ]んでからサインしてください。",
-          "fr": "Lisez bien le contrat avant de signer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.kigen",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "期限",
-      "ruby": "期限[きげん]",
-      "fr": "délai, date limite",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "支払いの期限は今月末です。",
-          "ruby": "支払[しはら]いの期限[きげん]は今月末[こんげつまつ]です。",
-          "fr": "La date limite de paiement est la fin du mois."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.enkisuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "延期する",
-      "ruby": "延期[えんき]する",
-      "fr": "reporter, remettre à plus tard",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "会議を来週に延期しました。",
-          "ruby": "会議[かいぎ]を来週[らいしゅう]に延期[えんき]しました。",
-          "fr": "Nous avons reporté la réunion à la semaine prochaine."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.enchousuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "延長する",
-      "ruby": "延長[えんちょう]する",
-      "fr": "prolonger",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "契約をあと一年延長したいです。",
-          "ruby": "契約[けいやく]をあと一年[いちねん]延長[えんちょう]したいです。",
-          "fr": "Je voudrais prolonger le contrat d'un an."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.kentousuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "検討する",
-      "ruby": "検討[けんとう]する",
-      "fr": "examiner, étudier (une proposition)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ご提案の内容を社内で検討します。",
-          "ruby": "ご提案[ていあん]の内容[ないよう]を社内[しゃない]で検討[けんとう]します。",
-          "fr": "Nous étudierons votre proposition en interne."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.chouseisuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "調整する",
-      "ruby": "調整[ちょうせい]する",
-      "fr": "ajuster, coordonner",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "皆さんの都合に合わせて日程を調整します。",
-          "ruby": "皆[みな]さんの都合[つごう]に合[あ]わせて日程[にってい]を調整[ちょうせい]します。",
-          "fr": "J'ajusterai le calendrier selon les disponibilités de chacun."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.saisokusuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "催促する",
-      "ruby": "催促[さいそく]する",
-      "fr": "relancer, presser (quelqu'un)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "返事が来ないので、メールで催促しました。",
-          "ruby": "返事[へんじ]が来[こ]ないので、メールで催促[さいそく]しました。",
-          "fr": "Sans réponse, j'ai envoyé un mail de relance."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.yuusensuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "優先する",
-      "ruby": "優先[ゆうせん]する",
-      "fr": "donner la priorité à",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "今は急ぎの仕事を優先してください。",
-          "ruby": "今[いま]は急[いそ]ぎの仕事[しごと]を優先[ゆうせん]してください。",
-          "fr": "Pour l'instant, donnez la priorité au travail urgent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.jisshisuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "実施する",
-      "ruby": "実施[じっし]する",
-      "fr": "mettre en œuvre, réaliser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "来月、お客様へのアンケートを実施します。",
-          "ruby": "来月[らいげつ]、お客様[きゃくさま]へのアンケートを実施[じっし]します。",
-          "fr": "Le mois prochain, nous réaliserons une enquête auprès des clients."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.jikkousuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "実行する",
-      "ruby": "実行[じっこう]する",
-      "fr": "exécuter, mettre à exécution",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "いい計画も、実行しなければ意味がありません。",
-          "ruby": "いい計画[けいかく]も、実行[じっこう]しなければ意味[いみ]がありません。",
-          "fr": "Même un bon plan ne vaut rien si on ne le met pas à exécution."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.tasseisuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "達成する",
-      "ruby": "達成[たっせい]する",
-      "fr": "atteindre (un objectif)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "今年の売り上げ目標を達成しました。",
-          "ruby": "今年[ことし]の売[う]り上[あ]げ目標[もくひょう]を達成[たっせい]しました。",
-          "fr": "Nous avons atteint l'objectif de ventes de cette année."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.houshin",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "方針",
-      "ruby": "方針[ほうしん]",
-      "fr": "ligne de conduite, orientation, politique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "会社の方針が大きく変わりました。",
-          "ruby": "会社[かいしゃ]の方針[ほうしん]が大[おお]きく変[か]わりました。",
-          "fr": "La politique de l'entreprise a beaucoup changé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.taisaku",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "対策",
-      "ruby": "対策[たいさく]",
-      "fr": "mesure, contre-mesure",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "早めに対策を立てる必要があります。",
-          "ruby": "早[はや]めに対策[たいさく]を立[た]てる必要[ひつよう]があります。",
-          "fr": "Il faut prendre des mesures sans tarder."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.seika",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "成果",
-      "ruby": "成果[せいか]",
-      "fr": "résultat, fruit (d'un effort)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "長年の努力の成果が出ました。",
-          "ruby": "長年[ながねん]の努力[どりょく]の成果[せいか]が出[で]ました。",
-          "fr": "Des années d'efforts ont porté leurs fruits."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.jisseki",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "実績",
-      "ruby": "実績[じっせき]",
-      "fr": "résultats obtenus, réalisations",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この会社は海外でも多くの実績があります。",
-          "ruby": "この会社[かいしゃ]は海外[かいがい]でも多[おお]くの実績[じっせき]があります。",
-          "fr": "Cette société compte aussi de nombreuses réalisations à l'étranger."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.kujou",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "苦情",
-      "ruby": "苦情[くじょう]",
-      "fr": "réclamation, plainte",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "お客様からサービスについて苦情が来ました。",
-          "ruby": "お客様[きゃくさま]からサービスについて苦情[くじょう]が来[き]ました。",
-          "fr": "Nous avons reçu une réclamation d'un client au sujet du service."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.taiousuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "対応する",
-      "ruby": "対応[たいおう]する",
-      "fr": "répondre à, prendre en charge",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "急な注文にもすぐに対応します。",
-          "ruby": "急[きゅう]な注文[ちゅうもん]にもすぐに対応[たいおう]します。",
-          "fr": "Nous répondons rapidement même aux commandes urgentes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.shazaisuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "謝罪する",
-      "ruby": "謝罪[しゃざい]する",
-      "fr": "présenter des excuses",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "社長は事故について正式に謝罪しました。",
-          "ruby": "社長[しゃちょう]は事故[じこ]について正式[せいしき]に謝罪[しゃざい]しました。",
-          "fr": "Le président a présenté des excuses officielles pour l'accident."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.dairi",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "代理",
-      "ruby": "代理[だいり]",
-      "fr": "remplaçant, représentant (à la place de)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今日は部長の代理で参りました。",
-          "ruby": "今日[きょう]は部長[ぶちょう]の代理[だいり]で参[まい]りました。",
-          "fr": "Je viens aujourd'hui à la place du directeur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.soshiki",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "組織",
-      "ruby": "組織[そしき]",
-      "fr": "organisation, structure",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "会社の組織がわかる図を見せてもらいました。",
-          "ruby": "会社[かいしゃ]の組織[そしき]がわかる図[ず]を見[み]せてもらいました。",
-          "fr": "On m'a montré un schéma de l'organisation de l'entreprise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.setsuritsusuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "設立する",
-      "ruby": "設立[せつりつ]する",
-      "fr": "fonder, créer (une société)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この会社は二十年前に設立されました。",
-          "ruby": "この会社[かいしゃ]は二十年前[にじゅうねんまえ]に設立[せつりつ]されました。",
-          "fr": "Cette société a été fondée il y a vingt ans."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.tanshinfunin",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "単身赴任",
-      "ruby": "単身赴任[たんしんふにん]",
-      "fr": "mutation professionnelle sans sa famille",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "父は大阪に単身赴任しています。",
-          "ruby": "父[ちち]は大阪[おおさか]に単身赴任[たんしんふにん]しています。",
-          "fr": "Mon père a été muté à Osaka et y vit seul, sans sa famille."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.affaires-et-negociation.shijisuru",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "指示する",
-      "ruby": "指示[しじ]する",
-      "fr": "donner des instructions",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "部長は資料を作り直すように指示しました。",
-          "ruby": "部長[ぶちょう]は資料[しりょう]を作[つく]り直[なお]すように指示[しじ]しました。",
-          "fr": "Le directeur a demandé de refaire le dossier."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.affaires-et-negociation.otesuuookakeshimasuga",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "お手数をおかけしますが",
-      "ruby": "お手数[てすう]をおかけしますが",
-      "fr": "désolé du dérangement, mais (formule professionnelle)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "お手数をおかけしますが、もう一度お送りください。",
-          "ruby": "お手数[てすう]をおかけしますが、もう一度[いちど]お送[おく]りください。",
-          "fr": "Désolé du dérangement, mais pourriez-vous le renvoyer ?"
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.affaires-et-negociation.goryoushoukudasai",
-      "level": "B2",
-      "tags": [
-        "theme:affaires-et-negociation"
-      ],
-      "text": "ご了承ください",
-      "ruby": "ご了承[りょうしょう]ください",
-      "fr": "nous vous remercions de votre compréhension",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "売り切れの場合もありますので、ご了承ください。",
-          "ruby": "売[う]り切[き]れの場合[ばあい]もありますので、ご了承[りょうしょう]ください。",
-          "fr": "L'article peut être épuisé ; merci de votre compréhension."
-        }
-      ]
-    }
+  "level": "B2",
+  "tags": [
+   "theme:affaires-et-negociation"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.koushousuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "交渉する",
+   "ruby": "交渉[こうしょう]する",
+   "fr": "négocier",
+   "en": "to negotiate",
+   "es": "negociar",
+   "de": "verhandeln",
+   "it": "negoziare, trattare",
+   "ru": "вести переговоры",
+   "pl": "negocjować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "値段について相手の会社と交渉しています。",
+     "ruby": "値段[ねだん]について相手[あいて]の会社[かいしゃ]と交渉[こうしょう]しています。",
+     "fr": "Nous négocions le prix avec l'autre société.",
+     "en": "We are negotiating the price with the other company.",
+     "es": "Estamos negociando el precio con la otra empresa.",
+     "de": "Wir verhandeln mit der anderen Firma über den Preis.",
+     "it": "Stiamo trattando il prezzo con l'altra azienda.",
+     "ru": "Мы ведём переговоры о цене с другой компанией.",
+     "pl": "Negocjujemy cenę z drugą firmą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.shoudan",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "商談",
+   "ruby": "商談[しょうだん]",
+   "fr": "négociation commerciale, rendez-vous d'affaires",
+   "en": "business negotiation, business meeting",
+   "es": "negociación comercial, reunión de negocios",
+   "de": "Geschäftsverhandlung, Verkaufsgespräch",
+   "it": "trattativa commerciale, appuntamento d'affari",
+   "ru": "деловые переговоры, деловая встреча",
+   "pl": "rozmowa handlowa, spotkanie biznesowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "午後は大事な商談があります。",
+     "ruby": "午後[ごご]は大事[だいじ]な商談[しょうだん]があります。",
+     "fr": "J'ai un important rendez-vous d'affaires cet après-midi.",
+     "en": "I have an important business meeting this afternoon.",
+     "es": "Esta tarde tengo una importante reunión de negocios.",
+     "de": "Heute Nachmittag habe ich ein wichtiges Geschäftsgespräch.",
+     "it": "Nel pomeriggio ho un'importante trattativa d'affari.",
+     "ru": "После обеда у меня важные деловые переговоры.",
+     "pl": "Po południu mam ważne spotkanie biznesowe."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.teiansuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "提案する",
+   "ruby": "提案[ていあん]する",
+   "fr": "proposer",
+   "en": "to propose, to suggest",
+   "es": "proponer",
+   "de": "vorschlagen",
+   "it": "proporre",
+   "ru": "предлагать",
+   "pl": "proponować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "会議で新しい方法を提案しました。",
+     "ruby": "会議[かいぎ]で新[あたら]しい方法[ほうほう]を提案[ていあん]しました。",
+     "fr": "J'ai proposé une nouvelle méthode en réunion.",
+     "en": "I proposed a new method at the meeting.",
+     "es": "En la reunión propuse un método nuevo.",
+     "de": "In der Besprechung habe ich eine neue Methode vorgeschlagen.",
+     "it": "In riunione ho proposto un nuovo metodo.",
+     "ru": "На совещании я предложил новый метод.",
+     "pl": "Na zebraniu zaproponowałem nową metodę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.dakyousuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "妥協する",
+   "ruby": "妥協[だきょう]する",
+   "fr": "faire un compromis, transiger",
+   "en": "to compromise",
+   "es": "transigir, llegar a un compromiso",
+   "de": "einen Kompromiss eingehen, nachgeben",
+   "it": "fare un compromesso, venire a patti",
+   "ru": "идти на компромисс",
+   "pl": "iść na kompromis",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "品質については妥協したくありません。",
+     "ruby": "品質[ひんしつ]については妥協[だきょう]したくありません。",
+     "fr": "Je ne veux pas transiger sur la qualité.",
+     "en": "I don't want to compromise on quality.",
+     "es": "No quiero transigir en cuanto a la calidad.",
+     "de": "Bei der Qualität möchte ich keine Kompromisse eingehen.",
+     "it": "Non voglio scendere a compromessi sulla qualità.",
+     "ru": "Я не хочу идти на компромисс в вопросе качества.",
+     "pl": "Nie chcę iść na kompromis, jeśli chodzi o jakość."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.gouisuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "合意する",
+   "ruby": "合意[ごうい]する",
+   "fr": "se mettre d'accord",
+   "en": "to agree, to reach an agreement",
+   "es": "ponerse de acuerdo",
+   "de": "sich einigen",
+   "it": "mettersi d'accordo",
+   "ru": "договариваться, приходить к согласию",
+   "pl": "uzgodnić, dojść do porozumienia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "両社は契約の内容に合意しました。",
+     "ruby": "両社[りょうしゃ]は契約[けいやく]の内容[ないよう]に合意[ごうい]しました。",
+     "fr": "Les deux sociétés se sont mises d'accord sur le contenu du contrat.",
+     "en": "The two companies agreed on the contents of the contract.",
+     "es": "Las dos empresas se pusieron de acuerdo sobre el contenido del contrato.",
+     "de": "Die beiden Firmen haben sich auf den Inhalt des Vertrags geeinigt.",
+     "it": "Le due aziende si sono accordate sul contenuto del contratto.",
+     "ru": "Обе компании согласовали содержание контракта.",
+     "pl": "Obie firmy doszły do porozumienia w sprawie treści umowy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.shouchisuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "承知する",
+   "ruby": "承知[しょうち]する",
+   "fr": "être d'accord, prendre note (poli)",
+   "en": "to understand, to acknowledge (polite)",
+   "es": "estar de acuerdo, tomar nota (cortés)",
+   "de": "einverstanden sein, zur Kenntnis nehmen (höflich)",
+   "it": "acconsentire, prendere atto (cortese)",
+   "ru": "согласиться, принять к сведению (вежливо)",
+   "pl": "zgodzić się, przyjąć do wiadomości (grzecznie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ご希望の件、承知しました。",
+     "ruby": "ご希望[きぼう]の件[けん]、承知[しょうち]しました。",
+     "fr": "C'est entendu pour votre demande.",
+     "en": "Your request is understood.",
+     "es": "Entendido lo de su solicitud.",
+     "de": "Ihr Anliegen ist notiert, ich bin damit einverstanden.",
+     "it": "D'accordo per quanto riguarda la sua richiesta.",
+     "ru": "По вашему пожеланию всё понятно, принято.",
+     "pl": "Przyjąłem Pana życzenie do wiadomości."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.kyohisuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "拒否する",
+   "ruby": "拒否[きょひ]する",
+   "fr": "refuser, rejeter",
+   "en": "to refuse, to reject",
+   "es": "rechazar, denegar",
+   "de": "ablehnen, zurückweisen",
+   "it": "rifiutare, respingere",
+   "ru": "отказывать, отклонять",
+   "pl": "odrzucić, odmówić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "相手はこちらの条件を拒否しました。",
+     "ruby": "相手[あいて]はこちらの条件[じょうけん]を拒否[きょひ]しました。",
+     "fr": "La partie adverse a rejeté nos conditions.",
+     "en": "The other party rejected our conditions.",
+     "es": "La otra parte rechazó nuestras condiciones.",
+     "de": "Die Gegenseite hat unsere Bedingungen abgelehnt.",
+     "it": "La controparte ha respinto le nostre condizioni.",
+     "ru": "Другая сторона отклонила наши условия.",
+     "pl": "Druga strona odrzuciła nasze warunki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.mitsumorisho",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "見積書",
+   "ruby": "見積書[みつもりしょ]",
+   "fr": "devis (document)",
+   "en": "written estimate, quotation",
+   "es": "presupuesto (documento)",
+   "de": "Kostenvoranschlag (Dokument)",
+   "it": "preventivo (documento)",
+   "ru": "смета, предварительный расчёт (документ)",
+   "pl": "kosztorys (dokument)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今週中に見積書を送ってください。",
+     "ruby": "今週中[こんしゅうちゅう]に見積書[みつもりしょ]を送[おく]ってください。",
+     "fr": "Envoyez-moi le devis dans la semaine, s'il vous plaît.",
+     "en": "Please send me the quotation within this week.",
+     "es": "Envíeme el presupuesto antes de que acabe la semana, por favor.",
+     "de": "Schicken Sie mir bitte im Laufe der Woche den Kostenvoranschlag.",
+     "it": "Mi invii il preventivo entro la settimana, per favore.",
+     "ru": "Пришлите мне, пожалуйста, смету на этой неделе.",
+     "pl": "Proszę przesłać mi kosztorys w tym tygodniu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.mitsumoru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "見積もる",
+   "ruby": "見積[みつ]もる",
+   "fr": "estimer, évaluer (un coût)",
+   "en": "to estimate (a cost)",
+   "es": "estimar, calcular (un coste)",
+   "de": "schätzen, veranschlagen (Kosten)",
+   "it": "stimare, valutare (un costo)",
+   "ru": "оценивать, рассчитывать (стоимость)",
+   "pl": "szacować, wyceniać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "工事の費用を三百万円と見積もりました。",
+     "ruby": "工事[こうじ]の費用[ひよう]を三百万円[さんびゃくまんえん]と見積[みつ]もりました。",
+     "fr": "Nous avons estimé le coût des travaux à trois millions de yens.",
+     "en": "We estimated the cost of the construction at three million yen.",
+     "es": "Calculamos el coste de las obras en tres millones de yenes.",
+     "de": "Wir haben die Baukosten auf drei Millionen Yen veranschlagt.",
+     "it": "Abbiamo stimato il costo dei lavori in tre milioni di yen.",
+     "ru": "Мы оценили стоимость работ в три миллиона иен.",
+     "pl": "Koszt robót oszacowaliśmy na trzy miliony jenów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.hatchuusuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "発注する",
+   "ruby": "発注[はっちゅう]する",
+   "fr": "passer commande (entreprise)",
+   "en": "to place an order (business)",
+   "es": "hacer un pedido (empresa)",
+   "de": "bestellen (Unternehmen), in Auftrag geben",
+   "it": "ordinare (da parte di un'azienda)",
+   "ru": "размещать заказ (у предприятия)",
+   "pl": "złożyć zamówienie (firma)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "足りない部品を工場に発注しました。",
+     "ruby": "足[た]りない部品[ぶひん]を工場[こうじょう]に発注[はっちゅう]しました。",
+     "fr": "J'ai commandé à l'usine les pièces manquantes.",
+     "en": "I ordered the missing parts from the factory.",
+     "es": "Encargué a la fábrica las piezas que faltaban.",
+     "de": "Ich habe die fehlenden Teile bei der Fabrik bestellt.",
+     "it": "Ho ordinato alla fabbrica i pezzi mancanti.",
+     "ru": "Недостающие детали я заказал на заводе.",
+     "pl": "Zamówiłem w fabryce brakujące części."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.nouhinsuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "納品する",
+   "ruby": "納品[のうひん]する",
+   "fr": "livrer (une commande)",
+   "en": "to deliver (an order)",
+   "es": "entregar (un pedido)",
+   "de": "liefern (eine Bestellung)",
+   "it": "consegnare (un ordine)",
+   "ru": "поставлять (заказ)",
+   "pl": "dostarczyć (zamówienie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "商品は金曜日までに納品します。",
+     "ruby": "商品[しょうひん]は金曜日[きんようび]までに納品[のうひん]します。",
+     "fr": "Nous livrerons la marchandise d'ici vendredi.",
+     "en": "We will deliver the goods by Friday.",
+     "es": "Entregaremos la mercancía antes del viernes.",
+     "de": "Die Ware wird bis Freitag geliefert.",
+     "it": "Consegneremo la merce entro venerdì.",
+     "ru": "Товар будет поставлен до пятницы.",
+     "pl": "Towar dostarczymy do piątku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.shukkasuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "出荷する",
+   "ruby": "出荷[しゅっか]する",
+   "fr": "expédier (des marchandises)",
+   "en": "to ship (goods)",
+   "es": "enviar (mercancías)",
+   "de": "versenden (Waren), ausliefern",
+   "it": "spedire (merci)",
+   "ru": "отгружать (товар)",
+   "pl": "wysyłać (towary)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この工場から全国に製品を出荷しています。",
+     "ruby": "この工場[こうじょう]から全国[ぜんこく]に製品[せいひん]を出荷[しゅっか]しています。",
+     "fr": "Nos produits sont expédiés dans tout le pays depuis cette usine.",
+     "en": "Our products are shipped nationwide from this factory.",
+     "es": "Desde esta fábrica se envían nuestros productos a todo el país.",
+     "de": "Von dieser Fabrik aus werden unsere Produkte ins ganze Land verschickt.",
+     "it": "Da questa fabbrica spediamo i nostri prodotti in tutto il paese.",
+     "ru": "С этого завода мы отгружаем продукцию по всей стране.",
+     "pl": "Z tej fabryki nasze produkty wysyłane są po całym kraju."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.shiireru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "仕入れる",
+   "ruby": "仕入[しい]れる",
+   "fr": "s'approvisionner en, acheter en gros",
+   "en": "to stock up on, to buy wholesale",
+   "es": "abastecerse de, comprar al por mayor",
+   "de": "einkaufen, beschaffen (Großhandel)",
+   "it": "approvvigionarsi, acquistare all'ingrosso",
+   "ru": "закупать, приобретать оптом",
+   "pl": "zaopatrywać się, kupować hurtowo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この店は毎朝市場で魚を仕入れています。",
+     "ruby": "この店[みせ]は毎朝[まいあさ]市場[いちば]で魚[さかな]を仕入[しい]れています。",
+     "fr": "Ce restaurant s'approvisionne en poisson au marché chaque matin.",
+     "en": "This restaurant buys its fish at the market every morning.",
+     "es": "Este restaurante se abastece de pescado en el mercado todas las mañanas.",
+     "de": "Dieses Restaurant kauft seinen Fisch jeden Morgen auf dem Markt ein.",
+     "it": "Questo ristorante si rifornisce di pesce al mercato ogni mattina.",
+     "ru": "Этот ресторан каждое утро закупает рыбу на рынке.",
+     "pl": "Ta restauracja co rano zaopatruje się w ryby na targu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.ureyuki",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "売れ行き",
+   "ruby": "売[う]れ行[ゆ]き",
+   "fr": "ventes, écoulement (d'un produit)",
+   "en": "sales (of a product), how well something sells",
+   "es": "ventas, salida (de un producto)",
+   "de": "Absatz, Verkaufsentwicklung",
+   "it": "vendite, smercio (di un prodotto)",
+   "ru": "продажи, спрос (на товар)",
+   "pl": "sprzedaż, popyt (na produkt)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "新しい商品の売れ行きは順調です。",
+     "ruby": "新[あたら]しい商品[しょうひん]の売[う]れ行[ゆ]きは順調[じゅんちょう]です。",
+     "fr": "Le nouveau produit se vend bien.",
+     "en": "The new product is selling well.",
+     "es": "El nuevo producto se vende bien.",
+     "de": "Das neue Produkt verkauft sich gut.",
+     "it": "Il nuovo prodotto si vende bene.",
+     "ru": "Новый товар хорошо продаётся.",
+     "pl": "Nowy produkt sprzedaje się dobrze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.shoubai",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "商売",
+   "ruby": "商売[しょうばい]",
+   "fr": "commerce, affaires",
+   "en": "business, trade",
+   "es": "comercio, negocio",
+   "de": "Geschäft, Handel",
+   "it": "commercio, affari",
+   "ru": "торговля, коммерция",
+   "pl": "handel, interesy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祖父は若いときに商売を始めました。",
+     "ruby": "祖父[そふ]は若[わか]いときに商売[しょうばい]を始[はじ]めました。",
+     "fr": "Mon grand-père a lancé son commerce quand il était jeune.",
+     "en": "My grandfather started his business when he was young.",
+     "es": "Mi abuelo montó su negocio de joven.",
+     "de": "Mein Großvater hat als junger Mann sein Geschäft gegründet.",
+     "it": "Mio nonno avviò la sua attività da giovane.",
+     "ru": "Дедушка начал торговое дело ещё в молодости.",
+     "pl": "Dziadek rozpoczął własny interes, gdy był młody."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.yakuin",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "役員",
+   "ruby": "役員[やくいん]",
+   "fr": "dirigeant, membre de la direction",
+   "en": "executive, board member",
+   "es": "directivo, miembro de la dirección",
+   "de": "Führungskraft, Vorstandsmitglied",
+   "it": "dirigente, membro della direzione",
+   "ru": "член руководства, директор",
+   "pl": "członek zarządu, kierownictwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "来週、役員の前で発表します。",
+     "ruby": "来週[らいしゅう]、役員[やくいん]の前[まえ]で発表[はっぴょう]します。",
+     "fr": "La semaine prochaine, je fais une présentation devant la direction.",
+     "en": "Next week, I'm giving a presentation in front of the executives.",
+     "es": "La semana que viene hago una presentación ante la dirección.",
+     "de": "Nächste Woche halte ich eine Präsentation vor der Geschäftsleitung.",
+     "it": "La settimana prossima faccio una presentazione davanti alla direzione.",
+     "ru": "На следующей неделе я выступаю перед руководством.",
+     "pl": "W przyszłym tygodniu wygłaszam prezentację przed zarządem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.daihyousha",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "代表者",
+   "ruby": "代表者[だいひょうしゃ]",
+   "fr": "représentant",
+   "en": "representative",
+   "es": "representante",
+   "de": "Vertreter",
+   "it": "rappresentante",
+   "ru": "представитель",
+   "pl": "przedstawiciel",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "各社の代表者が東京に集まりました。",
+     "ruby": "各社[かくしゃ]の代表者[だいひょうしゃ]が東京[とうきょう]に集[あつ]まりました。",
+     "fr": "Les représentants de chaque société se sont réunis à Tokyo.",
+     "en": "The representatives of each company gathered in Tokyo.",
+     "es": "Los representantes de cada empresa se reunieron en Tokio.",
+     "de": "Die Vertreter der einzelnen Firmen haben sich in Tokio versammelt.",
+     "it": "I rappresentanti di ciascuna azienda si sono riuniti a Tokyo.",
+     "ru": "Представители всех компаний собрались в Токио.",
+     "pl": "Przedstawiciele poszczególnych firm zebrali się w Tokio."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.tantousha",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "担当者",
+   "ruby": "担当者[たんとうしゃ]",
+   "fr": "personne en charge, responsable",
+   "en": "person in charge",
+   "es": "persona a cargo, responsable",
+   "de": "zuständige Person, Ansprechpartner",
+   "it": "persona incaricata, responsabile",
+   "ru": "ответственное лицо, куратор",
+   "pl": "osoba odpowiedzialna, referent",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "担当者に代わりますので、少々お待ちください。",
+     "ruby": "担当者[たんとうしゃ]に代[か]わりますので、少々[しょうしょう]お待[ま]ちください。",
+     "fr": "Je vous passe la personne en charge, veuillez patienter.",
+     "en": "I'll transfer you to the person in charge; please wait a moment.",
+     "es": "Le paso con la persona a cargo, espere un momento, por favor.",
+     "de": "Ich verbinde Sie mit dem zuständigen Mitarbeiter, bitte haben Sie einen Moment Geduld.",
+     "it": "Le passo la persona incaricata, attenda un momento.",
+     "ru": "Я переключу вас на ответственного сотрудника, подождите, пожалуйста.",
+     "pl": "Przełączę do osoby odpowiedzialnej, proszę chwilę zaczekać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.bumon",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "部門",
+   "ruby": "部門[ぶもん]",
+   "fr": "département, secteur (d'une entreprise)",
+   "en": "department, division (of a company)",
+   "es": "departamento, sector (de una empresa)",
+   "de": "Abteilung, Bereich (eines Unternehmens)",
+   "it": "reparto, settore (di un'azienda)",
+   "ru": "отдел, направление (в компании)",
+   "pl": "dział, pion (firmy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼女は海外部門の責任者です。",
+     "ruby": "彼女[かのじょ]は海外[かいがい]部門[ぶもん]の責任者[せきにんしゃ]です。",
+     "fr": "Elle est responsable du département international.",
+     "en": "She is the head of the international division.",
+     "es": "Ella es la responsable del departamento internacional.",
+     "de": "Sie leitet den Bereich Ausland.",
+     "it": "Lei è responsabile del reparto estero.",
+     "ru": "Она руководит международным направлением.",
+     "pl": "Jest odpowiedzialna za dział zagraniczny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.kogaisha",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "子会社",
+   "ruby": "子会社[こがいしゃ]",
+   "fr": "filiale",
+   "en": "subsidiary",
+   "es": "filial",
+   "de": "Tochterunternehmen",
+   "it": "società controllata, sussidiaria",
+   "ru": "дочерняя компания",
+   "pl": "spółka zależna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "来月から子会社で働くことになりました。",
+     "ruby": "来月[らいげつ]から子会社[こがいしゃ]で働[はたら]くことになりました。",
+     "fr": "À partir du mois prochain, je vais travailler dans une filiale.",
+     "en": "From next month, I will be working at a subsidiary.",
+     "es": "A partir del mes que viene trabajaré en una filial.",
+     "de": "Ab nächstem Monat werde ich in einer Tochterfirma arbeiten.",
+     "it": "Dal mese prossimo lavorerò in una società controllata.",
+     "ru": "Со следующего месяца я буду работать в дочерней компании.",
+     "pl": "Od przyszłego miesiąca będę pracować w spółce zależnej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.keiyakusho",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "契約書",
+   "ruby": "契約書[けいやくしょ]",
+   "fr": "contrat (document)",
+   "en": "contract (document)",
+   "es": "contrato (documento)",
+   "de": "Vertrag (Dokument)",
+   "it": "contratto (documento)",
+   "ru": "договор (документ)",
+   "pl": "umowa (dokument)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "契約書をよく読んでからサインしてください。",
+     "ruby": "契約書[けいやくしょ]をよく読[よ]んでからサインしてください。",
+     "fr": "Lisez bien le contrat avant de signer.",
+     "en": "Please read the contract carefully before signing.",
+     "es": "Lea bien el contrato antes de firmar.",
+     "de": "Lesen Sie den Vertrag gut durch, bevor Sie unterschreiben.",
+     "it": "Legga bene il contratto prima di firmare.",
+     "ru": "Внимательно прочитайте договор, прежде чем подписывать.",
+     "pl": "Proszę dokładnie przeczytać umowę przed podpisaniem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.kigen",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "期限",
+   "ruby": "期限[きげん]",
+   "fr": "délai, date limite",
+   "en": "deadline, time limit",
+   "es": "plazo, fecha límite",
+   "de": "Frist, Termin",
+   "it": "termine, scadenza",
+   "ru": "срок, крайний срок",
+   "pl": "termin, ostateczny termin",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "支払いの期限は今月末です。",
+     "ruby": "支払[しはら]いの期限[きげん]は今月末[こんげつまつ]です。",
+     "fr": "La date limite de paiement est la fin du mois.",
+     "en": "The payment deadline is the end of this month.",
+     "es": "El plazo de pago es a finales de este mes.",
+     "de": "Die Zahlungsfrist ist Ende dieses Monats.",
+     "it": "La scadenza del pagamento è la fine del mese.",
+     "ru": "Срок оплаты — конец этого месяца.",
+     "pl": "Termin płatności przypada na koniec tego miesiąca."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.enkisuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "延期する",
+   "ruby": "延期[えんき]する",
+   "fr": "reporter, remettre à plus tard",
+   "en": "to postpone",
+   "es": "aplazar, posponer",
+   "de": "verschieben, aufschieben",
+   "it": "rinviare, rimandare",
+   "ru": "откладывать, переносить",
+   "pl": "przełożyć, odroczyć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "会議を来週に延期しました。",
+     "ruby": "会議[かいぎ]を来週[らいしゅう]に延期[えんき]しました。",
+     "fr": "Nous avons reporté la réunion à la semaine prochaine.",
+     "en": "We postponed the meeting until next week.",
+     "es": "Aplazamos la reunión a la semana que viene.",
+     "de": "Wir haben die Besprechung auf nächste Woche verschoben.",
+     "it": "Abbiamo rinviato la riunione alla settimana prossima.",
+     "ru": "Мы перенесли совещание на следующую неделю.",
+     "pl": "Zebranie przełożyliśmy na przyszły tydzień."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.enchousuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "延長する",
+   "ruby": "延長[えんちょう]する",
+   "fr": "prolonger",
+   "en": "to extend",
+   "es": "prorrogar, alargar",
+   "de": "verlängern",
+   "it": "prorogare, prolungare",
+   "ru": "продлевать",
+   "pl": "przedłużać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "契約をあと一年延長したいです。",
+     "ruby": "契約[けいやく]をあと一年[いちねん]延長[えんちょう]したいです。",
+     "fr": "Je voudrais prolonger le contrat d'un an.",
+     "en": "I'd like to extend the contract by one more year.",
+     "es": "Quisiera prorrogar el contrato un año más.",
+     "de": "Ich möchte den Vertrag um ein weiteres Jahr verlängern.",
+     "it": "Vorrei prorogare il contratto di un altro anno.",
+     "ru": "Я хотел бы продлить договор ещё на год.",
+     "pl": "Chciałbym przedłużyć umowę o kolejny rok."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.kentousuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "検討する",
+   "ruby": "検討[けんとう]する",
+   "fr": "examiner, étudier (une proposition)",
+   "en": "to consider, to examine (a proposal)",
+   "es": "examinar, estudiar (una propuesta)",
+   "de": "prüfen, erwägen (einen Vorschlag)",
+   "it": "esaminare, valutare (una proposta)",
+   "ru": "рассматривать, обдумывать (предложение)",
+   "pl": "rozważać, analizować (propozycję)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ご提案の内容を社内で検討します。",
+     "ruby": "ご提案[ていあん]の内容[ないよう]を社内[しゃない]で検討[けんとう]します。",
+     "fr": "Nous étudierons votre proposition en interne.",
+     "en": "We will consider the contents of your proposal internally.",
+     "es": "Estudiaremos internamente el contenido de su propuesta.",
+     "de": "Wir werden Ihren Vorschlag intern prüfen.",
+     "it": "Valuteremo internamente il contenuto della vostra proposta.",
+     "ru": "Мы рассмотрим содержание вашего предложения внутри компании.",
+     "pl": "Rozważymy treść Państwa propozycji wewnątrz firmy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.chouseisuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "調整する",
+   "ruby": "調整[ちょうせい]する",
+   "fr": "ajuster, coordonner",
+   "en": "to adjust, to coordinate",
+   "es": "ajustar, coordinar",
+   "de": "abstimmen, koordinieren",
+   "it": "coordinare, regolare",
+   "ru": "согласовывать, настраивать",
+   "pl": "dostosować, skoordynować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "皆さんの都合に合わせて日程を調整します。",
+     "ruby": "皆[みな]さんの都合[つごう]に合[あ]わせて日程[にってい]を調整[ちょうせい]します。",
+     "fr": "J'ajusterai le calendrier selon les disponibilités de chacun.",
+     "en": "I'll coordinate the schedule according to everyone's availability.",
+     "es": "Ajustaré el calendario según la disponibilidad de cada uno.",
+     "de": "Ich stimme den Terminplan auf die Verfügbarkeit aller ab.",
+     "it": "Coordinerò il calendario in base alla disponibilità di ciascuno.",
+     "ru": "Я согласую график с учётом удобства каждого.",
+     "pl": "Dostosuję harmonogram do możliwości wszystkich."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.saisokusuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "催促する",
+   "ruby": "催促[さいそく]する",
+   "fr": "relancer, presser (quelqu'un)",
+   "en": "to press, to send a reminder",
+   "es": "reclamar, apremiar (a alguien)",
+   "de": "mahnen, nachhaken",
+   "it": "sollecitare, fare pressione (su qualcuno)",
+   "ru": "напоминать, подгонять (кого-либо)",
+   "pl": "ponaglać, przypominać się (komuś)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "返事が来ないので、メールで催促しました。",
+     "ruby": "返事[へんじ]が来[こ]ないので、メールで催促[さいそく]しました。",
+     "fr": "Sans réponse, j'ai envoyé un mail de relance.",
+     "en": "I got no reply, so I sent a reminder by email.",
+     "es": "Como no llegaba respuesta, envié un correo para recordárselo.",
+     "de": "Da keine Antwort kam, habe ich per E-Mail nachgehakt.",
+     "it": "Non arrivava risposta, così ho inviato un'email di sollecito.",
+     "ru": "Ответа не было, поэтому я отправил напоминание по электронной почте.",
+     "pl": "Nie było odpowiedzi, więc wysłałem ponaglenie mailem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.yuusensuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "優先する",
+   "ruby": "優先[ゆうせん]する",
+   "fr": "donner la priorité à",
+   "en": "to give priority to",
+   "es": "dar prioridad a",
+   "de": "Vorrang geben",
+   "it": "dare la priorità a",
+   "ru": "отдавать приоритет",
+   "pl": "przyznać pierwszeństwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "今は急ぎの仕事を優先してください。",
+     "ruby": "今[いま]は急[いそ]ぎの仕事[しごと]を優先[ゆうせん]してください。",
+     "fr": "Pour l'instant, donnez la priorité au travail urgent.",
+     "en": "For now, please give priority to the urgent work.",
+     "es": "Por ahora, dé prioridad al trabajo urgente.",
+     "de": "Geben Sie im Moment bitte der dringenden Arbeit Vorrang.",
+     "it": "Per ora, dia la priorità al lavoro urgente.",
+     "ru": "Сейчас отдавайте приоритет срочной работе.",
+     "pl": "Na razie proszę nadać priorytet pilnej pracy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.jisshisuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "実施する",
+   "ruby": "実施[じっし]する",
+   "fr": "mettre en œuvre, réaliser",
+   "en": "to carry out, to implement",
+   "es": "llevar a cabo, realizar",
+   "de": "durchführen, umsetzen",
+   "it": "attuare, realizzare",
+   "ru": "осуществлять, проводить",
+   "pl": "przeprowadzić, zrealizować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "来月、お客様へのアンケートを実施します。",
+     "ruby": "来月[らいげつ]、お客様[きゃくさま]へのアンケートを実施[じっし]します。",
+     "fr": "Le mois prochain, nous réaliserons une enquête auprès des clients.",
+     "en": "Next month, we will conduct a survey of our customers.",
+     "es": "El mes que viene realizaremos una encuesta a los clientes.",
+     "de": "Nächsten Monat führen wir eine Kundenumfrage durch.",
+     "it": "Il mese prossimo realizzeremo un sondaggio tra i clienti.",
+     "ru": "В следующем месяце мы проведём опрос клиентов.",
+     "pl": "W przyszłym miesiącu przeprowadzimy ankietę wśród klientów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.jikkousuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "実行する",
+   "ruby": "実行[じっこう]する",
+   "fr": "exécuter, mettre à exécution",
+   "en": "to carry out, to execute",
+   "es": "ejecutar, poner en práctica",
+   "de": "ausführen, in die Tat umsetzen",
+   "it": "eseguire, mettere in atto",
+   "ru": "выполнять, осуществлять",
+   "pl": "wykonać, wprowadzić w życie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "いい計画も、実行しなければ意味がありません。",
+     "ruby": "いい計画[けいかく]も、実行[じっこう]しなければ意味[いみ]がありません。",
+     "fr": "Même un bon plan ne vaut rien si on ne le met pas à exécution.",
+     "en": "Even a good plan is meaningless if you don't carry it out.",
+     "es": "Incluso un buen plan no sirve de nada si no se pone en práctica.",
+     "de": "Selbst ein guter Plan ist sinnlos, wenn man ihn nicht umsetzt.",
+     "it": "Anche un buon piano non vale nulla se non lo si mette in pratica.",
+     "ru": "Даже хороший план бессмыслен, если его не выполнять.",
+     "pl": "Nawet dobry plan nie ma sensu, jeśli się go nie wykona."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.tasseisuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "達成する",
+   "ruby": "達成[たっせい]する",
+   "fr": "atteindre (un objectif)",
+   "en": "to achieve (a goal)",
+   "es": "alcanzar (un objetivo)",
+   "de": "erreichen (ein Ziel)",
+   "it": "raggiungere (un obiettivo)",
+   "ru": "достигать (цели)",
+   "pl": "osiągnąć (cel)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "今年の売り上げ目標を達成しました。",
+     "ruby": "今年[ことし]の売[う]り上[あ]げ目標[もくひょう]を達成[たっせい]しました。",
+     "fr": "Nous avons atteint l'objectif de ventes de cette année.",
+     "en": "We achieved this year's sales target.",
+     "es": "Hemos alcanzado el objetivo de ventas de este año.",
+     "de": "Wir haben das Umsatzziel dieses Jahres erreicht.",
+     "it": "Abbiamo raggiunto l'obiettivo di vendite di quest'anno.",
+     "ru": "Мы достигли цели по продажам на этот год.",
+     "pl": "Osiągnęliśmy tegoroczny cel sprzedażowy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.houshin",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "方針",
+   "ruby": "方針[ほうしん]",
+   "fr": "ligne de conduite, orientation, politique",
+   "en": "policy, guideline, course of action",
+   "es": "línea de actuación, orientación, política",
+   "de": "Leitlinie, Ausrichtung, Politik",
+   "it": "linea di condotta, orientamento, politica",
+   "ru": "курс, направление, политика",
+   "pl": "linia postępowania, kierunek, polityka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "会社の方針が大きく変わりました。",
+     "ruby": "会社[かいしゃ]の方針[ほうしん]が大[おお]きく変[か]わりました。",
+     "fr": "La politique de l'entreprise a beaucoup changé.",
+     "en": "The company's policy has changed greatly.",
+     "es": "La política de la empresa ha cambiado mucho.",
+     "de": "Die Unternehmensstrategie hat sich stark verändert.",
+     "it": "La politica dell'azienda è cambiata molto.",
+     "ru": "Политика компании сильно изменилась.",
+     "pl": "Polityka firmy bardzo się zmieniła."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.taisaku",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "対策",
+   "ruby": "対策[たいさく]",
+   "fr": "mesure, contre-mesure",
+   "en": "measure, countermeasure",
+   "es": "medida, contramedida",
+   "de": "Maßnahme, Gegenmaßnahme",
+   "it": "misura, contromisura",
+   "ru": "меры, контрмеры",
+   "pl": "środek zaradczy, działania zaradcze",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "早めに対策を立てる必要があります。",
+     "ruby": "早[はや]めに対策[たいさく]を立[た]てる必要[ひつよう]があります。",
+     "fr": "Il faut prendre des mesures sans tarder.",
+     "en": "We need to take measures early.",
+     "es": "Hay que tomar medidas cuanto antes.",
+     "de": "Wir müssen rechtzeitig Maßnahmen ergreifen.",
+     "it": "Bisogna prendere provvedimenti al più presto.",
+     "ru": "Нужно принять меры заблаговременно.",
+     "pl": "Trzeba szybko podjąć stosowne działania."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.seika",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "成果",
+   "ruby": "成果[せいか]",
+   "fr": "résultat, fruit (d'un effort)",
+   "en": "result, fruit (of effort)",
+   "es": "resultado, fruto (de un esfuerzo)",
+   "de": "Ergebnis, Früchte (einer Anstrengung)",
+   "it": "risultato, frutto (di uno sforzo)",
+   "ru": "результат, плоды (усилий)",
+   "pl": "wynik, owoc (wysiłku)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "長年の努力の成果が出ました。",
+     "ruby": "長年[ながねん]の努力[どりょく]の成果[せいか]が出[で]ました。",
+     "fr": "Des années d'efforts ont porté leurs fruits.",
+     "en": "Years of effort have borne fruit.",
+     "es": "Años de esfuerzo han dado sus frutos.",
+     "de": "Die Mühe vieler Jahre hat Früchte getragen.",
+     "it": "Gli sforzi di molti anni hanno dato i loro frutti.",
+     "ru": "Многолетние усилия дали результат.",
+     "pl": "Wieloletni wysiłek przyniósł efekty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.jisseki",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "実績",
+   "ruby": "実績[じっせき]",
+   "fr": "résultats obtenus, réalisations",
+   "en": "track record, achievements",
+   "es": "resultados obtenidos, trayectoria",
+   "de": "Leistungsnachweis, Referenzen",
+   "it": "risultati ottenuti, referenze",
+   "ru": "достижения, послужной список",
+   "pl": "osiągnięcia, dorobek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この会社は海外でも多くの実績があります。",
+     "ruby": "この会社[かいしゃ]は海外[かいがい]でも多[おお]くの実績[じっせき]があります。",
+     "fr": "Cette société compte aussi de nombreuses réalisations à l'étranger.",
+     "en": "This company also has a strong track record overseas.",
+     "es": "Esta empresa también tiene una amplia trayectoria en el extranjero.",
+     "de": "Dieses Unternehmen hat auch im Ausland viele Referenzen vorzuweisen.",
+     "it": "Questa azienda ha molte referenze anche all'estero.",
+     "ru": "У этой компании много достижений и за рубежом.",
+     "pl": "Ta firma ma też wiele osiągnięć za granicą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.kujou",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "苦情",
+   "ruby": "苦情[くじょう]",
+   "fr": "réclamation, plainte",
+   "en": "complaint",
+   "es": "reclamación, queja",
+   "de": "Beschwerde, Reklamation",
+   "it": "reclamo, lamentela",
+   "ru": "жалоба, претензия",
+   "pl": "reklamacja, skarga",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お客様からサービスについて苦情が来ました。",
+     "ruby": "お客様[きゃくさま]からサービスについて苦情[くじょう]が来[き]ました。",
+     "fr": "Nous avons reçu une réclamation d'un client au sujet du service.",
+     "en": "We received a complaint from a customer about the service.",
+     "es": "Hemos recibido una reclamación de un cliente sobre el servicio.",
+     "de": "Wir haben eine Kundenbeschwerde über den Service erhalten.",
+     "it": "Abbiamo ricevuto un reclamo da un cliente sul servizio.",
+     "ru": "От клиента поступила жалоба на обслуживание.",
+     "pl": "Otrzymaliśmy od klienta skargę dotyczącą usługi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.taiousuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "対応する",
+   "ruby": "対応[たいおう]する",
+   "fr": "répondre à, prendre en charge",
+   "en": "to deal with, to respond to",
+   "es": "responder a, atender",
+   "de": "reagieren, sich kümmern um",
+   "it": "rispondere a, gestire",
+   "ru": "реагировать, обслуживать, заниматься",
+   "pl": "zająć się, zareagować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "急な注文にもすぐに対応します。",
+     "ruby": "急[きゅう]な注文[ちゅうもん]にもすぐに対応[たいおう]します。",
+     "fr": "Nous répondons rapidement même aux commandes urgentes.",
+     "en": "We respond promptly even to sudden orders.",
+     "es": "Atendemos rápidamente incluso los pedidos urgentes.",
+     "de": "Auch auf kurzfristige Bestellungen gehen wir sofort ein.",
+     "it": "Rispondiamo rapidamente anche agli ordini urgenti.",
+     "ru": "Мы быстро откликаемся даже на срочные заказы.",
+     "pl": "Nawet na pilne zamówienia reagujemy od razu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.shazaisuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "謝罪する",
+   "ruby": "謝罪[しゃざい]する",
+   "fr": "présenter des excuses",
+   "en": "to apologize",
+   "es": "presentar disculpas",
+   "de": "sich entschuldigen",
+   "it": "porgere le proprie scuse",
+   "ru": "приносить извинения",
+   "pl": "przeprosić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "社長は事故について正式に謝罪しました。",
+     "ruby": "社長[しゃちょう]は事故[じこ]について正式[せいしき]に謝罪[しゃざい]しました。",
+     "fr": "Le président a présenté des excuses officielles pour l'accident.",
+     "en": "The president formally apologized for the accident.",
+     "es": "El presidente presentó disculpas oficiales por el accidente.",
+     "de": "Der Präsident hat sich für den Unfall offiziell entschuldigt.",
+     "it": "Il presidente ha presentato scuse ufficiali per l'incidente.",
+     "ru": "Президент компании официально принёс извинения за происшествие.",
+     "pl": "Prezes oficjalnie przeprosił za wypadek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.dairi",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "代理",
+   "ruby": "代理[だいり]",
+   "fr": "remplaçant, représentant (à la place de)",
+   "en": "deputy, proxy, acting on behalf of",
+   "es": "sustituto, representante (en nombre de)",
+   "de": "Vertretung, Stellvertreter",
+   "it": "sostituto, rappresentante (al posto di)",
+   "ru": "заместитель, представитель (вместо кого-то)",
+   "pl": "zastępca, przedstawiciel (w czyimś imieniu)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今日は部長の代理で参りました。",
+     "ruby": "今日[きょう]は部長[ぶちょう]の代理[だいり]で参[まい]りました。",
+     "fr": "Je viens aujourd'hui à la place du directeur.",
+     "en": "I'm here today on behalf of the department head.",
+     "es": "Hoy vengo en representación del director.",
+     "de": "Ich bin heute als Vertretung des Abteilungsleiters hier.",
+     "it": "Oggi sono qui al posto del direttore.",
+     "ru": "Сегодня я пришёл вместо начальника отдела.",
+     "pl": "Przychodzę dziś w zastępstwie dyrektora."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.soshiki",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "組織",
+   "ruby": "組織[そしき]",
+   "fr": "organisation, structure",
+   "en": "organization, structure",
+   "es": "organización, estructura",
+   "de": "Organisation, Struktur",
+   "it": "organizzazione, struttura",
+   "ru": "организация, структура",
+   "pl": "organizacja, struktura",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "会社の組織がわかる図を見せてもらいました。",
+     "ruby": "会社[かいしゃ]の組織[そしき]がわかる図[ず]を見[み]せてもらいました。",
+     "fr": "On m'a montré un schéma de l'organisation de l'entreprise.",
+     "en": "I was shown a chart of the company's organization.",
+     "es": "Me enseñaron un esquema de la organización de la empresa.",
+     "de": "Man hat mir ein Schaubild der Unternehmensstruktur gezeigt.",
+     "it": "Mi hanno mostrato uno schema dell'organizzazione dell'azienda.",
+     "ru": "Мне показали схему структуры компании.",
+     "pl": "Pokazano mi schemat struktury firmy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.setsuritsusuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "設立する",
+   "ruby": "設立[せつりつ]する",
+   "fr": "fonder, créer (une société)",
+   "en": "to establish, to found (a company)",
+   "es": "fundar, crear (una empresa)",
+   "de": "gründen (ein Unternehmen)",
+   "it": "fondare, costituire (una società)",
+   "ru": "основывать, учреждать (компанию)",
+   "pl": "założyć (firmę)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この会社は二十年前に設立されました。",
+     "ruby": "この会社[かいしゃ]は二十年前[にじゅうねんまえ]に設立[せつりつ]されました。",
+     "fr": "Cette société a été fondée il y a vingt ans.",
+     "en": "This company was founded twenty years ago.",
+     "es": "Esta empresa fue fundada hace veinte años.",
+     "de": "Diese Firma wurde vor zwanzig Jahren gegründet.",
+     "it": "Questa società è stata fondata venti anni fa.",
+     "ru": "Эта компания была основана двадцать лет назад.",
+     "pl": "Ta firma została założona dwadzieścia lat temu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.tanshinfunin",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "単身赴任",
+   "ruby": "単身赴任[たんしんふにん]",
+   "fr": "mutation professionnelle sans sa famille",
+   "en": "job posting away from one's family",
+   "es": "traslado laboral sin la familia",
+   "de": "berufliche Versetzung ohne Familie",
+   "it": "trasferimento di lavoro senza la famiglia",
+   "ru": "командировка без семьи (длительная)",
+   "pl": "delegacja służbowa bez rodziny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "父は大阪に単身赴任しています。",
+     "ruby": "父[ちち]は大阪[おおさか]に単身赴任[たんしんふにん]しています。",
+     "fr": "Mon père a été muté à Osaka et y vit seul, sans sa famille.",
+     "en": "My father was transferred to Osaka and lives there alone, away from his family.",
+     "es": "Mi padre fue trasladado a Osaka y vive allí solo, sin la familia.",
+     "de": "Mein Vater wurde nach Osaka versetzt und lebt dort allein, ohne die Familie.",
+     "it": "Mio padre è stato trasferito a Osaka e vive lì da solo, senza la famiglia.",
+     "ru": "Отца перевели в Осаку, и он живёт там один, без семьи.",
+     "pl": "Ojciec został przeniesiony do Osaki i mieszka tam sam, bez rodziny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.affaires-et-negociation.shijisuru",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "指示する",
+   "ruby": "指示[しじ]する",
+   "fr": "donner des instructions",
+   "en": "to give instructions",
+   "es": "dar instrucciones",
+   "de": "anweisen",
+   "it": "dare istruzioni",
+   "ru": "давать указания",
+   "pl": "wydawać polecenia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "部長は資料を作り直すように指示しました。",
+     "ruby": "部長[ぶちょう]は資料[しりょう]を作[つく]り直[なお]すように指示[しじ]しました。",
+     "fr": "Le directeur a demandé de refaire le dossier.",
+     "en": "The department head instructed us to redo the materials.",
+     "es": "El director dio instrucciones de rehacer el informe.",
+     "de": "Der Abteilungsleiter hat angewiesen, die Unterlagen neu zu erstellen.",
+     "it": "Il direttore ha chiesto di rifare il documento.",
+     "ru": "Начальник отдела велел переделать материалы.",
+     "pl": "Dyrektor polecił przygotować materiały od nowa."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.affaires-et-negociation.otesuuookakeshimasuga",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "お手数をおかけしますが",
+   "ruby": "お手数[てすう]をおかけしますが",
+   "fr": "désolé du dérangement, mais (formule professionnelle)",
+   "en": "sorry to trouble you, but (business phrase)",
+   "es": "perdone la molestia, pero (fórmula profesional)",
+   "de": "Entschuldigen Sie die Umstände, aber (Geschäftsformel)",
+   "it": "ci scusiamo per il disturbo, ma (formula professionale)",
+   "ru": "приносим извинения за беспокойство, но (деловая формула)",
+   "pl": "przepraszam za kłopot, ale (formuła grzecznościowa)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "お手数をおかけしますが、もう一度お送りください。",
+     "ruby": "お手数[てすう]をおかけしますが、もう一度[いちど]お送[おく]りください。",
+     "fr": "Désolé du dérangement, mais pourriez-vous le renvoyer ?",
+     "en": "Sorry to trouble you, but could you send it once more?",
+     "es": "Perdone la molestia, pero ¿podría enviarlo de nuevo?",
+     "de": "Entschuldigen Sie die Umstände, aber schicken Sie es bitte noch einmal.",
+     "it": "Ci scusiamo per il disturbo, ma potrebbe inviarlo di nuovo?",
+     "ru": "Простите за беспокойство, но не могли бы вы отправить ещё раз?",
+     "pl": "Przepraszam za kłopot, ale proszę przesłać to jeszcze raz."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.affaires-et-negociation.goryoushoukudasai",
+   "level": "B2",
+   "tags": [
+    "theme:affaires-et-negociation"
+   ],
+   "text": "ご了承ください",
+   "ruby": "ご了承[りょうしょう]ください",
+   "fr": "nous vous remercions de votre compréhension",
+   "en": "please understand, we ask for your understanding",
+   "es": "le agradecemos su comprensión",
+   "de": "wir bitten um Ihr Verständnis",
+   "it": "la ringraziamo per la comprensione",
+   "ru": "просим отнестись с пониманием",
+   "pl": "prosimy o wyrozumiałość",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "売り切れの場合もありますので、ご了承ください。",
+     "ruby": "売[う]り切[き]れの場合[ばあい]もありますので、ご了承[りょうしょう]ください。",
+     "fr": "L'article peut être épuisé ; merci de votre compréhension.",
+     "en": "It may be sold out, so we ask for your understanding.",
+     "es": "Puede que el artículo se agote; le agradecemos su comprensión.",
+     "de": "Der Artikel kann ausverkauft sein, wir bitten um Ihr Verständnis.",
+     "it": "L'articolo potrebbe essere esaurito; la ringraziamo per la comprensione.",
+     "ru": "Товар может быть распродан, просим отнестись с пониманием.",
+     "pl": "Towar może się wyczerpać, prosimy o wyrozumiałość."
+    }
+   ]
+  }
+ ]
 }

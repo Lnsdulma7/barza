@@ -1,1020 +1,1560 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.c1.sciences-et-techniques-avancees",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Sciences et techniques avancées",
-      "en": "Advanced science and technology"
-    },
-    "level": "C1",
-    "tags": [
-      "theme:sciences-et-techniques-avancees"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées C1 (japonais standard). C1 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.c1.sciences-et-techniques-avancees",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Sciences et techniques avancées",
+   "en": "Advanced science and technology"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.kasetsu",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "仮説",
-      "ruby": "仮説[かせつ]",
-      "fr": "hypothèse",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "実験の結果は、最初に立てた仮説と一致しませんでした。",
-          "ruby": "実験[じっけん]の結果[けっか]は、最初[さいしょ]に立[た]てた仮説[かせつ]と一致[いっち]しませんでした。",
-          "fr": "Les résultats de l'expérience ne concordaient pas avec l'hypothèse de départ."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.kenshousuru",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "検証する",
-      "ruby": "検証[けんしょう]する",
-      "fr": "vérifier, mettre à l'épreuve",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "新しい薬の効果を検証するには、多くのデータが必要です。",
-          "ruby": "新[あたら]しい薬[くすり]の効果[こうか]を検証[けんしょう]するには、多[おお]くのデータが必要[ひつよう]です。",
-          "fr": "Il faut beaucoup de données pour vérifier l'efficacité d'un nouveau médicament."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.jisshousuru",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "実証する",
-      "ruby": "実証[じっしょう]する",
-      "fr": "démontrer (par les faits)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "地球が自転していることは、振り子の実験で実証されました。",
-          "ruby": "地球[ちきゅう]が自転[じてん]していることは、振[ふ]り子[こ]の実験[じっけん]で実証[じっしょう]されました。",
-          "fr": "La rotation de la Terre a été démontrée par l'expérience du pendule."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.soutaiseiriron",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "相対性理論",
-      "ruby": "相対性理論[そうたいせいりろん]",
-      "fr": "théorie de la relativité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "アインシュタインの相対性理論は、時間と空間の見方を変えました。",
-          "ruby": "アインシュタインの相対性理論[そうたいせいりろん]は、時間[じかん]と空間[くうかん]の見方[みかた]を変[か]えました。",
-          "fr": "La théorie de la relativité d'Einstein a changé notre conception du temps et de l'espace."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.soryuushi",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "素粒子",
-      "ruby": "素粒子[そりゅうし]",
-      "fr": "particule élémentaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "電子は、それ以上分けられない素粒子だと考えられています。",
-          "ruby": "電子[でんし]は、それ以上[いじょう]分[わ]けられない素粒子[そりゅうし]だと考[かんが]えられています。",
-          "fr": "On considère que l'électron est une particule élémentaire, indivisible."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.bunshi",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "分子",
-      "ruby": "分子[ぶんし]",
-      "fr": "molécule",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "水の分子は、水素二つと酸素一つからできています。",
-          "ruby": "水[みず]の分子[ぶんし]は、水素[すいそ]二[ふた]つと酸素[さんそ]一[ひと]つからできています。",
-          "fr": "La molécule d'eau est formée de deux atomes d'hydrogène et d'un atome d'oxygène."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.kakuyuugou",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "核融合",
-      "ruby": "核融合[かくゆうごう]",
-      "fr": "fusion nucléaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "太陽が輝くのは、中心で核融合が起きているからです。",
-          "ruby": "太陽[たいよう]が輝[かがや]くのは、中心[ちゅうしん]で核融合[かくゆうごう]が起[お]きているからです。",
-          "fr": "Si le Soleil brille, c'est que des réactions de fusion nucléaire se produisent en son centre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.inryoku",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "引力",
-      "ruby": "引力[いんりょく]",
-      "fr": "force d'attraction, gravitation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "海の満ち引きは、主に月の引力によって起こります。",
-          "ruby": "海[うみ]の満[み]ち引[ひ]きは、主[おも]に月[つき]の引力[いんりょく]によって起[お]こります。",
-          "fr": "Les marées sont principalement dues à l'attraction de la Lune."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.kansei",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "慣性",
-      "ruby": "慣性[かんせい]",
-      "fr": "inertie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "急ブレーキで体が前に倒れるのは、慣性が働くからです。",
-          "ruby": "急[きゅう]ブレーキで体[からだ]が前[まえ]に倒[たお]れるのは、慣性[かんせい]が働[はたら]くからです。",
-          "fr": "Si le corps bascule vers l'avant lors d'un freinage brusque, c'est sous l'effet de l'inertie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.enshinryoku",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "遠心力",
-      "ruby": "遠心力[えんしんりょく]",
-      "fr": "force centrifuge",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "洗濯機は遠心力を利用して脱水します。",
-          "ruby": "洗濯機[せんたくき]は遠心力[えんしんりょく]を利用[りよう]して脱水[だっすい]します。",
-          "fr": "La machine à laver essore le linge grâce à la force centrifuge."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.shinkuu",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "真空",
-      "ruby": "真空[しんくう]",
-      "fr": "vide (physique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "真空の中では、音は伝わりません。",
-          "ruby": "真空[しんくう]の中[なか]では、音[おと]は伝[つた]わりません。",
-          "fr": "Le son ne se propage pas dans le vide."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.angou",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "暗号",
-      "ruby": "暗号[あんごう]",
-      "fr": "code secret, chiffre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "敵の暗号を解読したことが、戦争の流れを変えました。",
-          "ruby": "敵[てき]の暗号[あんごう]を解読[かいどく]したことが、戦争[せんそう]の流[なが]れを変[か]えました。",
-          "fr": "Le déchiffrement du code ennemi a changé le cours de la guerre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.enzan",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "演算",
-      "ruby": "演算[えんざん]",
-      "fr": "calcul, opération (informatique, mathématique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "このチップは、一秒間に何兆回もの演算を行えます。",
-          "ruby": "このチップは、一秒間[いちびょうかん]に何兆回[なんちょうかい]もの演算[えんざん]を行[おこな]えます。",
-          "fr": "Cette puce peut effectuer plusieurs milliers de milliards d'opérations par seconde."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.bibun",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "微分",
-      "ruby": "微分[びぶん]",
-      "fr": "dérivation, calcul différentiel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "速度は、位置を時間で微分すると求められます。",
-          "ruby": "速度[そくど]は、位置[いち]を時間[じかん]で微分[びぶん]すると求[もと]められます。",
-          "fr": "On obtient la vitesse en dérivant la position par rapport au temps."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.houteishiki",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "方程式",
-      "ruby": "方程式[ほうていしき]",
-      "fr": "équation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "数学の試験で、最後の方程式だけ解けませんでした。",
-          "ruby": "数学[すうがく]の試験[しけん]で、最後[さいご]の方程式[ほうていしき]だけ解[と]けませんでした。",
-          "fr": "À l'examen de maths, il n'y a que la dernière équation que je n'ai pas su résoudre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.kakuritsu",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "確率",
-      "ruby": "確率[かくりつ]",
-      "fr": "probabilité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "さいころを一回振って六が出る確率は、六分の一です。",
-          "ruby": "さいころを一回[いっかい]振[ふ]って六[ろく]が出[で]る確率[かくりつ]は、六分[ろくぶん]の一[いち]です。",
-          "fr": "La probabilité d'obtenir un six en lançant un dé une fois est d'un sixième."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.kikagaku",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "幾何学",
-      "ruby": "幾何学[きかがく]",
-      "fr": "géométrie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "古代エジプトでは、土地の測量のために幾何学が発達しました。",
-          "ruby": "古代[こだい]エジプトでは、土地[とち]の測量[そくりょう]のために幾何学[きかがく]が発達[はったつ]しました。",
-          "fr": "Dans l'Égypte antique, la géométrie s'est développée pour les besoins de l'arpentage."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.teiri",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "定理",
-      "ruby": "定理[ていり]",
-      "fr": "théorème",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "三平方の定理は、直角三角形の辺の関係を示します。",
-          "ruby": "三平方[さんへいほう]の定理[ていり]は、直角三角形[ちょっかくさんかくけい]の辺[へん]の関係[かんけい]を示[しめ]します。",
-          "fr": "Le théorème de Pythagore établit la relation entre les côtés d'un triangle rectangle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.idenshi",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "遺伝子",
-      "ruby": "遺伝子[いでんし]",
-      "fr": "gène",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "目の色には、複数の遺伝子が関係しています。",
-          "ruby": "目[め]の色[いろ]には、複数[ふくすう]の遺伝子[いでんし]が関係[かんけい]しています。",
-          "fr": "Plusieurs gènes interviennent dans la couleur des yeux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.senshokutai",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "染色体",
-      "ruby": "染色体[せんしょくたい]",
-      "fr": "chromosome",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "人の細胞には、普通四十六本の染色体があります。",
-          "ruby": "人[ひと]の細胞[さいぼう]には、普通[ふつう]四十六本[よんじゅうろっぽん]の染色体[せんしょくたい]があります。",
-          "fr": "Une cellule humaine contient normalement 46 chromosomes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.totsuzenheni",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "突然変異",
-      "ruby": "突然変異[とつぜんへんい]",
-      "fr": "mutation (génétique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この白い花は、突然変異によって生まれた品種です。",
-          "ruby": "この白[しろ]い花[はな]は、突然変異[とつぜんへんい]によって生[う]まれた品種[ひんしゅ]です。",
-          "fr": "Cette fleur blanche est une variété issue d'une mutation."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.kouso",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "酵素",
-      "ruby": "酵素[こうそ]",
-      "fr": "enzyme",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "唾液に含まれる酵素は、でんぷんを分解します。",
-          "ruby": "唾液[だえき]に含[ふく]まれる酵素[こうそ]は、でんぷんを分解[ぶんかい]します。",
-          "fr": "Une enzyme contenue dans la salive décompose l'amidon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.shokubai",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "触媒",
-      "ruby": "触媒[しょくばい]",
-      "fr": "catalyseur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "触媒を加えると、化学反応の速度が上がります。",
-          "ruby": "触媒[しょくばい]を加[くわ]えると、化学反応[かがくはんのう]の速度[そくど]が上[あ]がります。",
-          "fr": "L'ajout d'un catalyseur accélère la réaction chimique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.kagoubutsu",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "化合物",
-      "ruby": "化合物[かごうぶつ]",
-      "fr": "composé chimique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "塩は、ナトリウムと塩素の化合物です。",
-          "ruby": "塩[しお]は、ナトリウムと塩素[えんそ]の化合物[かごうぶつ]です。",
-          "fr": "Le sel est un composé de sodium et de chlore."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.kesshou",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "結晶",
-      "ruby": "結晶[けっしょう]",
-      "fr": "cristal ; fruit (d'efforts)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "顕微鏡で見た雪の結晶は、驚くほど美しかったです。",
-          "ruby": "顕微鏡[けんびきょう]で見[み]た雪[ゆき]の結晶[けっしょう]は、驚[おどろ]くほど美[うつく]しかったです。",
-          "fr": "Vus au microscope, les cristaux de neige étaient d'une beauté étonnante."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.sankasuru",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "酸化する",
-      "ruby": "酸化[さんか]する",
-      "fr": "s'oxyder",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "りんごを切って置いておくと、表面が酸化して茶色くなります。",
-          "ruby": "りんごを切[き]って置[お]いておくと、表面[ひょうめん]が酸化[さんか]して茶色[ちゃいろ]くなります。",
-          "fr": "Quand on laisse une pomme coupée à l'air, sa surface s'oxyde et brunit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.futten",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "沸点",
-      "ruby": "沸点[ふってん]",
-      "fr": "point d'ébullition",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "高い山の上では、水の沸点が百度より低くなります。",
-          "ruby": "高[たか]い山[やま]の上[うえ]では、水[みず]の沸点[ふってん]が百度[ひゃくど]より低[ひく]くなります。",
-          "fr": "En haute montagne, l'eau bout à moins de cent degrés."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.houwa",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "飽和",
-      "ruby": "飽和[ほうわ]",
-      "fr": "saturation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "スマートフォンの市場は、すでに飽和に達したと言われています。",
-          "ruby": "スマートフォンの市場[しじょう]は、すでに飽和[ほうわ]に達[たっ]したと言[い]われています。",
-          "fr": "On dit que le marché des smartphones est déjà arrivé à saturation."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.shintousuru",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "浸透する",
-      "ruby": "浸透[しんとう]する",
-      "fr": "s'infiltrer, pénétrer ; se répandre (idée)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "雨水はゆっくりと地下に浸透していきます。",
-          "ruby": "雨水[あまみず]はゆっくりと地下[ちか]に浸透[しんとう]していきます。",
-          "fr": "L'eau de pluie s'infiltre lentement dans le sous-sol."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.kaisekisuru",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "解析する",
-      "ruby": "解析[かいせき]する",
-      "fr": "analyser (des données, un signal)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "防犯カメラの映像を解析して、犯人の逃走経路を特定しました。",
-          "ruby": "防犯[ぼうはん]カメラの映像[えいぞう]を解析[かいせき]して、犯人[はんにん]の逃走経路[とうそうけいろ]を特定[とくてい]しました。",
-          "fr": "En analysant les images de vidéosurveillance, on a reconstitué l'itinéraire de fuite du coupable."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.kansoku",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "観測",
-      "ruby": "観測[かんそく]",
-      "fr": "observation (scientifique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "空気が乾燥した高地は、星の観測に適しています。",
-          "ruby": "空気[くうき]が乾燥[かんそう]した高地[こうち]は、星[ほし]の観測[かんそく]に適[てき]しています。",
-          "fr": "Les hauts plateaux à l'air sec se prêtent bien à l'observation des étoiles."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.wakusei",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "惑星",
-      "ruby": "惑星[わくせい]",
-      "fr": "planète",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "木星は、太陽系で最も大きい惑星です。",
-          "ruby": "木星[もくせい]は、太陽系[たいようけい]で最[もっと]も大[おお]きい惑星[わくせい]です。",
-          "fr": "Jupiter est la plus grande planète du système solaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.tansaki",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "探査機",
-      "ruby": "探査機[たんさき]",
-      "fr": "sonde spatiale",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本の探査機が、小惑星の砂を地球に持ち帰りました。",
-          "ruby": "日本[にほん]の探査機[たんさき]が、小惑星[しょうわくせい]の砂[すな]を地球[ちきゅう]に持[も]ち帰[かえ]りました。",
-          "fr": "Une sonde japonaise a rapporté sur Terre du sable d'un astéroïde."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.baiyousuru",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "培養する",
-      "ruby": "培養[ばいよう]する",
-      "fr": "cultiver (des cellules, des bactéries)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "研究室では、特別な容器で菌を培養しています。",
-          "ruby": "研究室[けんきゅうしつ]では、特別[とくべつ]な容器[ようき]で菌[きん]を培養[ばいよう]しています。",
-          "fr": "Au laboratoire, nous cultivons des bactéries dans des récipients spéciaux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.chuushutsusuru",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "抽出する",
-      "ruby": "抽出[ちゅうしゅつ]する",
-      "fr": "extraire ; prélever (un échantillon)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この香水には、バラの花から抽出した油が使われています。",
-          "ruby": "この香水[こうすい]には、バラの花[はな]から抽出[ちゅうしゅつ]した油[あぶら]が使[つか]われています。",
-          "fr": "Ce parfum contient une huile extraite de roses."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.seido",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "精度",
-      "ruby": "精度[せいど]",
-      "fr": "précision, exactitude",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "天気予報の精度は年々向上しています。",
-          "ruby": "天気予報[てんきよほう]の精度[せいど]は年々[ねんねん]向上[こうじょう]しています。",
-          "fr": "La précision des prévisions météo s'améliore d'année en année."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.gosa",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "誤差",
-      "ruby": "誤差[ごさ]",
-      "fr": "marge d'erreur, écart",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "どんなに正確に測っても、多少の誤差は避けられません。",
-          "ruby": "どんなに正確[せいかく]に測[はか]っても、多少[たしょう]の誤差[ごさ]は避[さ]けられません。",
-          "fr": "Si exactes que soient les mesures, un léger écart est inévitable."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.hiyakuteki",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "飛躍的",
-      "ruby": "飛躍的[ひやくてき]",
-      "fr": "fulgurant, spectaculaire (progrès)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "計算機の性能は、この半世紀で飛躍的に向上しました。",
-          "ruby": "計算機[けいさんき]の性能[せいのう]は、この半世紀[はんせいき]で飛躍的[ひやくてき]に向上[こうじょう]しました。",
-          "fr": "Les performances des ordinateurs ont fait un bond spectaculaire en un demi-siècle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.houshasen",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "放射線",
-      "ruby": "放射線[ほうしゃせん]",
-      "fr": "rayonnements ionisants, radiations",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "病院の検査室の壁は、放射線を通さない材料で作られています。",
-          "ruby": "病院[びょういん]の検査室[けんさしつ]の壁[かべ]は、放射線[ほうしゃせん]を通[とお]さない材料[ざいりょう]で作[つく]られています。",
-          "fr": "Les murs de la salle d'examen de l'hôpital sont faits d'un matériau qui arrête les radiations."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.bouchousuru",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "膨張する",
-      "ruby": "膨張[ぼうちょう]する",
-      "fr": "se dilater, gonfler, être en expansion",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "空気は、温めると膨張して軽くなります。",
-          "ruby": "空気[くうき]は、温[あたた]めると膨張[ぼうちょう]して軽[かる]くなります。",
-          "fr": "Quand on chauffe l'air, il se dilate et devient plus léger."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.kaimeisuru",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "解明する",
-      "ruby": "解明[かいめい]する",
-      "fr": "élucider",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "渡り鳥が道に迷わない理由は、まだ完全には解明されていません。",
-          "ruby": "渡[わた]り鳥[どり]が道[みち]に迷[まよ]わない理由[りゆう]は、まだ完全[かんぜん]には解明[かいめい]されていません。",
-          "fr": "On n'a pas encore entièrement élucidé pourquoi les oiseaux migrateurs ne se perdent pas."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.urazukeru",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "裏付ける",
-      "ruby": "裏付[うらづ]ける",
-      "fr": "étayer, corroborer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この化石は、大陸がかつてつながっていたという説を裏付けています。",
-          "ruby": "この化石[かせき]は、大陸[たいりく]がかつてつながっていたという説[せつ]を裏付[うらづ]けています。",
-          "fr": "Ce fossile étaye la thèse selon laquelle les continents étaient autrefois réunis."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.genso",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "元素",
-      "ruby": "元素[げんそ]",
-      "fr": "élément chimique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "水素は、宇宙で最も多く存在する元素です。",
-          "ruby": "水素[すいそ]は、宇宙[うちゅう]で最[もっと]も多[おお]く存在[そんざい]する元素[げんそ]です。",
-          "fr": "L'hydrogène est l'élément le plus abondant de l'univers."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.hangenki",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "半減期",
-      "ruby": "半減期[はんげんき]",
-      "fr": "demi-vie, période radioactive",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "炭素十四の半減期は、約五千七百年です。",
-          "ruby": "炭素十四[たんそじゅうよん]の半減期[はんげんき]は、約五千七百年[やくごせんななひゃくねん]です。",
-          "fr": "La demi-vie du carbone 14 est d'environ 5 700 ans."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-techniques-avancees.toppakou",
-      "level": "C1",
-      "tags": [
-        "theme:sciences-et-techniques-avancees"
-      ],
-      "text": "突破口",
-      "ruby": "突破口[とっぱこう]",
-      "fr": "percée, voie pour débloquer une situation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "若手研究者の発想が、長年の難問を解く突破口になりました。",
-          "ruby": "若手研究者[わかてけんきゅうしゃ]の発想[はっそう]が、長年[ながねん]の難問[なんもん]を解[と]く突破口[とっぱこう]になりました。",
-          "fr": "L'idée d'un jeune chercheur a ouvert la voie à la résolution d'un problème de longue date."
-        }
-      ]
-    }
+  "level": "C1",
+  "tags": [
+   "theme:sciences-et-techniques-avancees"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées C1 (japonais standard). C1 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.kasetsu",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "仮説",
+   "ruby": "仮説[かせつ]",
+   "fr": "hypothèse",
+   "en": "hypothesis",
+   "es": "hipótesis",
+   "de": "Hypothese",
+   "it": "ipotesi",
+   "ru": "гипотеза",
+   "pl": "hipoteza",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "実験の結果は、最初に立てた仮説と一致しませんでした。",
+     "ruby": "実験[じっけん]の結果[けっか]は、最初[さいしょ]に立[た]てた仮説[かせつ]と一致[いっち]しませんでした。",
+     "fr": "Les résultats de l'expérience ne concordaient pas avec l'hypothèse de départ.",
+     "en": "The experimental results did not match the initial hypothesis.",
+     "es": "Los resultados del experimento no concordaban con la hipótesis de partida.",
+     "de": "Die Ergebnisse des Experiments stimmten nicht mit der anfänglichen Hypothese überein.",
+     "it": "I risultati dell'esperimento non concordavano con l'ipotesi iniziale.",
+     "ru": "Результаты эксперимента не совпали с исходной гипотезой.",
+     "pl": "Wyniki eksperymentu nie zgadzały się z postawioną na początku hipotezą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.kenshousuru",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "検証する",
+   "ruby": "検証[けんしょう]する",
+   "fr": "vérifier, mettre à l'épreuve",
+   "en": "to verify, to put to the test",
+   "es": "verificar, poner a prueba",
+   "de": "überprüfen, auf die Probe stellen",
+   "it": "verificare, mettere alla prova",
+   "ru": "проверять, испытывать",
+   "pl": "zweryfikować, poddać próbie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "新しい薬の効果を検証するには、多くのデータが必要です。",
+     "ruby": "新[あたら]しい薬[くすり]の効果[こうか]を検証[けんしょう]するには、多[おお]くのデータが必要[ひつよう]です。",
+     "fr": "Il faut beaucoup de données pour vérifier l'efficacité d'un nouveau médicament.",
+     "en": "Much data is needed to verify the effectiveness of a new drug.",
+     "es": "Hacen falta muchos datos para verificar la eficacia de un nuevo medicamento.",
+     "de": "Um die Wirksamkeit eines neuen Medikaments zu überprüfen, braucht man viele Daten.",
+     "it": "Servono molti dati per verificare l'efficacia di un nuovo farmaco.",
+     "ru": "Для проверки эффективности нового лекарства нужно много данных.",
+     "pl": "Do zweryfikowania skuteczności nowego leku potrzeba wielu danych."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.jisshousuru",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "実証する",
+   "ruby": "実証[じっしょう]する",
+   "fr": "démontrer (par les faits)",
+   "en": "to demonstrate (through facts)",
+   "es": "demostrar (con los hechos)",
+   "de": "nachweisen (durch Tatsachen)",
+   "it": "dimostrare (con i fatti)",
+   "ru": "доказывать (на практике)",
+   "pl": "wykazać (na podstawie faktów)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "地球が自転していることは、振り子の実験で実証されました。",
+     "ruby": "地球[ちきゅう]が自転[じてん]していることは、振[ふ]り子[こ]の実験[じっけん]で実証[じっしょう]されました。",
+     "fr": "La rotation de la Terre a été démontrée par l'expérience du pendule.",
+     "en": "The Earth's rotation was demonstrated by the pendulum experiment.",
+     "es": "La rotación de la Tierra fue demostrada mediante el experimento del péndulo.",
+     "de": "Die Erdrotation wurde durch das Pendelexperiment nachgewiesen.",
+     "it": "La rotazione della Terra è stata dimostrata con l'esperimento del pendolo.",
+     "ru": "Вращение Земли было доказано опытом с маятником.",
+     "pl": "Obrót Ziemi wokół własnej osi wykazano za pomocą doświadczenia z wahadłem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.soutaiseiriron",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "相対性理論",
+   "ruby": "相対性理論[そうたいせいりろん]",
+   "fr": "théorie de la relativité",
+   "en": "theory of relativity",
+   "es": "teoría de la relatividad",
+   "de": "Relativitätstheorie",
+   "it": "teoria della relatività",
+   "ru": "теория относительности",
+   "pl": "teoria względności",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "アインシュタインの相対性理論は、時間と空間の見方を変えました。",
+     "ruby": "アインシュタインの相対性理論[そうたいせいりろん]は、時間[じかん]と空間[くうかん]の見方[みかた]を変[か]えました。",
+     "fr": "La théorie de la relativité d'Einstein a changé notre conception du temps et de l'espace.",
+     "en": "Einstein's theory of relativity changed how we view time and space.",
+     "es": "La teoría de la relatividad de Einstein cambió nuestra concepción del tiempo y del espacio.",
+     "de": "Einsteins Relativitätstheorie hat unsere Sicht auf Zeit und Raum verändert.",
+     "it": "La teoria della relatività di Einstein ha cambiato il nostro modo di concepire tempo e spazio.",
+     "ru": "Теория относительности Эйнштейна изменила наши взгляды на время и пространство.",
+     "pl": "Teoria względności Einsteina zmieniła nasze spojrzenie na czas i przestrzeń."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.soryuushi",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "素粒子",
+   "ruby": "素粒子[そりゅうし]",
+   "fr": "particule élémentaire",
+   "en": "elementary particle",
+   "es": "partícula elemental",
+   "de": "Elementarteilchen",
+   "it": "particella elementare",
+   "ru": "элементарная частица",
+   "pl": "cząstka elementarna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "電子は、それ以上分けられない素粒子だと考えられています。",
+     "ruby": "電子[でんし]は、それ以上[いじょう]分[わ]けられない素粒子[そりゅうし]だと考[かんが]えられています。",
+     "fr": "On considère que l'électron est une particule élémentaire, indivisible.",
+     "en": "The electron is thought to be an elementary particle that cannot be divided further.",
+     "es": "Se considera que el electrón es una partícula elemental, indivisible.",
+     "de": "Das Elektron gilt als Elementarteilchen, das sich nicht weiter teilen lässt.",
+     "it": "Si ritiene che l'elettrone sia una particella elementare, indivisibile.",
+     "ru": "Считается, что электрон — элементарная частица, которую нельзя разделить.",
+     "pl": "Uważa się, że elektron jest cząstką elementarną, której nie można dalej podzielić."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.bunshi",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "分子",
+   "ruby": "分子[ぶんし]",
+   "fr": "molécule",
+   "en": "molecule",
+   "es": "molécula",
+   "de": "Molekül",
+   "it": "molecola",
+   "ru": "молекула",
+   "pl": "cząsteczka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "水の分子は、水素二つと酸素一つからできています。",
+     "ruby": "水[みず]の分子[ぶんし]は、水素[すいそ]二[ふた]つと酸素[さんそ]一[ひと]つからできています。",
+     "fr": "La molécule d'eau est formée de deux atomes d'hydrogène et d'un atome d'oxygène.",
+     "en": "A water molecule is made of two hydrogen atoms and one oxygen atom.",
+     "es": "La molécula de agua está formada por dos átomos de hidrógeno y uno de oxígeno.",
+     "de": "Ein Wassermolekül besteht aus zwei Wasserstoffatomen und einem Sauerstoffatom.",
+     "it": "La molecola d'acqua è formata da due atomi di idrogeno e uno di ossigeno.",
+     "ru": "Молекула воды состоит из двух атомов водорода и одного атома кислорода.",
+     "pl": "Cząsteczka wody składa się z dwóch atomów wodoru i jednego atomu tlenu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.kakuyuugou",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "核融合",
+   "ruby": "核融合[かくゆうごう]",
+   "fr": "fusion nucléaire",
+   "en": "nuclear fusion",
+   "es": "fusión nuclear",
+   "de": "Kernfusion",
+   "it": "fusione nucleare",
+   "ru": "ядерный синтез",
+   "pl": "fuzja jądrowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "太陽が輝くのは、中心で核融合が起きているからです。",
+     "ruby": "太陽[たいよう]が輝[かがや]くのは、中心[ちゅうしん]で核融合[かくゆうごう]が起[お]きているからです。",
+     "fr": "Si le Soleil brille, c'est que des réactions de fusion nucléaire se produisent en son centre.",
+     "en": "The Sun shines because nuclear fusion is taking place at its center.",
+     "es": "El Sol brilla porque en su centro se producen reacciones de fusión nuclear.",
+     "de": "Die Sonne leuchtet, weil in ihrem Zentrum Kernfusionsreaktionen ablaufen.",
+     "it": "Il Sole brilla perché al suo centro avvengono reazioni di fusione nucleare.",
+     "ru": "Солнце светит потому, что в его центре идут реакции ядерного синтеза.",
+     "pl": "Słońce świeci, ponieważ w jego centrum zachodzą reakcje fuzji jądrowej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.inryoku",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "引力",
+   "ruby": "引力[いんりょく]",
+   "fr": "force d'attraction, gravitation",
+   "en": "attractive force, gravitation",
+   "es": "fuerza de atracción, gravitación",
+   "de": "Anziehungskraft, Gravitation",
+   "it": "forza di attrazione, gravitazione",
+   "ru": "сила притяжения, гравитация",
+   "pl": "siła przyciągania, grawitacja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "海の満ち引きは、主に月の引力によって起こります。",
+     "ruby": "海[うみ]の満[み]ち引[ひ]きは、主[おも]に月[つき]の引力[いんりょく]によって起[お]こります。",
+     "fr": "Les marées sont principalement dues à l'attraction de la Lune.",
+     "en": "Tides are mainly caused by the Moon's gravitational pull.",
+     "es": "Las mareas se deben principalmente a la atracción de la Luna.",
+     "de": "Die Gezeiten entstehen hauptsächlich durch die Anziehungskraft des Mondes.",
+     "it": "Le maree sono dovute principalmente all'attrazione della Luna.",
+     "ru": "Приливы и отливы возникают главным образом из-за притяжения Луны.",
+     "pl": "Pływy morskie są spowodowane głównie przyciąganiem Księżyca."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.kansei",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "慣性",
+   "ruby": "慣性[かんせい]",
+   "fr": "inertie",
+   "en": "inertia",
+   "es": "inercia",
+   "de": "Trägheit",
+   "it": "inerzia",
+   "ru": "инерция",
+   "pl": "bezwładność",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "急ブレーキで体が前に倒れるのは、慣性が働くからです。",
+     "ruby": "急[きゅう]ブレーキで体[からだ]が前[まえ]に倒[たお]れるのは、慣性[かんせい]が働[はたら]くからです。",
+     "fr": "Si le corps bascule vers l'avant lors d'un freinage brusque, c'est sous l'effet de l'inertie.",
+     "en": "When your body lurches forward during sudden braking, it is because of inertia.",
+     "es": "Si el cuerpo se inclina hacia delante en una frenada brusca, es por efecto de la inercia.",
+     "de": "Dass der Körper bei einer Vollbremsung nach vorn kippt, liegt an der Trägheit.",
+     "it": "Se il corpo si sbilancia in avanti in caso di frenata brusca, è per effetto dell'inerzia.",
+     "ru": "Тело наклоняется вперёд при резком торможении под действием инерции.",
+     "pl": "Ciało przechyla się do przodu przy gwałtownym hamowaniu pod wpływem bezwładności."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.enshinryoku",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "遠心力",
+   "ruby": "遠心力[えんしんりょく]",
+   "fr": "force centrifuge",
+   "en": "centrifugal force",
+   "es": "fuerza centrífuga",
+   "de": "Zentrifugalkraft",
+   "it": "forza centrifuga",
+   "ru": "центробежная сила",
+   "pl": "siła odśrodkowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "洗濯機は遠心力を利用して脱水します。",
+     "ruby": "洗濯機[せんたくき]は遠心力[えんしんりょく]を利用[りよう]して脱水[だっすい]します。",
+     "fr": "La machine à laver essore le linge grâce à la force centrifuge.",
+     "en": "The washing machine spins out water using centrifugal force.",
+     "es": "La lavadora centrifuga la ropa gracias a la fuerza centrífuga.",
+     "de": "Die Waschmaschine schleudert die Wäsche mithilfe der Zentrifugalkraft.",
+     "it": "La lavatrice strizza il bucato sfruttando la forza centrifuga.",
+     "ru": "Стиральная машина отжимает бельё за счёт центробежной силы.",
+     "pl": "Pralka odwirowuje pranie dzięki sile odśrodkowej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.shinkuu",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "真空",
+   "ruby": "真空[しんくう]",
+   "fr": "vide (physique)",
+   "en": "vacuum",
+   "es": "vacío (físico)",
+   "de": "Vakuum",
+   "it": "vuoto (fisico)",
+   "ru": "вакуум",
+   "pl": "próżnia (fizyczna)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "真空の中では、音は伝わりません。",
+     "ruby": "真空[しんくう]の中[なか]では、音[おと]は伝[つた]わりません。",
+     "fr": "Le son ne se propage pas dans le vide.",
+     "en": "Sound does not travel in a vacuum.",
+     "es": "El sonido no se propaga en el vacío.",
+     "de": "Im Vakuum breitet sich Schall nicht aus.",
+     "it": "Nel vuoto il suono non si propaga.",
+     "ru": "В вакууме звук не распространяется.",
+     "pl": "W próżni dźwięk się nie rozchodzi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.angou",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "暗号",
+   "ruby": "暗号[あんごう]",
+   "fr": "code secret, chiffre",
+   "en": "secret code, cipher",
+   "es": "código secreto, cifra",
+   "de": "Geheimcode, Chiffre",
+   "it": "codice segreto, cifrario",
+   "ru": "шифр, тайный код",
+   "pl": "szyfr, kod tajny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "敵の暗号を解読したことが、戦争の流れを変えました。",
+     "ruby": "敵[てき]の暗号[あんごう]を解読[かいどく]したことが、戦争[せんそう]の流[なが]れを変[か]えました。",
+     "fr": "Le déchiffrement du code ennemi a changé le cours de la guerre.",
+     "en": "Breaking the enemy's code changed the course of the war.",
+     "es": "Descifrar el código enemigo cambió el curso de la guerra.",
+     "de": "Die Entschlüsselung des feindlichen Codes veränderte den Lauf des Krieges.",
+     "it": "La decifrazione del codice nemico ha cambiato il corso della guerra.",
+     "ru": "Расшифровка вражеского шифра изменила ход войны.",
+     "pl": "Złamanie wrogiego szyfru zmieniło bieg wojny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.enzan",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "演算",
+   "ruby": "演算[えんざん]",
+   "fr": "calcul, opération (informatique, mathématique)",
+   "en": "calculation, operation (computing, mathematics)",
+   "es": "cálculo, operación (informática, matemática)",
+   "de": "Berechnung, Operation (Informatik, Mathematik)",
+   "it": "calcolo, operazione (informatica, matematica)",
+   "ru": "вычисление, операция (в информатике, математике)",
+   "pl": "obliczenie, operacja (informatyczna, matematyczna)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "このチップは、一秒間に何兆回もの演算を行えます。",
+     "ruby": "このチップは、一秒間[いちびょうかん]に何兆回[なんちょうかい]もの演算[えんざん]を行[おこな]えます。",
+     "fr": "Cette puce peut effectuer plusieurs milliers de milliards d'opérations par seconde.",
+     "en": "This chip can perform several trillion operations per second.",
+     "es": "Este chip puede efectuar varios billones de operaciones por segundo.",
+     "de": "Dieser Chip kann pro Sekunde mehrere Billionen Rechenoperationen ausführen.",
+     "it": "Questo chip può eseguire diverse migliaia di miliardi di operazioni al secondo.",
+     "ru": "Этот чип может выполнять несколько триллионов операций в секунду.",
+     "pl": "Ten układ potrafi wykonać kilka bilionów operacji na sekundę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.bibun",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "微分",
+   "ruby": "微分[びぶん]",
+   "fr": "dérivation, calcul différentiel",
+   "en": "differentiation, differential calculus",
+   "es": "derivación, cálculo diferencial",
+   "de": "Ableitung, Differentialrechnung",
+   "it": "derivazione, calcolo differenziale",
+   "ru": "дифференцирование, дифференциальное исчисление",
+   "pl": "różniczkowanie, rachunek różniczkowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "速度は、位置を時間で微分すると求められます。",
+     "ruby": "速度[そくど]は、位置[いち]を時間[じかん]で微分[びぶん]すると求[もと]められます。",
+     "fr": "On obtient la vitesse en dérivant la position par rapport au temps.",
+     "en": "Velocity is obtained by differentiating position with respect to time.",
+     "es": "La velocidad se obtiene derivando la posición respecto al tiempo.",
+     "de": "Die Geschwindigkeit erhält man, indem man den Ort nach der Zeit ableitet.",
+     "it": "La velocità si ottiene derivando la posizione rispetto al tempo.",
+     "ru": "Скорость получают, дифференцируя положение по времени.",
+     "pl": "Prędkość uzyskuje się, różniczkując położenie względem czasu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.houteishiki",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "方程式",
+   "ruby": "方程式[ほうていしき]",
+   "fr": "équation",
+   "en": "equation",
+   "es": "ecuación",
+   "de": "Gleichung",
+   "it": "equazione",
+   "ru": "уравнение",
+   "pl": "równanie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "数学の試験で、最後の方程式だけ解けませんでした。",
+     "ruby": "数学[すうがく]の試験[しけん]で、最後[さいご]の方程式[ほうていしき]だけ解[と]けませんでした。",
+     "fr": "À l'examen de maths, il n'y a que la dernière équation que je n'ai pas su résoudre.",
+     "en": "On the math exam, the last equation was the only one I couldn't solve.",
+     "es": "En el examen de matemáticas, solo la última ecuación no supe resolverla.",
+     "de": "In der Mathematikprüfung konnte ich nur die letzte Gleichung nicht lösen.",
+     "it": "All'esame di matematica, solo l'ultima equazione non sono riuscito a risolverla.",
+     "ru": "На экзамене по математике я не смог решить только последнее уравнение.",
+     "pl": "Na egzaminie z matematyki tylko ostatniego równania nie umiałem rozwiązać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.kakuritsu",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "確率",
+   "ruby": "確率[かくりつ]",
+   "fr": "probabilité",
+   "en": "probability",
+   "es": "probabilidad",
+   "de": "Wahrscheinlichkeit",
+   "it": "probabilità",
+   "ru": "вероятность",
+   "pl": "prawdopodobieństwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "さいころを一回振って六が出る確率は、六分の一です。",
+     "ruby": "さいころを一回[いっかい]振[ふ]って六[ろく]が出[で]る確率[かくりつ]は、六分[ろくぶん]の一[いち]です。",
+     "fr": "La probabilité d'obtenir un six en lançant un dé une fois est d'un sixième.",
+     "en": "The probability of rolling a six with a single throw of a die is one in six.",
+     "es": "La probabilidad de sacar un seis al lanzar un dado una vez es de un sexto.",
+     "de": "Die Wahrscheinlichkeit, mit einem Würfelwurf eine Sechs zu erhalten, beträgt ein Sechstel.",
+     "it": "La probabilità di ottenere un sei lanciando un dado una volta è di un sesto.",
+     "ru": "Вероятность выпадения шестёрки при одном броске кубика — одна шестая.",
+     "pl": "Prawdopodobieństwo wyrzucenia szóstki przy jednym rzucie kostką wynosi jedną szóstą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.kikagaku",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "幾何学",
+   "ruby": "幾何学[きかがく]",
+   "fr": "géométrie",
+   "en": "geometry",
+   "es": "geometría",
+   "de": "Geometrie",
+   "it": "geometria",
+   "ru": "геометрия",
+   "pl": "geometria",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "古代エジプトでは、土地の測量のために幾何学が発達しました。",
+     "ruby": "古代[こだい]エジプトでは、土地[とち]の測量[そくりょう]のために幾何学[きかがく]が発達[はったつ]しました。",
+     "fr": "Dans l'Égypte antique, la géométrie s'est développée pour les besoins de l'arpentage.",
+     "en": "In ancient Egypt, geometry developed for the purpose of land surveying.",
+     "es": "En el antiguo Egipto, la geometría se desarrolló por las necesidades de la agrimensura.",
+     "de": "Im alten Ägypten entwickelte sich die Geometrie für die Landvermessung.",
+     "it": "Nell'antico Egitto la geometria si sviluppò per le esigenze della misurazione dei terreni.",
+     "ru": "В Древнем Египте геометрия развилась для нужд межевания земель.",
+     "pl": "W starożytnym Egipcie geometria rozwinęła się na potrzeby pomiarów gruntów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.teiri",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "定理",
+   "ruby": "定理[ていり]",
+   "fr": "théorème",
+   "en": "theorem",
+   "es": "teorema",
+   "de": "Lehrsatz, Theorem",
+   "it": "teorema",
+   "ru": "теорема",
+   "pl": "twierdzenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "三平方の定理は、直角三角形の辺の関係を示します。",
+     "ruby": "三平方[さんへいほう]の定理[ていり]は、直角三角形[ちょっかくさんかくけい]の辺[へん]の関係[かんけい]を示[しめ]します。",
+     "fr": "Le théorème de Pythagore établit la relation entre les côtés d'un triangle rectangle.",
+     "en": "The Pythagorean theorem establishes the relationship between the sides of a right triangle.",
+     "es": "El teorema de Pitágoras establece la relación entre los lados de un triángulo rectángulo.",
+     "de": "Der Satz des Pythagoras beschreibt die Beziehung zwischen den Seiten eines rechtwinkligen Dreiecks.",
+     "it": "Il teorema di Pitagora stabilisce la relazione tra i lati di un triangolo rettangolo.",
+     "ru": "Теорема Пифагора устанавливает связь между сторонами прямоугольного треугольника.",
+     "pl": "Twierdzenie Pitagorasa określa zależność między bokami trójkąta prostokątnego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.idenshi",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "遺伝子",
+   "ruby": "遺伝子[いでんし]",
+   "fr": "gène",
+   "en": "gene",
+   "es": "gen",
+   "de": "Gen",
+   "it": "gene",
+   "ru": "ген",
+   "pl": "gen",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "目の色には、複数の遺伝子が関係しています。",
+     "ruby": "目[め]の色[いろ]には、複数[ふくすう]の遺伝子[いでんし]が関係[かんけい]しています。",
+     "fr": "Plusieurs gènes interviennent dans la couleur des yeux.",
+     "en": "Several genes are involved in eye color.",
+     "es": "Varios genes intervienen en el color de los ojos.",
+     "de": "An der Augenfarbe sind mehrere Gene beteiligt.",
+     "it": "Diversi geni intervengono nel colore degli occhi.",
+     "ru": "Цвет глаз определяют несколько генов.",
+     "pl": "W kolorze oczu bierze udział kilka genów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.senshokutai",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "染色体",
+   "ruby": "染色体[せんしょくたい]",
+   "fr": "chromosome",
+   "en": "chromosome",
+   "es": "cromosoma",
+   "de": "Chromosom",
+   "it": "cromosoma",
+   "ru": "хромосома",
+   "pl": "chromosom",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "人の細胞には、普通四十六本の染色体があります。",
+     "ruby": "人[ひと]の細胞[さいぼう]には、普通[ふつう]四十六本[よんじゅうろっぽん]の染色体[せんしょくたい]があります。",
+     "fr": "Une cellule humaine contient normalement 46 chromosomes.",
+     "en": "A human cell normally contains 46 chromosomes.",
+     "es": "Una célula humana contiene normalmente 46 cromosomas.",
+     "de": "Eine menschliche Zelle enthält normalerweise 46 Chromosomen.",
+     "it": "Una cellula umana contiene normalmente 46 cromosomi.",
+     "ru": "В клетке человека обычно 46 хромосом.",
+     "pl": "Ludzka komórka zwykle zawiera 46 chromosomów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.totsuzenheni",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "突然変異",
+   "ruby": "突然変異[とつぜんへんい]",
+   "fr": "mutation (génétique)",
+   "en": "mutation (genetic)",
+   "es": "mutación (genética)",
+   "de": "Mutation (genetisch)",
+   "it": "mutazione (genetica)",
+   "ru": "мутация (генетическая)",
+   "pl": "mutacja (genetyczna)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この白い花は、突然変異によって生まれた品種です。",
+     "ruby": "この白[しろ]い花[はな]は、突然変異[とつぜんへんい]によって生[う]まれた品種[ひんしゅ]です。",
+     "fr": "Cette fleur blanche est une variété issue d'une mutation.",
+     "en": "This white flower is a variety produced by a mutation.",
+     "es": "Esta flor blanca es una variedad surgida de una mutación.",
+     "de": "Diese weiße Blume ist eine Sorte, die durch eine Mutation entstanden ist.",
+     "it": "Questo fiore bianco è una varietà nata da una mutazione.",
+     "ru": "Этот белый цветок — сорт, возникший в результате мутации.",
+     "pl": "Ten biały kwiat to odmiana powstała wskutek mutacji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.kouso",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "酵素",
+   "ruby": "酵素[こうそ]",
+   "fr": "enzyme",
+   "en": "enzyme",
+   "es": "enzima",
+   "de": "Enzym",
+   "it": "enzima",
+   "ru": "фермент",
+   "pl": "enzym",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "唾液に含まれる酵素は、でんぷんを分解します。",
+     "ruby": "唾液[だえき]に含[ふく]まれる酵素[こうそ]は、でんぷんを分解[ぶんかい]します。",
+     "fr": "Une enzyme contenue dans la salive décompose l'amidon.",
+     "en": "An enzyme in saliva breaks down starch.",
+     "es": "Una enzima contenida en la saliva descompone el almidón.",
+     "de": "Ein im Speichel enthaltenes Enzym baut Stärke ab.",
+     "it": "Un enzima contenuto nella saliva scompone l'amido.",
+     "ru": "Фермент, содержащийся в слюне, расщепляет крахмал.",
+     "pl": "Enzym zawarty w ślinie rozkłada skrobię."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.shokubai",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "触媒",
+   "ruby": "触媒[しょくばい]",
+   "fr": "catalyseur",
+   "en": "catalyst",
+   "es": "catalizador",
+   "de": "Katalysator",
+   "it": "catalizzatore",
+   "ru": "катализатор",
+   "pl": "katalizator",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "触媒を加えると、化学反応の速度が上がります。",
+     "ruby": "触媒[しょくばい]を加[くわ]えると、化学反応[かがくはんのう]の速度[そくど]が上[あ]がります。",
+     "fr": "L'ajout d'un catalyseur accélère la réaction chimique.",
+     "en": "Adding a catalyst speeds up the chemical reaction.",
+     "es": "Añadir un catalizador acelera la reacción química.",
+     "de": "Gibt man einen Katalysator hinzu, läuft die chemische Reaktion schneller ab.",
+     "it": "L'aggiunta di un catalizzatore accelera la reazione chimica.",
+     "ru": "При добавлении катализатора химическая реакция ускоряется.",
+     "pl": "Dodanie katalizatora przyspiesza reakcję chemiczną."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.kagoubutsu",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "化合物",
+   "ruby": "化合物[かごうぶつ]",
+   "fr": "composé chimique",
+   "en": "chemical compound",
+   "es": "compuesto químico",
+   "de": "chemische Verbindung",
+   "it": "composto chimico",
+   "ru": "химическое соединение",
+   "pl": "związek chemiczny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "塩は、ナトリウムと塩素の化合物です。",
+     "ruby": "塩[しお]は、ナトリウムと塩素[えんそ]の化合物[かごうぶつ]です。",
+     "fr": "Le sel est un composé de sodium et de chlore.",
+     "en": "Salt is a compound of sodium and chlorine.",
+     "es": "La sal es un compuesto de sodio y cloro.",
+     "de": "Salz ist eine Verbindung aus Natrium und Chlor.",
+     "it": "Il sale è un composto di sodio e cloro.",
+     "ru": "Соль — соединение натрия и хлора.",
+     "pl": "Sól to związek sodu i chloru."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.kesshou",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "結晶",
+   "ruby": "結晶[けっしょう]",
+   "fr": "cristal ; fruit (d'efforts)",
+   "en": "crystal; fruit (of efforts)",
+   "es": "cristal; fruto (de los esfuerzos)",
+   "de": "Kristall; Frucht (der Mühen)",
+   "it": "cristallo; frutto (di sforzi)",
+   "ru": "кристалл; плод (трудов)",
+   "pl": "kryształ; owoc (wysiłków)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "顕微鏡で見た雪の結晶は、驚くほど美しかったです。",
+     "ruby": "顕微鏡[けんびきょう]で見[み]た雪[ゆき]の結晶[けっしょう]は、驚[おどろ]くほど美[うつく]しかったです。",
+     "fr": "Vus au microscope, les cristaux de neige étaient d'une beauté étonnante.",
+     "en": "Snow crystals seen under a microscope were astonishingly beautiful.",
+     "es": "Vistos al microscopio, los cristales de nieve eran de una belleza asombrosa.",
+     "de": "Unter dem Mikroskop waren die Schneekristalle erstaunlich schön.",
+     "it": "Visti al microscopio, i cristalli di neve erano di una bellezza sorprendente.",
+     "ru": "Снежные кристаллы под микроскопом оказались удивительно красивыми.",
+     "pl": "Kryształki śniegu oglądane pod mikroskopem były zdumiewająco piękne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.sankasuru",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "酸化する",
+   "ruby": "酸化[さんか]する",
+   "fr": "s'oxyder",
+   "en": "to oxidize",
+   "es": "oxidarse",
+   "de": "oxidieren",
+   "it": "ossidarsi",
+   "ru": "окисляться",
+   "pl": "utleniać się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "りんごを切って置いておくと、表面が酸化して茶色くなります。",
+     "ruby": "りんごを切[き]って置[お]いておくと、表面[ひょうめん]が酸化[さんか]して茶色[ちゃいろ]くなります。",
+     "fr": "Quand on laisse une pomme coupée à l'air, sa surface s'oxyde et brunit.",
+     "en": "When a cut apple is left out, its surface oxidizes and turns brown.",
+     "es": "Si se deja una manzana cortada al aire, su superficie se oxida y se pone marrón.",
+     "de": "Lässt man einen aufgeschnittenen Apfel liegen, oxidiert die Oberfläche und wird braun.",
+     "it": "Lasciando all'aria una mela tagliata, la sua superficie si ossida e diventa marrone.",
+     "ru": "Если оставить нарезанное яблоко, его поверхность окислится и потемнеет.",
+     "pl": "Gdy zostawi się przekrojone jabłko, jego powierzchnia się utlenia i brązowieje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.futten",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "沸点",
+   "ruby": "沸点[ふってん]",
+   "fr": "point d'ébullition",
+   "en": "boiling point",
+   "es": "punto de ebullición",
+   "de": "Siedepunkt",
+   "it": "punto di ebollizione",
+   "ru": "точка кипения",
+   "pl": "temperatura wrzenia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "高い山の上では、水の沸点が百度より低くなります。",
+     "ruby": "高[たか]い山[やま]の上[うえ]では、水[みず]の沸点[ふってん]が百度[ひゃくど]より低[ひく]くなります。",
+     "fr": "En haute montagne, l'eau bout à moins de cent degrés.",
+     "en": "High in the mountains, water boils at less than 100 degrees.",
+     "es": "En alta montaña, el agua hierve a menos de cien grados.",
+     "de": "Im Hochgebirge liegt der Siedepunkt des Wassers unter hundert Grad.",
+     "it": "In alta montagna l'acqua bolle a meno di cento gradi.",
+     "ru": "В высоких горах вода закипает при температуре ниже ста градусов.",
+     "pl": "Wysoko w górach woda wrze w temperaturze poniżej stu stopni."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.houwa",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "飽和",
+   "ruby": "飽和[ほうわ]",
+   "fr": "saturation",
+   "en": "saturation",
+   "es": "saturación",
+   "de": "Sättigung",
+   "it": "saturazione",
+   "ru": "насыщение",
+   "pl": "nasycenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "スマートフォンの市場は、すでに飽和に達したと言われています。",
+     "ruby": "スマートフォンの市場[しじょう]は、すでに飽和[ほうわ]に達[たっ]したと言[い]われています。",
+     "fr": "On dit que le marché des smartphones est déjà arrivé à saturation.",
+     "en": "The smartphone market is said to have already reached saturation.",
+     "es": "Se dice que el mercado de los smartphones ya ha llegado a la saturación.",
+     "de": "Der Smartphone-Markt gilt bereits als gesättigt.",
+     "it": "Si dice che il mercato degli smartphone abbia già raggiunto la saturazione.",
+     "ru": "Говорят, что рынок смартфонов уже достиг насыщения.",
+     "pl": "Mówi się, że rynek smartfonów osiągnął już nasycenie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.shintousuru",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "浸透する",
+   "ruby": "浸透[しんとう]する",
+   "fr": "s'infiltrer, pénétrer ; se répandre (idée)",
+   "en": "to permeate, to seep in; to spread (an idea)",
+   "es": "infiltrarse, penetrar; extenderse (idea)",
+   "de": "einsickern, eindringen; sich verbreiten (Idee)",
+   "it": "infiltrarsi, penetrare; diffondersi (idea)",
+   "ru": "просачиваться, проникать; распространяться (идея)",
+   "pl": "przesiąkać, wnikać; rozpowszechniać się (idea)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "雨水はゆっくりと地下に浸透していきます。",
+     "ruby": "雨水[あまみず]はゆっくりと地下[ちか]に浸透[しんとう]していきます。",
+     "fr": "L'eau de pluie s'infiltre lentement dans le sous-sol.",
+     "en": "Rainwater slowly seeps into the ground.",
+     "es": "El agua de lluvia se infiltra lentamente en el subsuelo.",
+     "de": "Regenwasser sickert langsam in den Untergrund ein.",
+     "it": "L'acqua piovana si infiltra lentamente nel sottosuolo.",
+     "ru": "Дождевая вода медленно просачивается в почву.",
+     "pl": "Woda deszczowa powoli wsiąka w głąb ziemi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.kaisekisuru",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "解析する",
+   "ruby": "解析[かいせき]する",
+   "fr": "analyser (des données, un signal)",
+   "en": "to analyze (data, a signal)",
+   "es": "analizar (datos, una señal)",
+   "de": "analysieren, auswerten (Daten, Signal)",
+   "it": "analizzare (dati, segnale)",
+   "ru": "анализировать (данные, сигнал)",
+   "pl": "analizować (dane, sygnał)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "防犯カメラの映像を解析して、犯人の逃走経路を特定しました。",
+     "ruby": "防犯[ぼうはん]カメラの映像[えいぞう]を解析[かいせき]して、犯人[はんにん]の逃走経路[とうそうけいろ]を特定[とくてい]しました。",
+     "fr": "En analysant les images de vidéosurveillance, on a reconstitué l'itinéraire de fuite du coupable.",
+     "en": "By analyzing security camera footage, the culprit's escape route was identified.",
+     "es": "Analizando las imágenes de las cámaras de seguridad, se determinó la ruta de huida del culpable.",
+     "de": "Durch die Auswertung der Überwachungskamerabilder wurde die Fluchtroute des Täters ermittelt.",
+     "it": "Analizzando le immagini delle telecamere di sorveglianza, è stato ricostruito il percorso di fuga del colpevole.",
+     "ru": "Анализируя записи камер наблюдения, установили маршрут бегства преступника.",
+     "pl": "Analizując nagrania z kamer monitoringu, ustalono trasę ucieczki sprawcy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.kansoku",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "観測",
+   "ruby": "観測[かんそく]",
+   "fr": "observation (scientifique)",
+   "en": "observation (scientific)",
+   "es": "observación (científica)",
+   "de": "Beobachtung (wissenschaftlich)",
+   "it": "osservazione (scientifica)",
+   "ru": "наблюдение (научное)",
+   "pl": "obserwacja (naukowa)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "空気が乾燥した高地は、星の観測に適しています。",
+     "ruby": "空気[くうき]が乾燥[かんそう]した高地[こうち]は、星[ほし]の観測[かんそく]に適[てき]しています。",
+     "fr": "Les hauts plateaux à l'air sec se prêtent bien à l'observation des étoiles.",
+     "en": "High plateaus with dry air are well suited to observing stars.",
+     "es": "Las mesetas de aire seco son muy adecuadas para la observación de las estrellas.",
+     "de": "Hochebenen mit trockener Luft eignen sich gut zur Sternbeobachtung.",
+     "it": "Gli altopiani dall'aria secca si prestano bene all'osservazione delle stelle.",
+     "ru": "Сухое высокогорье хорошо подходит для наблюдения за звёздами.",
+     "pl": "Wyżyny o suchym powietrzu nadają się do obserwacji gwiazd."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.wakusei",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "惑星",
+   "ruby": "惑星[わくせい]",
+   "fr": "planète",
+   "en": "planet",
+   "es": "planeta",
+   "de": "Planet",
+   "it": "pianeta",
+   "ru": "планета",
+   "pl": "planeta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "木星は、太陽系で最も大きい惑星です。",
+     "ruby": "木星[もくせい]は、太陽系[たいようけい]で最[もっと]も大[おお]きい惑星[わくせい]です。",
+     "fr": "Jupiter est la plus grande planète du système solaire.",
+     "en": "Jupiter is the largest planet in the solar system.",
+     "es": "Júpiter es el planeta más grande del sistema solar.",
+     "de": "Jupiter ist der größte Planet des Sonnensystems.",
+     "it": "Giove è il più grande pianeta del sistema solare.",
+     "ru": "Юпитер — самая большая планета Солнечной системы.",
+     "pl": "Jowisz jest największą planetą Układu Słonecznego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.tansaki",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "探査機",
+   "ruby": "探査機[たんさき]",
+   "fr": "sonde spatiale",
+   "en": "space probe",
+   "es": "sonda espacial",
+   "de": "Raumsonde",
+   "it": "sonda spaziale",
+   "ru": "космический зонд",
+   "pl": "sonda kosmiczna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本の探査機が、小惑星の砂を地球に持ち帰りました。",
+     "ruby": "日本[にほん]の探査機[たんさき]が、小惑星[しょうわくせい]の砂[すな]を地球[ちきゅう]に持[も]ち帰[かえ]りました。",
+     "fr": "Une sonde japonaise a rapporté sur Terre du sable d'un astéroïde.",
+     "en": "A Japanese probe brought back sand from an asteroid to Earth.",
+     "es": "Una sonda japonesa trajo a la Tierra arena de un asteroide.",
+     "de": "Eine japanische Raumsonde hat Sand von einem Asteroiden zur Erde gebracht.",
+     "it": "Una sonda giapponese ha riportato sulla Terra sabbia di un asteroide.",
+     "ru": "Японский зонд доставил на Землю песок с астероида.",
+     "pl": "Japońska sonda przywiozła na Ziemię piasek z asteroidy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.baiyousuru",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "培養する",
+   "ruby": "培養[ばいよう]する",
+   "fr": "cultiver (des cellules, des bactéries)",
+   "en": "to culture, to grow (cells, bacteria)",
+   "es": "cultivar (células, bacterias)",
+   "de": "züchten, kultivieren (Zellen, Bakterien)",
+   "it": "coltivare (cellule, batteri)",
+   "ru": "культивировать, выращивать (клетки, бактерии)",
+   "pl": "hodować (komórki, bakterie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "研究室では、特別な容器で菌を培養しています。",
+     "ruby": "研究室[けんきゅうしつ]では、特別[とくべつ]な容器[ようき]で菌[きん]を培養[ばいよう]しています。",
+     "fr": "Au laboratoire, nous cultivons des bactéries dans des récipients spéciaux.",
+     "en": "In the laboratory, we grow bacteria in special containers.",
+     "es": "En el laboratorio cultivamos bacterias en recipientes especiales.",
+     "de": "Im Labor kultivieren wir Bakterien in speziellen Behältern.",
+     "it": "In laboratorio coltiviamo batteri in contenitori speciali.",
+     "ru": "В лаборатории мы выращиваем бактерии в специальных ёмкостях.",
+     "pl": "W laboratorium hodujemy bakterie w specjalnych naczyniach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.chuushutsusuru",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "抽出する",
+   "ruby": "抽出[ちゅうしゅつ]する",
+   "fr": "extraire ; prélever (un échantillon)",
+   "en": "to extract; to sample",
+   "es": "extraer; tomar (una muestra)",
+   "de": "extrahieren; entnehmen (eine Probe)",
+   "it": "estrarre; prelevare (un campione)",
+   "ru": "извлекать; отбирать (образец)",
+   "pl": "wyciągać, ekstrahować; pobierać (próbkę)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この香水には、バラの花から抽出した油が使われています。",
+     "ruby": "この香水[こうすい]には、バラの花[はな]から抽出[ちゅうしゅつ]した油[あぶら]が使[つか]われています。",
+     "fr": "Ce parfum contient une huile extraite de roses.",
+     "en": "This perfume contains oil extracted from roses.",
+     "es": "Este perfume contiene un aceite extraído de rosas.",
+     "de": "In diesem Parfüm wird ein aus Rosenblüten gewonnenes Öl verwendet.",
+     "it": "Questo profumo contiene un olio estratto dalle rose.",
+     "ru": "В этих духах используется масло, извлечённое из роз.",
+     "pl": "W tych perfumach użyto olejku wyekstrahowanego z róż."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.seido",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "精度",
+   "ruby": "精度[せいど]",
+   "fr": "précision, exactitude",
+   "en": "precision, accuracy",
+   "es": "precisión, exactitud",
+   "de": "Genauigkeit, Präzision",
+   "it": "precisione, accuratezza",
+   "ru": "точность",
+   "pl": "dokładność, precyzja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "天気予報の精度は年々向上しています。",
+     "ruby": "天気予報[てんきよほう]の精度[せいど]は年々[ねんねん]向上[こうじょう]しています。",
+     "fr": "La précision des prévisions météo s'améliore d'année en année.",
+     "en": "The accuracy of weather forecasts improves year by year.",
+     "es": "La precisión de las previsiones meteorológicas mejora año tras año.",
+     "de": "Die Genauigkeit der Wettervorhersagen verbessert sich von Jahr zu Jahr.",
+     "it": "La precisione delle previsioni meteo migliora di anno in anno.",
+     "ru": "Точность прогнозов погоды растёт с каждым годом.",
+     "pl": "Dokładność prognoz pogody poprawia się z roku na rok."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.gosa",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "誤差",
+   "ruby": "誤差[ごさ]",
+   "fr": "marge d'erreur, écart",
+   "en": "margin of error, discrepancy",
+   "es": "margen de error, desviación",
+   "de": "Fehlerspanne, Abweichung",
+   "it": "margine di errore, scarto",
+   "ru": "погрешность, отклонение",
+   "pl": "margines błędu, odchylenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "どんなに正確に測っても、多少の誤差は避けられません。",
+     "ruby": "どんなに正確[せいかく]に測[はか]っても、多少[たしょう]の誤差[ごさ]は避[さ]けられません。",
+     "fr": "Si exactes que soient les mesures, un léger écart est inévitable.",
+     "en": "However accurately you measure, a slight error is unavoidable.",
+     "es": "Por exactas que sean las mediciones, una ligera desviación es inevitable.",
+     "de": "So genau man auch misst, eine geringe Abweichung ist unvermeidlich.",
+     "it": "Per quanto accurate siano le misure, un lieve scarto è inevitabile.",
+     "ru": "Как бы точно ни измеряли, небольшая погрешность неизбежна.",
+     "pl": "Choćby pomiary były bardzo dokładne, niewielkie odchylenie jest nieuniknione."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.hiyakuteki",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "飛躍的",
+   "ruby": "飛躍的[ひやくてき]",
+   "fr": "fulgurant, spectaculaire (progrès)",
+   "en": "dramatic, leaping (progress)",
+   "es": "fulgurante, espectacular (progreso)",
+   "de": "sprunghaft, rasant (Fortschritt)",
+   "it": "fulmineo, spettacolare (progresso)",
+   "ru": "стремительный, скачкообразный (прогресс)",
+   "pl": "skokowy, gwałtowny (postęp)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "計算機の性能は、この半世紀で飛躍的に向上しました。",
+     "ruby": "計算機[けいさんき]の性能[せいのう]は、この半世紀[はんせいき]で飛躍的[ひやくてき]に向上[こうじょう]しました。",
+     "fr": "Les performances des ordinateurs ont fait un bond spectaculaire en un demi-siècle.",
+     "en": "Computer performance has leapt forward in the past half century.",
+     "es": "El rendimiento de los ordenadores ha dado un salto espectacular en medio siglo.",
+     "de": "Die Leistung von Computern ist in den letzten fünfzig Jahren sprunghaft gestiegen.",
+     "it": "Le prestazioni dei computer hanno fatto un balzo spettacolare in mezzo secolo.",
+     "ru": "Производительность компьютеров резко выросла за последние полвека.",
+     "pl": "Wydajność komputerów zwiększyła się skokowo w ciągu pół wieku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.houshasen",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "放射線",
+   "ruby": "放射線[ほうしゃせん]",
+   "fr": "rayonnements ionisants, radiations",
+   "en": "radiation, ionizing radiation",
+   "es": "radiaciones ionizantes, radiación",
+   "de": "ionisierende Strahlung, Strahlen",
+   "it": "radiazioni ionizzanti, radiazioni",
+   "ru": "ионизирующее излучение, радиация",
+   "pl": "promieniowanie jonizujące, radiacja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "病院の検査室の壁は、放射線を通さない材料で作られています。",
+     "ruby": "病院[びょういん]の検査室[けんさしつ]の壁[かべ]は、放射線[ほうしゃせん]を通[とお]さない材料[ざいりょう]で作[つく]られています。",
+     "fr": "Les murs de la salle d'examen de l'hôpital sont faits d'un matériau qui arrête les radiations.",
+     "en": "The walls of the hospital's examination room are made of a material that blocks radiation.",
+     "es": "Las paredes de la sala de exploración del hospital están hechas de un material que detiene la radiación.",
+     "de": "Die Wände des Untersuchungsraums im Krankenhaus bestehen aus einem Material, das Strahlung abschirmt.",
+     "it": "Le pareti della sala esami dell'ospedale sono fatte di un materiale che blocca le radiazioni.",
+     "ru": "Стены больничной диагностической комнаты сделаны из материала, не пропускающего радиацию.",
+     "pl": "Ściany pracowni diagnostycznej w szpitalu wykonano z materiału nieprzepuszczającego promieniowania."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.bouchousuru",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "膨張する",
+   "ruby": "膨張[ぼうちょう]する",
+   "fr": "se dilater, gonfler, être en expansion",
+   "en": "to expand, to swell",
+   "es": "dilatarse, hincharse, estar en expansión",
+   "de": "sich ausdehnen, anschwellen",
+   "it": "dilatarsi, gonfiarsi, essere in espansione",
+   "ru": "расширяться, раздуваться",
+   "pl": "rozszerzać się, pęcznieć, ulegać ekspansji",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "空気は、温めると膨張して軽くなります。",
+     "ruby": "空気[くうき]は、温[あたた]めると膨張[ぼうちょう]して軽[かる]くなります。",
+     "fr": "Quand on chauffe l'air, il se dilate et devient plus léger.",
+     "en": "When air is heated, it expands and becomes lighter.",
+     "es": "Cuando se calienta el aire, se dilata y se vuelve más ligero.",
+     "de": "Erwärmt man Luft, dehnt sie sich aus und wird leichter.",
+     "it": "Quando si riscalda l'aria, si dilata e diventa più leggera.",
+     "ru": "При нагревании воздух расширяется и становится легче.",
+     "pl": "Gdy podgrzeje się powietrze, rozszerza się i staje się lżejsze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.kaimeisuru",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "解明する",
+   "ruby": "解明[かいめい]する",
+   "fr": "élucider",
+   "en": "to elucidate, to clarify",
+   "es": "esclarecer",
+   "de": "aufklären, ergründen",
+   "it": "chiarire, far luce su",
+   "ru": "выяснять, разгадывать",
+   "pl": "wyjaśnić, rozwikłać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "渡り鳥が道に迷わない理由は、まだ完全には解明されていません。",
+     "ruby": "渡[わた]り鳥[どり]が道[みち]に迷[まよ]わない理由[りゆう]は、まだ完全[かんぜん]には解明[かいめい]されていません。",
+     "fr": "On n'a pas encore entièrement élucidé pourquoi les oiseaux migrateurs ne se perdent pas.",
+     "en": "Why migratory birds don't get lost has not yet been fully elucidated.",
+     "es": "Todavía no se ha esclarecido del todo por qué las aves migratorias no se pierden.",
+     "de": "Warum Zugvögel sich nicht verirren, ist noch nicht vollständig geklärt.",
+     "it": "Non si è ancora chiarito del tutto perché gli uccelli migratori non si perdono.",
+     "ru": "Почему перелётные птицы не сбиваются с пути, до конца ещё не выяснено.",
+     "pl": "Wciąż nie do końca wyjaśniono, dlaczego ptaki wędrowne nie błądzą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.urazukeru",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "裏付ける",
+   "ruby": "裏付[うらづ]ける",
+   "fr": "étayer, corroborer",
+   "en": "to support, to corroborate",
+   "es": "respaldar, corroborar",
+   "de": "untermauern, bestätigen",
+   "it": "corroborare, avvalorare",
+   "ru": "подкреплять, подтверждать",
+   "pl": "potwierdzać, uzasadniać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この化石は、大陸がかつてつながっていたという説を裏付けています。",
+     "ruby": "この化石[かせき]は、大陸[たいりく]がかつてつながっていたという説[せつ]を裏付[うらづ]けています。",
+     "fr": "Ce fossile étaye la thèse selon laquelle les continents étaient autrefois réunis.",
+     "en": "This fossil supports the theory that the continents were once joined.",
+     "es": "Este fósil respalda la tesis de que los continentes estuvieron antaño unidos.",
+     "de": "Dieses Fossil untermauert die These, dass die Kontinente früher zusammenhingen.",
+     "it": "Questo fossile avvalora la tesi secondo cui i continenti erano un tempo uniti.",
+     "ru": "Эта окаменелость подтверждает теорию о том, что континенты когда-то были соединены.",
+     "pl": "Ta skamielina potwierdza teorię, że kontynenty były niegdyś połączone."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.genso",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "元素",
+   "ruby": "元素[げんそ]",
+   "fr": "élément chimique",
+   "en": "chemical element",
+   "es": "elemento químico",
+   "de": "chemisches Element",
+   "it": "elemento chimico",
+   "ru": "химический элемент",
+   "pl": "pierwiastek chemiczny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "水素は、宇宙で最も多く存在する元素です。",
+     "ruby": "水素[すいそ]は、宇宙[うちゅう]で最[もっと]も多[おお]く存在[そんざい]する元素[げんそ]です。",
+     "fr": "L'hydrogène est l'élément le plus abondant de l'univers.",
+     "en": "Hydrogen is the most abundant element in the universe.",
+     "es": "El hidrógeno es el elemento más abundante del universo.",
+     "de": "Wasserstoff ist das häufigste Element im Universum.",
+     "it": "L'idrogeno è l'elemento più abbondante dell'universo.",
+     "ru": "Водород — самый распространённый элемент во Вселенной.",
+     "pl": "Wodór jest najobficiej występującym pierwiastkiem we wszechświecie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.hangenki",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "半減期",
+   "ruby": "半減期[はんげんき]",
+   "fr": "demi-vie, période radioactive",
+   "en": "half-life",
+   "es": "semivida, periodo de semidesintegración",
+   "de": "Halbwertszeit",
+   "it": "emivita, tempo di dimezzamento",
+   "ru": "период полураспада",
+   "pl": "okres półtrwania, okres połowicznego rozpadu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "炭素十四の半減期は、約五千七百年です。",
+     "ruby": "炭素十四[たんそじゅうよん]の半減期[はんげんき]は、約五千七百年[やくごせんななひゃくねん]です。",
+     "fr": "La demi-vie du carbone 14 est d'environ 5 700 ans.",
+     "en": "The half-life of carbon-14 is about 5,700 years.",
+     "es": "La semivida del carbono 14 es de unos 5700 años.",
+     "de": "Die Halbwertszeit von Kohlenstoff-14 beträgt etwa 5700 Jahre.",
+     "it": "L'emivita del carbonio 14 è di circa 5700 anni.",
+     "ru": "Период полураспада углерода-14 составляет около 5700 лет.",
+     "pl": "Okres półtrwania węgla-14 wynosi około 5700 lat."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-techniques-avancees.toppakou",
+   "level": "C1",
+   "tags": [
+    "theme:sciences-et-techniques-avancees"
+   ],
+   "text": "突破口",
+   "ruby": "突破口[とっぱこう]",
+   "fr": "percée, voie pour débloquer une situation",
+   "en": "breakthrough, way to break a deadlock",
+   "es": "avance, vía para desbloquear una situación",
+   "de": "Durchbruch, Ausweg aus einer verfahrenen Lage",
+   "it": "svolta, via per sbloccare una situazione",
+   "ru": "прорыв, путь к разрешению ситуации",
+   "pl": "przełom, wyłom (droga do rozwiązania)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "若手研究者の発想が、長年の難問を解く突破口になりました。",
+     "ruby": "若手研究者[わかてけんきゅうしゃ]の発想[はっそう]が、長年[ながねん]の難問[なんもん]を解[と]く突破口[とっぱこう]になりました。",
+     "fr": "L'idée d'un jeune chercheur a ouvert la voie à la résolution d'un problème de longue date.",
+     "en": "A young researcher's idea became the breakthrough for solving a long-standing problem.",
+     "es": "La idea de un joven investigador abrió la vía para resolver un problema de larga data.",
+     "de": "Die Idee eines jungen Forschers wurde zum Durchbruch bei der Lösung eines langjährigen Problems.",
+     "it": "L'idea di un giovane ricercatore ha aperto la strada alla soluzione di un problema di lunga data.",
+     "ru": "Идея молодого исследователя открыла путь к решению давней проблемы.",
+     "pl": "Pomysł młodego badacza otworzył drogę do rozwiązania wieloletniego problemu."
+    }
+   ]
+  }
+ ]
 }

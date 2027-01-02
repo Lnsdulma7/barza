@@ -1,715 +1,1099 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a2.telephone-et-internet",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Téléphone et internet",
-      "en": "Phone and internet"
-    },
-    "level": "A2",
-    "tags": [
-      "theme:telephone-et-internet"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 32 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a2.telephone-et-internet",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Téléphone et internet",
+   "en": "Phone and internet"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.keitaidenwa",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "携帯電話",
-      "ruby": "携帯電話[けいたいでんわ]",
-      "fr": "téléphone portable",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "携帯電話を忘れました。",
-          "ruby": "携帯電話[けいたいでんわ]を忘[わす]れました。",
-          "fr": "J'ai oublié mon téléphone portable."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.sumaho",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "スマホ",
-      "fr": "smartphone",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "スマホで写真を撮ります。",
-          "ruby": "スマホで写真[しゃしん]を撮[と]ります。",
-          "fr": "Je prends des photos avec mon smartphone."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.meeru",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "メール",
-      "fr": "e-mail, courriel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "友達にメールを送ります。",
-          "ruby": "友達[ともだち]にメールを送[おく]ります。",
-          "fr": "J'envoie un e-mail à mon ami."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.messeeji",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "メッセージ",
-      "fr": "message",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "メッセージを読みました。",
-          "ruby": "メッセージを読[よ]みました。",
-          "fr": "J'ai lu le message."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.intaanetto",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "インターネット",
-      "fr": "internet",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "家でインターネットを使います。",
-          "ruby": "家[いえ]でインターネットを使[つか]います。",
-          "fr": "J'utilise internet à la maison."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.saito",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "サイト",
-      "fr": "site web",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "このサイトは便利です。",
-          "ruby": "このサイトは便利[べんり]です。",
-          "fr": "Ce site est pratique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.pasokon",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "パソコン",
-      "fr": "ordinateur personnel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "父はパソコンで仕事をします。",
-          "ruby": "父[ちち]はパソコンで仕事[しごと]をします。",
-          "fr": "Mon père travaille sur ordinateur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.gamen",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "画面",
-      "ruby": "画面[がめん]",
-      "fr": "écran",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "画面が小さいです。",
-          "ruby": "画面[がめん]が小[ちい]さいです。",
-          "fr": "L'écran est petit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.juuden",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "充電",
-      "ruby": "充電[じゅうでん]",
-      "fr": "recharge (batterie)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "スマホを充電します。",
-          "ruby": "スマホを充電[じゅうでん]します。",
-          "fr": "Je recharge mon smartphone."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.renraku",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "連絡",
-      "ruby": "連絡[れんらく]",
-      "fr": "contact, prise de nouvelles",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "あとで連絡します。",
-          "ruby": "あとで連絡[れんらく]します。",
-          "fr": "Je vous contacterai plus tard."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.henji",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "返事",
-      "ruby": "返事[へんじ]",
-      "fr": "réponse",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "返事を待っています。",
-          "ruby": "返事[へんじ]を待[ま]っています。",
-          "fr": "J'attends une réponse."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.todoku",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "届く",
-      "ruby": "届[とど]く",
-      "fr": "arriver, parvenir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "荷物が届きました。",
-          "ruby": "荷物[にもつ]が届[とど]きました。",
-          "fr": "Le colis est arrivé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.apuri",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "アプリ",
-      "fr": "application (smartphone)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "このアプリは無料です。",
-          "ruby": "このアプリは無料[むりょう]です。",
-          "fr": "Cette application est gratuite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.pasuwaado",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "パスワード",
-      "fr": "mot de passe",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "パスワードを忘れました。",
-          "ruby": "パスワードを忘[わす]れました。",
-          "fr": "J'ai oublié mon mot de passe."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.touroku",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "登録",
-      "ruby": "登録[とうろく]",
-      "fr": "inscription, enregistrement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "サイトに登録します。",
-          "ruby": "サイトに登録[とうろく]します。",
-          "fr": "Je m'inscris sur le site."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.kensaku",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "検索",
-      "ruby": "検索[けんさく]",
-      "fr": "recherche (en ligne)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ネットで地図を検索します。",
-          "ruby": "ネットで地図[ちず]を検索[けんさく]します。",
-          "fr": "Je cherche une carte sur internet."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.daunroodo",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "ダウンロード",
-      "fr": "téléchargement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "アプリをダウンロードしました。",
-          "fr": "J'ai téléchargé l'application."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.dengen",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "電源",
-      "ruby": "電源[でんげん]",
-      "fr": "alimentation électrique, courant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "電源を入れます。",
-          "ruby": "電源[でんげん]を入[い]れます。",
-          "fr": "J'allume l'appareil."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.botan",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "ボタン",
-      "fr": "bouton",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "赤いボタンは何ですか。",
-          "ruby": "赤[あか]いボタンは何[なん]ですか。",
-          "fr": "À quoi sert le bouton rouge ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.rusubandenwa",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "留守番電話",
-      "ruby": "留守番電話[るすばんでんわ]",
-      "fr": "répondeur téléphonique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "留守番電話にメッセージを入れました。",
-          "ruby": "留守番電話[るすばんでんわ]にメッセージを入[い]れました。",
-          "fr": "J'ai laissé un message sur le répondeur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.moshimoshi",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "もしもし",
-      "fr": "allô",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "interjection",
-      "examples": [
-        {
-          "text": "もしもし、田中です。",
-          "ruby": "もしもし、田中[たなか]です。",
-          "fr": "Allô, ici Tanaka."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.meiwakumeeru",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "迷惑メール",
-      "ruby": "迷惑[めいわく]メール",
-      "fr": "spam, courrier indésirable",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "迷惑メールが多いです。",
-          "ruby": "迷惑[めいわく]メールが多[おお]いです。",
-          "fr": "Je reçois beaucoup de spams."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.tsunagaru",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "つながる",
-      "fr": "être connecté, aboutir (ligne)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "電話がつながりません。",
-          "ruby": "電話[でんわ]がつながりません。",
-          "fr": "Je n'arrive pas à avoir la ligne."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.douga",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "動画",
-      "ruby": "動画[どうが]",
-      "fr": "vidéo (en ligne)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "動画を見ます。",
-          "ruby": "動画[どうが]を見[み]ます。",
-          "fr": "Je regarde une vidéo."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.hoomupeeji",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "ホームページ",
-      "fr": "site web (d'une entreprise, d'une personne), page d'accueil",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "会社のホームページを見ます。",
-          "ruby": "会社[かいしゃ]のホームページを見[み]ます。",
-          "fr": "Je regarde le site web de l'entreprise."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.telephone-et-internet.atodekakenaoshimasu",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "後でかけ直します",
-      "ruby": "後[あと]でかけ直[なお]します",
-      "fr": "Je rappellerai plus tard",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "すみません、後でかけ直します。",
-          "ruby": "すみません、後[あと]でかけ直[なお]します。",
-          "fr": "Excusez-moi, je rappellerai plus tard."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.telephone-et-internet.kikoemasen",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "聞こえません",
-      "ruby": "聞[き]こえません",
-      "fr": "Je n'entends pas",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "もしもし、聞こえません。",
-          "ruby": "もしもし、聞[き]こえません。",
-          "fr": "Allô, je n'entends pas."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.gazou",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "画像",
-      "ruby": "画像[がぞう]",
-      "fr": "image",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "画像を送ってください。",
-          "ruby": "画像[がぞう]を送[おく]ってください。",
-          "fr": "Envoyez-moi l'image, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.tsuuwa",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "通話",
-      "ruby": "通話[つうわ]",
-      "fr": "appel, communication",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "通話は無料です。",
-          "ruby": "通話[つうわ]は無料[むりょう]です。",
-          "fr": "Les appels sont gratuits."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.denpa",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "電波",
-      "ruby": "電波[でんぱ]",
-      "fr": "ondes, réseau (signal)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ここは電波が悪いです。",
-          "ruby": "ここは電波[でんぱ]が悪[わる]いです。",
-          "fr": "Le réseau est mauvais ici."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.fairu",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "ファイル",
-      "fr": "fichier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ファイルを開きます。",
-          "ruby": "ファイルを開[ひら]きます。",
-          "fr": "J'ouvre le fichier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.telephone-et-internet.roguin",
-      "level": "A2",
-      "tags": [
-        "theme:telephone-et-internet"
-      ],
-      "text": "ログイン",
-      "fr": "connexion (à un compte)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ログインできません。",
-          "fr": "Je n'arrive pas à me connecter."
-        }
-      ]
-    }
+  "level": "A2",
+  "tags": [
+   "theme:telephone-et-internet"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 32 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.keitaidenwa",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "携帯電話",
+   "ruby": "携帯電話[けいたいでんわ]",
+   "fr": "téléphone portable",
+   "en": "mobile phone",
+   "es": "teléfono móvil",
+   "de": "Mobiltelefon, Handy",
+   "it": "telefono cellulare",
+   "ru": "мобильный телефон",
+   "pl": "telefon komórkowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "携帯電話を忘れました。",
+     "ruby": "携帯電話[けいたいでんわ]を忘[わす]れました。",
+     "fr": "J'ai oublié mon téléphone portable.",
+     "en": "I forgot my mobile phone.",
+     "es": "Me he olvidado el teléfono móvil.",
+     "de": "Ich habe mein Handy vergessen.",
+     "it": "Ho dimenticato il cellulare.",
+     "ru": "Я забыл мобильный телефон.",
+     "pl": "Zapomniałem telefonu komórkowego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.sumaho",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "スマホ",
+   "fr": "smartphone",
+   "en": "smartphone",
+   "es": "smartphone",
+   "de": "Smartphone",
+   "it": "smartphone",
+   "ru": "смартфон",
+   "pl": "smartfon",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "スマホで写真を撮ります。",
+     "ruby": "スマホで写真[しゃしん]を撮[と]ります。",
+     "fr": "Je prends des photos avec mon smartphone.",
+     "en": "I take photos with my smartphone.",
+     "es": "Hago fotos con el smartphone.",
+     "de": "Ich mache Fotos mit meinem Smartphone.",
+     "it": "Scatto foto con lo smartphone.",
+     "ru": "Я фотографирую на смартфон.",
+     "pl": "Robię zdjęcia smartfonem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.meeru",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "メール",
+   "fr": "e-mail, courriel",
+   "en": "e-mail",
+   "es": "correo electrónico, e-mail",
+   "de": "E-Mail",
+   "it": "e-mail, posta elettronica",
+   "ru": "электронная почта, письмо",
+   "pl": "e-mail",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "友達にメールを送ります。",
+     "ruby": "友達[ともだち]にメールを送[おく]ります。",
+     "fr": "J'envoie un e-mail à mon ami.",
+     "en": "I send an e-mail to my friend.",
+     "es": "Envío un correo electrónico a mi amigo.",
+     "de": "Ich schicke meinem Freund eine E-Mail.",
+     "it": "Mando un'e-mail al mio amico.",
+     "ru": "Я отправляю другу письмо по электронной почте.",
+     "pl": "Wysyłam e-mail do przyjaciela."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.messeeji",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "メッセージ",
+   "fr": "message",
+   "en": "message",
+   "es": "mensaje",
+   "de": "Nachricht",
+   "it": "messaggio",
+   "ru": "сообщение",
+   "pl": "wiadomość",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "メッセージを読みました。",
+     "ruby": "メッセージを読[よ]みました。",
+     "fr": "J'ai lu le message.",
+     "en": "I read the message.",
+     "es": "He leído el mensaje.",
+     "de": "Ich habe die Nachricht gelesen.",
+     "it": "Ho letto il messaggio.",
+     "ru": "Я прочитал сообщение.",
+     "pl": "Przeczytałem wiadomość."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.intaanetto",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "インターネット",
+   "fr": "internet",
+   "en": "internet",
+   "es": "internet",
+   "de": "Internet",
+   "it": "internet",
+   "ru": "интернет",
+   "pl": "internet",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "家でインターネットを使います。",
+     "ruby": "家[いえ]でインターネットを使[つか]います。",
+     "fr": "J'utilise internet à la maison.",
+     "en": "I use the internet at home.",
+     "es": "Uso internet en casa.",
+     "de": "Zu Hause nutze ich das Internet.",
+     "it": "A casa uso internet.",
+     "ru": "Дома я пользуюсь интернетом.",
+     "pl": "W domu korzystam z internetu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.saito",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "サイト",
+   "fr": "site web",
+   "en": "website",
+   "es": "sitio web",
+   "de": "Website",
+   "it": "sito web",
+   "ru": "сайт",
+   "pl": "strona internetowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "このサイトは便利です。",
+     "ruby": "このサイトは便利[べんり]です。",
+     "fr": "Ce site est pratique.",
+     "en": "This website is handy.",
+     "es": "Este sitio web es práctico.",
+     "de": "Diese Website ist praktisch.",
+     "it": "Questo sito è comodo.",
+     "ru": "Этот сайт удобный.",
+     "pl": "Ta strona jest wygodna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.pasokon",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "パソコン",
+   "fr": "ordinateur personnel",
+   "en": "personal computer",
+   "es": "ordenador personal",
+   "de": "PC, Personal Computer",
+   "it": "personal computer",
+   "ru": "персональный компьютер",
+   "pl": "komputer osobisty",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "父はパソコンで仕事をします。",
+     "ruby": "父[ちち]はパソコンで仕事[しごと]をします。",
+     "fr": "Mon père travaille sur ordinateur.",
+     "en": "My father works on a computer.",
+     "es": "Mi padre trabaja con el ordenador.",
+     "de": "Mein Vater arbeitet am Computer.",
+     "it": "Mio padre lavora al computer.",
+     "ru": "Мой отец работает за компьютером.",
+     "pl": "Mój tata pracuje na komputerze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.gamen",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "画面",
+   "ruby": "画面[がめん]",
+   "fr": "écran",
+   "en": "screen",
+   "es": "pantalla",
+   "de": "Bildschirm",
+   "it": "schermo",
+   "ru": "экран",
+   "pl": "ekran",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "画面が小さいです。",
+     "ruby": "画面[がめん]が小[ちい]さいです。",
+     "fr": "L'écran est petit.",
+     "en": "The screen is small.",
+     "es": "La pantalla es pequeña.",
+     "de": "Der Bildschirm ist klein.",
+     "it": "Lo schermo è piccolo.",
+     "ru": "Экран маленький.",
+     "pl": "Ekran jest mały."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.juuden",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "充電",
+   "ruby": "充電[じゅうでん]",
+   "fr": "recharge (batterie)",
+   "en": "charging (battery)",
+   "es": "carga (batería)",
+   "de": "Aufladen (Akku)",
+   "it": "ricarica (batteria)",
+   "ru": "зарядка (аккумулятора)",
+   "pl": "ładowanie (baterii)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "スマホを充電します。",
+     "ruby": "スマホを充電[じゅうでん]します。",
+     "fr": "Je recharge mon smartphone.",
+     "en": "I'm charging my smartphone.",
+     "es": "Cargo el smartphone.",
+     "de": "Ich lade mein Smartphone auf.",
+     "it": "Ricarico lo smartphone.",
+     "ru": "Я заряжаю смартфон.",
+     "pl": "Ładuję smartfon."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.renraku",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "連絡",
+   "ruby": "連絡[れんらく]",
+   "fr": "contact, prise de nouvelles",
+   "en": "contact, getting in touch",
+   "es": "contacto, aviso",
+   "de": "Kontakt, Benachrichtigung",
+   "it": "contatto, notizie",
+   "ru": "связь, уведомление",
+   "pl": "kontakt, danie znać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "あとで連絡します。",
+     "ruby": "あとで連絡[れんらく]します。",
+     "fr": "Je vous contacterai plus tard.",
+     "en": "I'll contact you later.",
+     "es": "Me pondré en contacto con usted más tarde.",
+     "de": "Ich melde mich später bei Ihnen.",
+     "it": "La ricontatterò più tardi.",
+     "ru": "Я свяжусь с вами позже.",
+     "pl": "Skontaktuję się później."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.henji",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "返事",
+   "ruby": "返事[へんじ]",
+   "fr": "réponse",
+   "en": "reply, answer",
+   "es": "respuesta",
+   "de": "Antwort",
+   "it": "risposta",
+   "ru": "ответ",
+   "pl": "odpowiedź",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "返事を待っています。",
+     "ruby": "返事[へんじ]を待[ま]っています。",
+     "fr": "J'attends une réponse.",
+     "en": "I'm waiting for a reply.",
+     "es": "Estoy esperando una respuesta.",
+     "de": "Ich warte auf eine Antwort.",
+     "it": "Aspetto una risposta.",
+     "ru": "Я жду ответа.",
+     "pl": "Czekam na odpowiedź."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.todoku",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "届く",
+   "ruby": "届[とど]く",
+   "fr": "arriver, parvenir",
+   "en": "to arrive, to reach",
+   "es": "llegar, alcanzar",
+   "de": "ankommen, zugestellt werden",
+   "it": "arrivare, giungere",
+   "ru": "доходить, прибывать",
+   "pl": "dotrzeć, dojść",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "荷物が届きました。",
+     "ruby": "荷物[にもつ]が届[とど]きました。",
+     "fr": "Le colis est arrivé.",
+     "en": "The package has arrived.",
+     "es": "Ha llegado el paquete.",
+     "de": "Das Paket ist angekommen.",
+     "it": "Il pacco è arrivato.",
+     "ru": "Посылка пришла.",
+     "pl": "Paczka dotarła."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.apuri",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "アプリ",
+   "fr": "application (smartphone)",
+   "en": "app (smartphone)",
+   "es": "aplicación (smartphone)",
+   "de": "App (Smartphone)",
+   "it": "app (smartphone)",
+   "ru": "приложение (для смартфона)",
+   "pl": "aplikacja (na smartfon)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "このアプリは無料です。",
+     "ruby": "このアプリは無料[むりょう]です。",
+     "fr": "Cette application est gratuite.",
+     "en": "This app is free.",
+     "es": "Esta aplicación es gratuita.",
+     "de": "Diese App ist kostenlos.",
+     "it": "Questa app è gratuita.",
+     "ru": "Это приложение бесплатное.",
+     "pl": "Ta aplikacja jest bezpłatna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.pasuwaado",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "パスワード",
+   "fr": "mot de passe",
+   "en": "password",
+   "es": "contraseña",
+   "de": "Passwort",
+   "it": "password",
+   "ru": "пароль",
+   "pl": "hasło",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "パスワードを忘れました。",
+     "ruby": "パスワードを忘[わす]れました。",
+     "fr": "J'ai oublié mon mot de passe.",
+     "en": "I forgot my password.",
+     "es": "He olvidado mi contraseña.",
+     "de": "Ich habe mein Passwort vergessen.",
+     "it": "Ho dimenticato la password.",
+     "ru": "Я забыл пароль.",
+     "pl": "Zapomniałem hasła."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.touroku",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "登録",
+   "ruby": "登録[とうろく]",
+   "fr": "inscription, enregistrement",
+   "en": "registration, sign-up",
+   "es": "registro, inscripción",
+   "de": "Anmeldung, Registrierung",
+   "it": "iscrizione, registrazione",
+   "ru": "регистрация",
+   "pl": "rejestracja, zapis",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "サイトに登録します。",
+     "ruby": "サイトに登録[とうろく]します。",
+     "fr": "Je m'inscris sur le site.",
+     "en": "I'm signing up on the website.",
+     "es": "Me registro en el sitio web.",
+     "de": "Ich registriere mich auf der Website.",
+     "it": "Mi iscrivo al sito.",
+     "ru": "Я регистрируюсь на сайте.",
+     "pl": "Rejestruję się na stronie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.kensaku",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "検索",
+   "ruby": "検索[けんさく]",
+   "fr": "recherche (en ligne)",
+   "en": "search (online)",
+   "es": "búsqueda (en línea)",
+   "de": "Suche (online)",
+   "it": "ricerca (online)",
+   "ru": "поиск (в интернете)",
+   "pl": "wyszukiwanie (w internecie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ネットで地図を検索します。",
+     "ruby": "ネットで地図[ちず]を検索[けんさく]します。",
+     "fr": "Je cherche une carte sur internet.",
+     "en": "I search for a map on the internet.",
+     "es": "Busco un mapa en internet.",
+     "de": "Ich suche im Internet nach einer Karte.",
+     "it": "Cerco una mappa su internet.",
+     "ru": "Я ищу карту в интернете.",
+     "pl": "Szukam mapy w internecie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.daunroodo",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "ダウンロード",
+   "fr": "téléchargement",
+   "en": "download",
+   "es": "descarga",
+   "de": "Download, Herunterladen",
+   "it": "download, scaricamento",
+   "ru": "загрузка, скачивание",
+   "pl": "pobieranie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "アプリをダウンロードしました。",
+     "fr": "J'ai téléchargé l'application.",
+     "en": "I downloaded the app.",
+     "es": "He descargado la aplicación.",
+     "de": "Ich habe die App heruntergeladen.",
+     "it": "Ho scaricato l'app.",
+     "ru": "Я скачал приложение.",
+     "pl": "Pobrałem aplikację."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.dengen",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "電源",
+   "ruby": "電源[でんげん]",
+   "fr": "alimentation électrique, courant",
+   "en": "power supply, power",
+   "es": "alimentación eléctrica, corriente",
+   "de": "Stromversorgung, Netzschalter",
+   "it": "alimentazione elettrica, corrente",
+   "ru": "источник питания, питание",
+   "pl": "zasilanie, prąd",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "電源を入れます。",
+     "ruby": "電源[でんげん]を入[い]れます。",
+     "fr": "J'allume l'appareil.",
+     "en": "I turn on the power.",
+     "es": "Enciendo el aparato.",
+     "de": "Ich schalte das Gerät ein.",
+     "it": "Accendo l'apparecchio.",
+     "ru": "Я включаю устройство.",
+     "pl": "Włączam urządzenie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.botan",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "ボタン",
+   "fr": "bouton",
+   "en": "button",
+   "es": "botón",
+   "de": "Knopf, Taste",
+   "it": "pulsante",
+   "ru": "кнопка",
+   "pl": "przycisk",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "赤いボタンは何ですか。",
+     "ruby": "赤[あか]いボタンは何[なん]ですか。",
+     "fr": "À quoi sert le bouton rouge ?",
+     "en": "What does the red button do?",
+     "es": "¿Para qué sirve el botón rojo?",
+     "de": "Wofür ist der rote Knopf?",
+     "it": "A che cosa serve il pulsante rosso?",
+     "ru": "Для чего нужна красная кнопка?",
+     "pl": "Do czego służy czerwony przycisk?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.rusubandenwa",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "留守番電話",
+   "ruby": "留守番電話[るすばんでんわ]",
+   "fr": "répondeur téléphonique",
+   "en": "answering machine",
+   "es": "contestador automático",
+   "de": "Anrufbeantworter",
+   "it": "segreteria telefonica",
+   "ru": "автоответчик",
+   "pl": "automatyczna sekretarka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "留守番電話にメッセージを入れました。",
+     "ruby": "留守番電話[るすばんでんわ]にメッセージを入[い]れました。",
+     "fr": "J'ai laissé un message sur le répondeur.",
+     "en": "I left a message on the answering machine.",
+     "es": "Dejé un mensaje en el contestador automático.",
+     "de": "Ich habe eine Nachricht auf dem Anrufbeantworter hinterlassen.",
+     "it": "Ho lasciato un messaggio in segreteria.",
+     "ru": "Я оставил сообщение на автоответчике.",
+     "pl": "Zostawiłem wiadomość na automatycznej sekretarce."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.moshimoshi",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "もしもし",
+   "fr": "allô",
+   "en": "hello (on the phone)",
+   "es": "diga, ¿hola? (al teléfono)",
+   "de": "Hallo (am Telefon)",
+   "it": "pronto",
+   "ru": "алло",
+   "pl": "halo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "interjection",
+   "examples": [
+    {
+     "text": "もしもし、田中です。",
+     "ruby": "もしもし、田中[たなか]です。",
+     "fr": "Allô, ici Tanaka.",
+     "en": "Hello, this is Tanaka.",
+     "es": "¿Hola? Soy Tanaka.",
+     "de": "Hallo, hier ist Tanaka.",
+     "it": "Pronto, sono Tanaka.",
+     "ru": "Алло, это Танака.",
+     "pl": "Halo, tu Tanaka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.meiwakumeeru",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "迷惑メール",
+   "ruby": "迷惑[めいわく]メール",
+   "fr": "spam, courrier indésirable",
+   "en": "spam, junk mail",
+   "es": "spam, correo no deseado",
+   "de": "Spam, unerwünschte E-Mail",
+   "it": "spam, posta indesiderata",
+   "ru": "спам, нежелательная почта",
+   "pl": "spam, niechciana poczta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "迷惑メールが多いです。",
+     "ruby": "迷惑[めいわく]メールが多[おお]いです。",
+     "fr": "Je reçois beaucoup de spams.",
+     "en": "I get a lot of spam.",
+     "es": "Recibo mucho spam.",
+     "de": "Ich bekomme viel Spam.",
+     "it": "Ricevo molto spam.",
+     "ru": "Мне приходит много спама.",
+     "pl": "Dostaję dużo spamu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.tsunagaru",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "つながる",
+   "fr": "être connecté, aboutir (ligne)",
+   "en": "to connect, to get through (line)",
+   "es": "estar conectado, conseguir línea",
+   "de": "verbunden sein, durchkommen (Leitung)",
+   "it": "essere collegato, andare a buon fine (linea)",
+   "ru": "соединяться, быть на связи (линия)",
+   "pl": "połączyć się, mieć połączenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "電話がつながりません。",
+     "ruby": "電話[でんわ]がつながりません。",
+     "fr": "Je n'arrive pas à avoir la ligne.",
+     "en": "I can't get through on the phone.",
+     "es": "No consigo que se establezca la llamada.",
+     "de": "Ich komme telefonisch nicht durch.",
+     "it": "Non riesco ad avere la linea.",
+     "ru": "Не могу дозвониться.",
+     "pl": "Nie mogę się dodzwonić."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.douga",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "動画",
+   "ruby": "動画[どうが]",
+   "fr": "vidéo (en ligne)",
+   "en": "video (online)",
+   "es": "vídeo (en línea)",
+   "de": "Video (online)",
+   "it": "video (online)",
+   "ru": "видео (в интернете)",
+   "pl": "wideo (w internecie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "動画を見ます。",
+     "ruby": "動画[どうが]を見[み]ます。",
+     "fr": "Je regarde une vidéo.",
+     "en": "I watch a video.",
+     "es": "Veo un vídeo.",
+     "de": "Ich sehe mir ein Video an.",
+     "it": "Guardo un video.",
+     "ru": "Я смотрю видео.",
+     "pl": "Oglądam wideo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.hoomupeeji",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "ホームページ",
+   "fr": "site web (d'une entreprise, d'une personne), page d'accueil",
+   "en": "website (of a company, a person), home page",
+   "es": "sitio web (de una empresa, de una persona), página de inicio",
+   "de": "Website (eines Unternehmens, einer Person), Homepage",
+   "it": "sito web (di un'azienda, di una persona), pagina iniziale",
+   "ru": "сайт (компании, человека), домашняя страница",
+   "pl": "strona internetowa (firmy, osoby), strona główna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "会社のホームページを見ます。",
+     "ruby": "会社[かいしゃ]のホームページを見[み]ます。",
+     "fr": "Je regarde le site web de l'entreprise.",
+     "en": "I look at the company's website.",
+     "es": "Miro el sitio web de la empresa.",
+     "de": "Ich sehe mir die Website der Firma an.",
+     "it": "Guardo il sito web dell'azienda.",
+     "ru": "Я смотрю сайт компании.",
+     "pl": "Oglądam stronę internetową firmy."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.telephone-et-internet.atodekakenaoshimasu",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "後でかけ直します",
+   "ruby": "後[あと]でかけ直[なお]します",
+   "fr": "Je rappellerai plus tard",
+   "en": "I'll call back later",
+   "es": "Volveré a llamar más tarde",
+   "de": "Ich rufe später noch einmal an",
+   "it": "Richiamo più tardi",
+   "ru": "Я перезвоню позже",
+   "pl": "Oddzwonię później",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "すみません、後でかけ直します。",
+     "ruby": "すみません、後[あと]でかけ直[なお]します。",
+     "fr": "Excusez-moi, je rappellerai plus tard.",
+     "en": "Sorry, I'll call back later.",
+     "es": "Disculpe, volveré a llamar más tarde.",
+     "de": "Entschuldigung, ich rufe später noch einmal an.",
+     "it": "Mi scusi, richiamo più tardi.",
+     "ru": "Извините, я перезвоню позже.",
+     "pl": "Przepraszam, oddzwonię później."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.telephone-et-internet.kikoemasen",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "聞こえません",
+   "ruby": "聞[き]こえません",
+   "fr": "Je n'entends pas",
+   "en": "I can't hear you",
+   "es": "No oigo",
+   "de": "Ich kann Sie nicht hören",
+   "it": "Non sento",
+   "ru": "Я не слышу",
+   "pl": "Nie słyszę",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "もしもし、聞こえません。",
+     "ruby": "もしもし、聞[き]こえません。",
+     "fr": "Allô, je n'entends pas.",
+     "en": "Hello, I can't hear you.",
+     "es": "¿Hola? No le oigo.",
+     "de": "Hallo, ich kann Sie nicht hören.",
+     "it": "Pronto, non sento.",
+     "ru": "Алло, я вас не слышу.",
+     "pl": "Halo, nie słyszę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.gazou",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "画像",
+   "ruby": "画像[がぞう]",
+   "fr": "image",
+   "en": "image",
+   "es": "imagen",
+   "de": "Bild",
+   "it": "immagine",
+   "ru": "изображение",
+   "pl": "obraz, zdjęcie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "画像を送ってください。",
+     "ruby": "画像[がぞう]を送[おく]ってください。",
+     "fr": "Envoyez-moi l'image, s'il vous plaît.",
+     "en": "Please send me the image.",
+     "es": "Envíeme la imagen, por favor.",
+     "de": "Schicken Sie mir bitte das Bild.",
+     "it": "Mi mandi l'immagine, per favore.",
+     "ru": "Пришлите мне изображение, пожалуйста.",
+     "pl": "Proszę przysłać mi obraz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.tsuuwa",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "通話",
+   "ruby": "通話[つうわ]",
+   "fr": "appel, communication",
+   "en": "call, phone call",
+   "es": "llamada, comunicación",
+   "de": "Anruf, Gespräch",
+   "it": "chiamata, comunicazione",
+   "ru": "телефонный разговор, звонок",
+   "pl": "rozmowa telefoniczna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "通話は無料です。",
+     "ruby": "通話[つうわ]は無料[むりょう]です。",
+     "fr": "Les appels sont gratuits.",
+     "en": "Calls are free.",
+     "es": "Las llamadas son gratuitas.",
+     "de": "Die Gespräche sind kostenlos.",
+     "it": "Le chiamate sono gratuite.",
+     "ru": "Звонки бесплатные.",
+     "pl": "Rozmowy są bezpłatne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.denpa",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "電波",
+   "ruby": "電波[でんぱ]",
+   "fr": "ondes, réseau (signal)",
+   "en": "signal, reception",
+   "es": "ondas, cobertura (señal)",
+   "de": "Funkwellen, Netz (Signal)",
+   "it": "onde, rete (segnale)",
+   "ru": "радиоволны, сигнал (сети)",
+   "pl": "fale radiowe, zasięg (sygnał)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ここは電波が悪いです。",
+     "ruby": "ここは電波[でんぱ]が悪[わる]いです。",
+     "fr": "Le réseau est mauvais ici.",
+     "en": "The reception is bad here.",
+     "es": "Aquí hay mala cobertura.",
+     "de": "Hier ist der Empfang schlecht.",
+     "it": "Qui la rete è debole.",
+     "ru": "Здесь плохой сигнал.",
+     "pl": "Tutaj jest słaby zasięg."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.fairu",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "ファイル",
+   "fr": "fichier",
+   "en": "file",
+   "es": "archivo",
+   "de": "Datei",
+   "it": "file",
+   "ru": "файл",
+   "pl": "plik",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ファイルを開きます。",
+     "ruby": "ファイルを開[ひら]きます。",
+     "fr": "J'ouvre le fichier.",
+     "en": "I open the file.",
+     "es": "Abro el archivo.",
+     "de": "Ich öffne die Datei.",
+     "it": "Apro il file.",
+     "ru": "Я открываю файл.",
+     "pl": "Otwieram plik."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.telephone-et-internet.roguin",
+   "level": "A2",
+   "tags": [
+    "theme:telephone-et-internet"
+   ],
+   "text": "ログイン",
+   "fr": "connexion (à un compte)",
+   "en": "login",
+   "es": "inicio de sesión (en una cuenta)",
+   "de": "Anmeldung, Login (bei einem Konto)",
+   "it": "accesso (a un account)",
+   "ru": "вход (в аккаунт)",
+   "pl": "logowanie (do konta)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ログインできません。",
+     "fr": "Je n'arrive pas à me connecter.",
+     "en": "I can't log in.",
+     "es": "No puedo iniciar sesión.",
+     "de": "Ich kann mich nicht anmelden.",
+     "it": "Non riesco ad accedere.",
+     "ru": "Я не могу войти в аккаунт.",
+     "pl": "Nie mogę się zalogować."
+    }
+   ]
+  }
+ ]
 }

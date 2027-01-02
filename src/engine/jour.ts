@@ -21,10 +21,12 @@ export const JOUR_EXERCISES = 9
 export const SCENE_MIN_FRESH = 3
 
 export type SceneMood = 'content' | 'parle' | 'surpris' | 'pensif'
-export interface SceneLine { who: AllyId; ro: string; fr: string; refs: string[]; mood?: SceneMood }
+export interface SceneLine { who: AllyId; ro: string; fr: string; refs: string[]; mood?: SceneMood; /** Chinois : la réplique sans crochets, annotée en pinyin (`你[nǐ]好[hǎo]`). */ ruby?: string }
 export interface Scene {
   id: string
   title: string
+  /** Chinois : titre annoté en pinyin. */
+  titleRuby?: string
   where: Localized
   words: string[]
   lines: SceneLine[]
@@ -56,7 +58,7 @@ export function plainLine(ro: string): string {
   return ro.replace(/\[([^\]]+)\]/g, '$1')
 }
 
-const ALLIES: AllyId[] = ['bunica', 'nanas', 'cumatra', 'andrei', 'nicu', 'lilia', 'peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish', 'carmen', 'paco', 'lola', 'jordi', 'nerea', 'xoan', 'greta', 'emre', 'ingrid', 'milena', 'jochen', 'vroni', 'tommaso', 'elda', 'samira', 'gennaro', 'efisio', 'rosalia', 'timofei', 'zoia', 'arina', 'rinat', 'olga', 'aial', 'halina', 'linh', 'bogdan', 'hania', 'marek', 'staszek', 'oksana', 'taras', 'iryna', 'dmytro', 'sofiia', 'ibrahim', 'neema', 'juma', 'saidi', 'zawadi', 'ally', 'amina', 'eleni', 'stavros', 'yannis', 'despina', 'manolis', 'katerina', 'tanaka', 'kenji', 'yuki', 'ota', 'taka', 'mio', 'park', 'minjun', 'jiwon', 'kim', 'sungho', 'hyejin']
+const ALLIES: AllyId[] = ['bunica', 'nanas', 'cumatra', 'andrei', 'nicu', 'lilia', 'peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish', 'carmen', 'paco', 'lola', 'jordi', 'nerea', 'xoan', 'greta', 'emre', 'ingrid', 'milena', 'jochen', 'vroni', 'tommaso', 'elda', 'samira', 'gennaro', 'efisio', 'rosalia', 'timofei', 'zoia', 'arina', 'rinat', 'olga', 'aial', 'halina', 'linh', 'bogdan', 'hania', 'marek', 'staszek', 'oksana', 'taras', 'iryna', 'dmytro', 'sofiia', 'ibrahim', 'neema', 'juma', 'saidi', 'zawadi', 'ally', 'amina', 'eleni', 'stavros', 'yannis', 'despina', 'manolis', 'katerina', 'tanaka', 'kenji', 'yuki', 'ota', 'taka', 'mio', 'wang', 'li', 'lin', 'zhou', 'chen', 'mei', 'park', 'minjun', 'jiwon', 'kim', 'sungho', 'hyejin']
 
 /** Contrôles des scènes (bloquants en test) : éléments existants, crochets ↔ refs, mots couverts, pas de cédille. */
 export function checkScenes(file: ScenesFile, items: Map<string, { id: string }>): string[] {

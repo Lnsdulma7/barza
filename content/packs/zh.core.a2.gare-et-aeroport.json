@@ -1,0 +1,817 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "zh",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "zh.core.a2.gare-et-aeroport",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Gare et aéroport",
+      "en": "Station and airport",
+      "es": "Estación y aeropuerto",
+      "de": "Bahnhof und Flughafen",
+      "it": "Stazione e aeroporto",
+      "ru": "Вокзал и аэропорт",
+      "pl": "Dworzec i lotnisko"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:gare-et-aeroport"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 23 entrées A2 (chinois standard, caractères simplifiés, liste HSK 3.0). Relecture indépendante (non native)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.wang3",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "往",
+      "ruby": "往[wǎng]",
+      "fr": "vers, en direction de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "请一直往前走。",
+          "ruby": "请[qǐng]一[yì]直[zhí]往[wǎng]前[qián]走[zǒu]。",
+          "fr": "Allez tout droit, s'il vous plaît.",
+          "en": "Please go straight ahead.",
+          "es": "Siga todo recto, por favor.",
+          "de": "Gehen Sie bitte geradeaus.",
+          "it": "Andate sempre dritto, per favore.",
+          "ru": "Идите, пожалуйста, прямо.",
+          "pl": "Proszę iść cały czas prosto."
+        }
+      ],
+      "en": "toward, in the direction of",
+      "es": "hacia, en dirección a",
+      "de": "nach, in Richtung",
+      "it": "verso, in direzione di",
+      "ru": "к, в направлении",
+      "pl": "w kierunku, ku"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.ting2",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "停",
+      "ruby": "停[tíng]",
+      "fr": "s'arrêter ; garer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "请把车停在门口。",
+          "ruby": "请[qǐng]把[bǎ]车[chē]停[tíng]在[zài]门[mén]口[kǒu]。",
+          "fr": "Gare la voiture devant l'entrée, s'il te plaît.",
+          "en": "Please park the car at the entrance.",
+          "es": "Aparca el coche en la entrada, por favor.",
+          "de": "Parke das Auto bitte vor dem Eingang.",
+          "it": "Parcheggia l'auto davanti all'ingresso, per favore.",
+          "ru": "Поставь, пожалуйста, машину у входа.",
+          "pl": "Proszę zaparkować samochód przed wejściem."
+        }
+      ],
+      "en": "to stop; to park",
+      "es": "detenerse; aparcar",
+      "de": "anhalten; parken",
+      "it": "fermarsi; parcheggiare",
+      "ru": "останавливаться; парковать",
+      "pl": "zatrzymać się; zaparkować"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.jing1guo4",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "经过",
+      "ruby": "经[jīng]过[guò]",
+      "fr": "passer par, traverser ; à la suite de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "这辆公交车经过学校门口。",
+          "ruby": "这[zhè]辆[liàng]公[gōng]交[jiāo]车[chē]经[jīng]过[guò]学[xué]校[xiào]门[mén]口[kǒu]。",
+          "fr": "Ce bus passe devant l'entrée de l'école.",
+          "en": "This bus passes the school entrance.",
+          "es": "Este autobús pasa por la entrada de la escuela.",
+          "de": "Dieser Bus fährt am Schuleingang vorbei.",
+          "it": "Questo autobus passa davanti all'ingresso della scuola.",
+          "ru": "Этот автобус проезжает мимо входа в школу.",
+          "pl": "Ten autobus przejeżdża przed bramą szkoły."
+        }
+      ],
+      "en": "to pass through, to go past; after",
+      "es": "pasar por, atravesar; después de",
+      "de": "durchfahren, vorbeikommen; infolge von",
+      "it": "passare per, attraversare; in seguito a",
+      "ru": "проходить через, проезжать; в результате",
+      "pl": "przejeżdżać przez, przechodzić przez; w wyniku"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.jiu4yao4",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "就要",
+      "ruby": "就[jiù]要[yào]",
+      "fr": "aller (bientôt), être sur le point de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "火车就要开了。",
+          "ruby": "火[huǒ]车[chē]就[jiù]要[yào]开[kāi]了[le]。",
+          "fr": "Le train va bientôt partir.",
+          "en": "The train is about to leave.",
+          "es": "El tren va a salir pronto.",
+          "de": "Der Zug fährt gleich ab.",
+          "it": "Il treno sta per partire.",
+          "ru": "Поезд скоро отправится.",
+          "pl": "Pociąg zaraz odjedzie."
+        }
+      ],
+      "en": "to be about to, will soon",
+      "es": "ir a (pronto), estar a punto de",
+      "de": "gleich, im Begriff sein",
+      "it": "stare per, essere sul punto di",
+      "ru": "скоро, вот-вот",
+      "pl": "zaraz, lada chwila"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.tong1",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "通",
+      "ruby": "通[tōng]",
+      "fr": "passer, être ouvert (à la circulation) ; communiquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "这条路不通，我们换一条吧。",
+          "ruby": "这[zhè]条[tiáo]路[lù]不[bù]通[tōng]，我[wǒ]们[men]换[huàn]一[yì]条[tiáo]吧[ba]。",
+          "fr": "Cette route est barrée, prenons-en une autre.",
+          "en": "This road is blocked, let's take another one.",
+          "es": "Esta carretera está cortada, tomemos otra.",
+          "de": "Diese Straße ist gesperrt, nehmen wir eine andere.",
+          "it": "Questa strada è chiusa, prendiamone un'altra.",
+          "ru": "Эта дорога перекрыта, пойдём по другой.",
+          "pl": "Ta droga jest zamknięta, pójdźmy inną."
+        }
+      ],
+      "en": "to pass, to be open (to traffic); to connect",
+      "es": "pasar, estar abierto (al tráfico); comunicar",
+      "de": "durchgehen, frei sein (für den Verkehr); verbinden",
+      "it": "passare, essere aperto (al traffico); comunicare",
+      "ru": "проходить, быть открытым (для движения); сообщаться",
+      "pl": "być przejezdnym, być otwartym (dla ruchu); komunikować się"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.fang1xiang4",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "方向",
+      "ruby": "方[fāng]向[xiàng]",
+      "fr": "direction, sens",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "你走错方向了。",
+          "ruby": "你[nǐ]走[zǒu]错[cuò]方[fāng]向[xiàng]了[le]。",
+          "fr": "Tu t'es trompé de direction.",
+          "en": "You went in the wrong direction.",
+          "es": "Te equivocaste de dirección.",
+          "de": "Du bist in die falsche Richtung gegangen.",
+          "it": "Hai sbagliato direzione.",
+          "ru": "Ты пошёл не в ту сторону.",
+          "pl": "Poszedłeś w złym kierunku."
+        }
+      ],
+      "en": "direction",
+      "es": "dirección, sentido",
+      "de": "Richtung",
+      "it": "direzione, senso",
+      "ru": "направление, сторона",
+      "pl": "kierunek, strona"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.pai2",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "排",
+      "ruby": "排[pái]",
+      "fr": "mettre en rang, faire la queue ; rangée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "大家排好队，一个一个上车。",
+          "ruby": "大[dà]家[jiā]排[pái]好[hǎo]队[duì]，一[yí]个[gè]一[yí]个[gè]上[shàng]车[chē]。",
+          "fr": "Mettez-vous en rang et montez un par un.",
+          "en": "Line up, everyone, and board one by one.",
+          "es": "Pónganse en fila y suban uno por uno.",
+          "de": "Stellen Sie sich bitte in einer Reihe auf und steigen Sie einzeln ein.",
+          "it": "Mettetevi in fila e salite uno alla volta.",
+          "ru": "Стройтесь в очередь и заходите по одному.",
+          "pl": "Ustawcie się w rzędzie i wsiadajcie po kolei."
+        }
+      ],
+      "en": "to line up, to queue; row",
+      "es": "poner en fila, hacer cola; fila",
+      "de": "sich aufstellen, Schlange stehen; Reihe",
+      "it": "mettere in fila, fare la coda; fila",
+      "ru": "выстраиваться в ряд, стоять в очереди; ряд",
+      "pl": "ustawiać w rząd, stać w kolejce; rząd"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.chuan2",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "船",
+      "ruby": "船[chuán]",
+      "fr": "bateau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "我们坐船去小岛。",
+          "ruby": "我[wǒ]们[men]坐[zuò]船[chuán]去[qù]小[xiǎo]岛[dǎo]。",
+          "fr": "Nous prenons le bateau pour aller sur la petite île.",
+          "en": "We're taking a boat to the little island.",
+          "es": "Vamos en barco a la islita.",
+          "de": "Wir fahren mit dem Boot zur kleinen Insel.",
+          "it": "Prendiamo la barca per andare sull'isoletta.",
+          "ru": "Мы едем на лодке на маленький остров.",
+          "pl": "Płyniemy łodzią na małą wyspę."
+        }
+      ],
+      "en": "boat, ship",
+      "es": "barco",
+      "de": "Schiff, Boot",
+      "it": "nave, barca",
+      "ru": "лодка, корабль",
+      "pl": "łódź, statek"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.jiao1tong1",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "交通",
+      "ruby": "交[jiāo]通[tōng]",
+      "fr": "circulation, transports",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "这里的交通很方便。",
+          "ruby": "这[zhè]里[lǐ]的[de]交[jiāo]通[tōng]很[hěn]方[fāng]便[biàn]。",
+          "fr": "Les transports sont très pratiques ici.",
+          "en": "Transportation is very convenient here.",
+          "es": "Aquí el transporte es muy cómodo.",
+          "de": "Der Verkehr ist hier sehr praktisch.",
+          "it": "Qui i trasporti sono molto comodi.",
+          "ru": "Здесь очень удобный транспорт.",
+          "pl": "Komunikacja jest tu bardzo wygodna."
+        }
+      ],
+      "en": "traffic, transportation",
+      "es": "circulación, transporte",
+      "de": "Verkehr, Transportwesen",
+      "it": "traffico, trasporti",
+      "ru": "транспорт, движение",
+      "pl": "ruch drogowy, komunikacja"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.chu1kou3",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "出口",
+      "ruby": "出[chū]口[kǒu]",
+      "fr": "sortie ; exportation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "地铁站的出口在前面。",
+          "ruby": "地[dì]铁[tiě]站[zhàn]的[de]出[chū]口[kǒu]在[zài]前[qián]面[miàn]。",
+          "fr": "La sortie de la station de métro est devant.",
+          "en": "The exit of the subway station is ahead.",
+          "es": "La salida de la estación de metro está delante.",
+          "de": "Der Ausgang der U-Bahn-Station ist da vorn.",
+          "it": "L'uscita della stazione della metropolitana è qui davanti.",
+          "ru": "Выход из станции метро впереди.",
+          "pl": "Wyjście ze stacji metra jest przed nami."
+        }
+      ],
+      "en": "exit; export",
+      "es": "salida; exportación",
+      "de": "Ausgang; Export",
+      "it": "uscita; esportazione",
+      "ru": "выход; экспорт",
+      "pl": "wyjście; eksport"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.si1ji1",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "司机",
+      "ruby": "司[sī]机[jī]",
+      "fr": "chauffeur, conducteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "出租车司机很热情。",
+          "ruby": "出[chū]租[zū]车[chē]司[sī]机[jī]很[hěn]热[rè]情[qíng]。",
+          "fr": "Le chauffeur de taxi est très chaleureux.",
+          "en": "The taxi driver is very friendly.",
+          "es": "El taxista es muy amable.",
+          "de": "Der Taxifahrer ist sehr herzlich.",
+          "it": "L'autista del taxi è molto cordiale.",
+          "ru": "Водитель такси очень приветлив.",
+          "pl": "Taksówkarz jest bardzo serdeczny."
+        }
+      ],
+      "en": "driver",
+      "es": "chófer, conductor",
+      "de": "Fahrer",
+      "it": "autista, conducente",
+      "ru": "водитель",
+      "pl": "kierowca, szofer"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.dao4lu4",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "道路",
+      "ruby": "道[dào]路[lù]",
+      "fr": "route, chemin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "前面的道路正在修理。",
+          "ruby": "前[qián]面[miàn]的[de]道[dào]路[lù]正[zhèng]在[zài]修[xiū]理[lǐ]。",
+          "fr": "La route devant est en travaux.",
+          "en": "The road ahead is under repair.",
+          "es": "La carretera de delante está en obras.",
+          "de": "Die Straße vor uns wird gerade repariert.",
+          "it": "La strada davanti è in lavorazione.",
+          "ru": "Впереди идёт ремонт дороги.",
+          "pl": "Droga przed nami jest w remoncie."
+        }
+      ],
+      "en": "road, path",
+      "es": "carretera, camino",
+      "de": "Straße, Weg",
+      "it": "strada, via",
+      "ru": "дорога, путь",
+      "pl": "droga, szlak"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.gong1lu4",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "公路",
+      "ruby": "公[gōng]路[lù]",
+      "fr": "route, autoroute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "这条公路通向海边。",
+          "ruby": "这[zhè]条[tiáo]公[gōng]路[lù]通[tōng]向[xiàng]海[hǎi]边[biān]。",
+          "fr": "Cette route mène à la mer.",
+          "en": "This road leads to the seaside.",
+          "es": "Esta carretera lleva al mar.",
+          "de": "Diese Straße führt ans Meer.",
+          "it": "Questa strada porta al mare.",
+          "ru": "Это шоссе ведёт к морю.",
+          "pl": "Ta szosa prowadzi nad morze."
+        }
+      ],
+      "en": "road, highway",
+      "es": "carretera, autopista",
+      "de": "Landstraße, Autobahn",
+      "it": "strada, autostrada",
+      "ru": "шоссе, автомагистраль",
+      "pl": "droga, szosa"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.gong1li3",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "公里",
+      "ruby": "公[gōng]里[lǐ]",
+      "fr": "kilomètre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "classificateur",
+      "examples": [
+        {
+          "text": "从这儿到机场有二十公里。",
+          "ruby": "从[cóng]这[zhè]儿[r]到[dào]机[jī]场[chǎng]有[yǒu]二[èr]十[shí]公[gōng]里[lǐ]。",
+          "fr": "Il y a vingt kilomètres d'ici à l'aéroport.",
+          "en": "It's twenty kilometers from here to the airport.",
+          "es": "Hay veinte kilómetros de aquí al aeropuerto.",
+          "de": "Von hier bis zum Flughafen sind es zwanzig Kilometer.",
+          "it": "Da qui all'aeroporto ci sono venti chilometri.",
+          "ru": "Отсюда до аэропорта двадцать километров.",
+          "pl": "Stąd na lotnisko jest dwadzieścia kilometrów."
+        }
+      ],
+      "en": "kilometer",
+      "es": "kilómetro",
+      "de": "Kilometer",
+      "it": "chilometro",
+      "ru": "километр",
+      "pl": "kilometr"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.chu1zu1che1",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "出租车",
+      "ruby": "出[chū]租[zū]车[chē]",
+      "fr": "taxi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "我们打出租车去机场吧。",
+          "ruby": "我[wǒ]们[men]打[dǎ]出[chū]租[zū]车[chē]去[qù]机[jī]场[chǎng]吧[ba]。",
+          "fr": "Prenons un taxi pour aller à l'aéroport.",
+          "en": "Let's take a taxi to the airport.",
+          "es": "Vamos en taxi al aeropuerto.",
+          "de": "Nehmen wir ein Taxi zum Flughafen.",
+          "it": "Prendiamo un taxi per andare all'aeroporto.",
+          "ru": "Давай поедем в аэропорт на такси.",
+          "pl": "Weźmy taksówkę na lotnisko."
+        }
+      ],
+      "en": "taxi",
+      "es": "taxi",
+      "de": "Taxi",
+      "it": "taxi",
+      "ru": "такси",
+      "pl": "taksówka"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.che1liang4",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "车辆",
+      "ruby": "车[chē]辆[liàng]",
+      "fr": "véhicules",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "这条路上的车辆很多。",
+          "ruby": "这[zhè]条[tiáo]路[lù]上[shang]的[de]车[chē]辆[liàng]很[hěn]多[duō]。",
+          "fr": "Il y a beaucoup de véhicules sur cette route.",
+          "en": "There are a lot of vehicles on this road.",
+          "es": "Hay muchos vehículos en esta carretera.",
+          "de": "Auf dieser Straße sind viele Fahrzeuge unterwegs.",
+          "it": "Su questa strada ci sono molti veicoli.",
+          "ru": "На этой дороге много машин.",
+          "pl": "Na tej drodze jest dużo pojazdów."
+        }
+      ],
+      "en": "vehicles",
+      "es": "vehículos",
+      "de": "Fahrzeuge",
+      "it": "veicoli",
+      "ru": "транспортные средства, машины",
+      "pl": "pojazdy"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.di4tie3",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "地铁",
+      "ruby": "地[dì]铁[tiě]",
+      "fr": "métro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "我每天坐地铁上班。",
+          "ruby": "我[wǒ]每[měi]天[tiān]坐[zuò]地[dì]铁[tiě]上[shàng]班[bān]。",
+          "fr": "Je prends le métro tous les jours pour aller travailler.",
+          "en": "I take the subway to work every day.",
+          "es": "Todos los días voy al trabajo en metro.",
+          "de": "Ich fahre jeden Tag mit der U-Bahn zur Arbeit.",
+          "it": "Ogni giorno prendo la metropolitana per andare al lavoro.",
+          "ru": "Я каждый день езжу на работу на метро.",
+          "pl": "Codziennie jeżdżę do pracy metrem."
+        }
+      ],
+      "en": "subway",
+      "es": "metro",
+      "de": "U-Bahn",
+      "it": "metropolitana",
+      "ru": "метро",
+      "pl": "metro"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.ting2che1",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "停车",
+      "ruby": "停[tíng]车[chē]",
+      "fr": "garer sa voiture, s'arrêter (véhicule)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "这里不能停车。",
+          "ruby": "这[zhè]里[lǐ]不[bù]能[néng]停[tíng]车[chē]。",
+          "fr": "On ne peut pas se garer ici.",
+          "en": "You can't park here.",
+          "es": "Aquí no se puede aparcar.",
+          "de": "Hier darf man nicht parken.",
+          "it": "Qui non si può parcheggiare.",
+          "ru": "Здесь нельзя парковаться.",
+          "pl": "Tutaj nie wolno parkować."
+        }
+      ],
+      "en": "to park, to stop (a vehicle)",
+      "es": "aparcar, detenerse (vehículo)",
+      "de": "parken, anhalten (Fahrzeug)",
+      "it": "parcheggiare, fermarsi (veicolo)",
+      "ru": "парковать машину, останавливаться (о транспорте)",
+      "pl": "zaparkować, zatrzymać się (pojazd)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.zuo4wei4",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "座位",
+      "ruby": "座[zuò]位[wèi]",
+      "fr": "siège, place assise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "这个座位有人吗？",
+          "ruby": "这[zhè]个[ge]座[zuò]位[wèi]有[yǒu]人[rén]吗[ma]？",
+          "fr": "Est-ce que cette place est prise ?",
+          "en": "Is this seat taken?",
+          "es": "¿Está ocupado este asiento?",
+          "de": "Ist dieser Platz besetzt?",
+          "it": "Questo posto è occupato?",
+          "ru": "Это место занято?",
+          "pl": "Czy to miejsce jest zajęte?"
+        }
+      ],
+      "en": "seat",
+      "es": "asiento, plaza sentada",
+      "de": "Sitzplatz",
+      "it": "posto a sedere",
+      "ru": "сиденье, место",
+      "pl": "miejsce siedzące"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.qi3fei1",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "起飞",
+      "ruby": "起[qǐ]飞[fēi]",
+      "fr": "décoller (avion)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "飞机十分钟后起飞。",
+          "ruby": "飞[fēi]机[jī]十[shí]分[fēn]钟[zhōng]后[hòu]起[qǐ]飞[fēi]。",
+          "fr": "L'avion décolle dans dix minutes.",
+          "en": "The plane takes off in ten minutes.",
+          "es": "El avión despega dentro de diez minutos.",
+          "de": "Das Flugzeug hebt in zehn Minuten ab.",
+          "it": "L'aereo decolla tra dieci minuti.",
+          "ru": "Самолёт взлетает через десять минут.",
+          "pl": "Samolot startuje za dziesięć minut."
+        }
+      ],
+      "en": "to take off (plane)",
+      "es": "despegar (avión)",
+      "de": "abheben, starten (Flugzeug)",
+      "it": "decollare (aereo)",
+      "ru": "взлетать (о самолёте)",
+      "pl": "startować (samolot)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.ting2che1chang3",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "停车场",
+      "ruby": "停[tíng]车[chē]场[chǎng]",
+      "fr": "parking",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "停车场在大楼后面。",
+          "ruby": "停[tíng]车[chē]场[chǎng]在[zài]大[dà]楼[lóu]后[hòu]面[mian]。",
+          "fr": "Le parking est derrière l'immeuble.",
+          "en": "The parking lot is behind the building.",
+          "es": "El aparcamiento está detrás del edificio.",
+          "de": "Der Parkplatz ist hinter dem Gebäude.",
+          "it": "Il parcheggio è dietro il palazzo.",
+          "ru": "Парковка находится позади здания.",
+          "pl": "Parking jest za budynkiem."
+        }
+      ],
+      "en": "parking lot",
+      "es": "aparcamiento",
+      "de": "Parkplatz",
+      "it": "parcheggio",
+      "ru": "парковка, стоянка",
+      "pl": "parking"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.lv3ke4",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "旅客",
+      "ruby": "旅[lǚ]客[kè]",
+      "fr": "voyageur, passager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "各位旅客，请注意安全。",
+          "ruby": "各[gè]位[wèi]旅[lǚ]客[kè]，请[qǐng]注[zhù]意[yì]安[ān]全[quán]。",
+          "fr": "Mesdames et messieurs les voyageurs, faites attention à votre sécurité.",
+          "en": "Dear passengers, please pay attention to your safety.",
+          "es": "Señores pasajeros, tengan cuidado con su seguridad.",
+          "de": "Sehr geehrte Reisende, achten Sie bitte auf Ihre Sicherheit.",
+          "it": "Gentili viaggiatori, fate attenzione alla vostra sicurezza.",
+          "ru": "Уважаемые пассажиры, будьте осторожны.",
+          "pl": "Szanowni Państwo, proszę uważać na swoje bezpieczeństwo."
+        }
+      ],
+      "en": "traveler, passenger",
+      "es": "viajero, pasajero",
+      "de": "Reisender, Fahrgast",
+      "it": "viaggiatore, passeggero",
+      "ru": "пассажир",
+      "pl": "podróżny, pasażer"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.gare-et-aeroport.di4tie3zhan4",
+      "level": "A2",
+      "tags": [
+        "theme:gare-et-aeroport"
+      ],
+      "text": "地铁站",
+      "ruby": "地[dì]铁[tiě]站[zhàn]",
+      "fr": "station de métro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "地铁站离我家很近。",
+          "ruby": "地[dì]铁[tiě]站[zhàn]离[lí]我[wǒ]家[jiā]很[hěn]近[jìn]。",
+          "fr": "La station de métro est très proche de chez moi.",
+          "en": "The subway station is very close to my home.",
+          "es": "La estación de metro está muy cerca de mi casa.",
+          "de": "Die U-Bahn-Station ist ganz in der Nähe meiner Wohnung.",
+          "it": "La stazione della metropolitana è molto vicina a casa mia.",
+          "ru": "Станция метро очень близко от моего дома.",
+          "pl": "Stacja metra jest bardzo blisko mojego domu."
+        }
+      ],
+      "en": "subway station",
+      "es": "estación de metro",
+      "de": "U-Bahn-Station",
+      "it": "stazione della metropolitana",
+      "ru": "станция метро",
+      "pl": "stacja metra"
+    }
+  ]
+}

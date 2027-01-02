@@ -1,48 +1,32 @@
 # Changelog
 
-## 0.339.0 — 2027-01-02 — Coréen : C1 et C2 ouverts, traductions en six langues
+## 0.336.0 — 2027-01-02 — Coréen : langue, monde, traductions, ouvert de A1 à C2
 
-- Le coréen est ouvert de A1 à C2 (accord de Léo : « Ouvre C1 c2 et effectue les traductions »).
-- Tout le contenu coréen (≈ 13 000 textes : mots, leçons, exercices, test de niveau, voyage, quête, scènes, histoires, fêtes) est traduit en espagnol, allemand, italien, russe et polonais, en plus de l'anglais. 12 traducteurs puis 12 relecteurs indépendants par langue (non natifs), qui ont corrigé des contresens, des registres (tu/vous) et les articles des noms (de, es, it).
-- Lexiques es, de, it, ru, pl : noms propres et mots coréens romanisés ; mots français cités entre « ».
-- Pas fait : relecture par un locuteur natif.
+- Le coréen (`ko`) est ajouté et ouvert de A1 à C2 : 5 004 mots, 57 leçons de grammaire, test de niveau, monde, objets, 12 fêtes et Jeu du jour.
+- Traductions en anglais, espagnol, allemand, italien, russe et polonais de tout le contenu coréen.
+- Aucune relecture par un locuteur natif : le coréen des exemples et les traductions n'ont pas été relus par un natif.
 
-## 0.338.0 — 2027-01-02 — Coréen : ouverture A1 à B2
+## 0.335.0 — 2027-01-02 — Chinois : langue, vocabulaire, grammaire et monde (langue masquée)
 
-- Le coréen rejoint les langues à apprendre (A1 à B2 en ligne ; C1 et C2 écrits mais retenus jusqu’à l’accord de Léo). Les langues d’interface autres que le français et l’anglais affichent l’anglais en attendant leurs traductions. Test `ko-ouverture`.
+- Le chinois (`zh`, caractères simplifiés, pinyin à tons colorés) est ajouté sur la base du japonais fusionné, sans rien ouvrir : 4 030 mots A1-C2, 57 leçons de grammaire, test de niveau, page des tons, monde complet (8 étapes, 6 alliés, 16 boss, 47 scènes, 14 histoires avec pinyin, objets, 12 fêtes). Détail de la construction : entrées 0.330.0 à 0.334.0 ci-dessous.
+- Le mécanisme d'annotation (furigana, pinyin) est commun au japonais et au chinois.
+- Traductions en anglais, espagnol, allemand, italien, russe et polonais de tout le contenu chinois (≈ 10 800 textes par langue). Rétro-traduction à l'aveugle de 800 textes par langue : 28 vrais écarts corrigés (0,6 %). Aucune relecture par un locuteur natif.
+- Jeu du jour (Marché : nombres en hanzi et pinyin, 块), phrases de Barza et de Vulpița, défis des alliés.
+- Le chinois apparaît dans les langues à apprendre, ouvert de A1 à C2 (C1 et C2 ouverts à la demande de Léo).
+- Démarrage ramené à 2 958 Ko : les packs japonais et chinois se chargent à la demande, les petites images des skins et du mini-jeu ne sont plus incluses dans le code.
 
-## 0.337.0 — 2027-01-02 — Coréen : traduction anglaise complète (langue masquée)
+## 0.334.0 — 2027-01-02 — Japonais : C1 et C2 ouverts, traductions vérifiées par rétro-traduction
 
-- Glose anglaise (`en`) de tout le contenu coréen : 5 004 mots et exemples, 57 leçons et 477 exercices, test de niveau, voyage, quête, 47 scènes, 14 histoires, fêtes (≈ 13 000 textes). Les autres langues d’interface retombent sur l’anglais. 12 traducteurs puis 12 relecteurs indépendants (non natifs) : 102 corrections, et 16 exemples français qui ne correspondaient pas au coréen ont été corrigés.
+- Le japonais est ouvert de A1 à C2 (C1 et C2 ouverts à la demande de Léo).
+- Rétro-traduction à l'aveugle de 800 textes par langue (4 800 au total) : 11 vrais écarts corrigés (par exemple « premier étage » en anglais, un proverbe polonais, un idiome allemand).
+- Aucune relecture par un locuteur natif.
 
-## 0.336.0 — 2027-01-02 — Objets et 12 fêtes du monde coréen (langue masquée)
+## 0.333.0 — 2027-01-02 — Japonais : traduit en 6 langues, cours ouvert de A1 à B2
 
-- 3 coffres (paulownia, laque à la nacre, bojagi), gochujang à la place du piment, 6 accessoires (gat, bonnet mandarine, bonnet de tigre, éventail, norigae, janggu), 16 médailles ; 12 fêtes (Seollal, Daeboreum, Jour des enfants, Jour des parents, Anniversaire de Bouddha, Dano, Boknal, Chuseok, Jour du hangeul, Gimjang, Dongji, Noël) avec dates par table 2027-2032 pour les fêtes lunaires, skins, cartes, vœux en coréen (non relus par un natif).
-- Démarrage : les textes de fêtes ukrainien et grec passent à la demande (2 926 Ko sur 3 000).
-
-## 0.335.0 — 2027-01-02 — Jeu du jour en coréen (langue masquée)
-
-- Marché en sino-coréen (0 à 100, « 삼십칠 원 », particules 은/는 selon le client), pas de Vendange (pas de genre), phrases de Barza et de Vulpița en coréen (해요체), guillemets, « {nom} 씨 ». Test `marche-ko`.
-
-## 0.334.1 — 2027-01-02 — Démarrage allégé (budget de poids)
-
-- La table de chargement des packs japonais et coréens passe dans un fichier à la demande (`embedded-asie.ts`) : le code de démarrage repasse de 3 030 à 2 992 Ko (budget 3 000 Ko).
-
-## 0.334.0 — 2027-01-02 — Monde coréen : voyage, quête, scènes, histoires, dessins (langue masquée)
-
-- Voyage coréen de Séoul à Yesan (8 étapes, 6 alliés), quête de 8 villes avec 8 boss de ville et 8 boss d'Apprendre, 47 scènes de la session du jour, 14 histoires (A1-B2)
-- 96 dessins origami (16 boss et 6 alliés en 4 humeurs, 8 icônes de culture), noms des boss et des étapes dans les 8 langues d'interface
-- Boss de grammaire coréens rattachés aux leçons, défis des alliés, bulles de Barza en coréen
-- Relecture indépendante par 5 relecteurs (non natifs), environ 80 corrections ; aucune relecture par un locuteur natif
-- Pas encore : objets, fêtes, Jeu du jour, traductions des mots ; le coréen reste masqué.
-
-## 0.333.0 — 2027-01-02 — Coréen : écritures, vocabulaire, grammaire et test de niveau (langue masquée)
-
-- Moteur d'écritures du coréen : page Écritures (lettres, syllabes, entraînement), romanisation révisée masquable sous le hangeul, réponse acceptée en hangeul ou en romanisation
-- 5 004 mots de vocabulaire A1-C2 (130 packs), relus par 18 relecteurs non natifs, rétro-traduction à l'aveugle, contrôle orthographique Hunspell
-- 57 leçons de grammaire A1-B2 (477 exercices), relues par 4 relecteurs non natifs ; test de niveau de 48 questions
-- Aucune relecture par un locuteur natif ; pas de contrôle de fréquence ni de grammaire automatique en coréen
-- Le coréen reste masqué : il n'est pas encore dans les langues proposées.
+- Tout le contenu japonais (5 014 mots, 57 leçons, test de niveau, monde, fêtes) est traduit en anglais, espagnol, allemand, italien, russe et polonais (12 573 textes par langue).
+- Relecture indépendante sur un échantillon de 1 200 textes par langue (non-natifs) : 247 corrections, puis corrections de cohérence sur tout le corpus (« to » des verbes anglais, classificateur polonais, déclinaison de Toyooka en russe, etc.).
+- Le japonais devient une langue à apprendre : A1 à B2 en ligne, C1 et C2 écrits mais retenus jusqu'à l'accord de Léo.
+- Aucune relecture par un locuteur natif : le japonais des exemples et les traductions n'ont pas été relus par un natif.
 
 ## 0.332.0 — 2027-01-02 — Japonais : Jeu du jour, phrases de Barza, furigana dans tout le monde (langue masquée)
 
@@ -66,6 +50,35 @@
 - 47 scènes et 14 histoires en japonais (kanji avec lectures) et traduction française, 96 dessins origami validés par Léo (boss, alliés, icônes de culture).
 - Relecture indépendante par 3 relecteurs (agents non natifs) : grammaire, traductions, faits culturels (cigognes de Toyooka, pont d'Iya) corrigés. Aucune validation par un locuteur natif.
 - Pas encore : furigana dans les scènes et histoires, objets, fêtes, Jeu du jour. Le japonais reste masqué.
+## 0.334.0 — 2027-01-01 — Chinois : objets et fêtes (langue masquée)
+
+- 3 coffres, huile de piment (辣椒油) à la place du piment, 6 accessoires de Barza, 16 médailles, 12 fêtes du calendrier chinois (dates 2027-2029 en table, Petit Nouvel An le 30 janvier) et l'anniversaire de Barza ; pinyin affiché dans les histoires et les scènes.
+- Budget de démarrage : 3 006 Ko pour 3 000 Ko permis (voir la PR).
+
+## 0.333.0 — 2027-01-01 — Chinois : scènes et histoires (langue masquée)
+
+- 47 scènes d'alliés (A1 16, A2 14, B1 9, B2 8) et 14 histoires graduées sur la route du monde chinois, en français seul, avec pinyin stocké (`ruby`) ; l'affichage du pinyin dans les scènes et histoires reste à brancher.
+- Lexique français : nettoyage de lignes d'avertissement collées par erreur.
+
+## 0.332.0 — 2027-01-01 — Chinois : voyage, quête, boss et alliés (langue masquée)
+
+- Monde chinois câblé (modèle grec) : voyage de 8 étapes (Pékin, Xī'ān, Chéngdū, Guìlín, Hángzhōu, Huángshān, Dūnhuáng, lac Póyáng), 6 alliés, quête avec 16 boss (8 de ville, 8 d'Apprendre rattachés aux thèmes de grammaire), 96 dessins en 4 humeurs.
+- Textes en français et en anglais seulement ; pas encore de scènes, histoires, objets ni fêtes.
+
+## 0.331.0 — 2027-01-01 — Chinois : grammaire et test de niveau A1-B2 (langue masquée)
+
+- 57 leçons de grammaire chinoise (A1 15, A2 15, B1 15, B2 12 ; 467 exercices) en 4 thèmes, relues par un relecteur indépendant non natif (68 corrections), caractères simplifiés avec espaces entre les mots.
+- Test de niveau chinois (48 questions, écoute comprise), textes des thèmes en 8 langues.
+- Contrôle de fréquence du chinois (`check:frequence`) ; rétro-traduction à l'aveugle du vocabulaire : 2 écarts corrigés sur 4 030 entrées.
+
+## 0.330.0 — 2027-01-01 — Chinois : moteur d'écritures, pinyin et tons (rien de visible)
+
+- Le chinois (`zh`) est ajouté comme langue à apprendre, masquée : code de langue, drapeau, voix zh-CN, schéma des packs. Choix de Léo : caractères simplifiés, pinyin à accents avec une couleur par ton (masquable).
+- Moteur (`src/engine/ecritures-zh.ts`) : pinyin annoté `你[nǐ]好[hǎo]` dans le champ `ruby`, tons, chiffres de ton (ni3 hao3) ↔ accents, correction d'une réponse tapée en caractères, en pinyin à accents ou à chiffres (« presque » si les tons manquent).
+- Page Écritures du chinois (Apprendre) : les quatre tons, sons de départ et d'arrivée du pinyin (toucher = écouter), entraînement « quel pinyin ? ». Cartes du quiz et de la session en caractères colorés selon le ton, pinyin dessous.
+- Vocabulaire chinois A1-C2 : 4 030 entrées en 120 packs (liste HSK 3.0 pour les niveaux et le pinyin ; A1 637, A2 671, B1 687, B2 677, C1 691, C2 667), traduction française, une phrase d'exemple annotée en pinyin par entrée. Relecture par 12 relecteurs indépendants (non natifs), vérification des caractères à plusieurs lectures. Aucune validation par un locuteur natif.
+- Natures de mot « classificateur » et « particule » ajoutées (schéma, 7 langues d'interface).
+- Contrôle du contenu : pinyin obligatoire sur chaque caractère, syllabes valides, ponctuation chinoise.
 
 ## 0.329.0 — 2027-01-01 — Japonais : grammaire et test de niveau A1-B2 (langue masquée)
 

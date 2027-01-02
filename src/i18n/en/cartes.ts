@@ -17,7 +17,7 @@ export const genre = { m: 'masculine', f: 'feminine', n: 'neuter' }
 
 /** Parts of speech (`pos` field of the packs). */
 export const nature = {
-  nom: 'noun', verbe: 'verb', adjectif: 'adjective', adverbe: 'adverb', pronom: 'pronoun', 'préposition': 'preposition', conjonction: 'conjunction', 'numéral': 'numeral', interjection: 'interjection', autre: 'other',
+  nom: 'noun', verbe: 'verb', adjectif: 'adjective', adverbe: 'adverb', pronom: 'pronoun', 'préposition': 'preposition', conjonction: 'conjunction', 'numéral': 'numeral', classificateur: 'measure word', particule: 'particle', interjection: 'interjection', autre: 'other',
 }
 
 /** Register of expressions (`register` field). */

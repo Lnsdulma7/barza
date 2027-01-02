@@ -1,1018 +1,1558 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.c1.medecine-et-bioethique",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Médecine et bioéthique",
-      "en": "Medicine and bioethics"
-    },
-    "level": "C1",
-    "tags": [
-      "theme:medecine-et-bioethique"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées C1 (japonais standard). C1 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.c1.medecine-et-bioethique",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Médecine et bioéthique",
+   "en": "Medicine and bioethics"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.goshin",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "誤診",
-      "ruby": "誤診[ごしん]",
-      "fr": "erreur de diagnostic",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "誤診を防ぐために、別の医師の意見も聞くといいでしょう。",
-          "ruby": "誤診[ごしん]を防[ふせ]ぐために、別[べつ]の医師[いし]の意見[いけん]も聞[き]くといいでしょう。",
-          "fr": "Pour éviter une erreur de diagnostic, il est bon de demander l'avis d'un autre médecin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.rinshoushiken",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "臨床試験",
-      "ruby": "臨床試験[りんしょうしけん]",
-      "fr": "essai clinique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "新薬は、臨床試験で安全性を確かめてから承認されます。",
-          "ruby": "新薬[しんやく]は、臨床試験[りんしょうしけん]で安全性[あんぜんせい]を確[たし]かめてから承認[しょうにん]されます。",
-          "fr": "Un nouveau médicament n'est autorisé qu'une fois son innocuité vérifiée par des essais cliniques."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.hikensha",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "被験者",
-      "ruby": "被験者[ひけんしゃ]",
-      "fr": "sujet (d'une expérience), participant à une étude",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "被験者は、いつでも実験への参加をやめることができます。",
-          "ruby": "被験者[ひけんしゃ]は、いつでも実験[じっけん]への参加[さんか]をやめることができます。",
-          "fr": "Les participants peuvent à tout moment se retirer de l'expérience."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.touyosuru",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "投与する",
-      "ruby": "投与[とうよ]する",
-      "fr": "administrer (un médicament)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "熱が下がらないので、別の薬を投与することになりました。",
-          "ruby": "熱[ねつ]が下[さ]がらないので、別[べつ]の薬[くすり]を投与[とうよ]することになりました。",
-          "fr": "Comme la fièvre ne baissait pas, il a été décidé d'administrer un autre médicament."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.kouseibusshitsu",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "抗生物質",
-      "ruby": "抗生物質[こうせいぶっしつ]",
-      "fr": "antibiotique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "風邪の原因の多くはウイルスなので、抗生物質は効きません。",
-          "ruby": "風邪[かぜ]の原因[げんいん]の多[おお]くはウイルスなので、抗生物質[こうせいぶっしつ]は効[き]きません。",
-          "fr": "Le rhume étant le plus souvent d'origine virale, les antibiotiques sont sans effet."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.taisei",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "耐性",
-      "ruby": "耐性[たいせい]",
-      "fr": "résistance (à un médicament), tolérance",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "薬を途中でやめると、菌が耐性を持つ恐れがあります。",
-          "ruby": "薬[くすり]を途中[とちゅう]でやめると、菌[きん]が耐性[たいせい]を持[も]つ恐[おそ]れがあります。",
-          "fr": "Si l'on interrompt le traitement en cours de route, les bactéries risquent de développer une résistance."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.meneki",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "免疫",
-      "ruby": "免疫[めんえき]",
-      "fr": "immunité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "一度はしかにかかると、一生続く免疫ができるとされています。",
-          "ruby": "一度[いちど]はしかにかかると、一生[いっしょう]続[つづ]く免疫[めんえき]ができるとされています。",
-          "fr": "On considère qu'avoir eu la rougeole une fois confère une immunité à vie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.koutai",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "抗体",
-      "ruby": "抗体[こうたい]",
-      "fr": "anticorps",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "血液検査で、ウイルスに対する抗体の量を調べました。",
-          "ruby": "血液検査[けつえきけんさ]で、ウイルスに対[たい]する抗体[こうたい]の量[りょう]を調[しら]べました。",
-          "fr": "Une prise de sang a permis de mesurer le taux d'anticorps contre le virus."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.senpukukikan",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "潜伏期間",
-      "ruby": "潜伏期間[せんぷくきかん]",
-      "fr": "période d'incubation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "潜伏期間には症状がなく、感染に気づきません。",
-          "ruby": "潜伏期間[せんぷくきかん]には症状[しょうじょう]がなく、感染[かんせん]に気[き]づきません。",
-          "fr": "Pendant la période d'incubation, il n'y a pas de symptômes et l'on ignore qu'on est infecté."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.hasshousuru",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "発症する",
-      "ruby": "発症[はっしょう]する",
-      "fr": "se déclarer (maladie), développer (une maladie)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "花粉症は、大人になってから突然発症することもあります。",
-          "ruby": "花粉症[かふんしょう]は、大人[おとな]になってから突然[とつぜん]発症[はっしょう]することもあります。",
-          "fr": "Le rhume des foins peut aussi se déclarer brusquement à l'âge adulte."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.juutoku",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "重篤",
-      "ruby": "重篤[じゅうとく]",
-      "fr": "très grave, critique (état, symptôme)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "まれに重篤な副作用が出ることがあります。",
-          "ruby": "まれに重篤[じゅうとく]な副作用[ふくさよう]が出[で]ることがあります。",
-          "fr": "Dans de rares cas, des effets secondaires graves peuvent survenir."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.konsuijoutai",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "昏睡状態",
-      "ruby": "昏睡状態[こんすいじょうたい]",
-      "fr": "coma",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "患者は、三週間の昏睡状態から奇跡的に目を覚ましました。",
-          "ruby": "患者[かんじゃ]は、三週間[さんしゅうかん]の昏睡状態[こんすいじょうたい]から奇跡的[きせきてき]に目[め]を覚[さ]ましました。",
-          "fr": "Le patient s'est miraculeusement réveillé après trois semaines de coma."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.noushi",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "脳死",
-      "ruby": "脳死[のうし]",
-      "fr": "mort cérébrale",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "脳死を人の死と認めるかどうかは、長く議論されてきました。",
-          "ruby": "脳死[のうし]を人[ひと]の死[し]と認[みと]めるかどうかは、長[なが]く議論[ぎろん]されてきました。",
-          "fr": "La question de savoir si la mort cérébrale équivaut à la mort de la personne est débattue de longue date."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.zoukiishoku",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "臓器移植",
-      "ruby": "臓器移植[ぞうきいしょく]",
-      "fr": "greffe d'organe",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "臓器移植を待つ患者の数に対して、提供者が足りません。",
-          "ruby": "臓器移植[ぞうきいしょく]を待[ま]つ患者[かんじゃ]の数[かず]に対[たい]して、提供者[ていきょうしゃ]が足[た]りません。",
-          "fr": "Il y a trop peu de donneurs par rapport au nombre de patients en attente d'une greffe."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.kyozetsuhannou",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "拒絶反応",
-      "ruby": "拒絶反応[きょぜつはんのう]",
-      "fr": "rejet (de greffe) ; réaction de rejet",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "手術後は、拒絶反応を抑える薬を飲み続けなければなりません。",
-          "ruby": "手術後[しゅじゅつご]は、拒絶反応[きょぜつはんのう]を抑[おさ]える薬[くすり]を飲[の]み続[つづ]けなければなりません。",
-          "fr": "Après l'opération, il faut prendre en continu un traitement contre le rejet."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.saiseiiryou",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "再生医療",
-      "ruby": "再生医療[さいせいいりょう]",
-      "fr": "médecine régénérative",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "再生医療が発展すれば、失われた機能を取り戻せるかもしれません。",
-          "ruby": "再生医療[さいせいいりょう]が発展[はってん]すれば、失[うしな]われた機能[きのう]を取[と]り戻[もど]せるかもしれません。",
-          "fr": "Avec les progrès de la médecine régénérative, on pourra peut-être retrouver des fonctions perdues."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.idenshikumikae",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "遺伝子組み換え",
-      "ruby": "遺伝子組[いでんしく]み換[か]え",
-      "fr": "modification génétique, recombinaison génétique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この豆腐には、遺伝子組み換えの大豆は使用していません。",
-          "ruby": "この豆腐[とうふ]には、遺伝子組[いでんしく]み換[か]えの大豆[だいず]は使用[しよう]していません。",
-          "fr": "Ce tofu ne contient pas de soja génétiquement modifié."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.seimeirinri",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "生命倫理",
-      "ruby": "生命倫理[せいめいりんり]",
-      "fr": "bioéthique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "クローン技術は、生命倫理の面から多くの問題を抱えています。",
-          "ruby": "クローン技術[ぎじゅつ]は、生命倫理[せいめいりんり]の面[めん]から多[おお]くの問題[もんだい]を抱[かか]えています。",
-          "fr": "Le clonage soulève de nombreux problèmes de bioéthique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.anrakushi",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "安楽死",
-      "ruby": "安楽死[あんらくし]",
-      "fr": "euthanasie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "安楽死を法律で認めている国は、まだ多くありません。",
-          "ruby": "安楽死[あんらくし]を法律[ほうりつ]で認[みと]めている国[くに]は、まだ多[おお]くありません。",
-          "fr": "Les pays qui autorisent légalement l'euthanasie sont encore peu nombreux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.enmeichiryou",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "延命治療",
-      "ruby": "延命治療[えんめいちりょう]",
-      "fr": "traitement visant à prolonger la vie, maintien en vie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "祖母は元気なうちに、延命治療を望まないと書き残していました。",
-          "ruby": "祖母[そぼ]は元気[げんき]なうちに、延命治療[えんめいちりょう]を望[のぞ]まないと書[か]き残[のこ]していました。",
-          "fr": "Du temps où elle était en bonne santé, ma grand-mère avait écrit qu'elle refusait tout maintien en vie artificiel."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.kanwakea",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "緩和ケア",
-      "ruby": "緩和[かんわ]ケア",
-      "fr": "soins palliatifs",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "緩和ケアは、病気の苦痛を和らげ、生活の質を高めるためのものです。",
-          "ruby": "緩和[かんわ]ケアは、病気[びょうき]の苦痛[くつう]を和[やわ]らげ、生活[せいかつ]の質[しつ]を高[たか]めるためのものです。",
-          "fr": "Les soins palliatifs visent à soulager les souffrances dues à la maladie et à améliorer la qualité de vie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.kokuchisuru",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "告知する",
-      "ruby": "告知[こくち]する",
-      "fr": "annoncer, informer officiellement (d'un diagnostic)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "がんを告知された時は、頭の中が真っ白になりました。",
-          "ruby": "がんを告知[こくち]された時[とき]は、頭[あたま]の中[なか]が真[ま]っ白[しろ]になりました。",
-          "fr": "Quand on m'a annoncé mon cancer, j'ai eu un grand blanc."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.funinchiryou",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "不妊治療",
-      "ruby": "不妊治療[ふにんちりょう]",
-      "fr": "traitement de l'infertilité, assistance médicale à la procréation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "不妊治療と仕事の両立に悩む夫婦を支援しています。",
-          "ruby": "不妊治療[ふにんちりょう]と仕事[しごと]の両立[りょうりつ]に悩[なや]む夫婦[ふうふ]を支援[しえん]しています。",
-          "fr": "Nous aidons les couples qui peinent à concilier traitement de l'infertilité et travail."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.taiji",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "胎児",
-      "ruby": "胎児[たいじ]",
-      "fr": "fœtus",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "妊娠中の飲酒は、胎児の発育に悪影響を及ぼします。",
-          "ruby": "妊娠中[にんしんちゅう]の飲酒[いんしゅ]は、胎児[たいじ]の発育[はついく]に悪影響[あくえいきょう]を及[およ]ぼします。",
-          "fr": "Boire de l'alcool pendant la grossesse nuit au développement du fœtus."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.shuyou",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "腫瘍",
-      "ruby": "腫瘍[しゅよう]",
-      "fr": "tumeur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "検査の結果、腫瘍は良性だとわかり、ほっとしました。",
-          "ruby": "検査[けんさ]の結果[けっか]、腫瘍[しゅよう]は良性[りょうせい]だとわかり、ほっとしました。",
-          "fr": "Les examens ont montré que la tumeur était bénigne, ce qui m'a soulagé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.tenisuru",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "転移する",
-      "ruby": "転移[てんい]する",
-      "fr": "se métastaser, former des métastases",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "幸い、がんは他の臓器に転移していませんでした。",
-          "ruby": "幸[さいわ]い、がんは他[ほか]の臓器[ぞうき]に転移[てんい]していませんでした。",
-          "fr": "Heureusement, le cancer n'avait pas gagné d'autres organes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.nousotchuu",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "脳卒中",
-      "ruby": "脳卒中[のうそっちゅう]",
-      "fr": "AVC, attaque cérébrale",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "脳卒中は、治療が早いほど回復の可能性が高まります。",
-          "ruby": "脳卒中[のうそっちゅう]は、治療[ちりょう]が早[はや]いほど回復[かいふく]の可能性[かのうせい]が高[たか]まります。",
-          "fr": "Plus un AVC est traité tôt, plus les chances de récupération augmentent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.ninchishou",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "認知症",
-      "ruby": "認知症[にんちしょう]",
-      "fr": "démence, troubles cognitifs (liés à l'âge)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "認知症の祖父は、昔の歌だけはよく覚えています。",
-          "ruby": "認知症[にんちしょう]の祖父[そふ]は、昔[むかし]の歌[うた]だけはよく覚[おぼ]えています。",
-          "fr": "Mon grand-père est atteint de démence, mais il se souvient très bien des chansons d'autrefois."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.izonshou",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "依存症",
-      "ruby": "依存症[いぞんしょう]",
-      "fr": "dépendance, addiction",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "アルコール依存症は、意志の弱さではなく治療が必要な病気です。",
-          "ruby": "アルコール依存症[いぞんしょう]は、意志[いし]の弱[よわ]さではなく治療[ちりょう]が必要[ひつよう]な病気[びょうき]です。",
-          "fr": "L'alcoolisme n'est pas un manque de volonté, mais une maladie qui doit être soignée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.hossa",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "発作",
-      "ruby": "発作[ほっさ]",
-      "fr": "crise (d'une maladie), accès",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夜中に喘息の発作が起きて、救急車を呼びました。",
-          "ruby": "夜中[よなか]に喘息[ぜんそく]の発作[ほっさ]が起[お]きて、救急車[きゅうきゅうしゃ]を呼[よ]びました。",
-          "fr": "J'ai fait une crise d'asthme en pleine nuit et on a appelé une ambulance."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.mahisuru",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "麻痺する",
-      "ruby": "麻痺[まひ]する",
-      "fr": "être paralysé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "寒さで指先の感覚が麻痺してきました。",
-          "ruby": "寒[さむ]さで指先[ゆびさき]の感覚[かんかく]が麻痺[まひ]してきました。",
-          "fr": "Avec le froid, je commence à ne plus sentir le bout de mes doigts."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.setsujosuru",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "切除する",
-      "ruby": "切除[せつじょ]する",
-      "fr": "exciser, enlever (par opération)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "胃の三分の一を切除しましたが、今は普通に食事ができます。",
-          "ruby": "胃[い]の三分[さんぶん]の一[いち]を切除[せつじょ]しましたが、今[いま]は普通[ふつう]に食事[しょくじ]ができます。",
-          "fr": "On m'a enlevé un tiers de l'estomac, mais je mange normalement aujourd'hui."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.jinkoukokyuuki",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "人工呼吸器",
-      "ruby": "人工呼吸器[じんこうこきゅうき]",
-      "fr": "respirateur artificiel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "人工呼吸器を付けている間は、声を出すことができません。",
-          "ruby": "人工呼吸器[じんこうこきゅうき]を付[つ]けている間[あいだ]は、声[こえ]を出[だ]すことができません。",
-          "fr": "Tant qu'on est sous respirateur artificiel, on ne peut pas parler."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.oukyuushochi",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "応急処置",
-      "ruby": "応急処置[おうきゅうしょち]",
-      "fr": "premiers soins",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "救急隊が到着するまで、店員が応急処置をしてくれました。",
-          "ruby": "救急隊[きゅうきゅうたい]が到着[とうちゃく]するまで、店員[てんいん]が応急処置[おうきゅうしょち]をしてくれました。",
-          "fr": "Un employé m'a donné les premiers soins en attendant l'arrivée des secours."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.kakurisuru",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "隔離する",
-      "ruby": "隔離[かくり]する",
-      "fr": "isoler, mettre en quarantaine",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "感染した牛は、群れからすぐに隔離されました。",
-          "ruby": "感染[かんせん]した牛[うし]は、群[む]れからすぐに隔離[かくり]されました。",
-          "fr": "Les vaches contaminées ont été aussitôt isolées du troupeau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.mansei",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "慢性",
-      "ruby": "慢性[まんせい]",
-      "fr": "(caractère) chronique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "慢性の腰痛に長年悩まされています。",
-          "ruby": "慢性[まんせい]の腰痛[ようつう]に長年[ながねん]悩[なや]まされています。",
-          "fr": "Je souffre depuis des années d'un mal de dos chronique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.sententeki",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "先天的",
-      "ruby": "先天的[せんてんてき]",
-      "fr": "congénital, inné",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "先天的な心臓の異常は、生まれてすぐ見つかることもあります。",
-          "ruby": "先天的[せんてんてき]な心臓[しんぞう]の異常[いじょう]は、生[う]まれてすぐ見[み]つかることもあります。",
-          "fr": "Une anomalie cardiaque congénitale est parfois détectée dès la naissance."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.gappeishou",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "合併症",
-      "ruby": "合併症[がっぺいしょう]",
-      "fr": "complication(s) (médicales)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "糖尿病は、目や腎臓の合併症を引き起こすことがあります。",
-          "ruby": "糖尿病[とうにょうびょう]は、目[め]や腎臓[じんぞう]の合併症[がっぺいしょう]を引[ひ]き起[お]こすことがあります。",
-          "fr": "Le diabète peut entraîner des complications oculaires et rénales."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.kouishou",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "後遺症",
-      "ruby": "後遺症[こういしょう]",
-      "fr": "séquelles",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "交通事故の後遺症で、今でも右足がうまく動きません。",
-          "ruby": "交通事故[こうつうじこ]の後遺症[こういしょう]で、今[いま]でも右足[みぎあし]がうまく動[うご]きません。",
-          "fr": "À cause des séquelles d'un accident de la route, j'ai encore du mal à bouger la jambe droite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.enshou",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "炎症",
-      "ruby": "炎症[えんしょう]",
-      "fr": "inflammation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "傷口が炎症を起こして、赤く腫れています。",
-          "ruby": "傷口[きずぐち]が炎症[えんしょう]を起[お]こして、赤[あか]く腫[は]れています。",
-          "fr": "La plaie s'est enflammée : elle est rouge et gonflée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.mitoru",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "看取る",
-      "ruby": "看取[みと]る",
-      "fr": "assister (quelqu'un) dans ses derniers instants",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "祖父を自宅で看取ることができて、家族は感謝しています。",
-          "ruby": "祖父[そふ]を自宅[じたく]で看取[みと]ることができて、家族[かぞく]は感謝[かんしゃ]しています。",
-          "fr": "La famille est reconnaissante d'avoir pu accompagner grand-père chez lui jusqu'à la fin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.wazurau",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "患う",
-      "ruby": "患[わずら]う",
-      "fr": "souffrir de, être atteint de (une maladie)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "その作曲家は耳の病気を患いながらも、名曲を残しました。",
-          "ruby": "その作曲家[さっきょくか]は耳[みみ]の病気[びょうき]を患[わずら]いながらも、名曲[めいきょく]を残[のこ]しました。",
-          "fr": "Bien qu'atteint d'une maladie de l'oreille, ce compositeur a laissé des chefs-d'œuvre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.medecine-et-bioethique.chiyusuru",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "治癒する",
-      "ruby": "治癒[ちゆ]する",
-      "fr": "guérir (plaie, maladie)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "傷が完全に治癒するまで、激しい運動は控えてください。",
-          "ruby": "傷[きず]が完全[かんぜん]に治癒[ちゆ]するまで、激[はげ]しい運動[うんどう]は控[ひか]えてください。",
-          "fr": "Évitez les exercices intenses jusqu'à la guérison complète de la blessure."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.medecine-et-bioethique.ichimeiotoritomeru",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "一命を取り留める",
-      "ruby": "一命[いちめい]を取[と]り留[と]める",
-      "fr": "échapper de justesse à la mort",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "発見が早かったので、登山者は一命を取り留めました。",
-          "ruby": "発見[はっけん]が早[はや]かったので、登山者[とざんしゃ]は一命[いちめい]を取[と]り留[と]めました。",
-          "fr": "Retrouvé à temps, l'alpiniste a échappé de justesse à la mort."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.medecine-et-bioethique.tougeokosu",
-      "level": "C1",
-      "tags": [
-        "theme:medecine-et-bioethique"
-      ],
-      "text": "峠を越す",
-      "ruby": "峠[とうげ]を越[こ]す",
-      "fr": "passer le cap critique",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "医師から、父の病状は峠を越したと聞いて安心しました。",
-          "ruby": "医師[いし]から、父[ちち]の病状[びょうじょう]は峠[とうげ]を越[こ]したと聞[き]いて安心[あんしん]しました。",
-          "fr": "J'ai été soulagé d'apprendre par le médecin que mon père avait passé le cap critique."
-        }
-      ]
-    }
+  "level": "C1",
+  "tags": [
+   "theme:medecine-et-bioethique"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées C1 (japonais standard). C1 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.goshin",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "誤診",
+   "ruby": "誤診[ごしん]",
+   "fr": "erreur de diagnostic",
+   "en": "misdiagnosis",
+   "es": "error de diagnóstico",
+   "de": "Fehldiagnose",
+   "it": "errore di diagnosi",
+   "ru": "ошибочный диагноз",
+   "pl": "błąd w diagnozie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "誤診を防ぐために、別の医師の意見も聞くといいでしょう。",
+     "ruby": "誤診[ごしん]を防[ふせ]ぐために、別[べつ]の医師[いし]の意見[いけん]も聞[き]くといいでしょう。",
+     "fr": "Pour éviter une erreur de diagnostic, il est bon de demander l'avis d'un autre médecin.",
+     "en": "To avoid a misdiagnosis, it is a good idea to ask another doctor's opinion.",
+     "es": "Para evitar un error de diagnóstico, conviene pedir la opinión de otro médico.",
+     "de": "Um eine Fehldiagnose zu vermeiden, ist es gut, die Meinung eines anderen Arztes einzuholen.",
+     "it": "Per evitare un errore di diagnosi, è bene chiedere il parere di un altro medico.",
+     "ru": "Чтобы избежать ошибочного диагноза, полезно узнать мнение другого врача.",
+     "pl": "Aby uniknąć błędnej diagnozy, warto zasięgnąć opinii innego lekarza."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.rinshoushiken",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "臨床試験",
+   "ruby": "臨床試験[りんしょうしけん]",
+   "fr": "essai clinique",
+   "en": "clinical trial",
+   "es": "ensayo clínico",
+   "de": "klinische Studie",
+   "it": "sperimentazione clinica",
+   "ru": "клиническое испытание",
+   "pl": "badanie kliniczne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "新薬は、臨床試験で安全性を確かめてから承認されます。",
+     "ruby": "新薬[しんやく]は、臨床試験[りんしょうしけん]で安全性[あんぜんせい]を確[たし]かめてから承認[しょうにん]されます。",
+     "fr": "Un nouveau médicament n'est autorisé qu'une fois son innocuité vérifiée par des essais cliniques.",
+     "en": "A new drug is approved only after its safety has been confirmed in clinical trials.",
+     "es": "Un nuevo medicamento solo se autoriza una vez comprobada su seguridad mediante ensayos clínicos.",
+     "de": "Ein neues Medikament wird erst zugelassen, wenn seine Sicherheit in klinischen Studien geprüft wurde.",
+     "it": "Un nuovo farmaco viene autorizzato solo dopo che la sua sicurezza è stata verificata con sperimentazioni cliniche.",
+     "ru": "Новое лекарство одобряют лишь после проверки безопасности в клинических испытаниях.",
+     "pl": "Nowy lek jest dopuszczany dopiero po potwierdzeniu bezpieczeństwa w badaniach klinicznych."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.hikensha",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "被験者",
+   "ruby": "被験者[ひけんしゃ]",
+   "fr": "sujet (d'une expérience), participant à une étude",
+   "en": "subject (of an experiment), study participant",
+   "es": "sujeto (de un experimento), participante en un estudio",
+   "de": "Proband (eines Experiments), Studienteilnehmer",
+   "it": "soggetto (di un esperimento), partecipante a uno studio",
+   "ru": "испытуемый, участник исследования",
+   "pl": "uczestnik (eksperymentu), badany",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "被験者は、いつでも実験への参加をやめることができます。",
+     "ruby": "被験者[ひけんしゃ]は、いつでも実験[じっけん]への参加[さんか]をやめることができます。",
+     "fr": "Les participants peuvent à tout moment se retirer de l'expérience.",
+     "en": "Participants can withdraw from the experiment at any time.",
+     "es": "Los participantes pueden retirarse del experimento en cualquier momento.",
+     "de": "Die Probanden können jederzeit aus dem Experiment aussteigen.",
+     "it": "I partecipanti possono ritirarsi dall'esperimento in qualsiasi momento.",
+     "ru": "Участники могут в любой момент отказаться от участия в эксперименте.",
+     "pl": "Uczestnicy mogą w każdej chwili wycofać się z eksperymentu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.touyosuru",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "投与する",
+   "ruby": "投与[とうよ]する",
+   "fr": "administrer (un médicament)",
+   "en": "to administer (a medication)",
+   "es": "administrar (un medicamento)",
+   "de": "verabreichen (ein Medikament)",
+   "it": "somministrare (un farmaco)",
+   "ru": "вводить, назначать (лекарство)",
+   "pl": "podawać (lek)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "熱が下がらないので、別の薬を投与することになりました。",
+     "ruby": "熱[ねつ]が下[さ]がらないので、別[べつ]の薬[くすり]を投与[とうよ]することになりました。",
+     "fr": "Comme la fièvre ne baissait pas, il a été décidé d'administrer un autre médicament.",
+     "en": "Since the fever did not go down, it was decided to administer a different drug.",
+     "es": "Como la fiebre no bajaba, se decidió administrar otro medicamento.",
+     "de": "Da das Fieber nicht sank, wurde beschlossen, ein anderes Medikament zu verabreichen.",
+     "it": "Poiché la febbre non scendeva, si è deciso di somministrare un altro farmaco.",
+     "ru": "Поскольку температура не снижалась, решили назначить другое лекарство.",
+     "pl": "Ponieważ gorączka nie spadała, postanowiono podać inny lek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.kouseibusshitsu",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "抗生物質",
+   "ruby": "抗生物質[こうせいぶっしつ]",
+   "fr": "antibiotique",
+   "en": "antibiotic",
+   "es": "antibiótico",
+   "de": "Antibiotikum",
+   "it": "antibiotico",
+   "ru": "антибиотик",
+   "pl": "antybiotyk",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "風邪の原因の多くはウイルスなので、抗生物質は効きません。",
+     "ruby": "風邪[かぜ]の原因[げんいん]の多[おお]くはウイルスなので、抗生物質[こうせいぶっしつ]は効[き]きません。",
+     "fr": "Le rhume étant le plus souvent d'origine virale, les antibiotiques sont sans effet.",
+     "en": "Since most colds are caused by viruses, antibiotics have no effect.",
+     "es": "Como la mayoría de los resfriados son de origen vírico, los antibióticos no tienen efecto.",
+     "de": "Da Erkältungen meist durch Viren verursacht werden, wirken Antibiotika nicht.",
+     "it": "Poiché la maggior parte dei raffreddori è di origine virale, gli antibiotici non hanno effetto.",
+     "ru": "Простуда в большинстве случаев вызвана вирусами, поэтому антибиотики не помогают.",
+     "pl": "Większość przeziębień jest wywołana wirusami, więc antybiotyki nie działają."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.taisei",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "耐性",
+   "ruby": "耐性[たいせい]",
+   "fr": "résistance (à un médicament), tolérance",
+   "en": "resistance (to a drug), tolerance",
+   "es": "resistencia (a un medicamento), tolerancia",
+   "de": "Resistenz (gegen ein Medikament), Toleranz",
+   "it": "resistenza (a un farmaco), tolleranza",
+   "ru": "устойчивость, резистентность (к лекарству)",
+   "pl": "oporność (na lek), tolerancja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "薬を途中でやめると、菌が耐性を持つ恐れがあります。",
+     "ruby": "薬[くすり]を途中[とちゅう]でやめると、菌[きん]が耐性[たいせい]を持[も]つ恐[おそ]れがあります。",
+     "fr": "Si l'on interrompt le traitement en cours de route, les bactéries risquent de développer une résistance.",
+     "en": "If you stop the medication partway through, the bacteria may develop resistance.",
+     "es": "Si se interrumpe el tratamiento a medias, las bacterias pueden desarrollar resistencia.",
+     "de": "Wenn man die Behandlung mittendrin abbricht, können die Bakterien eine Resistenz entwickeln.",
+     "it": "Se si interrompe la cura a metà, i batteri rischiano di sviluppare resistenza.",
+     "ru": "Если прервать приём лекарства, у бактерий может выработаться устойчивость.",
+     "pl": "Jeśli przerwie się leczenie w połowie, bakterie mogą nabrać oporności."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.meneki",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "免疫",
+   "ruby": "免疫[めんえき]",
+   "fr": "immunité",
+   "en": "immunity",
+   "es": "inmunidad",
+   "de": "Immunität",
+   "it": "immunità",
+   "ru": "иммунитет",
+   "pl": "odporność",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "一度はしかにかかると、一生続く免疫ができるとされています。",
+     "ruby": "一度[いちど]はしかにかかると、一生[いっしょう]続[つづ]く免疫[めんえき]ができるとされています。",
+     "fr": "On considère qu'avoir eu la rougeole une fois confère une immunité à vie.",
+     "en": "Having had measles once is thought to confer lifelong immunity.",
+     "es": "Se considera que haber pasado el sarampión una vez confiere inmunidad de por vida.",
+     "de": "Man geht davon aus, dass eine einmal durchgemachte Masernerkrankung lebenslange Immunität verleiht.",
+     "it": "Si ritiene che aver avuto il morbillo una volta conferisca un'immunità che dura tutta la vita.",
+     "ru": "Считается, что, переболев корью один раз, получаешь пожизненный иммунитет.",
+     "pl": "Uważa się, że przechorowanie odry daje odporność na całe życie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.koutai",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "抗体",
+   "ruby": "抗体[こうたい]",
+   "fr": "anticorps",
+   "en": "antibody",
+   "es": "anticuerpo",
+   "de": "Antikörper",
+   "it": "anticorpo",
+   "ru": "антитела",
+   "pl": "przeciwciało",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "血液検査で、ウイルスに対する抗体の量を調べました。",
+     "ruby": "血液検査[けつえきけんさ]で、ウイルスに対[たい]する抗体[こうたい]の量[りょう]を調[しら]べました。",
+     "fr": "Une prise de sang a permis de mesurer le taux d'anticorps contre le virus.",
+     "en": "A blood test measured the level of antibodies against the virus.",
+     "es": "Mediante un análisis de sangre se midió el nivel de anticuerpos contra el virus.",
+     "de": "Mit einer Blutuntersuchung wurde die Menge der Antikörper gegen das Virus bestimmt.",
+     "it": "Con un prelievo di sangue è stato misurato il livello di anticorpi contro il virus.",
+     "ru": "По анализу крови определили уровень антител к вирусу.",
+     "pl": "Badanie krwi pozwoliło oznaczyć poziom przeciwciał przeciw wirusowi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.senpukukikan",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "潜伏期間",
+   "ruby": "潜伏期間[せんぷくきかん]",
+   "fr": "période d'incubation",
+   "en": "incubation period",
+   "es": "periodo de incubación",
+   "de": "Inkubationszeit",
+   "it": "periodo di incubazione",
+   "ru": "инкубационный период",
+   "pl": "okres inkubacji",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "潜伏期間には症状がなく、感染に気づきません。",
+     "ruby": "潜伏期間[せんぷくきかん]には症状[しょうじょう]がなく、感染[かんせん]に気[き]づきません。",
+     "fr": "Pendant la période d'incubation, il n'y a pas de symptômes et l'on ignore qu'on est infecté.",
+     "en": "During the incubation period there are no symptoms, and you don't realize you are infected.",
+     "es": "Durante el periodo de incubación no hay síntomas y uno no sabe que está infectado.",
+     "de": "In der Inkubationszeit gibt es keine Symptome, und man bemerkt die Ansteckung nicht.",
+     "it": "Durante il periodo di incubazione non ci sono sintomi e non ci si accorge di essere infetti.",
+     "ru": "В инкубационный период симптомов нет, и заражения не замечаешь.",
+     "pl": "W okresie inkubacji nie ma objawów i nie wie się o zakażeniu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.hasshousuru",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "発症する",
+   "ruby": "発症[はっしょう]する",
+   "fr": "se déclarer (maladie), développer (une maladie)",
+   "en": "to develop (a disease), to onset",
+   "es": "manifestarse (enfermedad), desarrollar (una enfermedad)",
+   "de": "ausbrechen (Krankheit), erkranken",
+   "it": "manifestarsi (malattia), sviluppare (una malattia)",
+   "ru": "проявляться (болезнь), развиваться (заболевание)",
+   "pl": "objawić się (choroba), zachorować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "花粉症は、大人になってから突然発症することもあります。",
+     "ruby": "花粉症[かふんしょう]は、大人[おとな]になってから突然[とつぜん]発症[はっしょう]することもあります。",
+     "fr": "Le rhume des foins peut aussi se déclarer brusquement à l'âge adulte.",
+     "en": "Hay fever can also suddenly develop in adulthood.",
+     "es": "La fiebre del heno también puede manifestarse de repente en la edad adulta.",
+     "de": "Heuschnupfen kann auch im Erwachsenenalter plötzlich ausbrechen.",
+     "it": "Anche la pollinosi può manifestarsi all'improvviso in età adulta.",
+     "ru": "Поллиноз может внезапно проявиться и во взрослом возрасте.",
+     "pl": "Katar sienny może też nagle pojawić się w wieku dorosłym."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.juutoku",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "重篤",
+   "ruby": "重篤[じゅうとく]",
+   "fr": "très grave, critique (état, symptôme)",
+   "en": "severe, critical (condition, symptom)",
+   "es": "muy grave, crítico (estado, síntoma)",
+   "de": "sehr schwer, kritisch (Zustand, Symptom)",
+   "it": "gravissimo, critico (condizione, sintomo)",
+   "ru": "тяжёлый, критический (состояние, симптом)",
+   "pl": "bardzo ciężki, krytyczny (stan, objaw)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "まれに重篤な副作用が出ることがあります。",
+     "ruby": "まれに重篤[じゅうとく]な副作用[ふくさよう]が出[で]ることがあります。",
+     "fr": "Dans de rares cas, des effets secondaires graves peuvent survenir.",
+     "en": "In rare cases, serious side effects can occur.",
+     "es": "En casos raros, pueden aparecer efectos secundarios graves.",
+     "de": "In seltenen Fällen können schwere Nebenwirkungen auftreten.",
+     "it": "In rari casi possono comparire effetti collaterali gravi.",
+     "ru": "В редких случаях могут возникнуть тяжёлые побочные эффекты.",
+     "pl": "W rzadkich przypadkach mogą wystąpić poważne działania niepożądane."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.konsuijoutai",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "昏睡状態",
+   "ruby": "昏睡状態[こんすいじょうたい]",
+   "fr": "coma",
+   "en": "coma",
+   "es": "coma",
+   "de": "Koma",
+   "it": "coma",
+   "ru": "кома",
+   "pl": "śpiączka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "患者は、三週間の昏睡状態から奇跡的に目を覚ましました。",
+     "ruby": "患者[かんじゃ]は、三週間[さんしゅうかん]の昏睡状態[こんすいじょうたい]から奇跡的[きせきてき]に目[め]を覚[さ]ましました。",
+     "fr": "Le patient s'est miraculeusement réveillé après trois semaines de coma.",
+     "en": "The patient miraculously woke up after three weeks in a coma.",
+     "es": "El paciente despertó milagrosamente tras tres semanas en coma.",
+     "de": "Der Patient erwachte nach drei Wochen im Koma auf wundersame Weise.",
+     "it": "Il paziente si è risvegliato miracolosamente dopo tre settimane di coma.",
+     "ru": "Пациент чудесным образом очнулся после трёх недель комы.",
+     "pl": "Pacjent cudem wybudził się po trzech tygodniach śpiączki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.noushi",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "脳死",
+   "ruby": "脳死[のうし]",
+   "fr": "mort cérébrale",
+   "en": "brain death",
+   "es": "muerte cerebral",
+   "de": "Hirntod",
+   "it": "morte cerebrale",
+   "ru": "смерть мозга",
+   "pl": "śmierć mózgowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "脳死を人の死と認めるかどうかは、長く議論されてきました。",
+     "ruby": "脳死[のうし]を人[ひと]の死[し]と認[みと]めるかどうかは、長[なが]く議論[ぎろん]されてきました。",
+     "fr": "La question de savoir si la mort cérébrale équivaut à la mort de la personne est débattue de longue date.",
+     "en": "Whether brain death should be recognized as a person's death has long been debated.",
+     "es": "Se debate desde hace tiempo si la muerte cerebral equivale a la muerte de la persona.",
+     "de": "Ob der Hirntod dem Tod des Menschen gleichzusetzen ist, wird seit langem diskutiert.",
+     "it": "Se la morte cerebrale equivalga alla morte della persona è oggetto di dibattito da tempo.",
+     "ru": "Вопрос о том, признавать ли смерть мозга смертью человека, обсуждается давно.",
+     "pl": "Od dawna dyskutuje się, czy śmierć mózgowa oznacza śmierć człowieka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.zoukiishoku",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "臓器移植",
+   "ruby": "臓器移植[ぞうきいしょく]",
+   "fr": "greffe d'organe",
+   "en": "organ transplant",
+   "es": "trasplante de órganos",
+   "de": "Organtransplantation",
+   "it": "trapianto d'organo",
+   "ru": "трансплантация органов",
+   "pl": "przeszczep narządu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "臓器移植を待つ患者の数に対して、提供者が足りません。",
+     "ruby": "臓器移植[ぞうきいしょく]を待[ま]つ患者[かんじゃ]の数[かず]に対[たい]して、提供者[ていきょうしゃ]が足[た]りません。",
+     "fr": "Il y a trop peu de donneurs par rapport au nombre de patients en attente d'une greffe.",
+     "en": "There are too few donors compared with the number of patients waiting for an organ transplant.",
+     "es": "Hay muy pocos donantes en relación con el número de pacientes en espera de un trasplante.",
+     "de": "Im Verhältnis zur Zahl der auf eine Organtransplantation wartenden Patienten gibt es zu wenige Spender.",
+     "it": "I donatori sono troppo pochi rispetto al numero di pazienti in attesa di un trapianto.",
+     "ru": "Доноров слишком мало по сравнению с числом пациентов, ожидающих трансплантации.",
+     "pl": "Dawców jest za mało w stosunku do liczby pacjentów czekających na przeszczep."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.kyozetsuhannou",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "拒絶反応",
+   "ruby": "拒絶反応[きょぜつはんのう]",
+   "fr": "rejet (de greffe) ; réaction de rejet",
+   "en": "rejection (of a transplant); rejection reaction",
+   "es": "rechazo (de un trasplante); reacción de rechazo",
+   "de": "Abstoßung (eines Transplantats); Abstoßungsreaktion",
+   "it": "rigetto (di un trapianto); reazione di rigetto",
+   "ru": "отторжение (трансплантата); реакция отторжения",
+   "pl": "odrzucenie (przeszczepu); reakcja odrzucenia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "手術後は、拒絶反応を抑える薬を飲み続けなければなりません。",
+     "ruby": "手術後[しゅじゅつご]は、拒絶反応[きょぜつはんのう]を抑[おさ]える薬[くすり]を飲[の]み続[つづ]けなければなりません。",
+     "fr": "Après l'opération, il faut prendre en continu un traitement contre le rejet.",
+     "en": "After the operation, you must keep taking medication to suppress rejection.",
+     "es": "Tras la operación, hay que tomar sin interrupción un tratamiento contra el rechazo.",
+     "de": "Nach der Operation muss man dauerhaft Medikamente gegen die Abstoßung einnehmen.",
+     "it": "Dopo l'operazione bisogna assumere in modo continuativo un farmaco contro il rigetto.",
+     "ru": "После операции нужно постоянно принимать лекарства, подавляющие отторжение.",
+     "pl": "Po operacji trzeba stale przyjmować leki hamujące odrzucenie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.saiseiiryou",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "再生医療",
+   "ruby": "再生医療[さいせいいりょう]",
+   "fr": "médecine régénérative",
+   "en": "regenerative medicine",
+   "es": "medicina regenerativa",
+   "de": "regenerative Medizin",
+   "it": "medicina rigenerativa",
+   "ru": "регенеративная медицина",
+   "pl": "medycyna regeneracyjna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "再生医療が発展すれば、失われた機能を取り戻せるかもしれません。",
+     "ruby": "再生医療[さいせいいりょう]が発展[はってん]すれば、失[うしな]われた機能[きのう]を取[と]り戻[もど]せるかもしれません。",
+     "fr": "Avec les progrès de la médecine régénérative, on pourra peut-être retrouver des fonctions perdues.",
+     "en": "With advances in regenerative medicine, lost functions may be regained.",
+     "es": "Con el progreso de la medicina regenerativa, quizá se puedan recuperar funciones perdidas.",
+     "de": "Mit den Fortschritten der regenerativen Medizin lassen sich vielleicht verlorene Funktionen wiederherstellen.",
+     "it": "Con i progressi della medicina rigenerativa si potranno forse recuperare funzioni perdute.",
+     "ru": "С развитием регенеративной медицины, возможно, удастся вернуть утраченные функции.",
+     "pl": "Jeśli medycyna regeneracyjna się rozwinie, być może uda się przywrócić utracone funkcje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.idenshikumikae",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "遺伝子組み換え",
+   "ruby": "遺伝子組[いでんしく]み換[か]え",
+   "fr": "modification génétique, recombinaison génétique",
+   "en": "genetic modification, genetic recombination",
+   "es": "modificación genética, recombinación genética",
+   "de": "Gentechnik, gentechnische Veränderung",
+   "it": "modificazione genetica, ricombinazione genetica",
+   "ru": "генетическая модификация, рекомбинация генов",
+   "pl": "modyfikacja genetyczna, rekombinacja genów",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この豆腐には、遺伝子組み換えの大豆は使用していません。",
+     "ruby": "この豆腐[とうふ]には、遺伝子組[いでんしく]み換[か]えの大豆[だいず]は使用[しよう]していません。",
+     "fr": "Ce tofu ne contient pas de soja génétiquement modifié.",
+     "en": "This tofu does not use genetically modified soybeans.",
+     "es": "Este tofu no contiene soja modificada genéticamente.",
+     "de": "Dieser Tofu enthält keine gentechnisch veränderten Sojabohnen.",
+     "it": "Questo tofu non contiene soia geneticamente modificata.",
+     "ru": "В этом тофу не используется генетически модифицированная соя.",
+     "pl": "Do tego tofu nie użyto soi modyfikowanej genetycznie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.seimeirinri",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "生命倫理",
+   "ruby": "生命倫理[せいめいりんり]",
+   "fr": "bioéthique",
+   "en": "bioethics",
+   "es": "bioética",
+   "de": "Bioethik",
+   "it": "bioetica",
+   "ru": "биоэтика",
+   "pl": "bioetyka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "クローン技術は、生命倫理の面から多くの問題を抱えています。",
+     "ruby": "クローン技術[ぎじゅつ]は、生命倫理[せいめいりんり]の面[めん]から多[おお]くの問題[もんだい]を抱[かか]えています。",
+     "fr": "Le clonage soulève de nombreux problèmes de bioéthique.",
+     "en": "Cloning technology raises many problems from the standpoint of bioethics.",
+     "es": "La clonación plantea numerosos problemas de bioética.",
+     "de": "Das Klonen wirft viele bioethische Probleme auf.",
+     "it": "La clonazione solleva numerosi problemi di bioetica.",
+     "ru": "Клонирование порождает множество проблем с точки зрения биоэтики.",
+     "pl": "Klonowanie rodzi wiele problemów z punktu widzenia bioetyki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.anrakushi",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "安楽死",
+   "ruby": "安楽死[あんらくし]",
+   "fr": "euthanasie",
+   "en": "euthanasia",
+   "es": "eutanasia",
+   "de": "Sterbehilfe, Euthanasie",
+   "it": "eutanasia",
+   "ru": "эвтаназия",
+   "pl": "eutanazja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "安楽死を法律で認めている国は、まだ多くありません。",
+     "ruby": "安楽死[あんらくし]を法律[ほうりつ]で認[みと]めている国[くに]は、まだ多[おお]くありません。",
+     "fr": "Les pays qui autorisent légalement l'euthanasie sont encore peu nombreux.",
+     "en": "Countries that legally permit euthanasia are still few.",
+     "es": "Los países que permiten legalmente la eutanasia aún son pocos.",
+     "de": "Die Länder, die Sterbehilfe gesetzlich erlauben, sind noch nicht zahlreich.",
+     "it": "I paesi che consentono legalmente l'eutanasia sono ancora pochi.",
+     "ru": "Стран, законодательно разрешающих эвтаназию, пока немного.",
+     "pl": "Krajów, które legalnie dopuszczają eutanazję, wciąż nie jest wiele."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.enmeichiryou",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "延命治療",
+   "ruby": "延命治療[えんめいちりょう]",
+   "fr": "traitement visant à prolonger la vie, maintien en vie",
+   "en": "life-prolonging treatment, life support",
+   "es": "tratamiento para prolongar la vida, mantenimiento con vida",
+   "de": "lebensverlängernde Behandlung, Lebenserhaltung",
+   "it": "trattamento per prolungare la vita, accanimento terapeutico",
+   "ru": "паллиативное продление жизни, поддержание жизни",
+   "pl": "leczenie podtrzymujące życie, podtrzymywanie życia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祖母は元気なうちに、延命治療を望まないと書き残していました。",
+     "ruby": "祖母[そぼ]は元気[げんき]なうちに、延命治療[えんめいちりょう]を望[のぞ]まないと書[か]き残[のこ]していました。",
+     "fr": "Du temps où elle était en bonne santé, ma grand-mère avait écrit qu'elle refusait tout maintien en vie artificiel.",
+     "en": "While she was still healthy, my grandmother wrote down that she did not want life-prolonging treatment.",
+     "es": "Cuando gozaba de buena salud, mi abuela dejó escrito que rechazaba todo mantenimiento artificial con vida.",
+     "de": "Als es ihr noch gut ging, hatte meine Großmutter schriftlich festgehalten, dass sie keine lebensverlängernden Maßnahmen wünscht.",
+     "it": "Quando era in buona salute, mia nonna aveva lasciato scritto che rifiutava ogni accanimento terapeutico.",
+     "ru": "Пока была здорова, бабушка написала, что не желает искусственного продления жизни.",
+     "pl": "Gdy jeszcze była zdrowa, babcia zapisała, że nie chce sztucznego podtrzymywania życia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.kanwakea",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "緩和ケア",
+   "ruby": "緩和[かんわ]ケア",
+   "fr": "soins palliatifs",
+   "en": "palliative care",
+   "es": "cuidados paliativos",
+   "de": "Palliativversorgung",
+   "it": "cure palliative",
+   "ru": "паллиативная помощь",
+   "pl": "opieka paliatywna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "緩和ケアは、病気の苦痛を和らげ、生活の質を高めるためのものです。",
+     "ruby": "緩和[かんわ]ケアは、病気[びょうき]の苦痛[くつう]を和[やわ]らげ、生活[せいかつ]の質[しつ]を高[たか]めるためのものです。",
+     "fr": "Les soins palliatifs visent à soulager les souffrances dues à la maladie et à améliorer la qualité de vie.",
+     "en": "Palliative care aims to relieve the suffering of illness and improve quality of life.",
+     "es": "Los cuidados paliativos buscan aliviar el sufrimiento causado por la enfermedad y mejorar la calidad de vida.",
+     "de": "Die Palliativversorgung soll die Schmerzen der Krankheit lindern und die Lebensqualität verbessern.",
+     "it": "Le cure palliative servono ad alleviare le sofferenze causate dalla malattia e a migliorare la qualità della vita.",
+     "ru": "Паллиативная помощь направлена на облегчение страданий от болезни и повышение качества жизни.",
+     "pl": "Opieka paliatywna ma łagodzić cierpienie związane z chorobą i poprawiać jakość życia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.kokuchisuru",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "告知する",
+   "ruby": "告知[こくち]する",
+   "fr": "annoncer, informer officiellement (d'un diagnostic)",
+   "en": "to inform, to notify (of a diagnosis)",
+   "es": "comunicar, informar oficialmente (de un diagnóstico)",
+   "de": "mitteilen, offiziell eröffnen (eine Diagnose)",
+   "it": "comunicare, informare ufficialmente (di una diagnosi)",
+   "ru": "сообщать (диагноз), официально уведомлять",
+   "pl": "poinformować (o diagnozie), oficjalnie zawiadomić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "がんを告知された時は、頭の中が真っ白になりました。",
+     "ruby": "がんを告知[こくち]された時[とき]は、頭[あたま]の中[なか]が真[ま]っ白[しろ]になりました。",
+     "fr": "Quand on m'a annoncé mon cancer, j'ai eu un grand blanc.",
+     "en": "When I was told I had cancer, my mind went blank.",
+     "es": "Cuando me comunicaron que tenía cáncer, me quedé en blanco.",
+     "de": "Als mir die Krebsdiagnose mitgeteilt wurde, war mein Kopf wie leer.",
+     "it": "Quando mi hanno comunicato la diagnosi di tumore, mi è venuto un gran vuoto in testa.",
+     "ru": "Когда мне сообщили о раке, в голове стало пусто.",
+     "pl": "Gdy powiedziano mi o raku, w głowie zrobiło mi się pusto."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.funinchiryou",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "不妊治療",
+   "ruby": "不妊治療[ふにんちりょう]",
+   "fr": "traitement de l'infertilité, assistance médicale à la procréation",
+   "en": "fertility treatment, assisted reproduction",
+   "es": "tratamiento de la infertilidad, reproducción asistida",
+   "de": "Kinderwunschbehandlung, Fruchtbarkeitsbehandlung",
+   "it": "trattamento dell'infertilità, procreazione medicalmente assistita",
+   "ru": "лечение бесплодия, вспомогательные репродуктивные технологии",
+   "pl": "leczenie niepłodności, wspomagane rozrodu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "不妊治療と仕事の両立に悩む夫婦を支援しています。",
+     "ruby": "不妊治療[ふにんちりょう]と仕事[しごと]の両立[りょうりつ]に悩[なや]む夫婦[ふうふ]を支援[しえん]しています。",
+     "fr": "Nous aidons les couples qui peinent à concilier traitement de l'infertilité et travail.",
+     "en": "We support couples who struggle to balance fertility treatment and work.",
+     "es": "Apoyamos a las parejas que tienen dificultades para compaginar el tratamiento de la infertilidad con el trabajo.",
+     "de": "Wir unterstützen Paare, die Mühe haben, Kinderwunschbehandlung und Beruf zu vereinbaren.",
+     "it": "Sosteniamo le coppie che faticano a conciliare le cure per l'infertilità e il lavoro.",
+     "ru": "Мы поддерживаем супружеские пары, которым трудно совмещать лечение бесплодия и работу.",
+     "pl": "Wspieramy pary, którym trudno pogodzić leczenie niepłodności z pracą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.taiji",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "胎児",
+   "ruby": "胎児[たいじ]",
+   "fr": "fœtus",
+   "en": "fetus",
+   "es": "feto",
+   "de": "Fötus",
+   "it": "feto",
+   "ru": "плод (эмбрион)",
+   "pl": "płód",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "妊娠中の飲酒は、胎児の発育に悪影響を及ぼします。",
+     "ruby": "妊娠中[にんしんちゅう]の飲酒[いんしゅ]は、胎児[たいじ]の発育[はついく]に悪影響[あくえいきょう]を及[およ]ぼします。",
+     "fr": "Boire de l'alcool pendant la grossesse nuit au développement du fœtus.",
+     "en": "Drinking alcohol during pregnancy harms the development of the fetus.",
+     "es": "Beber alcohol durante el embarazo perjudica el desarrollo del feto.",
+     "de": "Alkoholkonsum während der Schwangerschaft schadet der Entwicklung des Fötus.",
+     "it": "Bere alcolici in gravidanza nuoce allo sviluppo del feto.",
+     "ru": "Употребление алкоголя во время беременности вредит развитию плода.",
+     "pl": "Picie alkoholu w ciąży szkodzi rozwojowi płodu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.shuyou",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "腫瘍",
+   "ruby": "腫瘍[しゅよう]",
+   "fr": "tumeur",
+   "en": "tumor",
+   "es": "tumor",
+   "de": "Tumor",
+   "it": "tumore",
+   "ru": "опухоль",
+   "pl": "guz, nowotwór",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "検査の結果、腫瘍は良性だとわかり、ほっとしました。",
+     "ruby": "検査[けんさ]の結果[けっか]、腫瘍[しゅよう]は良性[りょうせい]だとわかり、ほっとしました。",
+     "fr": "Les examens ont montré que la tumeur était bénigne, ce qui m'a soulagé.",
+     "en": "The tests showed that the tumor was benign, which was a relief.",
+     "es": "Los análisis mostraron que el tumor era benigno, lo que me alivió.",
+     "de": "Die Untersuchungen ergaben, dass der Tumor gutartig war, und ich war erleichtert.",
+     "it": "Gli esami hanno mostrato che il tumore era benigno, e ne sono stato sollevato.",
+     "ru": "Обследование показало, что опухоль доброкачественная, и я вздохнул с облегчением.",
+     "pl": "Badania wykazały, że guz jest łagodny, i poczułem ulgę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.tenisuru",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "転移する",
+   "ruby": "転移[てんい]する",
+   "fr": "se métastaser, former des métastases",
+   "en": "to metastasize, to spread",
+   "es": "metastatizar, formar metástasis",
+   "de": "streuen, Metastasen bilden",
+   "it": "metastatizzare, formare metastasi",
+   "ru": "давать метастазы",
+   "pl": "dawać przerzuty",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "幸い、がんは他の臓器に転移していませんでした。",
+     "ruby": "幸[さいわ]い、がんは他[ほか]の臓器[ぞうき]に転移[てんい]していませんでした。",
+     "fr": "Heureusement, le cancer n'avait pas gagné d'autres organes.",
+     "en": "Fortunately, the cancer had not spread to other organs.",
+     "es": "Por suerte, el cáncer no se había extendido a otros órganos.",
+     "de": "Zum Glück hatte der Krebs nicht in andere Organe gestreut.",
+     "it": "Per fortuna il cancro non aveva dato metastasi ad altri organi.",
+     "ru": "К счастью, рак не дал метастазов в другие органы.",
+     "pl": "Na szczęście rak nie dał przerzutów do innych narządów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.nousotchuu",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "脳卒中",
+   "ruby": "脳卒中[のうそっちゅう]",
+   "fr": "AVC, attaque cérébrale",
+   "en": "stroke",
+   "es": "ictus, accidente cerebrovascular",
+   "de": "Schlaganfall",
+   "it": "ictus, attacco cerebrale",
+   "ru": "инсульт",
+   "pl": "udar mózgu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "脳卒中は、治療が早いほど回復の可能性が高まります。",
+     "ruby": "脳卒中[のうそっちゅう]は、治療[ちりょう]が早[はや]いほど回復[かいふく]の可能性[かのうせい]が高[たか]まります。",
+     "fr": "Plus un AVC est traité tôt, plus les chances de récupération augmentent.",
+     "en": "The earlier a stroke is treated, the higher the chances of recovery.",
+     "es": "Cuanto antes se trata un ictus, mayores son las posibilidades de recuperación.",
+     "de": "Je früher ein Schlaganfall behandelt wird, desto größer sind die Chancen auf Genesung.",
+     "it": "Più precocemente si cura un ictus, più aumentano le possibilità di recupero.",
+     "ru": "Чем раньше начато лечение инсульта, тем выше шансы на выздоровление.",
+     "pl": "Im wcześniej leczy się udar, tym większe szanse na powrót do zdrowia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.ninchishou",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "認知症",
+   "ruby": "認知症[にんちしょう]",
+   "fr": "démence, troubles cognitifs (liés à l'âge)",
+   "en": "dementia, cognitive impairment (age-related)",
+   "es": "demencia, deterioro cognitivo (ligado a la edad)",
+   "de": "Demenz, kognitive Störungen (altersbedingt)",
+   "it": "demenza, disturbi cognitivi (legati all'età)",
+   "ru": "деменция, когнитивные нарушения (возрастные)",
+   "pl": "demencja, zaburzenia poznawcze (związane z wiekiem)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "認知症の祖父は、昔の歌だけはよく覚えています。",
+     "ruby": "認知症[にんちしょう]の祖父[そふ]は、昔[むかし]の歌[うた]だけはよく覚[おぼ]えています。",
+     "fr": "Mon grand-père est atteint de démence, mais il se souvient très bien des chansons d'autrefois.",
+     "en": "My grandfather has dementia, but he remembers the old songs very well.",
+     "es": "Mi abuelo tiene demencia, pero recuerda muy bien las canciones de antaño.",
+     "de": "Mein Großvater ist an Demenz erkrankt, aber an die Lieder von früher erinnert er sich gut.",
+     "it": "Mio nonno è affetto da demenza, ma ricorda benissimo le canzoni di un tempo.",
+     "ru": "Мой дедушка страдает деменцией, но старые песни помнит хорошо.",
+     "pl": "Dziadek cierpi na demencję, ale doskonale pamięta dawne piosenki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.izonshou",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "依存症",
+   "ruby": "依存症[いぞんしょう]",
+   "fr": "dépendance, addiction",
+   "en": "dependence, addiction",
+   "es": "dependencia, adicción",
+   "de": "Abhängigkeit, Sucht",
+   "it": "dipendenza, assuefazione",
+   "ru": "зависимость",
+   "pl": "uzależnienie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "アルコール依存症は、意志の弱さではなく治療が必要な病気です。",
+     "ruby": "アルコール依存症[いぞんしょう]は、意志[いし]の弱[よわ]さではなく治療[ちりょう]が必要[ひつよう]な病気[びょうき]です。",
+     "fr": "L'alcoolisme n'est pas un manque de volonté, mais une maladie qui doit être soignée.",
+     "en": "Alcoholism is not a lack of willpower but an illness that needs treatment.",
+     "es": "El alcoholismo no es falta de voluntad, sino una enfermedad que debe tratarse.",
+     "de": "Alkoholabhängigkeit ist keine Willensschwäche, sondern eine Krankheit, die behandelt werden muss.",
+     "it": "L'alcolismo non è mancanza di volontà, ma una malattia da curare.",
+     "ru": "Алкоголизм — не слабоволие, а болезнь, которую нужно лечить.",
+     "pl": "Alkoholizm to nie słabość woli, lecz choroba wymagająca leczenia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.hossa",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "発作",
+   "ruby": "発作[ほっさ]",
+   "fr": "crise (d'une maladie), accès",
+   "en": "attack (of an illness), fit",
+   "es": "crisis (de una enfermedad), ataque",
+   "de": "Anfall (einer Krankheit)",
+   "it": "crisi (di una malattia), accesso",
+   "ru": "приступ (болезни)",
+   "pl": "atak (choroby), napad",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夜中に喘息の発作が起きて、救急車を呼びました。",
+     "ruby": "夜中[よなか]に喘息[ぜんそく]の発作[ほっさ]が起[お]きて、救急車[きゅうきゅうしゃ]を呼[よ]びました。",
+     "fr": "J'ai fait une crise d'asthme en pleine nuit et on a appelé une ambulance.",
+     "en": "I had an asthma attack in the middle of the night and an ambulance was called.",
+     "es": "Tuve un ataque de asma en plena noche y llamaron a una ambulancia.",
+     "de": "Mitten in der Nacht hatte ich einen Asthmaanfall, und es wurde ein Krankenwagen gerufen.",
+     "it": "A notte fonda ho avuto una crisi d'asma e abbiamo chiamato l'ambulanza.",
+     "ru": "Среди ночи у меня случился приступ астмы, и вызвали скорую помощь.",
+     "pl": "W środku nocy miałem atak astmy i wezwano karetkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.mahisuru",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "麻痺する",
+   "ruby": "麻痺[まひ]する",
+   "fr": "être paralysé",
+   "en": "to become numb, to be paralyzed",
+   "es": "quedarse paralizado, entumecerse",
+   "de": "gelähmt sein, taub werden",
+   "it": "essere paralizzato, intorpidirsi",
+   "ru": "неметь, быть парализованным",
+   "pl": "być sparaliżowanym, drętwieć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "寒さで指先の感覚が麻痺してきました。",
+     "ruby": "寒[さむ]さで指先[ゆびさき]の感覚[かんかく]が麻痺[まひ]してきました。",
+     "fr": "Avec le froid, je commence à ne plus sentir le bout de mes doigts.",
+     "en": "From the cold, my fingertips have started to go numb.",
+     "es": "Con el frío, se me está entumeciendo la punta de los dedos.",
+     "de": "Durch die Kälte werden meine Fingerspitzen allmählich gefühllos.",
+     "it": "Per il freddo sto perdendo la sensibilità alla punta delle dita.",
+     "ru": "От холода кончики пальцев начали неметь.",
+     "pl": "Z zimna zaczynam tracić czucie w czubkach palców."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.setsujosuru",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "切除する",
+   "ruby": "切除[せつじょ]する",
+   "fr": "exciser, enlever (par opération)",
+   "en": "to remove, to excise (surgically)",
+   "es": "extirpar, quitar (mediante operación)",
+   "de": "entfernen, herausschneiden (operativ)",
+   "it": "asportare, rimuovere (chirurgicamente)",
+   "ru": "удалять, вырезать (хирургически)",
+   "pl": "wyciąć, usunąć (operacyjnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "胃の三分の一を切除しましたが、今は普通に食事ができます。",
+     "ruby": "胃[い]の三分[さんぶん]の一[いち]を切除[せつじょ]しましたが、今[いま]は普通[ふつう]に食事[しょくじ]ができます。",
+     "fr": "On m'a enlevé un tiers de l'estomac, mais je mange normalement aujourd'hui.",
+     "en": "A third of my stomach was removed, but I can eat normally now.",
+     "es": "Me quitaron un tercio del estómago, pero hoy como con normalidad.",
+     "de": "Man hat mir ein Drittel des Magens entfernt, aber heute kann ich ganz normal essen.",
+     "it": "Mi hanno asportato un terzo dello stomaco, ma oggi mangio normalmente.",
+     "ru": "Мне удалили треть желудка, но сейчас я питаюсь как обычно.",
+     "pl": "Usunięto mi jedną trzecią żołądka, ale dziś jem normalnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.jinkoukokyuuki",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "人工呼吸器",
+   "ruby": "人工呼吸器[じんこうこきゅうき]",
+   "fr": "respirateur artificiel",
+   "en": "ventilator, artificial respirator",
+   "es": "respirador artificial",
+   "de": "Beatmungsgerät",
+   "it": "respiratore artificiale",
+   "ru": "аппарат искусственной вентиляции лёгких",
+   "pl": "respirator",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "人工呼吸器を付けている間は、声を出すことができません。",
+     "ruby": "人工呼吸器[じんこうこきゅうき]を付[つ]けている間[あいだ]は、声[こえ]を出[だ]すことができません。",
+     "fr": "Tant qu'on est sous respirateur artificiel, on ne peut pas parler.",
+     "en": "While on a ventilator, you cannot speak.",
+     "es": "Mientras se está con un respirador artificial, no se puede hablar.",
+     "de": "Solange man am Beatmungsgerät hängt, kann man nicht sprechen.",
+     "it": "Finché si è sotto respiratore artificiale, non si può parlare.",
+     "ru": "Пока на тебе аппарат ИВЛ, говорить нельзя.",
+     "pl": "Dopóki jest się podłączonym do respiratora, nie można mówić."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.oukyuushochi",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "応急処置",
+   "ruby": "応急処置[おうきゅうしょち]",
+   "fr": "premiers soins",
+   "en": "first aid",
+   "es": "primeros auxilios",
+   "de": "Erste Hilfe",
+   "it": "primo soccorso",
+   "ru": "первая помощь",
+   "pl": "pierwsza pomoc",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "救急隊が到着するまで、店員が応急処置をしてくれました。",
+     "ruby": "救急隊[きゅうきゅうたい]が到着[とうちゃく]するまで、店員[てんいん]が応急処置[おうきゅうしょち]をしてくれました。",
+     "fr": "Un employé m'a donné les premiers soins en attendant l'arrivée des secours.",
+     "en": "A store employee gave me first aid until the emergency crew arrived.",
+     "es": "Un empleado me prestó los primeros auxilios hasta que llegaron los servicios de emergencia.",
+     "de": "Ein Angestellter leistete mir Erste Hilfe, bis der Rettungsdienst eintraf.",
+     "it": "Un commesso mi ha prestato il primo soccorso in attesa dell'arrivo dei soccorritori.",
+     "ru": "Пока не приехала бригада скорой помощи, сотрудник оказал мне первую помощь.",
+     "pl": "Pracownik udzielił mi pierwszej pomocy do czasu przyjazdu ratowników."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.kakurisuru",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "隔離する",
+   "ruby": "隔離[かくり]する",
+   "fr": "isoler, mettre en quarantaine",
+   "en": "to isolate, to quarantine",
+   "es": "aislar, poner en cuarentena",
+   "de": "isolieren, unter Quarantäne stellen",
+   "it": "isolare, mettere in quarantena",
+   "ru": "изолировать, помещать на карантин",
+   "pl": "izolować, poddać kwarantannie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "感染した牛は、群れからすぐに隔離されました。",
+     "ruby": "感染[かんせん]した牛[うし]は、群[む]れからすぐに隔離[かくり]されました。",
+     "fr": "Les vaches contaminées ont été aussitôt isolées du troupeau.",
+     "en": "The infected cows were immediately isolated from the herd.",
+     "es": "Las vacas contagiadas fueron aisladas de inmediato del rebaño.",
+     "de": "Die infizierten Kühe wurden sofort von der Herde getrennt.",
+     "it": "Le mucche contagiate sono state subito isolate dalla mandria.",
+     "ru": "Заражённых коров сразу же изолировали от стада.",
+     "pl": "Zarażone krowy natychmiast odizolowano od stada."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.mansei",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "慢性",
+   "ruby": "慢性[まんせい]",
+   "fr": "(caractère) chronique",
+   "en": "chronic",
+   "es": "(carácter) crónico",
+   "de": "chronisch",
+   "it": "(carattere) cronico",
+   "ru": "хронический",
+   "pl": "(o charakterze) przewlekły",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "慢性の腰痛に長年悩まされています。",
+     "ruby": "慢性[まんせい]の腰痛[ようつう]に長年[ながねん]悩[なや]まされています。",
+     "fr": "Je souffre depuis des années d'un mal de dos chronique.",
+     "en": "I have suffered from chronic back pain for years.",
+     "es": "Hace años que sufro un dolor de espalda crónico.",
+     "de": "Seit Jahren leide ich unter chronischen Rückenschmerzen.",
+     "it": "Da anni soffro di mal di schiena cronico.",
+     "ru": "Много лет меня мучает хроническая боль в пояснице.",
+     "pl": "Od lat cierpię na przewlekły ból krzyża."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.sententeki",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "先天的",
+   "ruby": "先天的[せんてんてき]",
+   "fr": "congénital, inné",
+   "en": "congenital, innate",
+   "es": "congénito, innato",
+   "de": "angeboren",
+   "it": "congenito, innato",
+   "ru": "врождённый",
+   "pl": "wrodzony",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "先天的な心臓の異常は、生まれてすぐ見つかることもあります。",
+     "ruby": "先天的[せんてんてき]な心臓[しんぞう]の異常[いじょう]は、生[う]まれてすぐ見[み]つかることもあります。",
+     "fr": "Une anomalie cardiaque congénitale est parfois détectée dès la naissance.",
+     "en": "A congenital heart defect is sometimes found right after birth.",
+     "es": "A veces una anomalía cardiaca congénita se detecta nada más nacer.",
+     "de": "Ein angeborener Herzfehler wird manchmal gleich nach der Geburt entdeckt.",
+     "it": "Un'anomalia cardiaca congenita a volte viene rilevata fin dalla nascita.",
+     "ru": "Врождённый порок сердца иногда обнаруживают сразу после рождения.",
+     "pl": "Wrodzona wada serca bywa wykrywana zaraz po urodzeniu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.gappeishou",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "合併症",
+   "ruby": "合併症[がっぺいしょう]",
+   "fr": "complication(s) (médicales)",
+   "en": "complications (medical)",
+   "es": "complicación(es) (médicas)",
+   "de": "Komplikation(en) (medizinisch)",
+   "it": "complicazione/i (mediche)",
+   "ru": "осложнение (медицинское)",
+   "pl": "powikłania (medyczne)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "糖尿病は、目や腎臓の合併症を引き起こすことがあります。",
+     "ruby": "糖尿病[とうにょうびょう]は、目[め]や腎臓[じんぞう]の合併症[がっぺいしょう]を引[ひ]き起[お]こすことがあります。",
+     "fr": "Le diabète peut entraîner des complications oculaires et rénales.",
+     "en": "Diabetes can cause complications in the eyes and kidneys.",
+     "es": "La diabetes puede provocar complicaciones en los ojos y los riñones.",
+     "de": "Diabetes kann Komplikationen an den Augen und Nieren verursachen.",
+     "it": "Il diabete può provocare complicazioni agli occhi e ai reni.",
+     "ru": "Диабет может вызывать осложнения на глаза и почки.",
+     "pl": "Cukrzyca może powodować powikłania ze strony oczu i nerek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.kouishou",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "後遺症",
+   "ruby": "後遺症[こういしょう]",
+   "fr": "séquelles",
+   "en": "aftereffects, sequelae",
+   "es": "secuelas",
+   "de": "Folgeschäden, Spätfolgen",
+   "it": "postumi, sequele",
+   "ru": "последствия (болезни, травмы)",
+   "pl": "następstwa, skutki trwałe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "交通事故の後遺症で、今でも右足がうまく動きません。",
+     "ruby": "交通事故[こうつうじこ]の後遺症[こういしょう]で、今[いま]でも右足[みぎあし]がうまく動[うご]きません。",
+     "fr": "À cause des séquelles d'un accident de la route, j'ai encore du mal à bouger la jambe droite.",
+     "en": "Because of the aftereffects of a traffic accident, I still have trouble moving my right leg.",
+     "es": "Por las secuelas de un accidente de tráfico, todavía me cuesta mover la pierna derecha.",
+     "de": "Wegen der Spätfolgen eines Verkehrsunfalls kann ich mein rechtes Bein bis heute nicht richtig bewegen.",
+     "it": "A causa dei postumi di un incidente stradale, ancora oggi faccio fatica a muovere la gamba destra.",
+     "ru": "Из-за последствий дорожной аварии у меня до сих пор плохо двигается правая нога.",
+     "pl": "Z powodu następstw wypadku drogowego wciąż nie mogę sprawnie ruszać prawą nogą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.enshou",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "炎症",
+   "ruby": "炎症[えんしょう]",
+   "fr": "inflammation",
+   "en": "inflammation",
+   "es": "inflamación",
+   "de": "Entzündung",
+   "it": "infiammazione",
+   "ru": "воспаление",
+   "pl": "zapalenie, stan zapalny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "傷口が炎症を起こして、赤く腫れています。",
+     "ruby": "傷口[きずぐち]が炎症[えんしょう]を起[お]こして、赤[あか]く腫[は]れています。",
+     "fr": "La plaie s'est enflammée : elle est rouge et gonflée.",
+     "en": "The wound has become inflamed: it is red and swollen.",
+     "es": "La herida se ha inflamado: está roja e hinchada.",
+     "de": "Die Wunde hat sich entzündet: Sie ist rot und geschwollen.",
+     "it": "La ferita si è infiammata: è rossa e gonfia.",
+     "ru": "Рана воспалилась: она красная и опухшая.",
+     "pl": "Rana wdała się w stan zapalny: jest czerwona i opuchnięta."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.mitoru",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "看取る",
+   "ruby": "看取[みと]る",
+   "fr": "assister (quelqu'un) dans ses derniers instants",
+   "en": "to be with (someone) at the end, to care for until death",
+   "es": "asistir (a alguien) en sus últimos momentos",
+   "de": "(jemanden) in den letzten Stunden begleiten",
+   "it": "assistere (qualcuno) negli ultimi istanti",
+   "ru": "ухаживать за (умирающим) до последних минут",
+   "pl": "towarzyszyć (komuś) w ostatnich chwilach życia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "祖父を自宅で看取ることができて、家族は感謝しています。",
+     "ruby": "祖父[そふ]を自宅[じたく]で看取[みと]ることができて、家族[かぞく]は感謝[かんしゃ]しています。",
+     "fr": "La famille est reconnaissante d'avoir pu accompagner grand-père chez lui jusqu'à la fin.",
+     "en": "The family is grateful to have been able to be with Grandpa at home until the end.",
+     "es": "La familia agradece haber podido acompañar al abuelo en casa hasta el final.",
+     "de": "Die Familie ist dankbar, dass sie den Großvater zu Hause bis zum Schluss begleiten konnte.",
+     "it": "La famiglia è grata di aver potuto assistere il nonno a casa fino alla fine.",
+     "ru": "Семья благодарна за то, что смогла проводить дедушку в последний путь дома.",
+     "pl": "Rodzina jest wdzięczna, że mogła towarzyszyć dziadkowi w domu do końca."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.wazurau",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "患う",
+   "ruby": "患[わずら]う",
+   "fr": "souffrir de, être atteint de (une maladie)",
+   "en": "to suffer from, to be afflicted with (an illness)",
+   "es": "padecer, sufrir (una enfermedad)",
+   "de": "leiden an, erkrankt sein an (einer Krankheit)",
+   "it": "soffrire di, essere affetto da (una malattia)",
+   "ru": "страдать (болезнью), болеть",
+   "pl": "cierpieć na, chorować na (chorobę)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "その作曲家は耳の病気を患いながらも、名曲を残しました。",
+     "ruby": "その作曲家[さっきょくか]は耳[みみ]の病気[びょうき]を患[わずら]いながらも、名曲[めいきょく]を残[のこ]しました。",
+     "fr": "Bien qu'atteint d'une maladie de l'oreille, ce compositeur a laissé des chefs-d'œuvre.",
+     "en": "Though afflicted with an ear disease, that composer left masterpieces.",
+     "es": "Aunque padecía una enfermedad del oído, ese compositor dejó obras maestras.",
+     "de": "Dieser Komponist hinterließ trotz eines Ohrenleidens Meisterwerke.",
+     "it": "Pur affetto da una malattia dell'orecchio, quel compositore ha lasciato capolavori.",
+     "ru": "Несмотря на болезнь уха, этот композитор оставил прекрасные произведения.",
+     "pl": "Ten kompozytor, mimo choroby uszu, pozostawił wspaniałe utwory."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.medecine-et-bioethique.chiyusuru",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "治癒する",
+   "ruby": "治癒[ちゆ]する",
+   "fr": "guérir (plaie, maladie)",
+   "en": "to heal, to be cured (wound, illness)",
+   "es": "curarse (herida, enfermedad)",
+   "de": "heilen (Wunde, Krankheit)",
+   "it": "guarire (ferita, malattia)",
+   "ru": "заживать, излечиваться (рана, болезнь)",
+   "pl": "goić się, wyleczyć się (rana, choroba)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "傷が完全に治癒するまで、激しい運動は控えてください。",
+     "ruby": "傷[きず]が完全[かんぜん]に治癒[ちゆ]するまで、激[はげ]しい運動[うんどう]は控[ひか]えてください。",
+     "fr": "Évitez les exercices intenses jusqu'à la guérison complète de la blessure.",
+     "en": "Avoid strenuous exercise until the wound has healed completely.",
+     "es": "Evite los ejercicios intensos hasta que la herida se haya curado por completo.",
+     "de": "Vermeiden Sie intensive sportliche Betätigung, bis die Wunde vollständig verheilt ist.",
+     "it": "Evitate gli esercizi intensi finché la ferita non sarà completamente guarita.",
+     "ru": "Воздержитесь от интенсивных нагрузок, пока рана полностью не заживёт.",
+     "pl": "Unikaj intensywnego wysiłku, dopóki rana całkowicie się nie zagoi."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.medecine-et-bioethique.ichimeiotoritomeru",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "一命を取り留める",
+   "ruby": "一命[いちめい]を取[と]り留[と]める",
+   "fr": "échapper de justesse à la mort",
+   "en": "to narrowly escape death",
+   "es": "salvar la vida por los pelos",
+   "de": "knapp mit dem Leben davonkommen",
+   "it": "scampare per un soffio alla morte",
+   "ru": "чудом остаться в живых",
+   "pl": "ledwo uniknąć śmierci",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "発見が早かったので、登山者は一命を取り留めました。",
+     "ruby": "発見[はっけん]が早[はや]かったので、登山者[とざんしゃ]は一命[いちめい]を取[と]り留[と]めました。",
+     "fr": "Retrouvé à temps, l'alpiniste a échappé de justesse à la mort.",
+     "en": "Since he was found early, the climber narrowly escaped death.",
+     "es": "Al ser encontrado a tiempo, el alpinista se salvó por los pelos.",
+     "de": "Da der Bergsteiger rechtzeitig gefunden wurde, kam er mit dem Leben davon.",
+     "it": "Ritrovato in tempo, l'alpinista è scampato per un soffio alla morte.",
+     "ru": "Альпиниста нашли вовремя, и он остался жив.",
+     "pl": "Ponieważ znaleziono go szybko, alpinista uniknął śmierci."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.medecine-et-bioethique.tougeokosu",
+   "level": "C1",
+   "tags": [
+    "theme:medecine-et-bioethique"
+   ],
+   "text": "峠を越す",
+   "ruby": "峠[とうげ]を越[こ]す",
+   "fr": "passer le cap critique",
+   "en": "to get past the critical stage",
+   "es": "superar la fase crítica",
+   "de": "den kritischen Punkt überwinden",
+   "it": "superare il momento critico",
+   "ru": "пройти кризис",
+   "pl": "przejść punkt krytyczny",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "医師から、父の病状は峠を越したと聞いて安心しました。",
+     "ruby": "医師[いし]から、父[ちち]の病状[びょうじょう]は峠[とうげ]を越[こ]したと聞[き]いて安心[あんしん]しました。",
+     "fr": "J'ai été soulagé d'apprendre par le médecin que mon père avait passé le cap critique.",
+     "en": "I was relieved to hear from the doctor that my father had gotten past the critical stage.",
+     "es": "Me quedé tranquilo al saber por el médico que mi padre había superado la fase crítica.",
+     "de": "Ich war erleichtert, vom Arzt zu hören, dass mein Vater den kritischen Punkt überwunden hat.",
+     "it": "Mi sono tranquillizzato quando il medico mi ha detto che mio padre aveva superato il momento critico.",
+     "ru": "Я успокоился, узнав от врача, что у отца миновал кризис.",
+     "pl": "Ucieszyłem się, gdy lekarz powiedział, że stan ojca minął punkt krytyczny."
+    }
+   ]
+  }
+ ]
 }

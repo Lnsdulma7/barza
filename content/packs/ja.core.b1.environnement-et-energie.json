@@ -1,952 +1,1456 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b1.environnement-et-energie",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Environnement et énergie",
-      "en": "Environment and energy"
-    },
-    "level": "B1",
-    "tags": [
-      "theme:environnement-et-energie"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 42 entrées B1 (japonais standard). B1 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b1.environnement-et-energie",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Environnement et énergie",
+   "en": "Environment and energy"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.kankyou",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "環境",
-      "ruby": "環境[かんきょう]",
-      "fr": "environnement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "環境を守るために、できることから始めましょう。",
-          "ruby": "環境[かんきょう]を守[まも]るために、できることから始[はじ]めましょう。",
-          "fr": "Pour protéger l'environnement, commençons par ce que nous pouvons faire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.chikyuuondanka",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "地球温暖化",
-      "ruby": "地球温暖化[ちきゅうおんだんか]",
-      "fr": "réchauffement climatique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "地球温暖化のせいで、夏がどんどん暑くなっています。",
-          "ruby": "地球温暖化[ちきゅうおんだんか]のせいで、夏[なつ]がどんどん暑[あつ]くなっています。",
-          "fr": "À cause du réchauffement climatique, les étés sont de plus en plus chauds."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.haishutsusuru",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "排出する",
-      "ruby": "排出[はいしゅつ]する",
-      "fr": "émettre, rejeter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "工場は大量のガスを排出しています。",
-          "ruby": "工場[こうじょう]は大量[たいりょう]のガスを排出[はいしゅつ]しています。",
-          "fr": "Les usines rejettent d'énormes quantités de gaz."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.nisankatanso",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "二酸化炭素",
-      "ruby": "二酸化炭素[にさんかたんそ]",
-      "fr": "dioxyde de carbone",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "車は二酸化炭素を出します。",
-          "ruby": "車[くるま]は二酸化炭素[にさんかたんそ]を出[だ]します。",
-          "fr": "Les voitures émettent du dioxyde de carbone."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.shigen",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "資源",
-      "ruby": "資源[しげん]",
-      "fr": "ressources",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "資源を大切にしなければなりません。",
-          "ruby": "資源[しげん]を大切[たいせつ]にしなければなりません。",
-          "fr": "Il faut prendre soin des ressources."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.taiyoukou",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "太陽光",
-      "ruby": "太陽光[たいようこう]",
-      "fr": "lumière solaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この家は太陽光で電気を作っています。",
-          "ruby": "この家[いえ]は太陽光[たいようこう]で電気[でんき]を作[つく]っています。",
-          "fr": "Cette maison produit son électricité grâce à l'énergie solaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.fuuryoku",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "風力",
-      "ruby": "風力[ふうりょく]",
-      "fr": "énergie éolienne, force du vent",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "海の近くに風力発電所ができました。",
-          "ruby": "海[うみ]の近[ちか]くに風力[ふうりょく]発電所[はつでんしょ]ができました。",
-          "fr": "Une centrale éolienne a été construite près de la mer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.genshiryoku",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "原子力",
-      "ruby": "原子力[げんしりょく]",
-      "fr": "énergie nucléaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "原子力については、いろいろな意見があります。",
-          "ruby": "原子力[げんしりょく]については、いろいろな意見[いけん]があります。",
-          "fr": "Il y a des avis très divers sur le nucléaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.hatsudensuru",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "発電する",
-      "ruby": "発電[はつでん]する",
-      "fr": "produire de l'électricité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この工場では、ごみを燃やして発電しています。",
-          "ruby": "この工場[こうじょう]では、ごみを燃[も]やして発電[はつでん]しています。",
-          "fr": "Dans cette usine, on produit de l'électricité en brûlant des déchets."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.denryoku",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "電力",
-      "ruby": "電力[でんりょく]",
-      "fr": "électricité (énergie), puissance électrique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夏は電力の使用量が増えます。",
-          "ruby": "夏[なつ]は電力[でんりょく]の使用量[しようりょう]が増[ふ]えます。",
-          "fr": "En été, la consommation d'électricité augmente."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.setsudensuru",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "節電する",
-      "ruby": "節電[せつでん]する",
-      "fr": "économiser l'électricité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "夏は暑いけれど、できるだけ節電しています。",
-          "ruby": "夏[なつ]は暑[あつ]いけれど、できるだけ節電[せつでん]しています。",
-          "fr": "Même s'il fait chaud en été, j'économise l'électricité autant que possible."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.bunbetsusuru",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "分別する",
-      "ruby": "分別[ぶんべつ]する",
-      "fr": "trier (les déchets)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ごみは種類ごとに分別して出します。",
-          "ruby": "ごみは種類[しゅるい]ごとに分別[ぶんべつ]して出[だ]します。",
-          "fr": "On trie les déchets par type avant de les sortir."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.risaikuru",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "リサイクル",
-      "fr": "recyclage",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ペットボトルをリサイクルしていますか。",
-          "fr": "Recyclez-vous les bouteilles en plastique ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.osen",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "汚染",
-      "ruby": "汚染[おせん]",
-      "fr": "pollution, contamination",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "川の汚染で、魚が減ってしまいました。",
-          "ruby": "川[かわ]の汚染[おせん]で、魚[さかな]が減[へ]ってしまいました。",
-          "fr": "À cause de la pollution de la rivière, il y a beaucoup moins de poissons."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.taiki",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "大気",
-      "ruby": "大気[たいき]",
-      "fr": "atmosphère, air",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "工場から出る煙で大気が汚れています。",
-          "ruby": "工場[こうじょう]から出[で]る煙[けむり]で大気[たいき]が汚[よご]れています。",
-          "fr": "L'air est pollué par la fumée des usines."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.shinrin",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "森林",
-      "ruby": "森林[しんりん]",
-      "fr": "forêt",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "森林を守ることは地球を守ることです。",
-          "ruby": "森林[しんりん]を守[まも]ることは地球[ちきゅう]を守[まも]ることです。",
-          "fr": "Protéger les forêts, c'est protéger la planète."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.zetsumetsusuru",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "絶滅する",
-      "ruby": "絶滅[ぜつめつ]する",
-      "fr": "disparaître, s'éteindre (espèce)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "このままでは、多くの動物が絶滅してしまいます。",
-          "ruby": "このままでは、多[おお]くの動物[どうぶつ]が絶滅[ぜつめつ]してしまいます。",
-          "fr": "Si ça continue ainsi, beaucoup d'animaux vont disparaître."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.seitaikei",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "生態系",
-      "ruby": "生態系[せいたいけい]",
-      "fr": "écosystème",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "外来種が生態系を壊すことがあります。",
-          "ruby": "外来種[がいらいしゅ]が生態系[せいたいけい]を壊[こわ]すことがあります。",
-          "fr": "Les espèces exotiques peuvent détruire l'écosystème."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.hogosuru",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "保護する",
-      "ruby": "保護[ほご]する",
-      "fr": "protéger, préserver",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この鳥は法律で保護されています。",
-          "ruby": "この鳥[とり]は法律[ほうりつ]で保護[ほご]されています。",
-          "fr": "Cet oiseau est protégé par la loi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.kikou",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "気候",
-      "ruby": "気候[きこう]",
-      "fr": "climat",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ここは一年中、気候が穏やかです。",
-          "ruby": "ここは一年中[いちねんじゅう]、気候[きこう]が穏[おだ]やかです。",
-          "fr": "Ici, le climat est doux toute l'année."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.ijoukishou",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "異常気象",
-      "ruby": "異常気象[いじょうきしょう]",
-      "fr": "phénomène météo anormal",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "異常気象のせいで、野菜の値段が上がりました。",
-          "ruby": "異常気象[いじょうきしょう]のせいで、野菜[やさい]の値段[ねだん]が上[あ]がりました。",
-          "fr": "À cause des phénomènes météo anormaux, le prix des légumes a monté."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.kouzui",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "洪水",
-      "ruby": "洪水[こうずい]",
-      "fr": "inondation, crue",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "大雨で川があふれ、洪水になりました。",
-          "ruby": "大雨[おおあめ]で川[かわ]があふれ、洪水[こうずい]になりました。",
-          "fr": "La rivière a débordé à cause de la forte pluie et il y a eu une inondation."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.kanbatsu",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "干ばつ",
-      "ruby": "干[かん]ばつ",
-      "fr": "sécheresse",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "干ばつで農作物が育たなくなりました。",
-          "ruby": "干[かん]ばつで農作物[のうさくぶつ]が育[そだ]たなくなりました。",
-          "fr": "À cause de la sécheresse, les cultures ne poussent plus."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.nenryou",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "燃料",
-      "ruby": "燃料[ねんりょう]",
-      "fr": "carburant, combustible",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "燃料の値段が上がって、運賃も高くなりました。",
-          "ruby": "燃料[ねんりょう]の値段[ねだん]が上[あ]がって、運賃[うんちん]も高[たか]くなりました。",
-          "fr": "Le prix du carburant a augmenté et les tarifs de transport aussi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.sekiyu",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "石油",
-      "ruby": "石油[せきゆ]",
-      "fr": "pétrole",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本は石油のほとんどを輸入しています。",
-          "ruby": "日本[にほん]は石油[せきゆ]のほとんどを輸入[ゆにゅう]しています。",
-          "fr": "Le Japon importe presque tout son pétrole."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.sekitan",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "石炭",
-      "ruby": "石炭[せきたん]",
-      "fr": "charbon",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昔はこの町でも石炭を掘っていました。",
-          "ruby": "昔[むかし]はこの町[まち]でも石炭[せきたん]を掘[ほ]っていました。",
-          "fr": "Autrefois, on extrayait aussi du charbon dans cette ville."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.shouene",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "省エネ",
-      "ruby": "省[しょう]エネ",
-      "fr": "économie d'énergie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "省エネの電気製品を選びました。",
-          "ruby": "省[しょう]エネの電気製品[でんきせいひん]を選[えら]びました。",
-          "fr": "J'ai choisi des appareils électriques économes en énergie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.mizubusoku",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "水不足",
-      "ruby": "水不足[みずぶそく]",
-      "fr": "manque d'eau",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夏に雨が降らなくて、水不足になりました。",
-          "ruby": "夏[なつ]に雨[あめ]が降[ふ]らなくて、水不足[みずぶそく]になりました。",
-          "fr": "Il n'a pas plu en été, et on a manqué d'eau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.jizokukanou",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "持続可能",
-      "ruby": "持続可能[じぞくかのう]",
-      "fr": "durable (développement)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "持続可能な社会を作るために、私たちにできることは何でしょうか。",
-          "ruby": "持続可能[じぞくかのう]な社会[しゃかい]を作[つく]るために、私[わたし]たちにできることは何[なん]でしょうか。",
-          "fr": "Que pouvons-nous faire pour construire une société durable ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.yasei",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "野生",
-      "ruby": "野生[やせい]",
-      "fr": "état sauvage ; sauvage (animal, plante)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "山で野生のさるを見ました。",
-          "ruby": "山[やま]で野生[やせい]のさるを見[み]ました。",
-          "fr": "J'ai vu des singes sauvages dans la montagne."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.souon",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "騒音",
-      "ruby": "騒音[そうおん]",
-      "fr": "nuisance sonore, bruit",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "工事の騒音で、夜よく眠れません。",
-          "ruby": "工事[こうじ]の騒音[そうおん]で、夜[よる]よく眠[ねむ]れません。",
-          "fr": "À cause du bruit des travaux, je ne dors pas bien la nuit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.kougai",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "公害",
-      "ruby": "公害[こうがい]",
-      "fr": "pollution industrielle",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昔、この地域では公害が大きな問題でした。",
-          "ruby": "昔[むかし]、この地域[ちいき]では公害[こうがい]が大[おお]きな問題[もんだい]でした。",
-          "fr": "Autrefois, la pollution industrielle était un gros problème dans cette région."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.yuugai",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "有害",
-      "ruby": "有害[ゆうがい]",
-      "fr": "nocif",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "有害な物質が川に流れ込みました。",
-          "ruby": "有害[ゆうがい]な物質[ぶっしつ]が川[かわ]に流[なが]れ込[こ]みました。",
-          "fr": "Des substances nocives se sont déversées dans la rivière."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.rejibukuro",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "レジ袋",
-      "ruby": "レジ袋[ぶくろ]",
-      "fr": "sac de caisse (plastique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "環境のために、レジ袋を断るようにしています。",
-          "ruby": "環境[かんきょう]のために、レジ袋[ぶくろ]を断[ことわ]るようにしています。",
-          "fr": "Pour l'environnement, j'essaie de refuser les sacs de caisse."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.kaimen",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "海面",
-      "ruby": "海面[かいめん]",
-      "fr": "niveau de la mer, surface de la mer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "氷が溶けて、海面が上がっています。",
-          "ruby": "氷[こおり]が溶[と]けて、海面[かいめん]が上[あ]がっています。",
-          "fr": "La glace fond et le niveau de la mer monte."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.nouyaku",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "農薬",
-      "ruby": "農薬[のうやく]",
-      "fr": "pesticide",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "農薬を使わない野菜を買うようにしています。",
-          "ruby": "農薬[のうやく]を使[つか]わない野菜[やさい]を買[か]うようにしています。",
-          "fr": "J'essaie d'acheter des légumes cultivés sans pesticides."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.rouhisuru",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "浪費する",
-      "ruby": "浪費[ろうひ]する",
-      "fr": "gaspiller",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "水や電気を浪費しないように気をつけています。",
-          "ruby": "水[みず]や電気[でんき]を浪費[ろうひ]しないように気[き]をつけています。",
-          "fr": "Je fais attention à ne pas gaspiller l'eau ni l'électricité."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.haikigasu",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "排気ガス",
-      "ruby": "排気[はいき]ガス",
-      "fr": "gaz d'échappement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "大きな道の近くは、排気ガスで空気が悪いです。",
-          "ruby": "大[おお]きな道[みち]の近[ちか]くは、排気[はいき]ガスで空気[くうき]が悪[わる]いです。",
-          "fr": "Près des grandes routes, l'air est mauvais à cause des gaz d'échappement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.moerugomi",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "燃えるごみ",
-      "ruby": "燃[も]えるごみ",
-      "fr": "déchets combustibles",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "燃えるごみは、月曜日と木曜日に出します。",
-          "ruby": "燃[も]えるごみは、月曜日[げつようび]と木曜日[もくようび]に出[だ]します。",
-          "fr": "Les déchets combustibles sont sortis le lundi et le jeudi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.kaiyou",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "海洋",
-      "ruby": "海洋[かいよう]",
-      "fr": "océan, mer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "海洋のプラスチックごみが問題になっています。",
-          "ruby": "海洋[かいよう]のプラスチックごみが問題[もんだい]になっています。",
-          "fr": "Les déchets plastiques dans les océans posent problème."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.taiyouenerugii",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "太陽エネルギー",
-      "ruby": "太陽[たいよう]エネルギー",
-      "fr": "énergie solaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "太陽エネルギーは環境にやさしいです。",
-          "ruby": "太陽[たいよう]エネルギーは環境[かんきょう]にやさしいです。",
-          "fr": "L'énergie solaire est respectueuse de l'environnement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.environnement-et-energie.hinanjo",
-      "level": "B1",
-      "tags": [
-        "theme:environnement-et-energie"
-      ],
-      "text": "避難所",
-      "ruby": "避難所[ひなんじょ]",
-      "fr": "centre d'évacuation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "台風が近づいたので、避難所に移りました。",
-          "ruby": "台風[たいふう]が近[ちか]づいたので、避難所[ひなんじょ]に移[うつ]りました。",
-          "fr": "Le typhon approchait, alors je suis allé au centre d'évacuation."
-        }
-      ]
-    }
+  "level": "B1",
+  "tags": [
+   "theme:environnement-et-energie"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 42 entrées B1 (japonais standard). B1 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.kankyou",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "環境",
+   "ruby": "環境[かんきょう]",
+   "fr": "environnement",
+   "en": "environment",
+   "es": "medio ambiente",
+   "de": "Umwelt",
+   "it": "ambiente",
+   "ru": "окружающая среда",
+   "pl": "środowisko",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "環境を守るために、できることから始めましょう。",
+     "ruby": "環境[かんきょう]を守[まも]るために、できることから始[はじ]めましょう。",
+     "fr": "Pour protéger l'environnement, commençons par ce que nous pouvons faire.",
+     "en": "To protect the environment, let's start with what we can do.",
+     "es": "Para proteger el medio ambiente, empecemos por lo que podamos hacer.",
+     "de": "Um die Umwelt zu schützen, fangen wir mit dem an, was wir tun können.",
+     "it": "Per proteggere l'ambiente, cominciamo da ciò che possiamo fare.",
+     "ru": "Чтобы защитить окружающую среду, давайте начнём с того, что нам по силам.",
+     "pl": "Żeby chronić środowisko, zacznijmy od tego, co możemy zrobić."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.chikyuuondanka",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "地球温暖化",
+   "ruby": "地球温暖化[ちきゅうおんだんか]",
+   "fr": "réchauffement climatique",
+   "en": "global warming",
+   "es": "calentamiento global",
+   "de": "Erderwärmung",
+   "it": "riscaldamento globale",
+   "ru": "глобальное потепление",
+   "pl": "globalne ocieplenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "地球温暖化のせいで、夏がどんどん暑くなっています。",
+     "ruby": "地球温暖化[ちきゅうおんだんか]のせいで、夏[なつ]がどんどん暑[あつ]くなっています。",
+     "fr": "À cause du réchauffement climatique, les étés sont de plus en plus chauds.",
+     "en": "Because of global warming, summers keep getting hotter.",
+     "es": "Por el calentamiento global, los veranos son cada vez más calurosos.",
+     "de": "Wegen der Erderwärmung werden die Sommer immer heißer.",
+     "it": "A causa del riscaldamento globale, le estati diventano sempre più calde.",
+     "ru": "Из-за глобального потепления лето становится всё жарче.",
+     "pl": "Przez globalne ocieplenie lata są coraz gorętsze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.haishutsusuru",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "排出する",
+   "ruby": "排出[はいしゅつ]する",
+   "fr": "émettre, rejeter",
+   "en": "to emit, to discharge",
+   "es": "emitir, expulsar",
+   "de": "ausstoßen, abgeben",
+   "it": "emettere, scaricare",
+   "ru": "выбрасывать, выделять",
+   "pl": "emitować, wydalać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "工場は大量のガスを排出しています。",
+     "ruby": "工場[こうじょう]は大量[たいりょう]のガスを排出[はいしゅつ]しています。",
+     "fr": "Les usines rejettent d'énormes quantités de gaz.",
+     "en": "Factories release enormous amounts of gas.",
+     "es": "Las fábricas emiten enormes cantidades de gas.",
+     "de": "Die Fabriken stoßen riesige Mengen an Gas aus.",
+     "it": "Le fabbriche emettono enormi quantità di gas.",
+     "ru": "Заводы выбрасывают огромное количество газов.",
+     "pl": "Fabryki emitują ogromne ilości gazów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.nisankatanso",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "二酸化炭素",
+   "ruby": "二酸化炭素[にさんかたんそ]",
+   "fr": "dioxyde de carbone",
+   "en": "carbon dioxide",
+   "es": "dióxido de carbono",
+   "de": "Kohlendioxid",
+   "it": "anidride carbonica",
+   "ru": "углекислый газ",
+   "pl": "dwutlenek węgla",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "車は二酸化炭素を出します。",
+     "ruby": "車[くるま]は二酸化炭素[にさんかたんそ]を出[だ]します。",
+     "fr": "Les voitures émettent du dioxyde de carbone.",
+     "en": "Cars emit carbon dioxide.",
+     "es": "Los coches emiten dióxido de carbono.",
+     "de": "Autos stoßen Kohlendioxid aus.",
+     "it": "Le automobili emettono anidride carbonica.",
+     "ru": "Автомобили выделяют углекислый газ.",
+     "pl": "Samochody emitują dwutlenek węgla."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.shigen",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "資源",
+   "ruby": "資源[しげん]",
+   "fr": "ressources",
+   "en": "resources",
+   "es": "recursos",
+   "de": "Ressourcen",
+   "it": "risorse",
+   "ru": "ресурсы",
+   "pl": "zasoby",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "資源を大切にしなければなりません。",
+     "ruby": "資源[しげん]を大切[たいせつ]にしなければなりません。",
+     "fr": "Il faut prendre soin des ressources.",
+     "en": "We must take care of our resources.",
+     "es": "Hay que cuidar los recursos.",
+     "de": "Man muss mit den Ressourcen sorgsam umgehen.",
+     "it": "Bisogna avere cura delle risorse.",
+     "ru": "К ресурсам нужно относиться бережно.",
+     "pl": "Trzeba dbać o zasoby."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.taiyoukou",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "太陽光",
+   "ruby": "太陽光[たいようこう]",
+   "fr": "lumière solaire",
+   "en": "sunlight",
+   "es": "luz solar",
+   "de": "Sonnenlicht",
+   "it": "luce solare",
+   "ru": "солнечный свет",
+   "pl": "światło słoneczne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この家は太陽光で電気を作っています。",
+     "ruby": "この家[いえ]は太陽光[たいようこう]で電気[でんき]を作[つく]っています。",
+     "fr": "Cette maison produit son électricité grâce à l'énergie solaire.",
+     "en": "This house generates its electricity from sunlight.",
+     "es": "Esta casa produce su electricidad con energía solar.",
+     "de": "Dieses Haus erzeugt seinen Strom mit Sonnenenergie.",
+     "it": "Questa casa produce elettricità grazie all'energia solare.",
+     "ru": "Этот дом вырабатывает электричество из солнечного света.",
+     "pl": "Ten dom produkuje prąd dzięki energii słonecznej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.fuuryoku",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "風力",
+   "ruby": "風力[ふうりょく]",
+   "fr": "énergie éolienne, force du vent",
+   "en": "wind power",
+   "es": "energía eólica, fuerza del viento",
+   "de": "Windkraft, Windenergie",
+   "it": "energia eolica, forza del vento",
+   "ru": "энергия ветра, сила ветра",
+   "pl": "energia wiatru, siła wiatru",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "海の近くに風力発電所ができました。",
+     "ruby": "海[うみ]の近[ちか]くに風力[ふうりょく]発電所[はつでんしょ]ができました。",
+     "fr": "Une centrale éolienne a été construite près de la mer.",
+     "en": "A wind power plant has been built near the sea.",
+     "es": "Se ha construido una central eólica cerca del mar.",
+     "de": "In der Nähe des Meeres wurde ein Windkraftwerk gebaut.",
+     "it": "Vicino al mare è stata costruita una centrale eolica.",
+     "ru": "Возле моря построили ветряную электростанцию.",
+     "pl": "W pobliżu morza zbudowano elektrownię wiatrową."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.genshiryoku",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "原子力",
+   "ruby": "原子力[げんしりょく]",
+   "fr": "énergie nucléaire",
+   "en": "nuclear power",
+   "es": "energía nuclear",
+   "de": "Kernenergie",
+   "it": "energia nucleare",
+   "ru": "атомная энергия",
+   "pl": "energia jądrowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "原子力については、いろいろな意見があります。",
+     "ruby": "原子力[げんしりょく]については、いろいろな意見[いけん]があります。",
+     "fr": "Il y a des avis très divers sur le nucléaire.",
+     "en": "There are many different opinions about nuclear power.",
+     "es": "Hay opiniones muy diversas sobre la energía nuclear.",
+     "de": "Zur Kernenergie gibt es sehr unterschiedliche Meinungen.",
+     "it": "Sul nucleare ci sono opinioni molto diverse.",
+     "ru": "О ядерной энергии существует множество разных мнений.",
+     "pl": "O energii jądrowej istnieje wiele różnych opinii."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.hatsudensuru",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "発電する",
+   "ruby": "発電[はつでん]する",
+   "fr": "produire de l'électricité",
+   "en": "to generate electricity",
+   "es": "generar electricidad",
+   "de": "Strom erzeugen",
+   "it": "produrre elettricità",
+   "ru": "вырабатывать электричество",
+   "pl": "wytwarzać energię elektryczną",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この工場では、ごみを燃やして発電しています。",
+     "ruby": "この工場[こうじょう]では、ごみを燃[も]やして発電[はつでん]しています。",
+     "fr": "Dans cette usine, on produit de l'électricité en brûlant des déchets.",
+     "en": "At this plant, they generate electricity by burning waste.",
+     "es": "En esta fábrica se genera electricidad quemando basura.",
+     "de": "In dieser Fabrik erzeugt man Strom, indem man Müll verbrennt.",
+     "it": "In questa fabbrica si produce elettricità bruciando rifiuti.",
+     "ru": "На этом заводе электричество вырабатывают, сжигая отходы.",
+     "pl": "W tej fabryce wytwarza się prąd, spalając śmieci."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.denryoku",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "電力",
+   "ruby": "電力[でんりょく]",
+   "fr": "électricité (énergie), puissance électrique",
+   "en": "electric power",
+   "es": "electricidad (energía), potencia eléctrica",
+   "de": "elektrische Energie, Stromleistung",
+   "it": "elettricità (energia), potenza elettrica",
+   "ru": "электроэнергия, электрическая мощность",
+   "pl": "energia elektryczna, moc elektryczna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夏は電力の使用量が増えます。",
+     "ruby": "夏[なつ]は電力[でんりょく]の使用量[しようりょう]が増[ふ]えます。",
+     "fr": "En été, la consommation d'électricité augmente.",
+     "en": "In summer, electricity consumption increases.",
+     "es": "En verano aumenta el consumo de electricidad.",
+     "de": "Im Sommer steigt der Stromverbrauch.",
+     "it": "In estate il consumo di elettricità aumenta.",
+     "ru": "Летом потребление электроэнергии растёт.",
+     "pl": "Latem rośnie zużycie energii elektrycznej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.setsudensuru",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "節電する",
+   "ruby": "節電[せつでん]する",
+   "fr": "économiser l'électricité",
+   "en": "to save electricity",
+   "es": "ahorrar electricidad",
+   "de": "Strom sparen",
+   "it": "risparmiare elettricità",
+   "ru": "экономить электричество",
+   "pl": "oszczędzać prąd",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "夏は暑いけれど、できるだけ節電しています。",
+     "ruby": "夏[なつ]は暑[あつ]いけれど、できるだけ節電[せつでん]しています。",
+     "fr": "Même s'il fait chaud en été, j'économise l'électricité autant que possible.",
+     "en": "Even though it's hot in summer, I save electricity as much as possible.",
+     "es": "Aunque en verano hace calor, ahorro electricidad en la medida de lo posible.",
+     "de": "Auch wenn es im Sommer heiß ist, spare ich so viel Strom wie möglich.",
+     "it": "Anche se d'estate fa caldo, risparmio elettricità il più possibile.",
+     "ru": "Летом жарко, но я экономлю электричество, насколько возможно.",
+     "pl": "Mimo że latem jest gorąco, oszczędzam prąd, jak tylko mogę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.bunbetsusuru",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "分別する",
+   "ruby": "分別[ぶんべつ]する",
+   "fr": "trier (les déchets)",
+   "en": "to sort (waste)",
+   "es": "clasificar (los residuos)",
+   "de": "trennen (Müll)",
+   "it": "differenziare (i rifiuti)",
+   "ru": "сортировать (отходы)",
+   "pl": "segregować (śmieci)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ごみは種類ごとに分別して出します。",
+     "ruby": "ごみは種類[しゅるい]ごとに分別[ぶんべつ]して出[だ]します。",
+     "fr": "On trie les déchets par type avant de les sortir.",
+     "en": "Waste is sorted by type before being put out.",
+     "es": "Los residuos se clasifican por tipos antes de sacarlos.",
+     "de": "Den Müll trennt man nach Sorten, bevor man ihn hinausbringt.",
+     "it": "I rifiuti si differenziano per tipo prima di essere portati fuori.",
+     "ru": "Мусор выносят, рассортировав его по видам.",
+     "pl": "Śmieci wystawia się posegregowane według rodzaju."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.risaikuru",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "リサイクル",
+   "fr": "recyclage",
+   "en": "recycling",
+   "es": "reciclaje",
+   "de": "Recycling",
+   "it": "riciclaggio",
+   "ru": "переработка",
+   "pl": "recykling",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ペットボトルをリサイクルしていますか。",
+     "fr": "Recyclez-vous les bouteilles en plastique ?",
+     "en": "Do you recycle plastic bottles?",
+     "es": "¿Recicla las botellas de plástico?",
+     "de": "Recyceln Sie Plastikflaschen?",
+     "it": "Ricicla le bottiglie di plastica?",
+     "ru": "Вы перерабатываете пластиковые бутылки?",
+     "pl": "Czy segregujesz plastikowe butelki do recyklingu?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.osen",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "汚染",
+   "ruby": "汚染[おせん]",
+   "fr": "pollution, contamination",
+   "en": "pollution, contamination",
+   "es": "contaminación",
+   "de": "Verschmutzung, Verseuchung",
+   "it": "inquinamento, contaminazione",
+   "ru": "загрязнение",
+   "pl": "zanieczyszczenie, skażenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "川の汚染で、魚が減ってしまいました。",
+     "ruby": "川[かわ]の汚染[おせん]で、魚[さかな]が減[へ]ってしまいました。",
+     "fr": "À cause de la pollution de la rivière, il y a beaucoup moins de poissons.",
+     "en": "Because of the pollution of the river, the number of fish has dropped.",
+     "es": "Por la contaminación del río, han disminuido mucho los peces.",
+     "de": "Wegen der Verschmutzung des Flusses gibt es viel weniger Fische.",
+     "it": "A causa dell'inquinamento del fiume, i pesci sono molto diminuiti.",
+     "ru": "Из-за загрязнения реки рыбы стало гораздо меньше.",
+     "pl": "Przez zanieczyszczenie rzeki ryb bardzo ubyło."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.taiki",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "大気",
+   "ruby": "大気[たいき]",
+   "fr": "atmosphère, air",
+   "en": "atmosphere, air",
+   "es": "atmósfera, aire",
+   "de": "Atmosphäre, Luft",
+   "it": "atmosfera, aria",
+   "ru": "атмосфера, воздух",
+   "pl": "atmosfera, powietrze",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "工場から出る煙で大気が汚れています。",
+     "ruby": "工場[こうじょう]から出[で]る煙[けむり]で大気[たいき]が汚[よご]れています。",
+     "fr": "L'air est pollué par la fumée des usines.",
+     "en": "The air is polluted by smoke from factories.",
+     "es": "El aire está contaminado por el humo de las fábricas.",
+     "de": "Die Luft ist durch den Rauch aus den Fabriken verschmutzt.",
+     "it": "L'aria è inquinata dal fumo delle fabbriche.",
+     "ru": "Воздух загрязнён дымом заводов.",
+     "pl": "Powietrze jest zanieczyszczone dymem z fabryk."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.shinrin",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "森林",
+   "ruby": "森林[しんりん]",
+   "fr": "forêt",
+   "en": "forest",
+   "es": "bosque",
+   "de": "Wald",
+   "it": "foresta",
+   "ru": "лес",
+   "pl": "las",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "森林を守ることは地球を守ることです。",
+     "ruby": "森林[しんりん]を守[まも]ることは地球[ちきゅう]を守[まも]ることです。",
+     "fr": "Protéger les forêts, c'est protéger la planète.",
+     "en": "Protecting forests means protecting the planet.",
+     "es": "Proteger los bosques es proteger el planeta.",
+     "de": "Die Wälder zu schützen heißt, den Planeten zu schützen.",
+     "it": "Proteggere le foreste significa proteggere il pianeta.",
+     "ru": "Защищать леса — значит защищать планету.",
+     "pl": "Chronić lasy to chronić planetę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.zetsumetsusuru",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "絶滅する",
+   "ruby": "絶滅[ぜつめつ]する",
+   "fr": "disparaître, s'éteindre (espèce)",
+   "en": "to go extinct (species)",
+   "es": "desaparecer, extinguirse (especie)",
+   "de": "aussterben (Art)",
+   "it": "estinguersi, scomparire (specie)",
+   "ru": "исчезать, вымирать (вид)",
+   "pl": "wyginąć (gatunek)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "このままでは、多くの動物が絶滅してしまいます。",
+     "ruby": "このままでは、多[おお]くの動物[どうぶつ]が絶滅[ぜつめつ]してしまいます。",
+     "fr": "Si ça continue ainsi, beaucoup d'animaux vont disparaître.",
+     "en": "If things continue like this, many animals will go extinct.",
+     "es": "Si sigue así, muchos animales se extinguirán.",
+     "de": "Wenn es so weitergeht, werden viele Tiere aussterben.",
+     "it": "Di questo passo, molti animali si estingueranno.",
+     "ru": "Если так пойдёт и дальше, многие животные вымрут.",
+     "pl": "Jeśli tak dalej pójdzie, wiele zwierząt wyginie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.seitaikei",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "生態系",
+   "ruby": "生態系[せいたいけい]",
+   "fr": "écosystème",
+   "en": "ecosystem",
+   "es": "ecosistema",
+   "de": "Ökosystem",
+   "it": "ecosistema",
+   "ru": "экосистема",
+   "pl": "ekosystem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "外来種が生態系を壊すことがあります。",
+     "ruby": "外来種[がいらいしゅ]が生態系[せいたいけい]を壊[こわ]すことがあります。",
+     "fr": "Les espèces exotiques peuvent détruire l'écosystème.",
+     "en": "Invasive species can destroy the ecosystem.",
+     "es": "Las especies exóticas pueden destruir el ecosistema.",
+     "de": "Gebietsfremde Arten können das Ökosystem zerstören.",
+     "it": "Le specie esotiche possono distruggere l'ecosistema.",
+     "ru": "Чужеродные виды могут разрушить экосистему.",
+     "pl": "Gatunki obce mogą zniszczyć ekosystem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.hogosuru",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "保護する",
+   "ruby": "保護[ほご]する",
+   "fr": "protéger, préserver",
+   "en": "to protect, to conserve",
+   "es": "proteger, preservar",
+   "de": "schützen, bewahren",
+   "it": "proteggere, tutelare",
+   "ru": "охранять, защищать",
+   "pl": "chronić, ochraniać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この鳥は法律で保護されています。",
+     "ruby": "この鳥[とり]は法律[ほうりつ]で保護[ほご]されています。",
+     "fr": "Cet oiseau est protégé par la loi.",
+     "en": "This bird is protected by law.",
+     "es": "Esta ave está protegida por la ley.",
+     "de": "Dieser Vogel ist gesetzlich geschützt.",
+     "it": "Questo uccello è protetto dalla legge.",
+     "ru": "Эта птица охраняется законом.",
+     "pl": "Ten ptak jest objęty ochroną prawną."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.kikou",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "気候",
+   "ruby": "気候[きこう]",
+   "fr": "climat",
+   "en": "climate",
+   "es": "clima",
+   "de": "Klima",
+   "it": "clima",
+   "ru": "климат",
+   "pl": "klimat",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ここは一年中、気候が穏やかです。",
+     "ruby": "ここは一年中[いちねんじゅう]、気候[きこう]が穏[おだ]やかです。",
+     "fr": "Ici, le climat est doux toute l'année.",
+     "en": "Here, the climate is mild all year round.",
+     "es": "Aquí el clima es suave todo el año.",
+     "de": "Hier ist das Klima das ganze Jahr über mild.",
+     "it": "Qui il clima è mite tutto l'anno.",
+     "ru": "Здесь круглый год мягкий климат.",
+     "pl": "Tutaj klimat jest łagodny przez cały rok."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.ijoukishou",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "異常気象",
+   "ruby": "異常気象[いじょうきしょう]",
+   "fr": "phénomène météo anormal",
+   "en": "abnormal weather",
+   "es": "fenómeno meteorológico anormal",
+   "de": "anormale Wetterphänomene, Extremwetter",
+   "it": "fenomeno meteorologico anomalo",
+   "ru": "аномальное погодное явление",
+   "pl": "anomalia pogodowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "異常気象のせいで、野菜の値段が上がりました。",
+     "ruby": "異常気象[いじょうきしょう]のせいで、野菜[やさい]の値段[ねだん]が上[あ]がりました。",
+     "fr": "À cause des phénomènes météo anormaux, le prix des légumes a monté.",
+     "en": "Because of abnormal weather, vegetable prices have gone up.",
+     "es": "Por los fenómenos meteorológicos anormales, ha subido el precio de las verduras.",
+     "de": "Wegen des Extremwetters sind die Gemüsepreise gestiegen.",
+     "it": "A causa dei fenomeni meteorologici anomali, il prezzo della verdura è salito.",
+     "ru": "Из-за аномальной погоды цены на овощи выросли.",
+     "pl": "Przez anomalie pogodowe wzrosły ceny warzyw."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.kouzui",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "洪水",
+   "ruby": "洪水[こうずい]",
+   "fr": "inondation, crue",
+   "en": "flood",
+   "es": "inundación, crecida",
+   "de": "Überschwemmung, Hochwasser",
+   "it": "inondazione, piena",
+   "ru": "наводнение, паводок",
+   "pl": "powódź",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大雨で川があふれ、洪水になりました。",
+     "ruby": "大雨[おおあめ]で川[かわ]があふれ、洪水[こうずい]になりました。",
+     "fr": "La rivière a débordé à cause de la forte pluie et il y a eu une inondation.",
+     "en": "The river overflowed because of heavy rain, and there was a flood.",
+     "es": "El río se desbordó por la fuerte lluvia y hubo una inundación.",
+     "de": "Durch den Starkregen ist der Fluss über die Ufer getreten, und es gab eine Überschwemmung.",
+     "it": "Per la forte pioggia il fiume è straripato e c'è stata un'inondazione.",
+     "ru": "Из-за сильного дождя река вышла из берегов, и случилось наводнение.",
+     "pl": "Rzeka wylała z powodu ulewnego deszczu i doszło do powodzi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.kanbatsu",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "干ばつ",
+   "ruby": "干[かん]ばつ",
+   "fr": "sécheresse",
+   "en": "drought",
+   "es": "sequía",
+   "de": "Dürre",
+   "it": "siccità",
+   "ru": "засуха",
+   "pl": "susza",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "干ばつで農作物が育たなくなりました。",
+     "ruby": "干[かん]ばつで農作物[のうさくぶつ]が育[そだ]たなくなりました。",
+     "fr": "À cause de la sécheresse, les cultures ne poussent plus.",
+     "en": "Because of the drought, the crops no longer grow.",
+     "es": "Por la sequía, los cultivos ya no crecen.",
+     "de": "Wegen der Dürre wachsen die Feldfrüchte nicht mehr.",
+     "it": "A causa della siccità, le colture non crescono più.",
+     "ru": "Из-за засухи сельскохозяйственные культуры перестали расти.",
+     "pl": "Z powodu suszy plony przestały rosnąć."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.nenryou",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "燃料",
+   "ruby": "燃料[ねんりょう]",
+   "fr": "carburant, combustible",
+   "en": "fuel",
+   "es": "combustible",
+   "de": "Treibstoff, Brennstoff",
+   "it": "carburante, combustibile",
+   "ru": "топливо",
+   "pl": "paliwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "燃料の値段が上がって、運賃も高くなりました。",
+     "ruby": "燃料[ねんりょう]の値段[ねだん]が上[あ]がって、運賃[うんちん]も高[たか]くなりました。",
+     "fr": "Le prix du carburant a augmenté et les tarifs de transport aussi.",
+     "en": "The price of fuel has risen, and so have transport fares.",
+     "es": "Ha subido el precio del combustible y también las tarifas de transporte.",
+     "de": "Der Treibstoffpreis ist gestiegen, und auch die Transportkosten sind höher geworden.",
+     "it": "Il prezzo del carburante è salito e anche le tariffe di trasporto sono aumentate.",
+     "ru": "Цена на топливо выросла, и стоимость перевозок тоже.",
+     "pl": "Cena paliwa wzrosła, a wraz z nią ceny przewozu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.sekiyu",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "石油",
+   "ruby": "石油[せきゆ]",
+   "fr": "pétrole",
+   "en": "oil, petroleum",
+   "es": "petróleo",
+   "de": "Erdöl",
+   "it": "petrolio",
+   "ru": "нефть",
+   "pl": "ropa naftowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本は石油のほとんどを輸入しています。",
+     "ruby": "日本[にほん]は石油[せきゆ]のほとんどを輸入[ゆにゅう]しています。",
+     "fr": "Le Japon importe presque tout son pétrole.",
+     "en": "Japan imports almost all of its oil.",
+     "es": "Japón importa casi todo su petróleo.",
+     "de": "Japan importiert fast sein gesamtes Erdöl.",
+     "it": "Il Giappone importa quasi tutto il suo petrolio.",
+     "ru": "Япония импортирует почти всю свою нефть.",
+     "pl": "Japonia importuje prawie całą swoją ropę naftową."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.sekitan",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "石炭",
+   "ruby": "石炭[せきたん]",
+   "fr": "charbon",
+   "en": "coal",
+   "es": "carbón",
+   "de": "Kohle",
+   "it": "carbone",
+   "ru": "уголь",
+   "pl": "węgiel",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昔はこの町でも石炭を掘っていました。",
+     "ruby": "昔[むかし]はこの町[まち]でも石炭[せきたん]を掘[ほ]っていました。",
+     "fr": "Autrefois, on extrayait aussi du charbon dans cette ville.",
+     "en": "In the past, coal was also mined in this town.",
+     "es": "Antiguamente también se extraía carbón en esta ciudad.",
+     "de": "Früher wurde auch in dieser Stadt Kohle abgebaut.",
+     "it": "Un tempo si estraeva carbone anche in questa città.",
+     "ru": "Раньше в этом городе тоже добывали уголь.",
+     "pl": "Dawniej w tym mieście też wydobywano węgiel."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.shouene",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "省エネ",
+   "ruby": "省[しょう]エネ",
+   "fr": "économie d'énergie",
+   "en": "energy saving",
+   "es": "ahorro de energía",
+   "de": "Energiesparen",
+   "it": "risparmio energetico",
+   "ru": "энергосбережение",
+   "pl": "oszczędzanie energii",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "省エネの電気製品を選びました。",
+     "ruby": "省[しょう]エネの電気製品[でんきせいひん]を選[えら]びました。",
+     "fr": "J'ai choisi des appareils électriques économes en énergie.",
+     "en": "I chose energy-saving electrical appliances.",
+     "es": "Elegí electrodomésticos que ahorran energía.",
+     "de": "Ich habe energiesparende Elektrogeräte ausgewählt.",
+     "it": "Ho scelto elettrodomestici a basso consumo energetico.",
+     "ru": "Я выбрал энергосберегающую бытовую технику.",
+     "pl": "Wybrałem energooszczędne sprzęty elektryczne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.mizubusoku",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "水不足",
+   "ruby": "水不足[みずぶそく]",
+   "fr": "manque d'eau",
+   "en": "water shortage",
+   "es": "escasez de agua",
+   "de": "Wassermangel",
+   "it": "scarsità d'acqua",
+   "ru": "нехватка воды",
+   "pl": "brak wody",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夏に雨が降らなくて、水不足になりました。",
+     "ruby": "夏[なつ]に雨[あめ]が降[ふ]らなくて、水不足[みずぶそく]になりました。",
+     "fr": "Il n'a pas plu en été, et on a manqué d'eau.",
+     "en": "It didn't rain in summer, and there was a water shortage.",
+     "es": "No llovió en verano y hubo escasez de agua.",
+     "de": "Im Sommer hat es nicht geregnet, und es kam zu Wassermangel.",
+     "it": "In estate non è piovuto e c'è stata scarsità d'acqua.",
+     "ru": "Летом не было дождей, и возникла нехватка воды.",
+     "pl": "Latem nie padało i zabrakło wody."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.jizokukanou",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "持続可能",
+   "ruby": "持続可能[じぞくかのう]",
+   "fr": "durable (développement)",
+   "en": "sustainable",
+   "es": "sostenible (desarrollo)",
+   "de": "nachhaltig (Entwicklung)",
+   "it": "sostenibile (sviluppo)",
+   "ru": "устойчивый (развитие)",
+   "pl": "zrównoważony (rozwój)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "持続可能な社会を作るために、私たちにできることは何でしょうか。",
+     "ruby": "持続可能[じぞくかのう]な社会[しゃかい]を作[つく]るために、私[わたし]たちにできることは何[なん]でしょうか。",
+     "fr": "Que pouvons-nous faire pour construire une société durable ?",
+     "en": "What can we do to build a sustainable society?",
+     "es": "¿Qué podemos hacer para construir una sociedad sostenible?",
+     "de": "Was können wir tun, um eine nachhaltige Gesellschaft aufzubauen?",
+     "it": "Che cosa possiamo fare per costruire una società sostenibile?",
+     "ru": "Что мы можем сделать, чтобы построить устойчивое общество?",
+     "pl": "Co możemy zrobić, żeby zbudować zrównoważone społeczeństwo?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.yasei",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "野生",
+   "ruby": "野生[やせい]",
+   "fr": "état sauvage ; sauvage (animal, plante)",
+   "en": "wild state; wild (animal, plant)",
+   "es": "estado salvaje; salvaje (animal, planta)",
+   "de": "Wildnis; wild (Tier, Pflanze)",
+   "it": "stato selvatico; selvatico (animale, pianta)",
+   "ru": "дикая природа; дикий (животное, растение)",
+   "pl": "stan dziki; dziki (zwierzę, roślina)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "山で野生のさるを見ました。",
+     "ruby": "山[やま]で野生[やせい]のさるを見[み]ました。",
+     "fr": "J'ai vu des singes sauvages dans la montagne.",
+     "en": "I saw wild monkeys in the mountains.",
+     "es": "Vi monos salvajes en la montaña.",
+     "de": "In den Bergen habe ich wilde Affen gesehen.",
+     "it": "In montagna ho visto scimmie selvatiche.",
+     "ru": "В горах я видел диких обезьян.",
+     "pl": "W górach widziałem dzikie małpy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.souon",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "騒音",
+   "ruby": "騒音[そうおん]",
+   "fr": "nuisance sonore, bruit",
+   "en": "noise pollution, noise",
+   "es": "contaminación acústica, ruido",
+   "de": "Lärmbelästigung, Lärm",
+   "it": "inquinamento acustico, rumore",
+   "ru": "шумовое загрязнение, шум",
+   "pl": "hałas, uciążliwość dźwiękowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "工事の騒音で、夜よく眠れません。",
+     "ruby": "工事[こうじ]の騒音[そうおん]で、夜[よる]よく眠[ねむ]れません。",
+     "fr": "À cause du bruit des travaux, je ne dors pas bien la nuit.",
+     "en": "Because of the construction noise, I can't sleep well at night.",
+     "es": "Por el ruido de las obras, no duermo bien por la noche.",
+     "de": "Wegen des Baulärms kann ich nachts nicht gut schlafen.",
+     "it": "A causa del rumore dei lavori, di notte non dormo bene.",
+     "ru": "Из-за шума от стройки я плохо сплю по ночам.",
+     "pl": "Przez hałas z budowy nie mogę dobrze spać w nocy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.kougai",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "公害",
+   "ruby": "公害[こうがい]",
+   "fr": "pollution industrielle",
+   "en": "industrial pollution",
+   "es": "contaminación industrial",
+   "de": "Umweltverschmutzung durch die Industrie",
+   "it": "inquinamento industriale",
+   "ru": "промышленное загрязнение",
+   "pl": "zanieczyszczenie przemysłowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昔、この地域では公害が大きな問題でした。",
+     "ruby": "昔[むかし]、この地域[ちいき]では公害[こうがい]が大[おお]きな問題[もんだい]でした。",
+     "fr": "Autrefois, la pollution industrielle était un gros problème dans cette région.",
+     "en": "In the past, industrial pollution was a major problem in this area.",
+     "es": "Antiguamente, la contaminación industrial era un gran problema en esta región.",
+     "de": "Früher war die Industrieverschmutzung in dieser Gegend ein großes Problem.",
+     "it": "Un tempo l'inquinamento industriale era un grosso problema in questa zona.",
+     "ru": "Раньше промышленное загрязнение было в этом районе большой проблемой.",
+     "pl": "Dawniej zanieczyszczenie przemysłowe było w tym regionie wielkim problemem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.yuugai",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "有害",
+   "ruby": "有害[ゆうがい]",
+   "fr": "nocif",
+   "en": "harmful",
+   "es": "nocivo",
+   "de": "schädlich",
+   "it": "nocivo",
+   "ru": "вредный",
+   "pl": "szkodliwy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "有害な物質が川に流れ込みました。",
+     "ruby": "有害[ゆうがい]な物質[ぶっしつ]が川[かわ]に流[なが]れ込[こ]みました。",
+     "fr": "Des substances nocives se sont déversées dans la rivière.",
+     "en": "Harmful substances flowed into the river.",
+     "es": "Sustancias nocivas se vertieron en el río.",
+     "de": "Schädliche Stoffe sind in den Fluss gelangt.",
+     "it": "Sostanze nocive sono finite nel fiume.",
+     "ru": "Вредные вещества попали в реку.",
+     "pl": "Szkodliwe substancje wpłynęły do rzeki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.rejibukuro",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "レジ袋",
+   "ruby": "レジ袋[ぶくろ]",
+   "fr": "sac de caisse (plastique)",
+   "en": "plastic shopping bag (from the checkout)",
+   "es": "bolsa de la caja (de plástico)",
+   "de": "Plastiktüte (an der Kasse)",
+   "it": "sacchetto della cassa (di plastica)",
+   "ru": "пакет из магазина (пластиковый)",
+   "pl": "torba na zakupy (plastikowa, z kasy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "環境のために、レジ袋を断るようにしています。",
+     "ruby": "環境[かんきょう]のために、レジ袋[ぶくろ]を断[ことわ]るようにしています。",
+     "fr": "Pour l'environnement, j'essaie de refuser les sacs de caisse.",
+     "en": "For the environment, I try to decline plastic shopping bags.",
+     "es": "Por el medio ambiente, procuro rechazar las bolsas de la caja.",
+     "de": "Der Umwelt zuliebe versuche ich, Plastiktüten an der Kasse abzulehnen.",
+     "it": "Per l'ambiente, cerco di rifiutare i sacchetti della cassa.",
+     "ru": "Ради окружающей среды я стараюсь отказываться от пакетов на кассе.",
+     "pl": "Dla środowiska staram się odmawiać toreb z kasy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.kaimen",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "海面",
+   "ruby": "海面[かいめん]",
+   "fr": "niveau de la mer, surface de la mer",
+   "en": "sea level",
+   "es": "nivel del mar, superficie del mar",
+   "de": "Meeresspiegel, Meeresoberfläche",
+   "it": "livello del mare, superficie del mare",
+   "ru": "уровень моря, поверхность моря",
+   "pl": "poziom morza, powierzchnia morza",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "氷が溶けて、海面が上がっています。",
+     "ruby": "氷[こおり]が溶[と]けて、海面[かいめん]が上[あ]がっています。",
+     "fr": "La glace fond et le niveau de la mer monte.",
+     "en": "The ice is melting and the sea level is rising.",
+     "es": "El hielo se derrite y el nivel del mar sube.",
+     "de": "Das Eis schmilzt, und der Meeresspiegel steigt.",
+     "it": "Il ghiaccio si scioglie e il livello del mare sale.",
+     "ru": "Лёд тает, и уровень моря поднимается.",
+     "pl": "Lód się topi i poziom morza rośnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.nouyaku",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "農薬",
+   "ruby": "農薬[のうやく]",
+   "fr": "pesticide",
+   "en": "pesticide",
+   "es": "pesticida",
+   "de": "Pestizid",
+   "it": "pesticida",
+   "ru": "пестицид",
+   "pl": "pestycyd",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "農薬を使わない野菜を買うようにしています。",
+     "ruby": "農薬[のうやく]を使[つか]わない野菜[やさい]を買[か]うようにしています。",
+     "fr": "J'essaie d'acheter des légumes cultivés sans pesticides.",
+     "en": "I try to buy vegetables grown without pesticides.",
+     "es": "Procuro comprar verduras cultivadas sin pesticidas.",
+     "de": "Ich versuche, Gemüse zu kaufen, das ohne Pestizide angebaut wurde.",
+     "it": "Cerco di comprare verdure coltivate senza pesticidi.",
+     "ru": "Я стараюсь покупать овощи, выращенные без пестицидов.",
+     "pl": "Staram się kupować warzywa uprawiane bez pestycydów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.rouhisuru",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "浪費する",
+   "ruby": "浪費[ろうひ]する",
+   "fr": "gaspiller",
+   "en": "to waste",
+   "es": "derrochar",
+   "de": "verschwenden",
+   "it": "sprecare",
+   "ru": "расточать, тратить впустую",
+   "pl": "marnować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "水や電気を浪費しないように気をつけています。",
+     "ruby": "水[みず]や電気[でんき]を浪費[ろうひ]しないように気[き]をつけています。",
+     "fr": "Je fais attention à ne pas gaspiller l'eau ni l'électricité.",
+     "en": "I'm careful not to waste water or electricity.",
+     "es": "Procuro no derrochar agua ni electricidad.",
+     "de": "Ich achte darauf, weder Wasser noch Strom zu verschwenden.",
+     "it": "Sto attento a non sprecare acqua ed elettricità.",
+     "ru": "Я слежу за тем, чтобы не тратить воду и электричество зря.",
+     "pl": "Uważam, żeby nie marnować wody ani prądu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.haikigasu",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "排気ガス",
+   "ruby": "排気[はいき]ガス",
+   "fr": "gaz d'échappement",
+   "en": "exhaust fumes",
+   "es": "gases de escape",
+   "de": "Abgase",
+   "it": "gas di scarico",
+   "ru": "выхлопные газы",
+   "pl": "spaliny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大きな道の近くは、排気ガスで空気が悪いです。",
+     "ruby": "大[おお]きな道[みち]の近[ちか]くは、排気[はいき]ガスで空気[くうき]が悪[わる]いです。",
+     "fr": "Près des grandes routes, l'air est mauvais à cause des gaz d'échappement.",
+     "en": "Near big roads, the air is bad because of exhaust fumes.",
+     "es": "Cerca de las carreteras grandes, el aire es malo por los gases de escape.",
+     "de": "In der Nähe großer Straßen ist die Luft wegen der Abgase schlecht.",
+     "it": "Vicino alle grandi strade l'aria è cattiva a causa dei gas di scarico.",
+     "ru": "Возле больших дорог воздух плохой из-за выхлопных газов.",
+     "pl": "W pobliżu dużych dróg powietrze jest złe z powodu spalin."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.moerugomi",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "燃えるごみ",
+   "ruby": "燃[も]えるごみ",
+   "fr": "déchets combustibles",
+   "en": "burnable trash",
+   "es": "residuos combustibles",
+   "de": "brennbarer Müll",
+   "it": "rifiuti combustibili",
+   "ru": "горючие отходы",
+   "pl": "śmieci palne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "燃えるごみは、月曜日と木曜日に出します。",
+     "ruby": "燃[も]えるごみは、月曜日[げつようび]と木曜日[もくようび]に出[だ]します。",
+     "fr": "Les déchets combustibles sont sortis le lundi et le jeudi.",
+     "en": "Burnable trash is put out on Mondays and Thursdays.",
+     "es": "Los residuos combustibles se sacan los lunes y los jueves.",
+     "de": "Brennbarer Müll wird montags und donnerstags herausgestellt.",
+     "it": "I rifiuti combustibili si portano fuori il lunedì e il giovedì.",
+     "ru": "Горючие отходы выносят по понедельникам и четвергам.",
+     "pl": "Śmieci palne wystawia się w poniedziałki i czwartki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.kaiyou",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "海洋",
+   "ruby": "海洋[かいよう]",
+   "fr": "océan, mer",
+   "en": "ocean, sea",
+   "es": "océano, mar",
+   "de": "Ozean, Meer",
+   "it": "oceano, mare",
+   "ru": "океан, море",
+   "pl": "ocean, morze",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "海洋のプラスチックごみが問題になっています。",
+     "ruby": "海洋[かいよう]のプラスチックごみが問題[もんだい]になっています。",
+     "fr": "Les déchets plastiques dans les océans posent problème.",
+     "en": "Plastic waste in the oceans has become a problem.",
+     "es": "Los residuos de plástico en los océanos son un problema.",
+     "de": "Der Plastikmüll in den Ozeanen ist ein Problem.",
+     "it": "I rifiuti di plastica negli oceani sono un problema.",
+     "ru": "Пластиковый мусор в океанах стал проблемой.",
+     "pl": "Problemem stały się plastikowe śmieci w oceanach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.taiyouenerugii",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "太陽エネルギー",
+   "ruby": "太陽[たいよう]エネルギー",
+   "fr": "énergie solaire",
+   "en": "solar energy",
+   "es": "energía solar",
+   "de": "Sonnenenergie",
+   "it": "energia solare",
+   "ru": "солнечная энергия",
+   "pl": "energia słoneczna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "太陽エネルギーは環境にやさしいです。",
+     "ruby": "太陽[たいよう]エネルギーは環境[かんきょう]にやさしいです。",
+     "fr": "L'énergie solaire est respectueuse de l'environnement.",
+     "en": "Solar energy is environmentally friendly.",
+     "es": "La energía solar es respetuosa con el medio ambiente.",
+     "de": "Sonnenenergie ist umweltfreundlich.",
+     "it": "L'energia solare rispetta l'ambiente.",
+     "ru": "Солнечная энергия экологична.",
+     "pl": "Energia słoneczna jest przyjazna dla środowiska."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.environnement-et-energie.hinanjo",
+   "level": "B1",
+   "tags": [
+    "theme:environnement-et-energie"
+   ],
+   "text": "避難所",
+   "ruby": "避難所[ひなんじょ]",
+   "fr": "centre d'évacuation",
+   "en": "evacuation shelter",
+   "es": "centro de evacuación",
+   "de": "Notunterkunft, Evakuierungszentrum",
+   "it": "centro di evacuazione",
+   "ru": "пункт эвакуации",
+   "pl": "miejsce ewakuacji",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "台風が近づいたので、避難所に移りました。",
+     "ruby": "台風[たいふう]が近[ちか]づいたので、避難所[ひなんじょ]に移[うつ]りました。",
+     "fr": "Le typhon approchait, alors je suis allé au centre d'évacuation.",
+     "en": "The typhoon was approaching, so I moved to an evacuation shelter.",
+     "es": "Se acercaba el tifón, así que me trasladé al centro de evacuación.",
+     "de": "Der Taifun näherte sich, deshalb bin ich in die Notunterkunft gegangen.",
+     "it": "Il tifone si avvicinava, così sono andato al centro di evacuazione.",
+     "ru": "Приближался тайфун, поэтому я перебрался в пункт эвакуации.",
+     "pl": "Zbliżał się tajfun, więc przeniosłem się do miejsca ewakuacji."
+    }
+   ]
+  }
+ ]
 }

@@ -3,13 +3,14 @@
 import type { LangCode } from './langs'
 import { readingOf } from './ecritures-ja'
 import { annoter, rubyFor } from './ruby-lookup'
+import { pinyinOf } from './ecritures-zh'
 
 type Accord = 'one' | 'few' | 'autre'
 
 export interface LangueDuMarche {
   /** Nombre seul, comme on compte : « uno », « veintiuno ». */
   nombre: (n: number) => string
-  /** Nombre en kana (japonais), pour une phrase d'aide qui ne montre pas les furigana. */
+  /** Nombre en kana (japonais) ou en pinyin (chinois), pour une phrase d'aide qui ne montre pas les lectures. */
   lecture?: (n: number) => string
   /** Monnaie du monde, accordée avec le nombre : « рубль », « рубля », « рублей ». */
   monnaie: (n: number) => string
@@ -118,6 +119,14 @@ function japonaisRuby(n: number): string {
   if (n === 100) return '百[ひゃく]'
   const d = dizaine(n)
   return (d > 1 ? JA_UNITES[d] : '') + (d ? '十[じゅう]' : '') + JA_UNITES[unite(n)]
+}
+const ZH_UNITES = ['', '一[yī]', '二[èr]', '三[sān]', '四[sì]', '五[wǔ]', '六[liù]', '七[qī]', '八[bā]', '九[jiǔ]']
+/** « 三[sān]十[shí]五[wǔ] » : chaque caractère avec son pinyin (11 = 十一, 20 = 二十, 100 = 一百). */
+function chinoisRuby(n: number): string {
+  if (n === 0) return '零[líng]'
+  if (n === 100) return '一[yī]百[bǎi]'
+  const d = dizaine(n)
+  return (d > 1 ? ZH_UNITES[d] : '') + (d ? '十[shí]' : '') + ZH_UNITES[unite(n)]
 }
 const KO_UNITES = ['', '일', '이', '삼', '사', '오', '육', '칠', '팔', '구']
 /** Nombres sino-coréens, ceux des prix : « 삼십칠 » (10 = 십, 20 = 이십 ; 1 ne se dit pas devant 십). */
@@ -228,6 +237,18 @@ const LANGUES: Partial<Record<LangCode, LangueDuMarche>> = {
     feminin: {},
     // « じゅうさん » et « さんじゅう » : les mêmes sons dans l'autre ordre.
     pieges: [[12, 20], ...FIN_DU_MOT],
+  },
+  // Le kuài (块) se dit au marché, à la place de 元 (yuán) qu'on écrit ; 2 devant 块 se dit 两 (liǎng).
+  zh: {
+    nombre: (n) => annoter(chinoisRuby(n)),
+    lecture: (n) => pinyinOf(chinoisRuby(n)),
+    monnaie: () => '块',
+    prix: (n) => annoter(`${n === 2 ? '两[liǎng]' : chinoisRuby(n)}块[kuài]`),
+    clients: ['阿[ā]姨[yí]', '大[dà]叔[shū]', '奶[nǎi]奶[nai]', '爷[yé]爷[ye]', '小[xiǎo]姑[gū]娘[niang]', '小[xiǎo]男[nán]孩[hái]', '邻[lín]居[jū]', '司[sī]机[jī]'].map(annoter),
+    replique: (prix, client, billet) => annoter(`${annote(prix)}。${annote(client)}给[gěi]你[nǐ]${annote(billet)}块[kuài]。`),
+    feminin: {},
+    // « 十三 » et « 三十 » : les mêmes sons dans l'autre ordre ; 四 (sì) et 十 (shí) se confondent aussi.
+    pieges: [[4, 10], ...FIN_DU_MOT],
   },
   // Le won s'écrit après le nombre, avec une espace : « 삼십칠 원 ». Les nombres sont sino-coréens.
   ko: {

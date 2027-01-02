@@ -33,7 +33,7 @@ export interface Objet {
   nuancier?: string[]
   lang?: 'ro'
   /** Objet d'un seul monde (absent = tous les mondes). */
-  monde?: 'en' | 'es' | 'de' | 'it' | 'ru' | 'pl' | 'uk' | 'el' | 'sw' | 'ja' | 'ko'
+  monde?: 'en' | 'es' | 'de' | 'it' | 'ru' | 'pl' | 'uk' | 'el' | 'sw' | 'ja' | 'zh' | 'ko'
 }
 
 /** Objet de la boutique dont le nom et la description sont lus dans le catalogue (`catalogue.<clé>.nom`). */
@@ -136,6 +136,13 @@ const CATALOGUE_TOUS: Objet[] = [
   std({ id: 'acc:clocheours', rayon: 'cigogne', slot: 'accessoire', value: 'clocheours', prix: 350, icone: 'clocheours', monde: 'ja' }, 'accClocheours'),
   std({ id: 'acc:matcha', rayon: 'cigogne', slot: 'accessoire', value: 'matcha', prix: 350, icone: 'matcha', monde: 'ja' }, 'accMatcha'),
   std({ id: 'acc:kamishibai', rayon: 'cigogne', slot: 'accessoire', value: 'kamishibai', prix: 350, icone: 'kamishibai', monde: 'ja' }, 'accKamishibai'),
+  // Monde chinois : les six accessoires de Barza (bonnetnuages et eventailpliant : `bonnet` et `eventail` sont pris par d'autres mondes).
+  std({ id: 'acc:hutoumao', rayon: 'cigogne', slot: 'accessoire', value: 'hutoumao', prix: 350, icone: 'hutoumao', monde: 'zh' }, 'accHutoumao'),
+  std({ id: 'acc:bob', rayon: 'cigogne', slot: 'accessoire', value: 'bob', prix: 350, icone: 'bob', monde: 'zh' }, 'accBob'),
+  std({ id: 'acc:bonnetnuages', rayon: 'cigogne', slot: 'accessoire', value: 'bonnetnuages', prix: 350, icone: 'bonnetnuages', monde: 'zh' }, 'accBonnetnuages'),
+  std({ id: 'acc:lanterne', rayon: 'cigogne', slot: 'accessoire', value: 'lanterne', prix: 350, icone: 'lanterne', monde: 'zh' }, 'accLanterne'),
+  std({ id: 'acc:eventailpliant', rayon: 'cigogne', slot: 'accessoire', value: 'eventailpliant', prix: 350, icone: 'eventailpliant', monde: 'zh' }, 'accEventailpliant'),
+  std({ id: 'acc:parapluie', rayon: 'cigogne', slot: 'accessoire', value: 'parapluie', prix: 350, icone: 'parapluie', monde: 'zh' }, 'accParapluie'),
   // Monde coréen : chapeau de crin, bonnet mandarine, bonnet de tigre, éventail de papier, pendentif noué, tambour sablier.
   std({ id: 'acc:gat', rayon: 'cigogne', slot: 'accessoire', value: 'gat', prix: 350, icone: 'gat', monde: 'ko' }, 'accGat'),
   std({ id: 'acc:gyulmoja', rayon: 'cigogne', slot: 'accessoire', value: 'gyulmoja', prix: 350, icone: 'gyulmoja', monde: 'ko' }, 'accGyulmoja'),

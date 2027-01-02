@@ -1,822 +1,1254 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a2.nature-et-saisons",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Nature et saisons",
-      "en": "Nature and seasons"
-    },
-    "level": "A2",
-    "tags": [
-      "theme:nature-et-saisons"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 36 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a2.nature-et-saisons",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Nature et saisons",
+   "en": "Nature and seasons"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.tsuyu",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "梅雨",
-      "ruby": "梅雨[つゆ]",
-      "fr": "saison des pluies",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "六月は梅雨です。",
-          "ruby": "六月[ろくがつ]は梅雨[つゆ]です。",
-          "fr": "Juin, c'est la saison des pluies."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.sakura",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "桜",
-      "ruby": "桜[さくら]",
-      "fr": "cerisier (à fleurs), fleurs de cerisier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "春になると桜が咲きます。",
-          "ruby": "春[はる]になると桜[さくら]が咲[さ]きます。",
-          "fr": "Au printemps, les cerisiers fleurissent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.kouyou",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "紅葉",
-      "ruby": "紅葉[こうよう]",
-      "fr": "feuillage rouge d'automne",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "秋は紅葉がきれいです。",
-          "ruby": "秋[あき]は紅葉[こうよう]がきれいです。",
-          "fr": "En automne, les feuilles rouges sont belles."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.kaminari",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "雷",
-      "ruby": "雷[かみなり]",
-      "fr": "tonnerre, foudre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夜、雷が鳴りました。",
-          "ruby": "夜[よる]、雷[かみなり]が鳴[な]りました。",
-          "fr": "La nuit, le tonnerre a grondé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.niji",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "虹",
-      "ruby": "虹[にじ]",
-      "fr": "arc-en-ciel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "雨の後、虹が出ました。",
-          "ruby": "雨[あめ]の後[あと]、虹[にじ]が出[で]ました。",
-          "fr": "Après la pluie, un arc-en-ciel est apparu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.kiri",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "霧",
-      "ruby": "霧[きり]",
-      "fr": "brouillard",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "朝は霧が出ていました。",
-          "ruby": "朝[あさ]は霧[きり]が出[で]ていました。",
-          "fr": "Il y avait du brouillard le matin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.nami",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "波",
-      "ruby": "波[なみ]",
-      "fr": "vague",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今日は波が高いです。",
-          "ruby": "今日[きょう]は波[なみ]が高[たか]いです。",
-          "fr": "Aujourd'hui, les vagues sont hautes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.mizuumi",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "湖",
-      "ruby": "湖[みずうみ]",
-      "fr": "lac",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "あの湖はとても大きいです。",
-          "ruby": "あの湖[みずうみ]はとても大[おお]きいです。",
-          "fr": "Ce lac est très grand."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.hayashi",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "林",
-      "ruby": "林[はやし]",
-      "fr": "petit bois",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "家の近くに林があります。",
-          "ruby": "家[いえ]の近[ちか]くに林[はやし]があります。",
-          "fr": "Il y a un petit bois près de chez moi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.ike",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "池",
-      "ruby": "池[いけ]",
-      "fr": "étang, bassin",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "池に魚がいます。",
-          "ruby": "池[いけ]に魚[さかな]がいます。",
-          "fr": "Il y a des poissons dans l'étang."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.iwa",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "岩",
-      "ruby": "岩[いわ]",
-      "fr": "rocher",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "海の近くに大きい岩があります。",
-          "ruby": "海[うみ]の近[ちか]くに大[おお]きい岩[いわ]があります。",
-          "fr": "Il y a un gros rocher près de la mer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.ishi",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "石",
-      "ruby": "石[いし]",
-      "fr": "pierre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "川で石を拾いました。",
-          "ruby": "川[かわ]で石[いし]を拾[ひろ]いました。",
-          "fr": "J'ai ramassé des pierres à la rivière."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.suna",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "砂",
-      "ruby": "砂[すな]",
-      "fr": "sable",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "砂の上を歩きます。",
-          "ruby": "砂[すな]の上[うえ]を歩[ある]きます。",
-          "fr": "Je marche sur le sable."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.ha",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "葉",
-      "ruby": "葉[は]",
-      "fr": "feuille (d'arbre)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "秋になると、木の葉が赤くなります。",
-          "ruby": "秋[あき]になると、木[き]の葉[は]が赤[あか]くなります。",
-          "fr": "En automne, les feuilles des arbres deviennent rouges."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.tane",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "種",
-      "ruby": "種[たね]",
-      "fr": "graine",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "花の種をまきます。",
-          "ruby": "花[はな]の種[たね]をまきます。",
-          "fr": "Je sème des graines de fleurs."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.keshiki",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "景色",
-      "ruby": "景色[けしき]",
-      "fr": "paysage, vue",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "山の景色がすばらしいです。",
-          "ruby": "山[やま]の景色[けしき]がすばらしいです。",
-          "fr": "Le paysage de montagne est magnifique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.kion",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "気温",
-      "ruby": "気温[きおん]",
-      "fr": "température de l'air",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今日の気温は三十度です。",
-          "ruby": "今日[きょう]の気温[きおん]は三十度[さんじゅうど]です。",
-          "fr": "La température aujourd'hui est de trente degrés."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.ondo",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "温度",
-      "ruby": "温度[おんど]",
-      "fr": "température",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "お湯の温度が高いです。",
-          "ruby": "お湯[ゆ]の温度[おんど]が高[たか]いです。",
-          "fr": "La température de l'eau chaude est élevée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.mushiatsui",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "蒸し暑い",
-      "ruby": "蒸[む]し暑[あつ]い",
-      "fr": "chaud et humide, étouffant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "日本の夏は蒸し暑いです。",
-          "ruby": "日本[にほん]の夏[なつ]は蒸[む]し暑[あつ]いです。",
-          "fr": "L'été au Japon est chaud et humide."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.hadasamui",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "肌寒い",
-      "ruby": "肌寒[はださむ]い",
-      "fr": "frisquet",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "秋の夜は肌寒いです。",
-          "ruby": "秋[あき]の夜[よる]は肌寒[はださむ]いです。",
-          "fr": "Les nuits d'automne sont fraîches."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.hareru",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "晴れる",
-      "ruby": "晴[は]れる",
-      "fr": "s'éclaircir, se dégager",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "明日は晴れるでしょう。",
-          "ruby": "明日[あした]は晴[は]れるでしょう。",
-          "fr": "Demain, il fera probablement beau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.kumoru",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "曇る",
-      "ruby": "曇[くも]る",
-      "fr": "se couvrir, devenir nuageux",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "午後は曇るでしょう。",
-          "ruby": "午後[ごご]は曇[くも]るでしょう。",
-          "fr": "L'après-midi, le ciel sera probablement nuageux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.saku",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "咲く",
-      "ruby": "咲[さ]く",
-      "fr": "fleurir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "庭の花が咲きました。",
-          "ruby": "庭[にわ]の花[はな]が咲[さ]きました。",
-          "fr": "Les fleurs du jardin ont fleuri."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.chiru",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "散る",
-      "ruby": "散[ち]る",
-      "fr": "tomber (pétales, feuilles)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "桜の花が散りました。",
-          "ruby": "桜[さくら]の花[はな]が散[ち]りました。",
-          "fr": "Les fleurs de cerisier sont tombées."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.fuku",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "吹く",
-      "ruby": "吹[ふ]く",
-      "fr": "souffler (vent)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "今日は強い風が吹いています。",
-          "ruby": "今日[きょう]は強[つよ]い風[かぜ]が吹[ふ]いています。",
-          "fr": "Aujourd'hui, un vent fort souffle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.tsumoru",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "積もる",
-      "ruby": "積[つ]もる",
-      "fr": "s'accumuler (neige)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "昨夜、雪がたくさん積もりました。",
-          "ruby": "昨夜[ゆうべ]、雪[ゆき]がたくさん積[つ]もりました。",
-          "fr": "La nuit dernière, il est tombé beaucoup de neige."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.tokeru",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "溶ける",
-      "ruby": "溶[と]ける",
-      "fr": "fondre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "春になると雪が溶けます。",
-          "ruby": "春[はる]になると雪[ゆき]が溶[と]けます。",
-          "fr": "Au printemps, la neige fond."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.chikyuu",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "地球",
-      "ruby": "地球[ちきゅう]",
-      "fr": "la Terre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "地球は丸いです。",
-          "ruby": "地球[ちきゅう]は丸[まる]いです。",
-          "fr": "La Terre est ronde."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.kuuki",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "空気",
-      "ruby": "空気[くうき]",
-      "fr": "air",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "山の空気はきれいです。",
-          "ruby": "山[やま]の空気[くうき]はきれいです。",
-          "fr": "L'air de la montagne est pur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.yuuhi",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "夕日",
-      "ruby": "夕日[ゆうひ]",
-      "fr": "soleil couchant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "海で夕日を見ました。",
-          "ruby": "海[うみ]で夕日[ゆうひ]を見[み]ました。",
-          "fr": "J'ai regardé le soleil couchant à la mer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.asahi",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "朝日",
-      "ruby": "朝日[あさひ]",
-      "fr": "soleil levant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "山の上で朝日を見ました。",
-          "ruby": "山[やま]の上[うえ]で朝日[あさひ]を見[み]ました。",
-          "fr": "J'ai vu le soleil se lever en haut de la montagne."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.semi",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "蝉",
-      "ruby": "蝉[せみ]",
-      "fr": "cigale",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夏は蝉の声がうるさいです。",
-          "ruby": "夏[なつ]は蝉[せみ]の声[こえ]がうるさいです。",
-          "fr": "En été, le chant des cigales est bruyant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.ka",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "蚊",
-      "ruby": "蚊[か]",
-      "fr": "moustique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夜、蚊に刺されました。",
-          "ruby": "夜[よる]、蚊[か]に刺[さ]されました。",
-          "fr": "La nuit, je me suis fait piquer par un moustique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.ume",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "梅",
-      "ruby": "梅[うめ]",
-      "fr": "prunier, prune japonaise",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "梅の花は二月に咲きます。",
-          "ruby": "梅[うめ]の花[はな]は二月[にがつ]に咲[さ]きます。",
-          "fr": "Les fleurs de prunier s'ouvrent en février."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.take",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "竹",
-      "ruby": "竹[たけ]",
-      "fr": "bambou",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "竹は強い植物です。",
-          "ruby": "竹[たけ]は強[つよ]い植物[しょくぶつ]です。",
-          "fr": "Le bambou est une plante robuste."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-et-saisons.hatake",
-      "level": "A2",
-      "tags": [
-        "theme:nature-et-saisons"
-      ],
-      "text": "畑",
-      "ruby": "畑[はたけ]",
-      "fr": "champ cultivé, potager",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "祖父は畑で野菜を作っています。",
-          "ruby": "祖父[そふ]は畑[はたけ]で野菜[やさい]を作[つく]っています。",
-          "fr": "Mon grand-père cultive des légumes dans son champ."
-        }
-      ]
-    }
+  "level": "A2",
+  "tags": [
+   "theme:nature-et-saisons"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 36 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.tsuyu",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "梅雨",
+   "ruby": "梅雨[つゆ]",
+   "fr": "saison des pluies",
+   "en": "rainy season",
+   "es": "estación de las lluvias",
+   "de": "Regenzeit",
+   "it": "stagione delle piogge",
+   "ru": "сезон дождей",
+   "pl": "pora deszczowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "六月は梅雨です。",
+     "ruby": "六月[ろくがつ]は梅雨[つゆ]です。",
+     "fr": "Juin, c'est la saison des pluies.",
+     "en": "June is the rainy season.",
+     "es": "Junio es la estación de las lluvias.",
+     "de": "Im Juni ist Regenzeit.",
+     "it": "Giugno è la stagione delle piogge.",
+     "ru": "Июнь — сезон дождей.",
+     "pl": "Czerwiec to pora deszczowa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.sakura",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "桜",
+   "ruby": "桜[さくら]",
+   "fr": "cerisier (à fleurs), fleurs de cerisier",
+   "en": "cherry tree, cherry blossoms",
+   "es": "cerezo (de flor), flores de cerezo",
+   "de": "Kirschbaum, Kirschblüte",
+   "it": "ciliegio (da fiore), fiori di ciliegio",
+   "ru": "сакура, цветы сакуры",
+   "pl": "wiśnia (ozdobna), kwiaty wiśni",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "春になると桜が咲きます。",
+     "ruby": "春[はる]になると桜[さくら]が咲[さ]きます。",
+     "fr": "Au printemps, les cerisiers fleurissent.",
+     "en": "In spring, the cherry blossoms bloom.",
+     "es": "En primavera florecen los cerezos.",
+     "de": "Im Frühling blühen die Kirschbäume.",
+     "it": "In primavera i ciliegi fioriscono.",
+     "ru": "Весной цветёт сакура.",
+     "pl": "Wiosną kwitną wiśnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.kouyou",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "紅葉",
+   "ruby": "紅葉[こうよう]",
+   "fr": "feuillage rouge d'automne",
+   "en": "autumn leaves, red foliage",
+   "es": "hojas rojas de otoño",
+   "de": "herbstliches rotes Laub",
+   "it": "foglie rosse d'autunno",
+   "ru": "осенние красные листья",
+   "pl": "czerwone jesienne liście",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "秋は紅葉がきれいです。",
+     "ruby": "秋[あき]は紅葉[こうよう]がきれいです。",
+     "fr": "En automne, les feuilles rouges sont belles.",
+     "en": "In autumn, the red leaves are beautiful.",
+     "es": "En otoño, las hojas rojas son hermosas.",
+     "de": "Im Herbst ist das rote Laub schön.",
+     "it": "In autunno le foglie rosse sono belle.",
+     "ru": "Осенью красные листья красивы.",
+     "pl": "Jesienią czerwone liście są piękne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.kaminari",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "雷",
+   "ruby": "雷[かみなり]",
+   "fr": "tonnerre, foudre",
+   "en": "thunder, lightning",
+   "es": "trueno, rayo",
+   "de": "Donner, Blitz",
+   "it": "tuono, fulmine",
+   "ru": "гром, молния",
+   "pl": "grzmot, piorun",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夜、雷が鳴りました。",
+     "ruby": "夜[よる]、雷[かみなり]が鳴[な]りました。",
+     "fr": "La nuit, le tonnerre a grondé.",
+     "en": "At night, thunder rumbled.",
+     "es": "Por la noche retumbó un trueno.",
+     "de": "Nachts hat es gedonnert.",
+     "it": "Di notte è rimbombato il tuono.",
+     "ru": "Ночью прогремел гром.",
+     "pl": "W nocy grzmiało."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.niji",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "虹",
+   "ruby": "虹[にじ]",
+   "fr": "arc-en-ciel",
+   "en": "rainbow",
+   "es": "arcoíris",
+   "de": "Regenbogen",
+   "it": "arcobaleno",
+   "ru": "радуга",
+   "pl": "tęcza",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "雨の後、虹が出ました。",
+     "ruby": "雨[あめ]の後[あと]、虹[にじ]が出[で]ました。",
+     "fr": "Après la pluie, un arc-en-ciel est apparu.",
+     "en": "After the rain, a rainbow appeared.",
+     "es": "Después de la lluvia apareció un arcoíris.",
+     "de": "Nach dem Regen erschien ein Regenbogen.",
+     "it": "Dopo la pioggia è comparso un arcobaleno.",
+     "ru": "После дождя появилась радуга.",
+     "pl": "Po deszczu pojawiła się tęcza."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.kiri",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "霧",
+   "ruby": "霧[きり]",
+   "fr": "brouillard",
+   "en": "fog",
+   "es": "niebla",
+   "de": "Nebel",
+   "it": "nebbia",
+   "ru": "туман",
+   "pl": "mgła",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "朝は霧が出ていました。",
+     "ruby": "朝[あさ]は霧[きり]が出[で]ていました。",
+     "fr": "Il y avait du brouillard le matin.",
+     "en": "There was fog in the morning.",
+     "es": "Por la mañana había niebla.",
+     "de": "Am Morgen war es neblig.",
+     "it": "La mattina c'era la nebbia.",
+     "ru": "Утром был туман.",
+     "pl": "Rano była mgła."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.nami",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "波",
+   "ruby": "波[なみ]",
+   "fr": "vague",
+   "en": "wave",
+   "es": "ola",
+   "de": "Welle",
+   "it": "onda",
+   "ru": "волна",
+   "pl": "fala",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今日は波が高いです。",
+     "ruby": "今日[きょう]は波[なみ]が高[たか]いです。",
+     "fr": "Aujourd'hui, les vagues sont hautes.",
+     "en": "Today, the waves are high.",
+     "es": "Hoy las olas son altas.",
+     "de": "Heute sind die Wellen hoch.",
+     "it": "Oggi le onde sono alte.",
+     "ru": "Сегодня высокие волны.",
+     "pl": "Dziś fale są wysokie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.mizuumi",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "湖",
+   "ruby": "湖[みずうみ]",
+   "fr": "lac",
+   "en": "lake",
+   "es": "lago",
+   "de": "See",
+   "it": "lago",
+   "ru": "озеро",
+   "pl": "jezioro",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "あの湖はとても大きいです。",
+     "ruby": "あの湖[みずうみ]はとても大[おお]きいです。",
+     "fr": "Ce lac est très grand.",
+     "en": "That lake is very big.",
+     "es": "Ese lago es muy grande.",
+     "de": "Dieser See ist sehr groß.",
+     "it": "Quel lago è molto grande.",
+     "ru": "То озеро очень большое.",
+     "pl": "To jezioro jest bardzo duże."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.hayashi",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "林",
+   "ruby": "林[はやし]",
+   "fr": "petit bois",
+   "en": "grove, small wood",
+   "es": "bosquecillo",
+   "de": "kleiner Wald",
+   "it": "boschetto",
+   "ru": "рощица",
+   "pl": "zagajnik, niewielki las",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "家の近くに林があります。",
+     "ruby": "家[いえ]の近[ちか]くに林[はやし]があります。",
+     "fr": "Il y a un petit bois près de chez moi.",
+     "en": "There is a grove near my house.",
+     "es": "Hay un bosquecillo cerca de mi casa.",
+     "de": "In der Nähe meines Hauses gibt es ein kleines Wäldchen.",
+     "it": "Vicino a casa mia c'è un boschetto.",
+     "ru": "Возле моего дома есть рощица.",
+     "pl": "W pobliżu mojego domu jest zagajnik."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.ike",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "池",
+   "ruby": "池[いけ]",
+   "fr": "étang, bassin",
+   "en": "pond",
+   "es": "estanque",
+   "de": "Teich",
+   "it": "stagno, laghetto",
+   "ru": "пруд",
+   "pl": "staw",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "池に魚がいます。",
+     "ruby": "池[いけ]に魚[さかな]がいます。",
+     "fr": "Il y a des poissons dans l'étang.",
+     "en": "There are fish in the pond.",
+     "es": "Hay peces en el estanque.",
+     "de": "Im Teich sind Fische.",
+     "it": "Nello stagno ci sono dei pesci.",
+     "ru": "В пруду есть рыбы.",
+     "pl": "W stawie są ryby."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.iwa",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "岩",
+   "ruby": "岩[いわ]",
+   "fr": "rocher",
+   "en": "rock",
+   "es": "roca",
+   "de": "Felsen",
+   "it": "roccia",
+   "ru": "скала",
+   "pl": "skała",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "海の近くに大きい岩があります。",
+     "ruby": "海[うみ]の近[ちか]くに大[おお]きい岩[いわ]があります。",
+     "fr": "Il y a un gros rocher près de la mer.",
+     "en": "There is a big rock near the sea.",
+     "es": "Hay una roca grande cerca del mar.",
+     "de": "In der Nähe des Meeres liegt ein großer Felsen.",
+     "it": "Vicino al mare c'è una grande roccia.",
+     "ru": "Возле моря есть большая скала.",
+     "pl": "Nad morzem jest duża skała."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.ishi",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "石",
+   "ruby": "石[いし]",
+   "fr": "pierre",
+   "en": "stone",
+   "es": "piedra",
+   "de": "Stein",
+   "it": "pietra, sasso",
+   "ru": "камень",
+   "pl": "kamień",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "川で石を拾いました。",
+     "ruby": "川[かわ]で石[いし]を拾[ひろ]いました。",
+     "fr": "J'ai ramassé des pierres à la rivière.",
+     "en": "I picked up stones at the river.",
+     "es": "Recogí piedras en el río.",
+     "de": "Am Fluss habe ich Steine gesammelt.",
+     "it": "Ho raccolto dei sassi al fiume.",
+     "ru": "На реке я собрал(а) камни.",
+     "pl": "Zbierałem(-am) kamienie nad rzeką."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.suna",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "砂",
+   "ruby": "砂[すな]",
+   "fr": "sable",
+   "en": "sand",
+   "es": "arena",
+   "de": "Sand",
+   "it": "sabbia",
+   "ru": "песок",
+   "pl": "piasek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "砂の上を歩きます。",
+     "ruby": "砂[すな]の上[うえ]を歩[ある]きます。",
+     "fr": "Je marche sur le sable.",
+     "en": "I walk on the sand.",
+     "es": "Camino sobre la arena.",
+     "de": "Ich gehe über den Sand.",
+     "it": "Cammino sulla sabbia.",
+     "ru": "Я иду по песку.",
+     "pl": "Idę po piasku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.ha",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "葉",
+   "ruby": "葉[は]",
+   "fr": "feuille (d'arbre)",
+   "en": "leaf (of a tree)",
+   "es": "hoja (de árbol)",
+   "de": "Blatt (eines Baumes)",
+   "it": "foglia (d'albero)",
+   "ru": "лист (дерева)",
+   "pl": "liść (drzewa)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "秋になると、木の葉が赤くなります。",
+     "ruby": "秋[あき]になると、木[き]の葉[は]が赤[あか]くなります。",
+     "fr": "En automne, les feuilles des arbres deviennent rouges.",
+     "en": "In autumn, the leaves of the trees turn red.",
+     "es": "En otoño, las hojas de los árboles se ponen rojas.",
+     "de": "Im Herbst werden die Blätter der Bäume rot.",
+     "it": "In autunno le foglie degli alberi diventano rosse.",
+     "ru": "Осенью листья на деревьях краснеют.",
+     "pl": "Jesienią liście drzew robią się czerwone."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.tane",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "種",
+   "ruby": "種[たね]",
+   "fr": "graine",
+   "en": "seed",
+   "es": "semilla",
+   "de": "Samen",
+   "it": "seme",
+   "ru": "семя",
+   "pl": "nasiono",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "花の種をまきます。",
+     "ruby": "花[はな]の種[たね]をまきます。",
+     "fr": "Je sème des graines de fleurs.",
+     "en": "I sow flower seeds.",
+     "es": "Siembro semillas de flores.",
+     "de": "Ich säe Blumensamen aus.",
+     "it": "Semino dei semi di fiori.",
+     "ru": "Я сею семена цветов.",
+     "pl": "Sieję nasiona kwiatów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.keshiki",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "景色",
+   "ruby": "景色[けしき]",
+   "fr": "paysage, vue",
+   "en": "scenery, view",
+   "es": "paisaje, vista",
+   "de": "Landschaft, Aussicht",
+   "it": "paesaggio, vista",
+   "ru": "пейзаж, вид",
+   "pl": "krajobraz, widok",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "山の景色がすばらしいです。",
+     "ruby": "山[やま]の景色[けしき]がすばらしいです。",
+     "fr": "Le paysage de montagne est magnifique.",
+     "en": "The mountain scenery is magnificent.",
+     "es": "El paisaje de montaña es magnífico.",
+     "de": "Die Berglandschaft ist herrlich.",
+     "it": "Il paesaggio di montagna è magnifico.",
+     "ru": "Горный пейзаж великолепен.",
+     "pl": "Górski krajobraz jest wspaniały."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.kion",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "気温",
+   "ruby": "気温[きおん]",
+   "fr": "température de l'air",
+   "en": "air temperature",
+   "es": "temperatura del aire",
+   "de": "Lufttemperatur",
+   "it": "temperatura dell'aria",
+   "ru": "температура воздуха",
+   "pl": "temperatura powietrza",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今日の気温は三十度です。",
+     "ruby": "今日[きょう]の気温[きおん]は三十度[さんじゅうど]です。",
+     "fr": "La température aujourd'hui est de trente degrés.",
+     "en": "Today's temperature is thirty degrees.",
+     "es": "La temperatura de hoy es de treinta grados.",
+     "de": "Die Temperatur heute beträgt dreißig Grad.",
+     "it": "La temperatura di oggi è di trenta gradi.",
+     "ru": "Температура воздуха сегодня тридцать градусов.",
+     "pl": "Dzisiejsza temperatura powietrza wynosi trzydzieści stopni."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.ondo",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "温度",
+   "ruby": "温度[おんど]",
+   "fr": "température",
+   "en": "temperature",
+   "es": "temperatura",
+   "de": "Temperatur",
+   "it": "temperatura",
+   "ru": "температура",
+   "pl": "temperatura",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お湯の温度が高いです。",
+     "ruby": "お湯[ゆ]の温度[おんど]が高[たか]いです。",
+     "fr": "La température de l'eau chaude est élevée.",
+     "en": "The temperature of the hot water is high.",
+     "es": "La temperatura del agua caliente es alta.",
+     "de": "Die Temperatur des heißen Wassers ist hoch.",
+     "it": "La temperatura dell'acqua calda è alta.",
+     "ru": "Температура горячей воды высокая.",
+     "pl": "Temperatura gorącej wody jest wysoka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.mushiatsui",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "蒸し暑い",
+   "ruby": "蒸[む]し暑[あつ]い",
+   "fr": "chaud et humide, étouffant",
+   "en": "hot and humid, muggy",
+   "es": "caluroso y húmedo, bochornoso",
+   "de": "schwül",
+   "it": "caldo umido, afoso",
+   "ru": "жаркий и влажный, душный",
+   "pl": "parny, duszny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "日本の夏は蒸し暑いです。",
+     "ruby": "日本[にほん]の夏[なつ]は蒸[む]し暑[あつ]いです。",
+     "fr": "L'été au Japon est chaud et humide.",
+     "en": "Summer in Japan is hot and humid.",
+     "es": "El verano en Japón es bochornoso.",
+     "de": "Der Sommer in Japan ist schwül.",
+     "it": "L'estate in Giappone è calda e afosa.",
+     "ru": "Лето в Японии жаркое и влажное.",
+     "pl": "Lato w Japonii jest parne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.hadasamui",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "肌寒い",
+   "ruby": "肌寒[はださむ]い",
+   "fr": "frisquet",
+   "en": "chilly",
+   "es": "fresquito",
+   "de": "kühl, fröstelig",
+   "it": "freschino",
+   "ru": "прохладный, знобкий",
+   "pl": "chłodny (nieprzyjemnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "秋の夜は肌寒いです。",
+     "ruby": "秋[あき]の夜[よる]は肌寒[はださむ]いです。",
+     "fr": "Les nuits d'automne sont fraîches.",
+     "en": "Autumn nights are chilly.",
+     "es": "Las noches de otoño son frescas.",
+     "de": "Herbstabende sind kühl.",
+     "it": "Le notti d'autunno sono fresche.",
+     "ru": "Осенние ночи прохладные.",
+     "pl": "Jesienne noce są chłodne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.hareru",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "晴れる",
+   "ruby": "晴[は]れる",
+   "fr": "s'éclaircir, se dégager",
+   "en": "to clear up",
+   "es": "despejarse, aclararse",
+   "de": "aufklaren, schön werden",
+   "it": "schiarirsi, rasserenarsi",
+   "ru": "проясняться, становиться ясным",
+   "pl": "przejaśniać się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "明日は晴れるでしょう。",
+     "ruby": "明日[あした]は晴[は]れるでしょう。",
+     "fr": "Demain, il fera probablement beau.",
+     "en": "Tomorrow will probably be sunny.",
+     "es": "Mañana probablemente hará buen tiempo.",
+     "de": "Morgen wird es wahrscheinlich schön.",
+     "it": "Domani probabilmente sarà bel tempo.",
+     "ru": "Завтра, вероятно, будет ясно.",
+     "pl": "Jutro prawdopodobnie będzie ładna pogoda."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.kumoru",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "曇る",
+   "ruby": "曇[くも]る",
+   "fr": "se couvrir, devenir nuageux",
+   "en": "to become cloudy",
+   "es": "nublarse, ponerse nuboso",
+   "de": "sich bewölken, bewölkt sein",
+   "it": "rannuvolarsi, diventare nuvoloso",
+   "ru": "затягиваться облаками, становиться пасмурным",
+   "pl": "zachmurzyć się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "午後は曇るでしょう。",
+     "ruby": "午後[ごご]は曇[くも]るでしょう。",
+     "fr": "L'après-midi, le ciel sera probablement nuageux.",
+     "en": "In the afternoon, the sky will probably be cloudy.",
+     "es": "Por la tarde probablemente estará nublado.",
+     "de": "Am Nachmittag wird es wahrscheinlich bewölkt.",
+     "it": "Nel pomeriggio il cielo sarà probabilmente nuvoloso.",
+     "ru": "После полудня, вероятно, будет пасмурно.",
+     "pl": "Po południu prawdopodobnie się zachmurzy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.saku",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "咲く",
+   "ruby": "咲[さ]く",
+   "fr": "fleurir",
+   "en": "to bloom",
+   "es": "florecer",
+   "de": "blühen",
+   "it": "fiorire",
+   "ru": "цвести",
+   "pl": "kwitnąć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "庭の花が咲きました。",
+     "ruby": "庭[にわ]の花[はな]が咲[さ]きました。",
+     "fr": "Les fleurs du jardin ont fleuri.",
+     "en": "The flowers in the garden have bloomed.",
+     "es": "Las flores del jardín han florecido.",
+     "de": "Die Blumen im Garten haben geblüht.",
+     "it": "I fiori del giardino sono sbocciati.",
+     "ru": "Цветы в саду расцвели.",
+     "pl": "Kwiaty w ogrodzie zakwitły."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.chiru",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "散る",
+   "ruby": "散[ち]る",
+   "fr": "tomber (pétales, feuilles)",
+   "en": "to fall (petals, leaves)",
+   "es": "caer (pétalos, hojas)",
+   "de": "fallen, abfallen (Blütenblätter, Blätter)",
+   "it": "cadere (petali, foglie)",
+   "ru": "опадать (лепестки, листья)",
+   "pl": "opadać (płatki, liście)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "桜の花が散りました。",
+     "ruby": "桜[さくら]の花[はな]が散[ち]りました。",
+     "fr": "Les fleurs de cerisier sont tombées.",
+     "en": "The cherry blossoms have fallen.",
+     "es": "Las flores de cerezo han caído.",
+     "de": "Die Kirschblüten sind abgefallen.",
+     "it": "I fiori di ciliegio sono caduti.",
+     "ru": "Цветы сакуры опали.",
+     "pl": "Kwiaty wiśni opadły."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.fuku",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "吹く",
+   "ruby": "吹[ふ]く",
+   "fr": "souffler (vent)",
+   "en": "to blow (wind)",
+   "es": "soplar (viento)",
+   "de": "wehen (Wind)",
+   "it": "soffiare (vento)",
+   "ru": "дуть (о ветре)",
+   "pl": "wiać (wiatr)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "今日は強い風が吹いています。",
+     "ruby": "今日[きょう]は強[つよ]い風[かぜ]が吹[ふ]いています。",
+     "fr": "Aujourd'hui, un vent fort souffle.",
+     "en": "Today, a strong wind is blowing.",
+     "es": "Hoy sopla un viento fuerte.",
+     "de": "Heute weht ein starker Wind.",
+     "it": "Oggi soffia un vento forte.",
+     "ru": "Сегодня дует сильный ветер.",
+     "pl": "Dziś wieje silny wiatr."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.tsumoru",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "積もる",
+   "ruby": "積[つ]もる",
+   "fr": "s'accumuler (neige)",
+   "en": "to pile up (snow)",
+   "es": "acumularse (nieve)",
+   "de": "sich ansammeln, liegen bleiben (Schnee)",
+   "it": "accumularsi (neve)",
+   "ru": "лежать слоем, накапливаться (о снеге)",
+   "pl": "zalegać (śnieg)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "昨夜、雪がたくさん積もりました。",
+     "ruby": "昨夜[ゆうべ]、雪[ゆき]がたくさん積[つ]もりました。",
+     "fr": "La nuit dernière, il est tombé beaucoup de neige.",
+     "en": "Last night, a lot of snow piled up.",
+     "es": "Anoche cayó mucha nieve.",
+     "de": "Letzte Nacht ist viel Schnee liegen geblieben.",
+     "it": "Stanotte è caduta molta neve.",
+     "ru": "Прошлой ночью выпало много снега.",
+     "pl": "Zeszłej nocy napadało dużo śniegu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.tokeru",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "溶ける",
+   "ruby": "溶[と]ける",
+   "fr": "fondre",
+   "en": "to melt",
+   "es": "derretirse",
+   "de": "schmelzen",
+   "it": "sciogliersi",
+   "ru": "таять",
+   "pl": "topnieć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "春になると雪が溶けます。",
+     "ruby": "春[はる]になると雪[ゆき]が溶[と]けます。",
+     "fr": "Au printemps, la neige fond.",
+     "en": "In spring, the snow melts.",
+     "es": "En primavera se derrite la nieve.",
+     "de": "Im Frühling schmilzt der Schnee.",
+     "it": "In primavera la neve si scioglie.",
+     "ru": "Весной снег тает.",
+     "pl": "Wiosną śnieg topnieje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.chikyuu",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "地球",
+   "ruby": "地球[ちきゅう]",
+   "fr": "la Terre",
+   "en": "the Earth",
+   "es": "la Tierra",
+   "de": "die Erde",
+   "it": "la Terra",
+   "ru": "Земля (планета)",
+   "pl": "Ziemia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "地球は丸いです。",
+     "ruby": "地球[ちきゅう]は丸[まる]いです。",
+     "fr": "La Terre est ronde.",
+     "en": "The Earth is round.",
+     "es": "La Tierra es redonda.",
+     "de": "Die Erde ist rund.",
+     "it": "La Terra è rotonda.",
+     "ru": "Земля круглая.",
+     "pl": "Ziemia jest okrągła."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.kuuki",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "空気",
+   "ruby": "空気[くうき]",
+   "fr": "air",
+   "en": "air",
+   "es": "aire",
+   "de": "Luft",
+   "it": "aria",
+   "ru": "воздух",
+   "pl": "powietrze",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "山の空気はきれいです。",
+     "ruby": "山[やま]の空気[くうき]はきれいです。",
+     "fr": "L'air de la montagne est pur.",
+     "en": "The mountain air is clean.",
+     "es": "El aire de la montaña es puro.",
+     "de": "Die Bergluft ist rein.",
+     "it": "L'aria di montagna è pura.",
+     "ru": "Воздух в горах чистый.",
+     "pl": "Górskie powietrze jest czyste."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.yuuhi",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "夕日",
+   "ruby": "夕日[ゆうひ]",
+   "fr": "soleil couchant",
+   "en": "setting sun, sunset",
+   "es": "puesta de sol",
+   "de": "Abendsonne",
+   "it": "sole al tramonto",
+   "ru": "закатное солнце",
+   "pl": "zachodzące słońce",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "海で夕日を見ました。",
+     "ruby": "海[うみ]で夕日[ゆうひ]を見[み]ました。",
+     "fr": "J'ai regardé le soleil couchant à la mer.",
+     "en": "I watched the sunset at the sea.",
+     "es": "Vi la puesta de sol en el mar.",
+     "de": "Am Meer habe ich die Abendsonne angesehen.",
+     "it": "Ho guardato il tramonto al mare.",
+     "ru": "Я смотрел(а) на закат на море.",
+     "pl": "Oglądałem(-am) zachód słońca nad morzem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.asahi",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "朝日",
+   "ruby": "朝日[あさひ]",
+   "fr": "soleil levant",
+   "en": "rising sun, morning sun",
+   "es": "amanecer, sol naciente",
+   "de": "Morgensonne",
+   "it": "sole nascente",
+   "ru": "восходящее солнце",
+   "pl": "wschodzące słońce",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "山の上で朝日を見ました。",
+     "ruby": "山[やま]の上[うえ]で朝日[あさひ]を見[み]ました。",
+     "fr": "J'ai vu le soleil se lever en haut de la montagne.",
+     "en": "I saw the sunrise from the top of the mountain.",
+     "es": "Vi salir el sol desde lo alto de la montaña.",
+     "de": "Auf dem Berg habe ich die Morgensonne gesehen.",
+     "it": "Ho visto l'alba in cima alla montagna.",
+     "ru": "Я видел(а) восход солнца на вершине горы.",
+     "pl": "Widziałem(-am) wschód słońca na szczycie góry."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.semi",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "蝉",
+   "ruby": "蝉[せみ]",
+   "fr": "cigale",
+   "en": "cicada",
+   "es": "cigarra",
+   "de": "Zikade",
+   "it": "cicala",
+   "ru": "цикада",
+   "pl": "cykada",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夏は蝉の声がうるさいです。",
+     "ruby": "夏[なつ]は蝉[せみ]の声[こえ]がうるさいです。",
+     "fr": "En été, le chant des cigales est bruyant.",
+     "en": "In summer, the cicadas' song is noisy.",
+     "es": "En verano el canto de las cigarras es ruidoso.",
+     "de": "Im Sommer ist das Zirpen der Zikaden laut.",
+     "it": "In estate il canto delle cicale è rumoroso.",
+     "ru": "Летом стрекот цикад громкий.",
+     "pl": "Latem śpiew cykad jest głośny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.ka",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "蚊",
+   "ruby": "蚊[か]",
+   "fr": "moustique",
+   "en": "mosquito",
+   "es": "mosquito",
+   "de": "Mücke",
+   "it": "zanzara",
+   "ru": "комар",
+   "pl": "komar",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夜、蚊に刺されました。",
+     "ruby": "夜[よる]、蚊[か]に刺[さ]されました。",
+     "fr": "La nuit, je me suis fait piquer par un moustique.",
+     "en": "At night, I got bitten by a mosquito.",
+     "es": "Por la noche me picó un mosquito.",
+     "de": "Nachts wurde ich von einer Mücke gestochen.",
+     "it": "Di notte sono stato punto da una zanzara.",
+     "ru": "Ночью меня укусил комар.",
+     "pl": "W nocy ugryzł mnie komar."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.ume",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "梅",
+   "ruby": "梅[うめ]",
+   "fr": "prunier, prune japonaise",
+   "en": "plum tree, Japanese plum",
+   "es": "ciruelo, ciruela japonesa",
+   "de": "Pflaumenbaum, japanische Pflaume",
+   "it": "susino, prugna giapponese",
+   "ru": "слива (умэ), японская слива",
+   "pl": "śliwa japońska (ume)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "梅の花は二月に咲きます。",
+     "ruby": "梅[うめ]の花[はな]は二月[にがつ]に咲[さ]きます。",
+     "fr": "Les fleurs de prunier s'ouvrent en février.",
+     "en": "Plum blossoms open in February.",
+     "es": "Las flores del ciruelo se abren en febrero.",
+     "de": "Die Pflaumenblüten öffnen sich im Februar.",
+     "it": "I fiori di susino sbocciano a febbraio.",
+     "ru": "Цветы сливы распускаются в феврале.",
+     "pl": "Kwiaty śliwy kwitną w lutym."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.take",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "竹",
+   "ruby": "竹[たけ]",
+   "fr": "bambou",
+   "en": "bamboo",
+   "es": "bambú",
+   "de": "Bambus",
+   "it": "bambù",
+   "ru": "бамбук",
+   "pl": "bambus",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "竹は強い植物です。",
+     "ruby": "竹[たけ]は強[つよ]い植物[しょくぶつ]です。",
+     "fr": "Le bambou est une plante robuste.",
+     "en": "Bamboo is a sturdy plant.",
+     "es": "El bambú es una planta resistente.",
+     "de": "Bambus ist eine robuste Pflanze.",
+     "it": "Il bambù è una pianta robusta.",
+     "ru": "Бамбук — крепкое растение.",
+     "pl": "Bambus to wytrzymała roślina."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-et-saisons.hatake",
+   "level": "A2",
+   "tags": [
+    "theme:nature-et-saisons"
+   ],
+   "text": "畑",
+   "ruby": "畑[はたけ]",
+   "fr": "champ cultivé, potager",
+   "en": "field, vegetable garden",
+   "es": "campo cultivado, huerto",
+   "de": "Feld, Gemüsegarten",
+   "it": "campo coltivato, orto",
+   "ru": "поле, огород",
+   "pl": "pole uprawne, ogród warzywny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祖父は畑で野菜を作っています。",
+     "ruby": "祖父[そふ]は畑[はたけ]で野菜[やさい]を作[つく]っています。",
+     "fr": "Mon grand-père cultive des légumes dans son champ.",
+     "en": "My grandfather grows vegetables in his field.",
+     "es": "Mi abuelo cultiva verduras en su huerto.",
+     "de": "Mein Großvater baut auf seinem Feld Gemüse an.",
+     "it": "Mio nonno coltiva verdure nel suo campo.",
+     "ru": "Мой дедушка выращивает овощи на своём поле.",
+     "pl": "Mój dziadek uprawia warzywa na polu."
+    }
+   ]
+  }
+ ]
 }

@@ -1,696 +1,1080 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a1.salutations",
-    "version": "0.1.1",
-    "title": {
-      "fr": "Salutations et premiers mots",
-      "en": "Greetings and first words"
-    },
-    "level": "A1",
-    "tags": [
-      "theme:salutations"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Pack pilote : 32 entrées A1 (japonais standard), écrit par Claude."
-      },
-      {
-        "version": "0.1.1",
-        "date": "2026-12-31",
-        "note": "Relecture indépendante (relecteur sans contexte de production, non natif, sans source externe) : 3 corrections (exemple de どういたしまして, sens de いただきます, traduction de お元気ですか) et 4 nuances (あなた, さようなら, お水, またね) intégrées."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a1.salutations",
+  "version": "0.1.1",
+  "title": {
+   "fr": "Salutations et premiers mots",
+   "en": "Greetings and first words"
   },
-  "items": [
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.konnichiwa",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "こんにちは",
-      "fr": "bonjour (en journée)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "こんにちは、田中さん。",
-          "ruby": "こんにちは、田中[たなか]さん。",
-          "fr": "Bonjour, monsieur Tanaka."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.ohayou",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "おはようございます",
-      "fr": "bonjour (le matin)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "おはようございます、先生。",
-          "ruby": "おはようございます、先生[せんせい]。",
-          "fr": "Bonjour, professeur."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.konbanwa",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "こんばんは",
-      "fr": "bonsoir",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "こんばんは、お元気ですか。",
-          "ruby": "こんばんは、お元気[げんき]ですか。",
-          "fr": "Bonsoir, comment allez-vous ?"
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.sayounara",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "さようなら",
-      "fr": "au revoir (assez formel)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "さようなら、また明日。",
-          "ruby": "さようなら、また明日[あした]。",
-          "fr": "Au revoir, à demain."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.oyasumi",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "おやすみなさい",
-      "fr": "bonne nuit",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "おやすみなさい、また明日。",
-          "ruby": "おやすみなさい、また明日[あした]。",
-          "fr": "Bonne nuit, à demain."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.arigatou",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "ありがとうございます",
-      "fr": "merci",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "手伝ってくれてありがとうございます。",
-          "ruby": "手伝[てつだ]ってくれてありがとうございます。",
-          "fr": "Merci de m'avoir aidé."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.doitashimashite",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "どういたしまして",
-      "fr": "de rien",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "「ありがとうございます。」「どういたしまして。」",
-          "fr": "« Merci. » « De rien. »"
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.sumimasen",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "すみません",
-      "fr": "excusez-moi, pardon",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "すみません、駅はどこですか。",
-          "ruby": "すみません、駅[えき]はどこですか。",
-          "fr": "Excusez-moi, où est la gare ?"
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.gomennasai",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "ごめんなさい",
-      "fr": "désolé",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "遅くなってごめんなさい。",
-          "ruby": "遅[おそ]くなってごめんなさい。",
-          "fr": "Désolé d'être en retard."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.onegai",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "お願いします",
-      "ruby": "お願[ねが]いします",
-      "fr": "s'il vous plaît (pour demander)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "お水をお願いします。",
-          "ruby": "お水[みず]をお願[ねが]いします。",
-          "fr": "De l'eau, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.shitsurei",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "失礼します",
-      "ruby": "失礼[しつれい]します",
-      "fr": "excusez-moi (en entrant ou en partant)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "失礼します、入ってもいいですか。",
-          "ruby": "失礼[しつれい]します、入[はい]ってもいいですか。",
-          "fr": "Excusez-moi, puis-je entrer ?"
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.itadakimasu",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "いただきます",
-      "fr": "formule dite avant de manger (litt. « je reçois humblement »)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "「いただきます」と言ってから食べます。",
-          "ruby": "「いただきます」と言[い]ってから食[た]べます。",
-          "fr": "Je dis « itadakimasu », puis je mange."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.gochisousama",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "ごちそうさまでした",
-      "fr": "merci pour le repas (formule après avoir mangé)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "ごちそうさまでした。とてもおいしかったです。",
-          "fr": "Merci pour le repas. C'était très bon."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.hajimemashite",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "はじめまして",
-      "fr": "enchanté (première rencontre)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "はじめまして、レオです。",
-          "fr": "Enchanté, je m'appelle Léo."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.yoroshiku",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "よろしくお願いします",
-      "ruby": "よろしくお願[ねが]いします",
-      "fr": "je compte sur vous, ravi de faire votre connaissance",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "どうぞよろしくお願いします。",
-          "ruby": "どうぞよろしくお願[ねが]いします。",
-          "fr": "Ravi de faire votre connaissance."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.ogenki",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "お元気ですか",
-      "ruby": "お元気[げんき]ですか",
-      "fr": "comment allez-vous ?",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "お元気ですか。はい、元気です。",
-          "ruby": "お元気[げんき]ですか。はい、元気[げんき]です。",
-          "fr": "Vous allez bien ? Oui, je vais bien."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.wakarimashita",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "わかりました",
-      "fr": "j'ai compris, d'accord",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "先生、わかりました。",
-          "ruby": "先生[せんせい]、わかりました。",
-          "fr": "Professeur, j'ai compris."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.wakarimasen",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "わかりません",
-      "fr": "je ne comprends pas, je ne sais pas",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "すみません、わかりません。",
-          "fr": "Excusez-moi, je ne comprends pas."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.salutations.mata",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "じゃあ、またね",
-      "fr": "à la prochaine, salut (entre amis)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "じゃあ、またね。",
-          "fr": "Allez, à la prochaine !"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.salutations.hai",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "はい",
-      "fr": "oui",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "interjection",
-      "examples": [
-        {
-          "text": "はい、学生です。",
-          "ruby": "はい、学生[がくせい]です。",
-          "fr": "Oui, je suis étudiant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.salutations.iie",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "いいえ",
-      "fr": "non",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "interjection",
-      "examples": [
-        {
-          "text": "いいえ、先生ではありません。",
-          "ruby": "いいえ、先生[せんせい]ではありません。",
-          "fr": "Non, je ne suis pas professeur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.salutations.genki",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "元気",
-      "ruby": "元気[げんき]",
-      "fr": "en forme, en bonne santé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "今日は元気です。",
-          "ruby": "今日[きょう]は元気[げんき]です。",
-          "fr": "Aujourd'hui, je suis en forme."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.salutations.daijoubu",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "大丈夫",
-      "ruby": "大丈夫[だいじょうぶ]",
-      "fr": "ça va, pas de problème",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "大丈夫ですか。はい、大丈夫です。",
-          "ruby": "大丈夫[だいじょうぶ]ですか。はい、大丈夫[だいじょうぶ]です。",
-          "fr": "Ça va ? Oui, ça va."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.salutations.watashi",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "私",
-      "ruby": "私[わたし]",
-      "fr": "je, moi",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "pronom",
-      "examples": [
-        {
-          "text": "私はフランス人です。",
-          "ruby": "私[わたし]はフランス人[じん]です。",
-          "fr": "Je suis français."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.salutations.anata",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "あなた",
-      "fr": "tu, vous (souvent évité : on préfère le nom + san)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "pronom",
-      "examples": [
-        {
-          "text": "あなたは学生ですか。",
-          "ruby": "あなたは学生[がくせい]ですか。",
-          "fr": "Êtes-vous étudiant ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.salutations.namae",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "名前",
-      "ruby": "名前[なまえ]",
-      "fr": "nom, prénom",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "お名前は何ですか。",
-          "ruby": "お名前[なまえ]は何[なん]ですか。",
-          "fr": "Quel est votre nom ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.salutations.sensei",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "先生",
-      "ruby": "先生[せんせい]",
-      "fr": "professeur, maître",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "田中さんは先生です。",
-          "ruby": "田中[たなか]さんは先生[せんせい]です。",
-          "fr": "Monsieur Tanaka est professeur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.salutations.gakusei",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "学生",
-      "ruby": "学生[がくせい]",
-      "fr": "étudiant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "私は学生です。",
-          "ruby": "私[わたし]は学生[がくせい]です。",
-          "fr": "Je suis étudiant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.salutations.tomodachi",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "友達",
-      "ruby": "友達[ともだち]",
-      "fr": "ami, camarade",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "友達と話します。",
-          "ruby": "友達[ともだち]と話[はな]します。",
-          "fr": "Je parle avec un ami."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.salutations.nihon",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "日本",
-      "ruby": "日本[にほん]",
-      "fr": "Japon",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本に住んでいます。",
-          "ruby": "日本[にほん]に住[す]んでいます。",
-          "fr": "J'habite au Japon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.salutations.nihongo",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "日本語",
-      "ruby": "日本語[にほんご]",
-      "fr": "japonais (la langue)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本語を勉強しています。",
-          "ruby": "日本語[にほんご]を勉強[べんきょう]しています。",
-          "fr": "J'étudie le japonais."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.salutations.furansu",
-      "level": "A1",
-      "tags": [
-        "theme:salutations"
-      ],
-      "text": "フランス",
-      "fr": "France",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "フランスから来ました。",
-          "ruby": "フランスから来[き]ました。",
-          "fr": "Je viens de France."
-        }
-      ]
-    }
+  "level": "A1",
+  "tags": [
+   "theme:salutations"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Pack pilote : 32 entrées A1 (japonais standard), écrit par Claude."
+   },
+   {
+    "version": "0.1.1",
+    "date": "2026-12-31",
+    "note": "Relecture indépendante (relecteur sans contexte de production, non natif, sans source externe) : 3 corrections (exemple de どういたしまして, sens de いただきます, traduction de お元気ですか) et 4 nuances (あなた, さようなら, お水, またね) intégrées."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.konnichiwa",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "こんにちは",
+   "fr": "bonjour (en journée)",
+   "en": "hello (during the day)",
+   "es": "buenos días, buenas tardes (durante el día)",
+   "de": "guten Tag (tagsüber)",
+   "it": "buongiorno (di giorno)",
+   "ru": "здравствуйте (днём)",
+   "pl": "dzień dobry (w ciągu dnia)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "こんにちは、田中さん。",
+     "ruby": "こんにちは、田中[たなか]さん。",
+     "fr": "Bonjour, monsieur Tanaka.",
+     "en": "Hello, Mr. Tanaka.",
+     "es": "Buenos días, señor Tanaka.",
+     "de": "Guten Tag, Herr Tanaka.",
+     "it": "Buongiorno, signor Tanaka.",
+     "ru": "Здравствуйте, Танака-сан.",
+     "pl": "Dzień dobry, panie Tanaka."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.ohayou",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "おはようございます",
+   "fr": "bonjour (le matin)",
+   "en": "good morning",
+   "es": "buenos días (por la mañana)",
+   "de": "guten Morgen",
+   "it": "buongiorno (la mattina)",
+   "ru": "доброе утро",
+   "pl": "dzień dobry (rano)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "おはようございます、先生。",
+     "ruby": "おはようございます、先生[せんせい]。",
+     "fr": "Bonjour, professeur.",
+     "en": "Good morning, teacher.",
+     "es": "Buenos días, profesor.",
+     "de": "Guten Morgen, Herr Lehrer.",
+     "it": "Buongiorno, professore.",
+     "ru": "Доброе утро, учитель.",
+     "pl": "Dzień dobry, panie profesorze."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.konbanwa",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "こんばんは",
+   "fr": "bonsoir",
+   "en": "good evening",
+   "es": "buenas noches (al llegar)",
+   "de": "guten Abend",
+   "it": "buonasera",
+   "ru": "добрый вечер",
+   "pl": "dobry wieczór",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "こんばんは、お元気ですか。",
+     "ruby": "こんばんは、お元気[げんき]ですか。",
+     "fr": "Bonsoir, comment allez-vous ?",
+     "en": "Good evening, how are you?",
+     "es": "Buenas noches, ¿cómo está?",
+     "de": "Guten Abend, wie geht es Ihnen?",
+     "it": "Buonasera, come sta?",
+     "ru": "Добрый вечер, как поживаете?",
+     "pl": "Dobry wieczór, jak się pan miewa?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.sayounara",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "さようなら",
+   "fr": "au revoir (assez formel)",
+   "en": "goodbye (rather formal)",
+   "es": "adiós (bastante formal)",
+   "de": "auf Wiedersehen (ziemlich förmlich)",
+   "it": "arrivederci (piuttosto formale)",
+   "ru": "до свидания (довольно формально)",
+   "pl": "do widzenia (dość formalnie)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "さようなら、また明日。",
+     "ruby": "さようなら、また明日[あした]。",
+     "fr": "Au revoir, à demain.",
+     "en": "Goodbye, see you tomorrow.",
+     "es": "Adiós, hasta mañana.",
+     "de": "Auf Wiedersehen, bis morgen.",
+     "it": "Arrivederci, a domani.",
+     "ru": "До свидания, до завтра.",
+     "pl": "Do widzenia, do jutra."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.oyasumi",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "おやすみなさい",
+   "fr": "bonne nuit",
+   "en": "good night",
+   "es": "buenas noches (al acostarse)",
+   "de": "gute Nacht",
+   "it": "buonanotte",
+   "ru": "спокойной ночи",
+   "pl": "dobranoc",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "おやすみなさい、また明日。",
+     "ruby": "おやすみなさい、また明日[あした]。",
+     "fr": "Bonne nuit, à demain.",
+     "en": "Good night, see you tomorrow.",
+     "es": "Buenas noches, hasta mañana.",
+     "de": "Gute Nacht, bis morgen.",
+     "it": "Buonanotte, a domani.",
+     "ru": "Спокойной ночи, до завтра.",
+     "pl": "Dobranoc, do jutra."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.arigatou",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "ありがとうございます",
+   "fr": "merci",
+   "en": "thank you",
+   "es": "gracias",
+   "de": "danke",
+   "it": "grazie",
+   "ru": "спасибо",
+   "pl": "dziękuję",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "手伝ってくれてありがとうございます。",
+     "ruby": "手伝[てつだ]ってくれてありがとうございます。",
+     "fr": "Merci de m'avoir aidé.",
+     "en": "Thank you for helping me.",
+     "es": "Gracias por ayudarme.",
+     "de": "Danke, dass Sie mir geholfen haben.",
+     "it": "Grazie per avermi aiutato.",
+     "ru": "Спасибо, что помогли мне.",
+     "pl": "Dziękuję, że mi pomogłeś."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.doitashimashite",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "どういたしまして",
+   "fr": "de rien",
+   "en": "you're welcome",
+   "es": "de nada",
+   "de": "gern geschehen",
+   "it": "prego",
+   "ru": "не за что",
+   "pl": "nie ma za co",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "「ありがとうございます。」「どういたしまして。」",
+     "fr": "« Merci. » « De rien. »",
+     "en": "“Thank you.” “You're welcome.”",
+     "es": "«Gracias.» «De nada.»",
+     "de": "„Danke.“ „Gern geschehen.“",
+     "it": "«Grazie.» «Prego.»",
+     "ru": "«Спасибо». «Не за что».",
+     "pl": "„Dziękuję.” „Nie ma za co.”"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.sumimasen",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "すみません",
+   "fr": "excusez-moi, pardon",
+   "en": "excuse me, pardon me",
+   "es": "disculpe, perdón",
+   "de": "Entschuldigung, Verzeihung",
+   "it": "mi scusi, permesso",
+   "ru": "извините, простите",
+   "pl": "przepraszam, proszę wybaczyć",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "すみません、駅はどこですか。",
+     "ruby": "すみません、駅[えき]はどこですか。",
+     "fr": "Excusez-moi, où est la gare ?",
+     "en": "Excuse me, where is the station?",
+     "es": "Disculpe, ¿dónde está la estación?",
+     "de": "Entschuldigung, wo ist der Bahnhof?",
+     "it": "Mi scusi, dov'è la stazione?",
+     "ru": "Извините, где вокзал?",
+     "pl": "Przepraszam, gdzie jest dworzec?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.gomennasai",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "ごめんなさい",
+   "fr": "désolé",
+   "en": "sorry",
+   "es": "lo siento",
+   "de": "es tut mir leid",
+   "it": "mi dispiace",
+   "ru": "простите",
+   "pl": "przepraszam (wyrażenie żalu)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "遅くなってごめんなさい。",
+     "ruby": "遅[おそ]くなってごめんなさい。",
+     "fr": "Désolé d'être en retard.",
+     "en": "Sorry for being late.",
+     "es": "Siento llegar tarde.",
+     "de": "Es tut mir leid, dass ich zu spät bin.",
+     "it": "Mi dispiace di essere in ritardo.",
+     "ru": "Простите, что опоздал.",
+     "pl": "Przepraszam za spóźnienie."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.onegai",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "お願いします",
+   "ruby": "お願[ねが]いします",
+   "fr": "s'il vous plaît (pour demander)",
+   "en": "please (when asking)",
+   "es": "por favor (para pedir)",
+   "de": "bitte (beim Bitten)",
+   "it": "per favore (per chiedere)",
+   "ru": "пожалуйста (при просьбе)",
+   "pl": "proszę (przy prośbie)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "お水をお願いします。",
+     "ruby": "お水[みず]をお願[ねが]いします。",
+     "fr": "De l'eau, s'il vous plaît.",
+     "en": "Water, please.",
+     "es": "Agua, por favor.",
+     "de": "Wasser, bitte.",
+     "it": "Dell'acqua, per favore.",
+     "ru": "Воды, пожалуйста.",
+     "pl": "Poproszę wodę."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.shitsurei",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "失礼します",
+   "ruby": "失礼[しつれい]します",
+   "fr": "excusez-moi (en entrant ou en partant)",
+   "en": "excuse me (when entering or leaving)",
+   "es": "con permiso (al entrar o al salir)",
+   "de": "Entschuldigung (beim Hereinkommen oder Weggehen)",
+   "it": "permesso (entrando o uscendo)",
+   "ru": "извините (при входе или уходе)",
+   "pl": "przepraszam (przy wchodzeniu lub wychodzeniu)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "失礼します、入ってもいいですか。",
+     "ruby": "失礼[しつれい]します、入[はい]ってもいいですか。",
+     "fr": "Excusez-moi, puis-je entrer ?",
+     "en": "Excuse me, may I come in?",
+     "es": "Con permiso, ¿puedo entrar?",
+     "de": "Entschuldigung, darf ich hereinkommen?",
+     "it": "Permesso, posso entrare?",
+     "ru": "Извините, можно войти?",
+     "pl": "Przepraszam, czy mogę wejść?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.itadakimasu",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "いただきます",
+   "fr": "formule dite avant de manger (litt. « je reçois humblement »)",
+   "en": "phrase said before eating (lit. “I humbly receive”)",
+   "es": "fórmula que se dice antes de comer (lit. «recibo humildemente»)",
+   "de": "Formel vor dem Essen (wörtl. „ich empfange demütig“)",
+   "it": "formula detta prima di mangiare (lett. «ricevo con umiltà»)",
+   "ru": "фраза перед едой (букв. «смиренно принимаю»)",
+   "pl": "formuła wypowiadana przed jedzeniem (dosł. „pokornie przyjmuję”)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "「いただきます」と言ってから食べます。",
+     "ruby": "「いただきます」と言[い]ってから食[た]べます。",
+     "fr": "Je dis « itadakimasu », puis je mange.",
+     "en": "I say “itadakimasu”, then I eat.",
+     "es": "Digo «itadakimasu» y luego como.",
+     "de": "Ich sage „itadakimasu“ und esse dann.",
+     "it": "Dico «itadakimasu», poi mangio.",
+     "ru": "Я говорю «itadakimasu», а потом ем.",
+     "pl": "Mówię „itadakimasu”, a potem jem."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.gochisousama",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "ごちそうさまでした",
+   "fr": "merci pour le repas (formule après avoir mangé)",
+   "en": "thank you for the meal (phrase said after eating)",
+   "es": "gracias por la comida (fórmula tras comer)",
+   "de": "danke für das Essen (Formel nach dem Essen)",
+   "it": "grazie per il pasto (formula dopo aver mangiato)",
+   "ru": "спасибо за угощение (фраза после еды)",
+   "pl": "dziękuję za posiłek (formuła po jedzeniu)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "ごちそうさまでした。とてもおいしかったです。",
+     "fr": "Merci pour le repas. C'était très bon.",
+     "en": "Thank you for the meal. It was very delicious.",
+     "es": "Gracias por la comida. Estaba muy rico.",
+     "de": "Danke für das Essen. Es war sehr lecker.",
+     "it": "Grazie per il pasto. Era molto buono.",
+     "ru": "Спасибо за угощение. Было очень вкусно.",
+     "pl": "Dziękuję za posiłek. Było bardzo smaczne."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.hajimemashite",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "はじめまして",
+   "fr": "enchanté (première rencontre)",
+   "en": "nice to meet you (first meeting)",
+   "es": "mucho gusto (primer encuentro)",
+   "de": "freut mich (erste Begegnung)",
+   "it": "piacere (primo incontro)",
+   "ru": "очень приятно (при первой встрече)",
+   "pl": "miło mi (pierwsze spotkanie)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "はじめまして、レオです。",
+     "fr": "Enchanté, je m'appelle Léo.",
+     "en": "Nice to meet you, I'm Léo.",
+     "es": "Mucho gusto, me llamo Léo.",
+     "de": "Freut mich, ich heiße Léo.",
+     "it": "Piacere, mi chiamo Léo.",
+     "ru": "Очень приятно, меня зовут Лео.",
+     "pl": "Miło mi, mam na imię Léo."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.yoroshiku",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "よろしくお願いします",
+   "ruby": "よろしくお願[ねが]いします",
+   "fr": "je compte sur vous, ravi de faire votre connaissance",
+   "en": "please treat me well, pleased to meet you",
+   "es": "cuento con usted, encantado de conocerle",
+   "de": "ich bitte um Ihr Wohlwollen, freut mich, Ihre Bekanntschaft zu machen",
+   "it": "mi raccomando, lieto di fare la sua conoscenza",
+   "ru": "прошу любить и жаловать, рад знакомству",
+   "pl": "proszę o życzliwość, miło mi cię poznać",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "どうぞよろしくお願いします。",
+     "ruby": "どうぞよろしくお願[ねが]いします。",
+     "fr": "Ravi de faire votre connaissance.",
+     "en": "Pleased to meet you.",
+     "es": "Encantado de conocerle.",
+     "de": "Freut mich, Ihre Bekanntschaft zu machen.",
+     "it": "Lieto di fare la sua conoscenza.",
+     "ru": "Рад знакомству.",
+     "pl": "Miło mi cię poznać."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.ogenki",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "お元気ですか",
+   "ruby": "お元気[げんき]ですか",
+   "fr": "comment allez-vous ?",
+   "en": "how are you?",
+   "es": "¿cómo está?",
+   "de": "wie geht es Ihnen?",
+   "it": "come sta?",
+   "ru": "как поживаете?",
+   "pl": "jak się pan miewa?",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "お元気ですか。はい、元気です。",
+     "ruby": "お元気[げんき]ですか。はい、元気[げんき]です。",
+     "fr": "Vous allez bien ? Oui, je vais bien.",
+     "en": "How are you? I'm fine.",
+     "es": "¿Está bien? Sí, estoy bien.",
+     "de": "Wie geht es Ihnen? Gut, mir geht es gut.",
+     "it": "Come sta? Sì, sto bene.",
+     "ru": "Как поживаете? Хорошо, спасибо.",
+     "pl": "Jak się pan miewa? Dobrze, dziękuję."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.wakarimashita",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "わかりました",
+   "fr": "j'ai compris, d'accord",
+   "en": "I understand, okay",
+   "es": "entendido, de acuerdo",
+   "de": "verstanden, in Ordnung",
+   "it": "ho capito, d'accordo",
+   "ru": "я понял, хорошо",
+   "pl": "rozumiem, dobrze",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "先生、わかりました。",
+     "ruby": "先生[せんせい]、わかりました。",
+     "fr": "Professeur, j'ai compris.",
+     "en": "Teacher, I understand.",
+     "es": "Profesor, entendido.",
+     "de": "Herr Lehrer, ich habe verstanden.",
+     "it": "Professore, ho capito.",
+     "ru": "Учитель, я понял.",
+     "pl": "Panie profesorze, zrozumiałem."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.wakarimasen",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "わかりません",
+   "fr": "je ne comprends pas, je ne sais pas",
+   "en": "I don't understand, I don't know",
+   "es": "no entiendo, no sé",
+   "de": "ich verstehe nicht, ich weiß nicht",
+   "it": "non capisco, non so",
+   "ru": "я не понимаю, я не знаю",
+   "pl": "nie rozumiem, nie wiem",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "すみません、わかりません。",
+     "fr": "Excusez-moi, je ne comprends pas.",
+     "en": "Excuse me, I don't understand.",
+     "es": "Disculpe, no entiendo.",
+     "de": "Entschuldigung, ich verstehe nicht.",
+     "it": "Mi scusi, non capisco.",
+     "ru": "Извините, я не понимаю.",
+     "pl": "Przepraszam, nie rozumiem."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.salutations.mata",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "じゃあ、またね",
+   "fr": "à la prochaine, salut (entre amis)",
+   "en": "see you later, bye (between friends)",
+   "es": "hasta la próxima, chao (entre amigos)",
+   "de": "bis bald, tschüss (unter Freunden)",
+   "it": "a presto, ciao (tra amici)",
+   "ru": "до встречи, пока (между друзьями)",
+   "pl": "do zobaczenia, cześć (między przyjaciółmi)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "じゃあ、またね。",
+     "fr": "Allez, à la prochaine !",
+     "en": "Well then, see you later!",
+     "es": "¡Bueno, hasta la próxima!",
+     "de": "Also dann, bis bald!",
+     "it": "Dai, a presto!",
+     "ru": "Ну, до встречи!",
+     "pl": "No to do zobaczenia!"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.salutations.hai",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "はい",
+   "fr": "oui",
+   "en": "yes",
+   "es": "sí",
+   "de": "ja",
+   "it": "sì",
+   "ru": "да",
+   "pl": "tak",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "interjection",
+   "examples": [
+    {
+     "text": "はい、学生です。",
+     "ruby": "はい、学生[がくせい]です。",
+     "fr": "Oui, je suis étudiant.",
+     "en": "Yes, I am a student.",
+     "es": "Sí, soy estudiante.",
+     "de": "Ja, ich bin Student.",
+     "it": "Sì, sono studente.",
+     "ru": "Да, я студент.",
+     "pl": "Tak, jestem studentem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.salutations.iie",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "いいえ",
+   "fr": "non",
+   "en": "no",
+   "es": "no",
+   "de": "nein",
+   "it": "no",
+   "ru": "нет",
+   "pl": "nie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "interjection",
+   "examples": [
+    {
+     "text": "いいえ、先生ではありません。",
+     "ruby": "いいえ、先生[せんせい]ではありません。",
+     "fr": "Non, je ne suis pas professeur.",
+     "en": "No, I am not a teacher.",
+     "es": "No, no soy profesor.",
+     "de": "Nein, ich bin kein Lehrer.",
+     "it": "No, non sono professore.",
+     "ru": "Нет, я не преподаватель.",
+     "pl": "Nie, nie jestem nauczycielem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.salutations.genki",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "元気",
+   "ruby": "元気[げんき]",
+   "fr": "en forme, en bonne santé",
+   "en": "well, healthy",
+   "es": "con buena salud, en forma",
+   "de": "munter, gesund",
+   "it": "in forma, in buona salute",
+   "ru": "бодрый, здоровый",
+   "pl": "w dobrej formie, zdrowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "今日は元気です。",
+     "ruby": "今日[きょう]は元気[げんき]です。",
+     "fr": "Aujourd'hui, je suis en forme.",
+     "en": "Today, I am doing well.",
+     "es": "Hoy estoy bien de salud.",
+     "de": "Heute bin ich munter.",
+     "it": "Oggi sono in forma.",
+     "ru": "Сегодня я бодр.",
+     "pl": "Dzisiaj jestem w dobrej formie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.salutations.daijoubu",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "大丈夫",
+   "ruby": "大丈夫[だいじょうぶ]",
+   "fr": "ça va, pas de problème",
+   "en": "it's okay, no problem",
+   "es": "está bien, no hay problema",
+   "de": "in Ordnung, kein Problem",
+   "it": "va bene, nessun problema",
+   "ru": "всё в порядке, ничего страшного",
+   "pl": "w porządku, bez problemu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "大丈夫ですか。はい、大丈夫です。",
+     "ruby": "大丈夫[だいじょうぶ]ですか。はい、大丈夫[だいじょうぶ]です。",
+     "fr": "Ça va ? Oui, ça va.",
+     "en": "Are you okay? Yes, I'm okay.",
+     "es": "¿Está bien? Sí, está bien.",
+     "de": "Geht es? Ja, es geht.",
+     "it": "Va tutto bene? Sì, va tutto bene.",
+     "ru": "Всё в порядке? Да, всё в порядке.",
+     "pl": "Wszystko w porządku? Tak, w porządku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.salutations.watashi",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "私",
+   "ruby": "私[わたし]",
+   "fr": "je, moi",
+   "en": "I, me",
+   "es": "yo",
+   "de": "ich",
+   "it": "io",
+   "ru": "я",
+   "pl": "ja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "pronom",
+   "examples": [
+    {
+     "text": "私はフランス人です。",
+     "ruby": "私[わたし]はフランス人[じん]です。",
+     "fr": "Je suis français.",
+     "en": "I am French.",
+     "es": "Soy francés.",
+     "de": "Ich bin Franzose.",
+     "it": "Sono francese.",
+     "ru": "Я француз.",
+     "pl": "Jestem Francuzem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.salutations.anata",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "あなた",
+   "fr": "tu, vous (souvent évité : on préfère le nom + san)",
+   "en": "you (often avoided: people prefer name + san)",
+   "es": "tú, usted (a menudo se evita: se prefiere el nombre + san)",
+   "de": "du, Sie (oft vermieden: man bevorzugt den Namen mit Anrede)",
+   "it": "tu, lei (spesso evitato: si preferisce il nome + san)",
+   "ru": "ты, вы (часто избегают: предпочитают имя + сан)",
+   "pl": "ty, pan/pani (często unika się tego słowa: woli się nazwisko + san)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "pronom",
+   "examples": [
+    {
+     "text": "あなたは学生ですか。",
+     "ruby": "あなたは学生[がくせい]ですか。",
+     "fr": "Êtes-vous étudiant ?",
+     "en": "Are you a student?",
+     "es": "¿Es usted estudiante?",
+     "de": "Sind Sie Student?",
+     "it": "È studente?",
+     "ru": "Вы студент?",
+     "pl": "Czy jesteś studentem?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.salutations.namae",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "名前",
+   "ruby": "名前[なまえ]",
+   "fr": "nom, prénom",
+   "en": "name, first name",
+   "es": "nombre",
+   "de": "Name, Vorname",
+   "it": "nome, cognome",
+   "ru": "имя, фамилия",
+   "pl": "imię, nazwisko",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お名前は何ですか。",
+     "ruby": "お名前[なまえ]は何[なん]ですか。",
+     "fr": "Quel est votre nom ?",
+     "en": "What is your name?",
+     "es": "¿Cuál es su nombre?",
+     "de": "Wie ist Ihr Name?",
+     "it": "Come si chiama?",
+     "ru": "Как вас зовут?",
+     "pl": "Jak się pan nazywa?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.salutations.sensei",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "先生",
+   "ruby": "先生[せんせい]",
+   "fr": "professeur, maître",
+   "en": "teacher, master",
+   "es": "profesor, maestro",
+   "de": "Lehrer, Meister",
+   "it": "professore, maestro",
+   "ru": "учитель, преподаватель",
+   "pl": "nauczyciel, mistrz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "田中さんは先生です。",
+     "ruby": "田中[たなか]さんは先生[せんせい]です。",
+     "fr": "Monsieur Tanaka est professeur.",
+     "en": "Mr. Tanaka is a teacher.",
+     "es": "El señor Tanaka es profesor.",
+     "de": "Herr Tanaka ist Lehrer.",
+     "it": "Il signor Tanaka è professore.",
+     "ru": "Танака-сан — преподаватель.",
+     "pl": "Pan Tanaka jest nauczycielem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.salutations.gakusei",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "学生",
+   "ruby": "学生[がくせい]",
+   "fr": "étudiant",
+   "en": "student",
+   "es": "estudiante",
+   "de": "Student",
+   "it": "studente",
+   "ru": "студент",
+   "pl": "student",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私は学生です。",
+     "ruby": "私[わたし]は学生[がくせい]です。",
+     "fr": "Je suis étudiant.",
+     "en": "I am a student.",
+     "es": "Soy estudiante.",
+     "de": "Ich bin Student.",
+     "it": "Sono studente.",
+     "ru": "Я студент.",
+     "pl": "Jestem studentem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.salutations.tomodachi",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "友達",
+   "ruby": "友達[ともだち]",
+   "fr": "ami, camarade",
+   "en": "friend, classmate",
+   "es": "amigo, compañero",
+   "de": "Freund, Kamerad",
+   "it": "amico, compagno",
+   "ru": "друг, товарищ",
+   "pl": "przyjaciel, kolega",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "友達と話します。",
+     "ruby": "友達[ともだち]と話[はな]します。",
+     "fr": "Je parle avec un ami.",
+     "en": "I talk with a friend.",
+     "es": "Hablo con un amigo.",
+     "de": "Ich unterhalte mich mit einem Freund.",
+     "it": "Parlo con un amico.",
+     "ru": "Я разговариваю с другом.",
+     "pl": "Rozmawiam z przyjacielem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.salutations.nihon",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "日本",
+   "ruby": "日本[にほん]",
+   "fr": "Japon",
+   "en": "Japan",
+   "es": "Japón",
+   "de": "Japan",
+   "it": "Giappone",
+   "ru": "Япония",
+   "pl": "Japonia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本に住んでいます。",
+     "ruby": "日本[にほん]に住[す]んでいます。",
+     "fr": "J'habite au Japon.",
+     "en": "I live in Japan.",
+     "es": "Vivo en Japón.",
+     "de": "Ich wohne in Japan.",
+     "it": "Abito in Giappone.",
+     "ru": "Я живу в Японии.",
+     "pl": "Mieszkam w Japonii."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.salutations.nihongo",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "日本語",
+   "ruby": "日本語[にほんご]",
+   "fr": "japonais (la langue)",
+   "en": "Japanese (the language)",
+   "es": "japonés (la lengua)",
+   "de": "Japanisch (die Sprache)",
+   "it": "giapponese (la lingua)",
+   "ru": "японский язык",
+   "pl": "japoński (język)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本語を勉強しています。",
+     "ruby": "日本語[にほんご]を勉強[べんきょう]しています。",
+     "fr": "J'étudie le japonais.",
+     "en": "I am studying Japanese.",
+     "es": "Estudio japonés.",
+     "de": "Ich lerne Japanisch.",
+     "it": "Studio giapponese.",
+     "ru": "Я изучаю японский язык.",
+     "pl": "Uczę się japońskiego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.salutations.furansu",
+   "level": "A1",
+   "tags": [
+    "theme:salutations"
+   ],
+   "text": "フランス",
+   "fr": "France",
+   "en": "France",
+   "es": "Francia",
+   "de": "Frankreich",
+   "it": "Francia",
+   "ru": "Франция",
+   "pl": "Francja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "フランスから来ました。",
+     "ruby": "フランスから来[き]ました。",
+     "fr": "Je viens de France.",
+     "en": "I come from France.",
+     "es": "Vengo de Francia.",
+     "de": "Ich komme aus Frankreich.",
+     "it": "Vengo dalla Francia.",
+     "ru": "Я приехал из Франции.",
+     "pl": "Pochodzę z Francji."
+    }
+   ]
+  }
+ ]
 }

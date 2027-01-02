@@ -1,1014 +1,1554 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.c2.litterature-classique-et-moderne",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Littérature classique et moderne",
-      "en": "Classical and modern literature"
-    },
-    "level": "C2",
-    "tags": [
-      "theme:litterature-classique-et-moderne"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées C2 (japonais standard). C2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.c2.litterature-classique-et-moderne",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Littérature classique et moderne",
+   "en": "Classical and modern literature"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.shishousetsu",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "私小説",
-      "ruby": "私小説[ししょうせつ]",
-      "fr": "roman autobiographique, « roman du moi »",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "私小説は、作者自身の生活体験をもとに書かれる小説です。",
-          "ruby": "私小説[ししょうせつ]は、作者自身[さくしゃじしん]の生活体験[せいかつたいけん]をもとに書[か]かれる小説[しょうせつ]です。",
-          "fr": "Le « roman du moi » s'écrit à partir de l'expérience vécue de l'auteur lui-même."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.tanbishugi",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "耽美主義",
-      "ruby": "耽美主義[たんびしゅぎ]",
-      "fr": "esthétisme (courant littéraire)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "谷崎潤一郎の初期の作品は、耽美主義の代表とされます。",
-          "ruby": "谷崎潤一郎[たにざきじゅんいちろう]の初期[しょき]の作品[さくひん]は、耽美主義[たんびしゅぎ]の代表[だいひょう]とされます。",
-          "fr": "Les premières œuvres de Tanizaki Junichirō passent pour emblématiques de l'esthétisme."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.genbunitchi",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "言文一致",
-      "ruby": "言文一致[げんぶんいっち]",
-      "fr": "rapprochement de la langue écrite et de la langue parlée (Meiji)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "明治の作家たちは、言文一致の新しい文体を模索しました。",
-          "ruby": "明治[めいじ]の作家[さっか]たちは、言文一致[げんぶんいっち]の新[あたら]しい文体[ぶんたい]を模索[もさく]しました。",
-          "fr": "Les écrivains de Meiji ont cherché un style nouveau qui rapproche l'écrit de l'oral."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.gunkimonogatari",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "軍記物語",
-      "ruby": "軍記物語[ぐんきものがたり]",
-      "fr": "récit épique de guerre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "「平家物語」は、軍記物語の傑作とされています。",
-          "ruby": "「平家物語[へいけものがたり]」は、軍記物語[ぐんきものがたり]の傑作[けっさく]とされています。",
-          "fr": "Le « Dit des Heike » est considéré comme un chef-d'œuvre du récit de guerre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.setsuwa",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "説話",
-      "ruby": "説話[せつわ]",
-      "fr": "conte édifiant, récit traditionnel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "芥川龍之介は、古い説話を題材に「羅生門」を書きました。",
-          "ruby": "芥川龍之介[あくたがわりゅうのすけ]は、古[ふる]い説話[せつわ]を題材[だいざい]に「羅生門[らしょうもん]」を書[か]きました。",
-          "fr": "Akutagawa Ryūnosuke a écrit « Rashōmon » en s'inspirant de récits anciens."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.makurakotoba",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "枕詞",
-      "ruby": "枕詞[まくらことば]",
-      "fr": "épithète figée (poésie classique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "「ひさかたの」は、「光」や「空」などにかかる枕詞です。",
-          "ruby": "「ひさかたの」は、「光[ひかり]」や「空[そら]」などにかかる枕詞[まくらことば]です。",
-          "fr": "« Hisakata no » est une épithète figée qui précède des mots comme « lumière » ou « ciel »."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.kakekotoba",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "掛詞",
-      "ruby": "掛詞[かけことば]",
-      "fr": "mot à double sens (poésie classique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "和歌では、「松」と「待つ」を重ねる掛詞がよく使われます。",
-          "ruby": "和歌[わか]では、「松[まつ]」と「待[ま]つ」を重[かさ]ねる掛詞[かけことば]がよく使[つか]われます。",
-          "fr": "Dans la poésie classique, on joue souvent sur l'homophonie entre « pin » et « attendre »."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.honkadori",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "本歌取り",
-      "ruby": "本歌取[ほんかど]り",
-      "fr": "reprise allusive d'un poème ancien",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "本歌取りは、有名な古歌の一部を取り入れて新しい歌を詠む技法です。",
-          "ruby": "本歌取[ほんかど]りは、有名[ゆうめい]な古歌[こか]の一部[いちぶ]を取[と]り入[い]れて新[あたら]しい歌[うた]を詠[よ]む技法[ぎほう]です。",
-          "fr": "La reprise allusive consiste à composer un nouveau poème en y intégrant un fragment d'un poème ancien célèbre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.saijiki",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "歳時記",
-      "ruby": "歳時記[さいじき]",
-      "fr": "répertoire des mots de saison (haïku)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "俳句を作る時は、いつも歳時記を手元に置いています。",
-          "ruby": "俳句[はいく]を作[つく]る時[とき]は、いつも歳時記[さいじき]を手元[てもと]に置[お]いています。",
-          "fr": "Quand je compose des haïkus, j'ai toujours sous la main un répertoire des mots de saison."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.renga",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "連歌",
-      "ruby": "連歌[れんが]",
-      "fr": "poésie en chaîne, vers liés",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "連歌では、複数の人が句を次々につなげていきます。",
-          "ruby": "連歌[れんが]では、複数[ふくすう]の人[ひと]が句[く]を次々[つぎつぎ]につなげていきます。",
-          "fr": "Dans la poésie en chaîne, plusieurs personnes enchaînent les vers à tour de rôle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.utamakura",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "歌枕",
-      "ruby": "歌枕[うたまくら]",
-      "fr": "lieu célébré par la poésie classique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "松島は、古くから歌枕として知られています。",
-          "ruby": "松島[まつしま]は、古[ふる]くから歌枕[うたまくら]として知[し]られています。",
-          "fr": "Matsushima est depuis longtemps un lieu célébré par les poètes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.jiseinoku",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "辞世の句",
-      "ruby": "辞世[じせい]の句[く]",
-      "fr": "poème d'adieu (avant la mort)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "死を前にした武将は、辞世の句を残しました。",
-          "ruby": "死[し]を前[まえ]にした武将[ぶしょう]は、辞世[じせい]の句[く]を残[のこ]しました。",
-          "fr": "Face à la mort, le chef de guerre a laissé un poème d'adieu."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.litterature-classique-et-moderne.mononoahare",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "もののあはれ",
-      "fr": "émotion poignante devant l'éphémère des choses",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "本居宣長は、「源氏物語」の本質をもののあはれに見ました。",
-          "ruby": "本居宣長[もとおりのりなが]は、「源氏物語[げんじものがたり]」の本質[ほんしつ]をもののあはれに見[み]ました。",
-          "fr": "Motoori Norinaga voyait l'essence du « Dit du Genji » dans l'émotion poignante que font naître les choses."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.kotodama",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "言霊",
-      "ruby": "言霊[ことだま]",
-      "fr": "pouvoir spirituel des mots",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昔の人は言霊を信じ、不吉な言葉を避けました。",
-          "ruby": "昔[むかし]の人[ひと]は言霊[ことだま]を信[しん]じ、不吉[ふきつ]な言葉[ことば]を避[さ]けました。",
-          "fr": "Les anciens croyaient au pouvoir spirituel des mots et évitaient les paroles de mauvais augure."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.kakarimusubi",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "係り結び",
-      "ruby": "係[かか]り結[むす]び",
-      "fr": "accord entre particule et forme finale (grammaire classique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "古文の係り結びでは、助詞に応じて文末の形が変わります。",
-          "ruby": "古文[こぶん]の係[かか]り結[むす]びでは、助詞[じょし]に応[おう]じて文末[ぶんまつ]の形[かたち]が変[か]わります。",
-          "fr": "Dans cet accord du japonais classique entre particule et forme finale, la fin de la phrase change selon la particule employée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.bungotai",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "文語体",
-      "ruby": "文語体[ぶんごたい]",
-      "fr": "style classique, langue littéraire ancienne",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "森鴎外の「舞姫」は、格調高い文語体で書かれています。",
-          "ruby": "森鴎外[もりおうがい]の「舞姫[まいひめ]」は、格調高[かくちょうたか]い文語体[ぶんごたい]で書[か]かれています。",
-          "fr": "« La Danseuse » de Mori Ōgai est écrite dans une langue classique d'une grande élégance."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.inbun",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "韻文",
-      "ruby": "韻文[いんぶん]",
-      "fr": "vers, texte versifié",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "俳句も短歌も、韻文の一種です。",
-          "ruby": "俳句[はいく]も短歌[たんか]も、韻文[いんぶん]の一種[いっしゅ]です。",
-          "fr": "Le haïku comme le tanka sont des formes de poésie versifiée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.sanbun",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "散文",
-      "ruby": "散文[さんぶん]",
-      "fr": "prose",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼の散文には、詩のようなリズムがあります。",
-          "ruby": "彼[かれ]の散文[さんぶん]には、詩[し]のようなリズムがあります。",
-          "fr": "Sa prose a un rythme de poème."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.inyu",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "隠喩",
-      "ruby": "隠喩[いんゆ]",
-      "fr": "métaphore",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "「人生は旅だ」という表現は、隠喩の一例です。",
-          "ruby": "「人生[じんせい]は旅[たび]だ」という表現[ひょうげん]は、隠喩[いんゆ]の一例[いちれい]です。",
-          "fr": "L'expression « la vie est un voyage » est un exemple de métaphore."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.chokuyu",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "直喩",
-      "ruby": "直喩[ちょくゆ]",
-      "fr": "comparaison (figure de style)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "「雪のように白い」といった言い方を、直喩と呼びます。",
-          "ruby": "「雪[ゆき]のように白[しろ]い」といった言[い]い方[かた]を、直喩[ちょくゆ]と呼[よ]びます。",
-          "fr": "Les tournures du type « blanc comme neige » sont appelées des comparaisons."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.touchihou",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "倒置法",
-      "ruby": "倒置法[とうちほう]",
-      "fr": "inversion (procédé stylistique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "「見たよ、あの映画を」は、倒置法を使った文です。",
-          "ruby": "「見[み]たよ、あの映画[えいが]を」は、倒置法[とうちほう]を使[つか]った文[ぶん]です。",
-          "fr": "« Je l'ai vu, ce film » est une phrase qui recourt à l'inversion."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.taigendome",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "体言止め",
-      "ruby": "体言止[たいげんど]め",
-      "fr": "phrase ou vers terminé par un nom",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "体言止めを使うと、文に余韻が生まれます。",
-          "ruby": "体言止[たいげんど]めを使[つか]うと、文[ぶん]に余韻[よいん]が生[う]まれます。",
-          "fr": "Terminer une phrase par un nom lui donne une résonance particulière."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.gunzougeki",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "群像劇",
-      "ruby": "群像劇[ぐんぞうげき]",
-      "fr": "récit choral",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この映画は、一つのホテルを舞台にした群像劇です。",
-          "ruby": "この映画[えいが]は、一[ひと]つのホテルを舞台[ぶたい]にした群像劇[ぐんぞうげき]です。",
-          "fr": "Ce film est un récit choral qui se déroule dans un hôtel."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.jojouteki",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "抒情的",
-      "ruby": "抒情的[じょじょうてき]",
-      "fr": "lyrique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "彼女は故郷の風景を抒情的に描きました。",
-          "ruby": "彼女[かのじょ]は故郷[こきょう]の風景[ふうけい]を抒情的[じょじょうてき]に描[えが]きました。",
-          "fr": "Elle a dépeint avec lyrisme les paysages de son pays natal."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.shugyoku",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "珠玉",
-      "ruby": "珠玉[しゅぎょく]",
-      "fr": "joyau, perle (d'œuvres)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "巨匠が晩年に残した珠玉の短編集です。",
-          "ruby": "巨匠[きょしょう]が晩年[ばんねん]に残[のこ]した珠玉[しゅぎょく]の短編集[たんぺんしゅう]です。",
-          "fr": "C'est un recueil de nouvelles, véritables joyaux légués par le maître au soir de sa vie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.ryuurei",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "流麗",
-      "ruby": "流麗[りゅうれい]",
-      "fr": "élégant et fluide (style, écriture)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "流麗な文章に引き込まれて、一気に読み終えました。",
-          "ruby": "流麗[りゅうれい]な文章[ぶんしょう]に引[ひ]き込[こ]まれて、一気[いっき]に読[よ]み終[お]えました。",
-          "fr": "Emporté par l'élégante fluidité du style, je l'ai lu d'une traite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.dakkousuru",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "脱稿する",
-      "ruby": "脱稿[だっこう]する",
-      "fr": "achever un manuscrit",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "三年がかりの長編小説を、ようやく脱稿しました。",
-          "ruby": "三年[さんねん]がかりの長編小説[ちょうへんしょうせつ]を、ようやく脱稿[だっこう]しました。",
-          "fr": "J'ai enfin achevé le manuscrit d'un long roman qui m'a pris trois ans."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.kakuhitsusuru",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "擱筆する",
-      "ruby": "擱筆[かくひつ]する",
-      "fr": "poser la plume, conclure un écrit (très soutenu)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "読者への感謝を述べて、ここで擱筆します。",
-          "ruby": "読者[どくしゃ]への感謝[かんしゃ]を述[の]べて、ここで擱筆[かくひつ]します。",
-          "fr": "C'est sur ces remerciements au lecteur que je pose la plume."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.joushisuru",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "上梓する",
-      "ruby": "上梓[じょうし]する",
-      "fr": "publier (un livre, soutenu)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "教授は退官を機に、長年の研究をまとめた本を上梓しました。",
-          "ruby": "教授[きょうじゅ]は退官[たいかん]を機[き]に、長年[ながねん]の研究[けんきゅう]をまとめた本[ほん]を上梓[じょうし]しました。",
-          "fr": "À l'occasion de son départ à la retraite, le professeur a publié un livre réunissant des années de recherches."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.yousetsusuru",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "夭折する",
-      "ruby": "夭折[ようせつ]する",
-      "fr": "mourir prématurément (soutenu)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "樋口一葉は、二十四歳の若さで夭折しました。",
-          "ruby": "樋口一葉[ひぐちいちよう]は、二十四歳[にじゅうよんさい]の若[わか]さで夭折[ようせつ]しました。",
-          "fr": "Higuchi Ichiyō est morte prématurément, à vingt-quatre ans."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.bundan",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "文壇",
-      "ruby": "文壇[ぶんだん]",
-      "fr": "monde des lettres, milieux littéraires",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼は最初の小説で、文壇に衝撃を与えました。",
-          "ruby": "彼[かれ]は最初[さいしょ]の小説[しょうせつ]で、文壇[ぶんだん]に衝撃[しょうげき]を与[あた]えました。",
-          "fr": "Dès son premier roman, il a fait sensation dans le monde des lettres."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.hitchi",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "筆致",
-      "ruby": "筆致[ひっち]",
-      "fr": "style, touche (d'un auteur, d'un peintre)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "作者は淡々とした筆致で、戦争の悲惨さを伝えています。",
-          "ruby": "作者[さくしゃ]は淡々[たんたん]とした筆致[ひっち]で、戦争[せんそう]の悲惨[ひさん]さを伝[つた]えています。",
-          "fr": "C'est d'une plume sobre que l'auteur rend toute l'horreur de la guerre."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.litterature-classique-et-moderne.jinkounikaishasuru",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "人口に膾炙する",
-      "ruby": "人口[じんこう]に膾炙[かいしゃ]する",
-      "fr": "être sur toutes les lèvres, être universellement connu (soutenu)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "芭蕉の句には、広く人口に膾炙したものが少なくありません。",
-          "ruby": "芭蕉[ばしょう]の句[く]には、広[ひろ]く人口[じんこう]に膾炙[かいしゃ]したものが少[すく]なくありません。",
-          "fr": "Bon nombre de haïkus de Bashō sont sur toutes les lèvres."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.litterature-classique-et-moderne.kankotsudattai",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "換骨奪胎",
-      "ruby": "換骨奪胎[かんこつだったい]",
-      "fr": "adaptation originale d'une œuvre antérieure",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "この戯曲は、ギリシャ悲劇を換骨奪胎した作品です。",
-          "ruby": "この戯曲[ぎきょく]は、ギリシャ悲劇[ひげき]を換骨奪胎[かんこつだったい]した作品[さくひん]です。",
-          "fr": "Cette pièce est une réinvention originale d'une tragédie grecque."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.hyousetsusuru",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "剽窃する",
-      "ruby": "剽窃[ひょうせつ]する",
-      "fr": "plagier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "他人の論文を剽窃したことが発覚し、学位を取り消されました。",
-          "ruby": "他人[たにん]の論文[ろんぶん]を剽窃[ひょうせつ]したことが発覚[はっかく]し、学位[がくい]を取[と]り消[け]されました。",
-          "fr": "On a découvert qu'il avait plagié la thèse d'un autre, et son diplôme lui a été retiré."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.honansuru",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "翻案する",
-      "ruby": "翻案[ほんあん]する",
-      "fr": "adapter (une œuvre)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "黒澤明は、「マクベス」を翻案して「蜘蛛巣城」を撮りました。",
-          "ruby": "黒澤明[くろさわあきら]は、「マクベス」を翻案[ほんあん]して「蜘蛛巣城[くものすじょう]」を撮[と]りました。",
-          "fr": "Kurosawa Akira a adapté « Macbeth » pour tourner « Le Château de l'araignée »."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.shahon",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "写本",
-      "ruby": "写本[しゃほん]",
-      "fr": "manuscrit copié à la main",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "「源氏物語」の原本は失われ、写本だけが残っています。",
-          "ruby": "「源氏物語[げんじものがたり]」の原本[げんぽん]は失[うしな]われ、写本[しゃほん]だけが残[のこ]っています。",
-          "fr": "L'original du « Dit du Genji » est perdu ; seules des copies manuscrites subsistent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.soutei",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "装丁",
-      "ruby": "装丁[そうてい]",
-      "fr": "reliure, conception de la couverture",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "美しい装丁に惹かれて、思わずその本を手に取りました。",
-          "ruby": "美[うつく]しい装丁[そうてい]に惹[ひ]かれて、思[おも]わずその本[ほん]を手[て]に取[と]りました。",
-          "fr": "Séduit par sa belle couverture, j'ai pris ce livre en main sans réfléchir."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.litterature-classique-et-moderne.yomibitoshirazu",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "読み人知らず",
-      "ruby": "読[よ]み人知[びとし]らず",
-      "fr": "auteur anonyme (d'un poème)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "「古今和歌集」には、読み人知らずの歌が数多く収められています。",
-          "ruby": "「古今和歌集[こきんわかしゅう]」には、読[よ]み人知[びとし]らずの歌[うた]が数多[かずおお]く収[おさ]められています。",
-          "fr": "Le « Kokin wakashū » contient de très nombreux poèmes anonymes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.ouse",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "逢瀬",
-      "ruby": "逢瀬[おうせ]",
-      "fr": "rendez-vous amoureux (littéraire)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "二人は人目を忍んで逢瀬を重ねました。",
-          "ruby": "二人[ふたり]は人目[ひとめ]を忍[しの]んで逢瀬[おうせ]を重[かさ]ねました。",
-          "fr": "Les deux amants ont multiplié les rendez-vous secrets."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.semishigure",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "蝉時雨",
-      "ruby": "蝉時雨[せみしぐれ]",
-      "fr": "concert assourdissant des cigales",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "蝉時雨の降り注ぐ山道を、一人で歩きました。",
-          "ruby": "蝉時雨[せみしぐれ]の降[ふ]り注[そそ]ぐ山道[やまみち]を、一人[ひとり]で歩[ある]きました。",
-          "fr": "J'ai marché seul sur un sentier de montagne, sous une pluie de chants de cigales."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.utakata",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "うたかた",
-      "fr": "écume, chose éphémère (littéraire)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "権力者の栄華も、うたかたの夢に過ぎませんでした。",
-          "ruby": "権力者[けんりょくしゃ]の栄華[えいが]も、うたかたの夢[ゆめ]に過[す]ぎませんでした。",
-          "fr": "Les splendeurs du puissant n'étaient qu'un songe éphémère."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.ikou",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "遺稿",
-      "ruby": "遺稿[いこう]",
-      "fr": "manuscrit posthume",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "作家の死後、書斎から未発表の遺稿が見つかりました。",
-          "ruby": "作家[さっか]の死後[しご]、書斎[しょさい]から未発表[みはっぴょう]の遺稿[いこう]が見[み]つかりました。",
-          "fr": "Après la mort de l'écrivain, un manuscrit inédit a été retrouvé dans son bureau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.teikeishi",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "定型詩",
-      "ruby": "定型詩[ていけいし]",
-      "fr": "poème à forme fixe",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ソネットは、十四行から成る定型詩です。",
-          "ruby": "ソネットは、十四行[じゅうよんぎょう]から成[な]る定型詩[ていけいし]です。",
-          "fr": "Le sonnet est un poème à forme fixe de quatorze vers."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-classique-et-moderne.banka",
-      "level": "C2",
-      "tags": [
-        "theme:litterature-classique-et-moderne"
-      ],
-      "text": "挽歌",
-      "ruby": "挽歌[ばんか]",
-      "fr": "chant funèbre, élégie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "柿本人麻呂は、亡き妻を悼む挽歌を詠みました。",
-          "ruby": "柿本人麻呂[かきのもとのひとまろ]は、亡[な]き妻[つま]を悼[いた]む挽歌[ばんか]を詠[よ]みました。",
-          "fr": "Kakinomoto no Hitomaro a composé une élégie pleurant sa défunte épouse."
-        }
-      ]
-    }
+  "level": "C2",
+  "tags": [
+   "theme:litterature-classique-et-moderne"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées C2 (japonais standard). C2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.shishousetsu",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "私小説",
+   "ruby": "私小説[ししょうせつ]",
+   "fr": "roman autobiographique, « roman du moi »",
+   "en": "autobiographical novel, “I-novel”",
+   "es": "novela autobiográfica, «novela del yo»",
+   "de": "autobiografischer Roman, „Ich-Roman“",
+   "it": "romanzo autobiografico, «romanzo dell'io»",
+   "ru": "автобиографический роман, «роман о себе»",
+   "pl": "powieść autobiograficzna, „powieść o sobie”",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私小説は、作者自身の生活体験をもとに書かれる小説です。",
+     "ruby": "私小説[ししょうせつ]は、作者自身[さくしゃじしん]の生活体験[せいかつたいけん]をもとに書[か]かれる小説[しょうせつ]です。",
+     "fr": "Le « roman du moi » s'écrit à partir de l'expérience vécue de l'auteur lui-même.",
+     "en": "The “I-novel” is a novel written from the author's own lived experience.",
+     "es": "La «novela del yo» se escribe a partir de la experiencia vivida del propio autor.",
+     "de": "Der „Ich-Roman“ wird auf der Grundlage der eigenen Lebenserfahrung des Autors geschrieben.",
+     "it": "Il «romanzo dell'io» è scritto a partire dall'esperienza vissuta dall'autore stesso.",
+     "ru": "«Роман о себе» пишется на основе собственного жизненного опыта автора.",
+     "pl": "„Powieść o sobie” powstaje na podstawie osobistych doświadczeń autora."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.tanbishugi",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "耽美主義",
+   "ruby": "耽美主義[たんびしゅぎ]",
+   "fr": "esthétisme (courant littéraire)",
+   "en": "aestheticism (literary movement)",
+   "es": "esteticismo (corriente literaria)",
+   "de": "Ästhetizismus (literarische Strömung)",
+   "it": "estetismo (corrente letteraria)",
+   "ru": "эстетизм (литературное течение)",
+   "pl": "estetyzm (nurt literacki)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "谷崎潤一郎の初期の作品は、耽美主義の代表とされます。",
+     "ruby": "谷崎潤一郎[たにざきじゅんいちろう]の初期[しょき]の作品[さくひん]は、耽美主義[たんびしゅぎ]の代表[だいひょう]とされます。",
+     "fr": "Les premières œuvres de Tanizaki Junichirō passent pour emblématiques de l'esthétisme.",
+     "en": "The early works of Tanizaki Junichirō are considered representative of aestheticism.",
+     "es": "Las primeras obras de Tanizaki Junichirō se consideran emblemáticas del esteticismo.",
+     "de": "Die frühen Werke von Tanizaki Jun’ichirō gelten als Inbegriff des Ästhetizismus.",
+     "it": "Le prime opere di Tanizaki Junichirō sono considerate emblematiche dell'estetismo.",
+     "ru": "Ранние произведения Танидзаки Дзюнъитиро считаются образцом эстетизма.",
+     "pl": "Wczesne utwory Tanizakiego Jun’ichirō uchodzą za reprezentatywne dla estetyzmu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.genbunitchi",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "言文一致",
+   "ruby": "言文一致[げんぶんいっち]",
+   "fr": "rapprochement de la langue écrite et de la langue parlée (Meiji)",
+   "en": "unification of written and spoken language (Meiji)",
+   "es": "acercamiento de la lengua escrita y la hablada (Meiji)",
+   "de": "Angleichung von Schrift- und Umgangssprache (Meiji)",
+   "it": "avvicinamento tra lingua scritta e parlata (Meiji)",
+   "ru": "сближение письменного и разговорного языка (эпоха Мэйдзи)",
+   "pl": "zbliżenie języka pisanego do mówionego (Meiji)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "明治の作家たちは、言文一致の新しい文体を模索しました。",
+     "ruby": "明治[めいじ]の作家[さっか]たちは、言文一致[げんぶんいっち]の新[あたら]しい文体[ぶんたい]を模索[もさく]しました。",
+     "fr": "Les écrivains de Meiji ont cherché un style nouveau qui rapproche l'écrit de l'oral.",
+     "en": "Meiji writers sought a new style that brought written and spoken language together.",
+     "es": "Los escritores de Meiji buscaron un estilo nuevo que acercara lo escrito a lo oral.",
+     "de": "Die Schriftsteller der Meiji-Zeit suchten nach einem neuen Stil, der die Schriftsprache der gesprochenen annäherte.",
+     "it": "Gli scrittori dell'epoca Meiji cercarono un nuovo stile che avvicinasse lo scritto al parlato.",
+     "ru": "Писатели эпохи Мэйдзи искали новый стиль, сближающий письменную речь с устной.",
+     "pl": "Pisarze ery Meiji szukali nowego stylu, który zbliżyłby język pisany do mówionego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.gunkimonogatari",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "軍記物語",
+   "ruby": "軍記物語[ぐんきものがたり]",
+   "fr": "récit épique de guerre",
+   "en": "war tale, military chronicle",
+   "es": "relato épico de guerra",
+   "de": "Kriegsepos, Kriegserzählung",
+   "it": "racconto epico di guerra",
+   "ru": "воинская повесть",
+   "pl": "epicka opowieść wojenna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "「平家物語」は、軍記物語の傑作とされています。",
+     "ruby": "「平家物語[へいけものがたり]」は、軍記物語[ぐんきものがたり]の傑作[けっさく]とされています。",
+     "fr": "Le « Dit des Heike » est considéré comme un chef-d'œuvre du récit de guerre.",
+     "en": "“The Tale of the Heike” is considered a masterpiece of the war tale.",
+     "es": "El «Cantar de Heike» se considera una obra maestra del relato de guerra.",
+     "de": "Das „Heike monogatari“ gilt als Meisterwerk der Kriegsepik.",
+     "it": "Lo «Heike monogatari» è considerato un capolavoro del racconto di guerra.",
+     "ru": "«Повесть о доме Тайра» считается шедевром воинской повести.",
+     "pl": "„Opowieść o rodzie Taira” uchodzi za arcydzieło opowieści wojennej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.setsuwa",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "説話",
+   "ruby": "説話[せつわ]",
+   "fr": "conte édifiant, récit traditionnel",
+   "en": "didactic tale, traditional narrative",
+   "es": "cuento edificante, relato tradicional",
+   "de": "Lehrerzählung, überlieferte Erzählung",
+   "it": "racconto edificante, narrazione tradizionale",
+   "ru": "назидательное предание, народное сказание",
+   "pl": "opowieść umoralniająca, podanie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "芥川龍之介は、古い説話を題材に「羅生門」を書きました。",
+     "ruby": "芥川龍之介[あくたがわりゅうのすけ]は、古[ふる]い説話[せつわ]を題材[だいざい]に「羅生門[らしょうもん]」を書[か]きました。",
+     "fr": "Akutagawa Ryūnosuke a écrit « Rashōmon » en s'inspirant de récits anciens.",
+     "en": "Akutagawa Ryūnosuke wrote “Rashōmon” drawing on an ancient tale.",
+     "es": "Akutagawa Ryūnosuke escribió «Rashōmon» inspirándose en relatos antiguos.",
+     "de": "Akutagawa Ryūnosuke schrieb „Rashōmon“ nach dem Vorbild alter Erzählungen.",
+     "it": "Akutagawa Ryūnosuke scrisse «Rashōmon» ispirandosi a racconti antichi.",
+     "ru": "Акутагава Рюноскэ написал «Расёмон» по мотивам старых преданий.",
+     "pl": "Akutagawa Ryūnosuke napisał „Rashōmon”, czerpiąc z dawnych podań."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.makurakotoba",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "枕詞",
+   "ruby": "枕詞[まくらことば]",
+   "fr": "épithète figée (poésie classique)",
+   "en": "pillow word (fixed epithet in classical poetry)",
+   "es": "epíteto fijo (poesía clásica)",
+   "de": "feststehender Beiname, Kissenwort (klassische Dichtung)",
+   "it": "epiteto fisso (poesia classica)",
+   "ru": "постоянный эпитет (классическая поэзия)",
+   "pl": "stały epitet (poezja klasyczna)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "「ひさかたの」は、「光」や「空」などにかかる枕詞です。",
+     "ruby": "「ひさかたの」は、「光[ひかり]」や「空[そら]」などにかかる枕詞[まくらことば]です。",
+     "fr": "« Hisakata no » est une épithète figée qui précède des mots comme « lumière » ou « ciel ».",
+     "en": "“Hisakata no” is a pillow word that modifies words such as “light” and “sky.”",
+     "es": "«Hisakata no» es un epíteto fijo que precede a palabras como «luz» o «cielo».",
+     "de": "„Hisakata no“ ist ein Kissenwort, das Wörtern wie „Licht“ oder „Himmel“ vorangeht.",
+     "it": "«Hisakata no» è un epiteto fisso che precede parole come «luce» o «cielo».",
+     "ru": "«Хисаката но» — постоянный эпитет, стоящий перед такими словами, как «свет» или «небо».",
+     "pl": "„Hisakata no” to stały epitet poprzedzający takie słowa jak „światło” czy „niebo”."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.kakekotoba",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "掛詞",
+   "ruby": "掛詞[かけことば]",
+   "fr": "mot à double sens (poésie classique)",
+   "en": "pivot word, double-meaning word (classical poetry)",
+   "es": "palabra de doble sentido (poesía clásica)",
+   "de": "Wort mit Doppelsinn (klassische Dichtung)",
+   "it": "parola a doppio senso (poesia classica)",
+   "ru": "игра слов, слово с двойным смыслом (классическая поэзия)",
+   "pl": "słowo o podwójnym znaczeniu (poezja klasyczna)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "和歌では、「松」と「待つ」を重ねる掛詞がよく使われます。",
+     "ruby": "和歌[わか]では、「松[まつ]」と「待[ま]つ」を重[かさ]ねる掛詞[かけことば]がよく使[つか]われます。",
+     "fr": "Dans la poésie classique, on joue souvent sur l'homophonie entre « pin » et « attendre ».",
+     "en": "In classical poetry, pivot words that overlap “pine” and “wait” are often used.",
+     "es": "En la poesía clásica se juega a menudo con la homofonía entre «pino» y «esperar».",
+     "de": "In der klassischen Dichtung wird oft mit dem Gleichklang von „Kiefer“ und „warten“ gespielt.",
+     "it": "Nella poesia classica si gioca spesso sull'omofonia tra «pino» e «attendere».",
+     "ru": "В классической поэзии часто используют омонимию слов «сосна» и «ждать».",
+     "pl": "W poezji klasycznej często gra się homofonią między „sosną” a „czekać”."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.honkadori",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "本歌取り",
+   "ruby": "本歌取[ほんかど]り",
+   "fr": "reprise allusive d'un poème ancien",
+   "en": "allusive variation on an old poem",
+   "es": "reelaboración alusiva de un poema antiguo",
+   "de": "anspielende Aufnahme eines alten Gedichts",
+   "it": "ripresa allusiva di una poesia antica",
+   "ru": "аллюзивное заимствование из старой песни",
+   "pl": "aluzyjne nawiązanie do dawnego wiersza",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "本歌取りは、有名な古歌の一部を取り入れて新しい歌を詠む技法です。",
+     "ruby": "本歌取[ほんかど]りは、有名[ゆうめい]な古歌[こか]の一部[いちぶ]を取[と]り入[い]れて新[あたら]しい歌[うた]を詠[よ]む技法[ぎほう]です。",
+     "fr": "La reprise allusive consiste à composer un nouveau poème en y intégrant un fragment d'un poème ancien célèbre.",
+     "en": "Honkadori is a technique of composing a new poem by incorporating part of a famous old poem.",
+     "es": "La reelaboración alusiva consiste en componer un poema nuevo incorporando un fragmento de un célebre poema antiguo.",
+     "de": "Beim Honka-dori dichtet man ein neues Gedicht und bindet dabei einen Teil eines berühmten alten Gedichts ein.",
+     "it": "La ripresa allusiva consiste nel comporre una nuova poesia integrandovi un frammento di un'antica poesia famosa.",
+     "ru": "Хонкадори — приём, когда в новое стихотворение вплетают фрагмент знаменитой старинной песни.",
+     "pl": "Honka-dori polega na ułożeniu nowego wiersza z włączeniem fragmentu słynnego dawnego utworu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.saijiki",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "歳時記",
+   "ruby": "歳時記[さいじき]",
+   "fr": "répertoire des mots de saison (haïku)",
+   "en": "seasonal word almanac (haiku)",
+   "es": "repertorio de palabras de estación (haiku)",
+   "de": "Jahreszeitenlexikon (Haiku)",
+   "it": "repertorio delle parole di stagione (haiku)",
+   "ru": "сборник сезонных слов (хайку)",
+   "pl": "zbiór sezonowych słów (haiku)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "俳句を作る時は、いつも歳時記を手元に置いています。",
+     "ruby": "俳句[はいく]を作[つく]る時[とき]は、いつも歳時記[さいじき]を手元[てもと]に置[お]いています。",
+     "fr": "Quand je compose des haïkus, j'ai toujours sous la main un répertoire des mots de saison.",
+     "en": "When I compose haiku, I always keep a saijiki at hand.",
+     "es": "Cuando compongo haikus, siempre tengo a mano un repertorio de palabras de estación.",
+     "de": "Wenn ich Haiku dichte, habe ich immer ein Saijiki zur Hand.",
+     "it": "Quando compongo haiku, ho sempre a portata di mano un repertorio delle parole di stagione.",
+     "ru": "Сочиняя хайку, я всегда держу под рукой сборник сезонных слов.",
+     "pl": "Gdy układam haiku, zawsze mam pod ręką zbiór słów sezonowych."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.renga",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "連歌",
+   "ruby": "連歌[れんが]",
+   "fr": "poésie en chaîne, vers liés",
+   "en": "linked verse, renga",
+   "es": "poesía en cadena, versos encadenados",
+   "de": "Kettendichtung, verbundene Verse",
+   "it": "poesia a catena, versi concatenati",
+   "ru": "поэзия цепочкой, связанные стихи",
+   "pl": "poezja łańcuchowa, wiersze łączone",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "連歌では、複数の人が句を次々につなげていきます。",
+     "ruby": "連歌[れんが]では、複数[ふくすう]の人[ひと]が句[く]を次々[つぎつぎ]につなげていきます。",
+     "fr": "Dans la poésie en chaîne, plusieurs personnes enchaînent les vers à tour de rôle.",
+     "en": "In renga, several people link verses one after another.",
+     "es": "En la poesía en cadena, varias personas enlazan los versos por turnos.",
+     "de": "Bei der Kettendichtung reihen mehrere Personen abwechselnd Verse aneinander.",
+     "it": "Nella poesia a catena, più persone collegano i versi a turno.",
+     "ru": "В поэзии рэнга несколько человек по очереди продолжают цепочку строк.",
+     "pl": "W poezji łańcuchowej kilka osób kolejno dokłada do siebie wersy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.utamakura",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "歌枕",
+   "ruby": "歌枕[うたまくら]",
+   "fr": "lieu célébré par la poésie classique",
+   "en": "poetic place name (celebrated in classical poetry)",
+   "es": "lugar celebrado por la poesía clásica",
+   "de": "von der klassischen Dichtung besungener Ort",
+   "it": "luogo celebrato dalla poesia classica",
+   "ru": "место, воспетое в классической поэзии",
+   "pl": "miejsce opiewane w poezji klasycznej",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "松島は、古くから歌枕として知られています。",
+     "ruby": "松島[まつしま]は、古[ふる]くから歌枕[うたまくら]として知[し]られています。",
+     "fr": "Matsushima est depuis longtemps un lieu célébré par les poètes.",
+     "en": "Matsushima has long been known as a place celebrated in poetry.",
+     "es": "Matsushima es conocido desde antiguo como un lugar celebrado por los poetas.",
+     "de": "Matsushima ist seit Langem als Utamakura bekannt, als von Dichtern besungener Ort.",
+     "it": "Matsushima è da tempo un luogo celebrato dai poeti.",
+     "ru": "Мацусима издавна известна как место, воспетое поэтами.",
+     "pl": "Matsushima od dawna znana jest jako miejsce opiewane przez poetów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.jiseinoku",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "辞世の句",
+   "ruby": "辞世[じせい]の句[く]",
+   "fr": "poème d'adieu (avant la mort)",
+   "en": "death poem (written before dying)",
+   "es": "poema de despedida (antes de la muerte)",
+   "de": "Abschiedsgedicht (vor dem Tod)",
+   "it": "poesia d'addio (prima della morte)",
+   "ru": "прощальное стихотворение (перед смертью)",
+   "pl": "wiersz pożegnalny (przed śmiercią)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "死を前にした武将は、辞世の句を残しました。",
+     "ruby": "死[し]を前[まえ]にした武将[ぶしょう]は、辞世[じせい]の句[く]を残[のこ]しました。",
+     "fr": "Face à la mort, le chef de guerre a laissé un poème d'adieu.",
+     "en": "Facing death, the warlord left a death poem.",
+     "es": "Ante la muerte, el jefe militar dejó un poema de despedida.",
+     "de": "Angesichts des Todes hinterließ der Feldherr ein Abschiedsgedicht.",
+     "it": "Di fronte alla morte, il condottiero lasciò una poesia d'addio.",
+     "ru": "Перед лицом смерти полководец оставил прощальное стихотворение.",
+     "pl": "Przed śmiercią wódz zostawił wiersz pożegnalny."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.litterature-classique-et-moderne.mononoahare",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "もののあはれ",
+   "fr": "émotion poignante devant l'éphémère des choses",
+   "en": "poignant sense of the transience of things",
+   "es": "emoción conmovedora ante lo efímero de las cosas",
+   "de": "ergreifende Empfindung für die Vergänglichkeit der Dinge",
+   "it": "emozione struggente di fronte alla caducità delle cose",
+   "ru": "печальное очарование быстротечности вещей",
+   "pl": "wzruszenie wobec przemijania rzeczy",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "本居宣長は、「源氏物語」の本質をもののあはれに見ました。",
+     "ruby": "本居宣長[もとおりのりなが]は、「源氏物語[げんじものがたり]」の本質[ほんしつ]をもののあはれに見[み]ました。",
+     "fr": "Motoori Norinaga voyait l'essence du « Dit du Genji » dans l'émotion poignante que font naître les choses.",
+     "en": "Motoori Norinaga saw the essence of “The Tale of Genji” in mono no aware.",
+     "es": "Motoori Norinaga veía la esencia del «Genji monogatari» en la emoción conmovedora que despiertan las cosas.",
+     "de": "Motoori Norinaga sah das Wesen des „Genji monogatari“ in „mono no aware“, der Rührung, die die Dinge auslösen.",
+     "it": "Motoori Norinaga vedeva l'essenza del «Genji monogatari» nell'emozione struggente suscitata dalle cose.",
+     "ru": "Мотоори Норинага видел суть «Повести о Гэндзи» в печальном очаровании вещей.",
+     "pl": "Motoori Norinaga widział istotę „Opowieści o Genjim” we wzruszeniu, jakie budzą rzeczy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.kotodama",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "言霊",
+   "ruby": "言霊[ことだま]",
+   "fr": "pouvoir spirituel des mots",
+   "en": "spiritual power of words",
+   "es": "poder espiritual de las palabras",
+   "de": "geistige Kraft der Worte",
+   "it": "potere spirituale delle parole",
+   "ru": "духовная сила слов",
+   "pl": "duchowa moc słów",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昔の人は言霊を信じ、不吉な言葉を避けました。",
+     "ruby": "昔[むかし]の人[ひと]は言霊[ことだま]を信[しん]じ、不吉[ふきつ]な言葉[ことば]を避[さ]けました。",
+     "fr": "Les anciens croyaient au pouvoir spirituel des mots et évitaient les paroles de mauvais augure.",
+     "en": "People in the past believed in the spiritual power of words and avoided ominous language.",
+     "es": "Los antiguos creían en el poder espiritual de las palabras y evitaban las expresiones de mal agüero.",
+     "de": "Die Menschen früherer Zeiten glaubten an die Wortseele und mieden unheilvolle Worte.",
+     "it": "Gli antichi credevano nel potere spirituale delle parole ed evitavano quelle di cattivo augurio.",
+     "ru": "Люди древности верили в духовную силу слов и избегали зловещих выражений.",
+     "pl": "Dawni ludzie wierzyli w duchową moc słów i unikali złowróżbnych wyrazów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.kakarimusubi",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "係り結び",
+   "ruby": "係[かか]り結[むす]び",
+   "fr": "accord entre particule et forme finale (grammaire classique)",
+   "en": "particle–ending agreement (classical grammar)",
+   "es": "concordancia entre partícula y forma final (gramática clásica)",
+   "de": "Bindung zwischen Partikel und Satzendform (klassische Grammatik)",
+   "it": "accordo tra particella e forma finale (grammatica classica)",
+   "ru": "согласование частицы и конечной формы (классическая грамматика)",
+   "pl": "związek partykuły z formą końcową (gramatyka klasyczna)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "古文の係り結びでは、助詞に応じて文末の形が変わります。",
+     "ruby": "古文[こぶん]の係[かか]り結[むす]びでは、助詞[じょし]に応[おう]じて文末[ぶんまつ]の形[かたち]が変[か]わります。",
+     "fr": "Dans cet accord du japonais classique entre particule et forme finale, la fin de la phrase change selon la particule employée.",
+     "en": "In this classical Japanese kakari-musubi agreement, the form of the sentence ending changes depending on the particle.",
+     "es": "En esta concordancia del japonés clásico entre partícula y forma final, el final de la oración cambia según la partícula empleada.",
+     "de": "Bei dieser Kakari-musubi-Regel des klassischen Japanisch ändert sich die Satzendform je nach verwendeter Partikel.",
+     "it": "In questo accordo del giapponese classico tra particella e forma finale, la fine della frase cambia a seconda della particella usata.",
+     "ru": "В этом согласовании классического японского язык меняет окончание фразы в зависимости от частицы.",
+     "pl": "W tym związku klasycznej japońszczyzny forma końcówki zdania zmienia się zależnie od użytej partykuły."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.bungotai",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "文語体",
+   "ruby": "文語体[ぶんごたい]",
+   "fr": "style classique, langue littéraire ancienne",
+   "en": "classical literary style, old literary language",
+   "es": "estilo clásico, lengua literaria antigua",
+   "de": "klassischer Stil, alte Schriftsprache",
+   "it": "stile classico, lingua letteraria antica",
+   "ru": "классический стиль, древний литературный язык",
+   "pl": "styl klasyczny, dawny język literacki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "森鴎外の「舞姫」は、格調高い文語体で書かれています。",
+     "ruby": "森鴎外[もりおうがい]の「舞姫[まいひめ]」は、格調高[かくちょうたか]い文語体[ぶんごたい]で書[か]かれています。",
+     "fr": "« La Danseuse » de Mori Ōgai est écrite dans une langue classique d'une grande élégance.",
+     "en": "Mori Ōgai's “The Dancing Girl” is written in a highly dignified classical literary style.",
+     "es": "«La bailarina» de Mori Ōgai está escrita en una lengua clásica de gran elegancia.",
+     "de": "Mori Ōgais „Die Tänzerin“ ist in einem sehr gepflegten klassischen Stil geschrieben.",
+     "it": "«La danzatrice» di Mori Ōgai è scritta in una lingua classica di grande eleganza.",
+     "ru": "«Танцовщица» Мори Огай написана изысканным классическим языком.",
+     "pl": "„Tancerka” Moriego Ōgaia napisana jest niezwykle eleganckim językiem klasycznym."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.inbun",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "韻文",
+   "ruby": "韻文[いんぶん]",
+   "fr": "vers, texte versifié",
+   "en": "verse, poetry in verse form",
+   "es": "verso, texto versificado",
+   "de": "Vers, gebundene Rede",
+   "it": "versi, testo in versi",
+   "ru": "стихи, стихотворная речь",
+   "pl": "wiersz, tekst wierszowany",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "俳句も短歌も、韻文の一種です。",
+     "ruby": "俳句[はいく]も短歌[たんか]も、韻文[いんぶん]の一種[いっしゅ]です。",
+     "fr": "Le haïku comme le tanka sont des formes de poésie versifiée.",
+     "en": "Both haiku and tanka are forms of verse.",
+     "es": "Tanto el haiku como el tanka son formas de poesía versificada.",
+     "de": "Sowohl Haiku als auch Tanka sind Formen der gebundenen Dichtung.",
+     "it": "Sia l'haiku sia il tanka sono forme di poesia in versi.",
+     "ru": "И хайку, и танка — виды стихотворной речи.",
+     "pl": "Zarówno haiku, jak i tanka to formy poezji wierszowanej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.sanbun",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "散文",
+   "ruby": "散文[さんぶん]",
+   "fr": "prose",
+   "en": "prose",
+   "es": "prosa",
+   "de": "Prosa",
+   "it": "prosa",
+   "ru": "проза",
+   "pl": "proza",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼の散文には、詩のようなリズムがあります。",
+     "ruby": "彼[かれ]の散文[さんぶん]には、詩[し]のようなリズムがあります。",
+     "fr": "Sa prose a un rythme de poème.",
+     "en": "His prose has the rhythm of a poem.",
+     "es": "Su prosa tiene el ritmo de un poema.",
+     "de": "Seine Prosa hat den Rhythmus eines Gedichts.",
+     "it": "La sua prosa ha un ritmo da poesia.",
+     "ru": "В его прозе есть ритм стихов.",
+     "pl": "Jego proza ma rytm wiersza."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.inyu",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "隠喩",
+   "ruby": "隠喩[いんゆ]",
+   "fr": "métaphore",
+   "en": "metaphor",
+   "es": "metáfora",
+   "de": "Metapher",
+   "it": "metafora",
+   "ru": "метафора",
+   "pl": "metafora",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "「人生は旅だ」という表現は、隠喩の一例です。",
+     "ruby": "「人生[じんせい]は旅[たび]だ」という表現[ひょうげん]は、隠喩[いんゆ]の一例[いちれい]です。",
+     "fr": "L'expression « la vie est un voyage » est un exemple de métaphore.",
+     "en": "The expression “life is a journey” is an example of a metaphor.",
+     "es": "La expresión «la vida es un viaje» es un ejemplo de metáfora.",
+     "de": "Der Ausdruck „Das Leben ist eine Reise“ ist ein Beispiel für eine Metapher.",
+     "it": "L'espressione «la vita è un viaggio» è un esempio di metafora.",
+     "ru": "Выражение «жизнь — это путешествие» является примером метафоры.",
+     "pl": "Wyrażenie „życie jest podróżą” to przykład metafory."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.chokuyu",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "直喩",
+   "ruby": "直喩[ちょくゆ]",
+   "fr": "comparaison (figure de style)",
+   "en": "simile (figure of speech)",
+   "es": "comparación, símil (figura retórica)",
+   "de": "Vergleich (Stilmittel)",
+   "it": "similitudine (figura retorica)",
+   "ru": "сравнение (стилистическая фигура)",
+   "pl": "porównanie (figura stylistyczna)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "「雪のように白い」といった言い方を、直喩と呼びます。",
+     "ruby": "「雪[ゆき]のように白[しろ]い」といった言[い]い方[かた]を、直喩[ちょくゆ]と呼[よ]びます。",
+     "fr": "Les tournures du type « blanc comme neige » sont appelées des comparaisons.",
+     "en": "Expressions like “white as snow” are called similes.",
+     "es": "Las expresiones del tipo «blanco como la nieve» se llaman símiles.",
+     "de": "Wendungen wie „weiß wie Schnee“ nennt man Vergleiche.",
+     "it": "Espressioni come «bianco come la neve» si chiamano similitudini.",
+     "ru": "Обороты вроде «белый, как снег» называют сравнениями.",
+     "pl": "Zwroty typu „biały jak śnieg” nazywamy porównaniami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.touchihou",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "倒置法",
+   "ruby": "倒置法[とうちほう]",
+   "fr": "inversion (procédé stylistique)",
+   "en": "inversion (stylistic device)",
+   "es": "inversión (recurso estilístico)",
+   "de": "Inversion (Stilmittel)",
+   "it": "inversione (procedimento stilistico)",
+   "ru": "инверсия (стилистический приём)",
+   "pl": "inwersja (zabieg stylistyczny)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "「見たよ、あの映画を」は、倒置法を使った文です。",
+     "ruby": "「見[み]たよ、あの映画[えいが]を」は、倒置法[とうちほう]を使[つか]った文[ぶん]です。",
+     "fr": "« Je l'ai vu, ce film » est une phrase qui recourt à l'inversion.",
+     "en": "“I saw it, that movie” is a sentence that uses inversion.",
+     "es": "«La vi, esa película» es una oración que recurre a la inversión.",
+     "de": "„Gesehen hab ich ihn, den Film“ ist ein Satz mit Inversion.",
+     "it": "«L'ho visto, quel film» è una frase che ricorre all'inversione.",
+     "ru": "«Смотрел я, этот фильм» — предложение с использованием инверсии.",
+     "pl": "„Widziałem go, ten film” to zdanie z użyciem inwersji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.taigendome",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "体言止め",
+   "ruby": "体言止[たいげんど]め",
+   "fr": "phrase ou vers terminé par un nom",
+   "en": "ending a sentence or verse with a noun",
+   "es": "frase o verso que termina en un sustantivo",
+   "de": "Satz oder Vers, der mit einem Nomen endet",
+   "it": "frase o verso che termina con un nome",
+   "ru": "фраза или строка, оканчивающаяся существительным",
+   "pl": "zdanie lub wers zakończony rzeczownikiem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "体言止めを使うと、文に余韻が生まれます。",
+     "ruby": "体言止[たいげんど]めを使[つか]うと、文[ぶん]に余韻[よいん]が生[う]まれます。",
+     "fr": "Terminer une phrase par un nom lui donne une résonance particulière.",
+     "en": "Ending a sentence with a noun gives it a lingering resonance.",
+     "es": "Terminar una frase con un sustantivo le da una resonancia especial.",
+     "de": "Wenn man einen Satz mit einem Nomen enden lässt, gibt man ihm einen besonderen Nachklang.",
+     "it": "Terminare una frase con un nome le conferisce una risonanza particolare.",
+     "ru": "Если закончить фразу существительным, в ней возникает особое послезвучие.",
+     "pl": "Zakończenie zdania rzeczownikiem nadaje mu szczególne pogłos."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.gunzougeki",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "群像劇",
+   "ruby": "群像劇[ぐんぞうげき]",
+   "fr": "récit choral",
+   "en": "ensemble drama",
+   "es": "relato coral",
+   "de": "Ensemblestück, Erzählung mit vielen Hauptfiguren",
+   "it": "racconto corale",
+   "ru": "хоровое повествование, ансамблевая драма",
+   "pl": "opowieść wielobohaterska",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この映画は、一つのホテルを舞台にした群像劇です。",
+     "ruby": "この映画[えいが]は、一[ひと]つのホテルを舞台[ぶたい]にした群像劇[ぐんぞうげき]です。",
+     "fr": "Ce film est un récit choral qui se déroule dans un hôtel.",
+     "en": "This film is an ensemble drama set in a single hotel.",
+     "es": "Esta película es un relato coral ambientado en un hotel.",
+     "de": "Dieser Film ist ein Ensemblestück, das in einem Hotel spielt.",
+     "it": "Questo film è un racconto corale ambientato in un albergo.",
+     "ru": "Этот фильм — ансамблевая драма, действие которой разворачивается в одном отеле.",
+     "pl": "Ten film to opowieść wielobohaterska rozgrywająca się w jednym hotelu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.jojouteki",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "抒情的",
+   "ruby": "抒情的[じょじょうてき]",
+   "fr": "lyrique",
+   "en": "lyrical",
+   "es": "lírico",
+   "de": "lyrisch",
+   "it": "lirico",
+   "ru": "лирический",
+   "pl": "liryczny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "彼女は故郷の風景を抒情的に描きました。",
+     "ruby": "彼女[かのじょ]は故郷[こきょう]の風景[ふうけい]を抒情的[じょじょうてき]に描[えが]きました。",
+     "fr": "Elle a dépeint avec lyrisme les paysages de son pays natal.",
+     "en": "She depicted the landscapes of her hometown in a lyrical way.",
+     "es": "Describió con lirismo los paisajes de su tierra natal.",
+     "de": "Sie schilderte die Landschaften ihrer Heimat lyrisch.",
+     "it": "Ha dipinto con lirismo i paesaggi della sua terra natale.",
+     "ru": "Она с лиризмом описала пейзажи родных мест.",
+     "pl": "Opisała krajobrazy rodzinnych stron w sposób liryczny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.shugyoku",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "珠玉",
+   "ruby": "珠玉[しゅぎょく]",
+   "fr": "joyau, perle (d'œuvres)",
+   "en": "gem, jewel (of works)",
+   "es": "joya, perla (de obras)",
+   "de": "Juwel, Perle (unter Werken)",
+   "it": "gioiello, perla (di opere)",
+   "ru": "жемчужина, драгоценность (среди произведений)",
+   "pl": "perła, klejnot (wśród dzieł)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "巨匠が晩年に残した珠玉の短編集です。",
+     "ruby": "巨匠[きょしょう]が晩年[ばんねん]に残[のこ]した珠玉[しゅぎょく]の短編集[たんぺんしゅう]です。",
+     "fr": "C'est un recueil de nouvelles, véritables joyaux légués par le maître au soir de sa vie.",
+     "en": "It is a collection of short stories, true gems left by the master in his later years.",
+     "es": "Es un libro de relatos, auténticas joyas que el maestro legó al final de su vida.",
+     "de": "Es ist eine Sammlung von Erzählungen, wahren Juwelen, die der Meister in seinen späten Jahren hinterlassen hat.",
+     "it": "È una raccolta di racconti, autentici gioielli lasciati dal maestro nella tarda età.",
+     "ru": "Это сборник рассказов, настоящих жемчужин, оставленных мастером на склоне лет.",
+     "pl": "To zbiór opowiadań, prawdziwych perełek, które mistrz pozostawił pod koniec życia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.ryuurei",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "流麗",
+   "ruby": "流麗[りゅうれい]",
+   "fr": "élégant et fluide (style, écriture)",
+   "en": "elegant and flowing (style, writing)",
+   "es": "elegante y fluido (estilo, escritura)",
+   "de": "elegant und fließend (Stil, Schrift)",
+   "it": "elegante e scorrevole (stile, scrittura)",
+   "ru": "изящный и плавный (стиль, слог)",
+   "pl": "elegancki i płynny (styl, pismo)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "流麗な文章に引き込まれて、一気に読み終えました。",
+     "ruby": "流麗[りゅうれい]な文章[ぶんしょう]に引[ひ]き込[こ]まれて、一気[いっき]に読[よ]み終[お]えました。",
+     "fr": "Emporté par l'élégante fluidité du style, je l'ai lu d'une traite.",
+     "en": "Drawn in by the elegant, flowing prose, I read it in one sitting.",
+     "es": "Atrapado por la elegante fluidez del estilo, lo leí de un tirón.",
+     "de": "Vom eleganten, fließenden Stil gefesselt, las ich es in einem Zug durch.",
+     "it": "Catturato dall'elegante scorrevolezza dello stile, l'ho letto tutto d'un fiato.",
+     "ru": "Меня захватил изящный, плавный слог, и я прочёл всё на одном дыхании.",
+     "pl": "Porwał mnie elegancki, płynny styl i przeczytałem to jednym tchem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.dakkousuru",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "脱稿する",
+   "ruby": "脱稿[だっこう]する",
+   "fr": "achever un manuscrit",
+   "en": "to finish a manuscript",
+   "es": "terminar un manuscrito",
+   "de": "ein Manuskript fertigstellen",
+   "it": "terminare un manoscritto",
+   "ru": "закончить рукопись",
+   "pl": "ukończyć rękopis",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "三年がかりの長編小説を、ようやく脱稿しました。",
+     "ruby": "三年[さんねん]がかりの長編小説[ちょうへんしょうせつ]を、ようやく脱稿[だっこう]しました。",
+     "fr": "J'ai enfin achevé le manuscrit d'un long roman qui m'a pris trois ans.",
+     "en": "I have finally finished the manuscript of a long novel that took three years.",
+     "es": "Por fin he terminado el manuscrito de una larga novela que me ha llevado tres años.",
+     "de": "Endlich habe ich das Manuskript eines langen Romans fertiggestellt, an dem ich drei Jahre gearbeitet habe.",
+     "it": "Ho finalmente terminato il manoscritto di un lungo romanzo che mi ha richiesto tre anni.",
+     "ru": "Наконец-то я закончил рукопись длинного романа, над которым работал три года.",
+     "pl": "W końcu ukończyłem rękopis długiej powieści, nad którą pracowałem trzy lata."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.kakuhitsusuru",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "擱筆する",
+   "ruby": "擱筆[かくひつ]する",
+   "fr": "poser la plume, conclure un écrit (très soutenu)",
+   "en": "to lay down one's pen, conclude a piece of writing (very formal)",
+   "es": "dejar la pluma, concluir un escrito (muy formal)",
+   "de": "die Feder niederlegen, einen Text beschließen (sehr gehoben)",
+   "it": "deporre la penna, concludere uno scritto (molto formale)",
+   "ru": "отложить перо, завершить сочинение (очень книжн.)",
+   "pl": "odłożyć pióro, zakończyć tekst (bardzo podniośle)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "読者への感謝を述べて、ここで擱筆します。",
+     "ruby": "読者[どくしゃ]への感謝[かんしゃ]を述[の]べて、ここで擱筆[かくひつ]します。",
+     "fr": "C'est sur ces remerciements au lecteur que je pose la plume.",
+     "en": "With these words of thanks to the reader, I lay down my pen here.",
+     "es": "Con estas palabras de agradecimiento al lector, dejo aquí la pluma.",
+     "de": "Mit einem Dank an die Leser lege ich hiermit die Feder nieder.",
+     "it": "Con questo ringraziamento al lettore, qui depongo la penna.",
+     "ru": "Выразив читателям благодарность, на этом откладываю перо.",
+     "pl": "Na tym, wyrażając wdzięczność czytelnikom, odkładam pióro."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.joushisuru",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "上梓する",
+   "ruby": "上梓[じょうし]する",
+   "fr": "publier (un livre, soutenu)",
+   "en": "to publish (a book, formal)",
+   "es": "publicar (un libro, formal)",
+   "de": "veröffentlichen (ein Buch, gehoben)",
+   "it": "pubblicare (un libro, formale)",
+   "ru": "издать (книгу, книжн.)",
+   "pl": "wydać (książkę, styl podniosły)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "教授は退官を機に、長年の研究をまとめた本を上梓しました。",
+     "ruby": "教授[きょうじゅ]は退官[たいかん]を機[き]に、長年[ながねん]の研究[けんきゅう]をまとめた本[ほん]を上梓[じょうし]しました。",
+     "fr": "À l'occasion de son départ à la retraite, le professeur a publié un livre réunissant des années de recherches.",
+     "en": "On retiring, the professor published a book gathering years of research.",
+     "es": "Con motivo de su jubilación, el profesor publicó un libro que recopila años de investigación.",
+     "de": "Anlässlich seiner Emeritierung veröffentlichte der Professor ein Buch, das seine langjährige Forschung zusammenfasst.",
+     "it": "In occasione del pensionamento, il professore ha pubblicato un libro che raccoglie anni di ricerche.",
+     "ru": "В связи с уходом в отставку профессор издал книгу, подытожив многолетние исследования.",
+     "pl": "Z okazji przejścia na emeryturę profesor wydał książkę podsumowującą wieloletnie badania."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.yousetsusuru",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "夭折する",
+   "ruby": "夭折[ようせつ]する",
+   "fr": "mourir prématurément (soutenu)",
+   "en": "to die young (formal)",
+   "es": "morir prematuramente (formal)",
+   "de": "früh sterben (gehoben)",
+   "it": "morire prematuramente (formale)",
+   "ru": "умереть в молодом возрасте (книжн.)",
+   "pl": "umrzeć przedwcześnie (styl podniosły)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "樋口一葉は、二十四歳の若さで夭折しました。",
+     "ruby": "樋口一葉[ひぐちいちよう]は、二十四歳[にじゅうよんさい]の若[わか]さで夭折[ようせつ]しました。",
+     "fr": "Higuchi Ichiyō est morte prématurément, à vingt-quatre ans.",
+     "en": "Higuchi Ichiyō died young, at the age of twenty-four.",
+     "es": "Higuchi Ichiyō murió prematuramente, a los veinticuatro años.",
+     "de": "Higuchi Ichiyō starb schon mit vierundzwanzig Jahren.",
+     "it": "Higuchi Ichiyō morì prematuramente, a ventiquattro anni.",
+     "ru": "Хигути Итиё умерла совсем молодой, в двадцать четыре года.",
+     "pl": "Higuchi Ichiyō zmarła przedwcześnie, w wieku dwudziestu czterech lat."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.bundan",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "文壇",
+   "ruby": "文壇[ぶんだん]",
+   "fr": "monde des lettres, milieux littéraires",
+   "en": "literary world, literary circles",
+   "es": "mundo de las letras, ambientes literarios",
+   "de": "literarische Welt, Literaturbetrieb",
+   "it": "mondo delle lettere, ambienti letterari",
+   "ru": "литературный мир, литературные круги",
+   "pl": "świat literacki, środowiska literackie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼は最初の小説で、文壇に衝撃を与えました。",
+     "ruby": "彼[かれ]は最初[さいしょ]の小説[しょうせつ]で、文壇[ぶんだん]に衝撃[しょうげき]を与[あた]えました。",
+     "fr": "Dès son premier roman, il a fait sensation dans le monde des lettres.",
+     "en": "With his first novel, he caused a sensation in the literary world.",
+     "es": "Con su primera novela causó sensación en el mundo de las letras.",
+     "de": "Schon mit seinem ersten Roman sorgte er in der literarischen Welt für Aufsehen.",
+     "it": "Già con il suo primo romanzo fece scalpore nel mondo letterario.",
+     "ru": "Своим первым романом он произвёл сенсацию в литературном мире.",
+     "pl": "Już pierwszą powieścią wstrząsnął światem literackim."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.hitchi",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "筆致",
+   "ruby": "筆致[ひっち]",
+   "fr": "style, touche (d'un auteur, d'un peintre)",
+   "en": "style, touch (of an author, a painter)",
+   "es": "estilo, trazo (de un autor, de un pintor)",
+   "de": "Stil, Handschrift (eines Autors, eines Malers)",
+   "it": "stile, tocco (di un autore, di un pittore)",
+   "ru": "манера письма, стиль (автора, художника)",
+   "pl": "styl, ręka (autora, malarza)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "作者は淡々とした筆致で、戦争の悲惨さを伝えています。",
+     "ruby": "作者[さくしゃ]は淡々[たんたん]とした筆致[ひっち]で、戦争[せんそう]の悲惨[ひさん]さを伝[つた]えています。",
+     "fr": "C'est d'une plume sobre que l'auteur rend toute l'horreur de la guerre.",
+     "en": "The author conveys the tragedy of war in a restrained style.",
+     "es": "El autor transmite con pluma sobria todo el horror de la guerra.",
+     "de": "Mit nüchterner Feder schildert der Autor die ganze Grausamkeit des Krieges.",
+     "it": "L'autore rende con una penna sobria tutto l'orrore della guerra.",
+     "ru": "Автор сдержанным слогом передаёт весь ужас войны.",
+     "pl": "Autor oddaje grozę wojny powściągliwym piórem."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.litterature-classique-et-moderne.jinkounikaishasuru",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "人口に膾炙する",
+   "ruby": "人口[じんこう]に膾炙[かいしゃ]する",
+   "fr": "être sur toutes les lèvres, être universellement connu (soutenu)",
+   "en": "be on everyone's lips, be universally known (formal)",
+   "es": "estar en boca de todos, ser universalmente conocido (formal)",
+   "de": "in aller Munde sein, allgemein bekannt sein (gehoben)",
+   "it": "essere sulla bocca di tutti, essere universalmente noto (formale)",
+   "ru": "быть у всех на устах, быть общеизвестным (книжн.)",
+   "pl": "być na ustach wszystkich, być powszechnie znanym (styl podniosły)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "芭蕉の句には、広く人口に膾炙したものが少なくありません。",
+     "ruby": "芭蕉[ばしょう]の句[く]には、広[ひろ]く人口[じんこう]に膾炙[かいしゃ]したものが少[すく]なくありません。",
+     "fr": "Bon nombre de haïkus de Bashō sont sur toutes les lèvres.",
+     "en": "Many of Bashō's haiku have become widely known.",
+     "es": "No pocos haikus de Bashō están en boca de todos.",
+     "de": "Viele von Bashōs Haiku sind in aller Munde.",
+     "it": "Non pochi haiku di Bashō sono sulla bocca di tutti.",
+     "ru": "Немало хайку Басё получили широкую известность.",
+     "pl": "Wiele haiku Bashō jest powszechnie znanych."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.litterature-classique-et-moderne.kankotsudattai",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "換骨奪胎",
+   "ruby": "換骨奪胎[かんこつだったい]",
+   "fr": "adaptation originale d'une œuvre antérieure",
+   "en": "creative adaptation of an earlier work",
+   "es": "adaptación original de una obra anterior",
+   "de": "eigenständige Neubearbeitung eines früheren Werks",
+   "it": "rielaborazione originale di un'opera precedente",
+   "ru": "творческая переработка прежнего произведения",
+   "pl": "oryginalna przeróbka wcześniejszego dzieła",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "この戯曲は、ギリシャ悲劇を換骨奪胎した作品です。",
+     "ruby": "この戯曲[ぎきょく]は、ギリシャ悲劇[ひげき]を換骨奪胎[かんこつだったい]した作品[さくひん]です。",
+     "fr": "Cette pièce est une réinvention originale d'une tragédie grecque.",
+     "en": "This play is an original reinvention of a Greek tragedy.",
+     "es": "Esta pieza es una reinvención original de una tragedia griega.",
+     "de": "Dieses Schauspiel ist eine eigenständige Neudeutung einer griechischen Tragödie.",
+     "it": "Questo dramma è una reinvenzione originale di una tragedia greca.",
+     "ru": "Эта пьеса — оригинальное переосмысление греческой трагедии.",
+     "pl": "Ten dramat to oryginalna przeróbka tragedii greckiej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.hyousetsusuru",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "剽窃する",
+   "ruby": "剽窃[ひょうせつ]する",
+   "fr": "plagier",
+   "en": "to plagiarize",
+   "es": "plagiar",
+   "de": "plagiieren",
+   "it": "plagiare",
+   "ru": "заниматься плагиатом",
+   "pl": "splagiatować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "他人の論文を剽窃したことが発覚し、学位を取り消されました。",
+     "ruby": "他人[たにん]の論文[ろんぶん]を剽窃[ひょうせつ]したことが発覚[はっかく]し、学位[がくい]を取[と]り消[け]されました。",
+     "fr": "On a découvert qu'il avait plagié la thèse d'un autre, et son diplôme lui a été retiré.",
+     "en": "He was found to have plagiarized someone else's thesis, and his degree was revoked.",
+     "es": "Se descubrió que había plagiado la tesis de otro y le retiraron el título.",
+     "de": "Als herauskam, dass er die Abschlussarbeit eines anderen plagiiert hatte, wurde ihm sein Abschluss aberkannt.",
+     "it": "È stato scoperto che aveva plagiato la tesi di un altro, e gli è stato revocato il titolo.",
+     "ru": "Обнаружилось, что он списал чужую диссертацию, и его лишили учёной степени.",
+     "pl": "Wykryto, że splagiatował cudzą pracę, i odebrano mu tytuł naukowy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.honansuru",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "翻案する",
+   "ruby": "翻案[ほんあん]する",
+   "fr": "adapter (une œuvre)",
+   "en": "to adapt (a work)",
+   "es": "adaptar (una obra)",
+   "de": "adaptieren, bearbeiten (ein Werk)",
+   "it": "adattare (un'opera)",
+   "ru": "адаптировать (произведение)",
+   "pl": "zaadaptować (dzieło)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "黒澤明は、「マクベス」を翻案して「蜘蛛巣城」を撮りました。",
+     "ruby": "黒澤明[くろさわあきら]は、「マクベス」を翻案[ほんあん]して「蜘蛛巣城[くものすじょう]」を撮[と]りました。",
+     "fr": "Kurosawa Akira a adapté « Macbeth » pour tourner « Le Château de l'araignée ».",
+     "en": "Kurosawa Akira adapted “Macbeth” to make “Throne of Blood.”",
+     "es": "Kurosawa Akira adaptó «Macbeth» para rodar «Trono de sangre».",
+     "de": "Kurosawa Akira adaptierte „Macbeth“ und drehte daraus „Das Schloss im Spinnwebwald“.",
+     "it": "Kurosawa Akira ha adattato il «Macbeth» per girare «Il trono di sangue».",
+     "ru": "Куросава Акира адаптировал «Макбета» и снял «Трон в крови».",
+     "pl": "Kurosawa Akira zaadaptował „Makbeta” i nakręcił „Tron we krwi”."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.shahon",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "写本",
+   "ruby": "写本[しゃほん]",
+   "fr": "manuscrit copié à la main",
+   "en": "hand-copied manuscript",
+   "es": "manuscrito copiado a mano",
+   "de": "handschriftliche Abschrift",
+   "it": "manoscritto copiato a mano",
+   "ru": "рукописная копия",
+   "pl": "rękopis przepisany ręcznie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "「源氏物語」の原本は失われ、写本だけが残っています。",
+     "ruby": "「源氏物語[げんじものがたり]」の原本[げんぽん]は失[うしな]われ、写本[しゃほん]だけが残[のこ]っています。",
+     "fr": "L'original du « Dit du Genji » est perdu ; seules des copies manuscrites subsistent.",
+     "en": "The original of “The Tale of Genji” is lost; only handwritten copies remain.",
+     "es": "El original del «Genji monogatari» se ha perdido; solo subsisten copias manuscritas.",
+     "de": "Das Original des „Genji monogatari“ ist verloren; nur handschriftliche Abschriften sind erhalten.",
+     "it": "L'originale del «Genji monogatari» è perduto; restano solo copie manoscritte.",
+     "ru": "Оригинал «Повести о Гэндзи» утрачен, сохранились лишь рукописные списки.",
+     "pl": "Oryginał „Opowieści o Genjim” zaginął; zachowały się tylko odpisy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.soutei",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "装丁",
+   "ruby": "装丁[そうてい]",
+   "fr": "reliure, conception de la couverture",
+   "en": "binding, cover design",
+   "es": "encuadernación, diseño de la cubierta",
+   "de": "Einband, Umschlaggestaltung",
+   "it": "rilegatura, progettazione della copertina",
+   "ru": "переплёт, оформление обложки",
+   "pl": "oprawa, projekt okładki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "美しい装丁に惹かれて、思わずその本を手に取りました。",
+     "ruby": "美[うつく]しい装丁[そうてい]に惹[ひ]かれて、思[おも]わずその本[ほん]を手[て]に取[と]りました。",
+     "fr": "Séduit par sa belle couverture, j'ai pris ce livre en main sans réfléchir.",
+     "en": "Drawn to its beautiful cover, I picked up the book without thinking.",
+     "es": "Atraído por su hermosa cubierta, cogí ese libro sin pensarlo.",
+     "de": "Vom schönen Einband angezogen, griff ich spontan nach diesem Buch.",
+     "it": "Attratto dalla bella copertina, ho preso in mano quel libro senza pensarci.",
+     "ru": "Меня привлёк красивый переплёт, и я, не раздумывая, взял эту книгу в руки.",
+     "pl": "Urzeczony piękną okładką, odruchowo wziąłem tę książkę do ręki."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.litterature-classique-et-moderne.yomibitoshirazu",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "読み人知らず",
+   "ruby": "読[よ]み人知[びとし]らず",
+   "fr": "auteur anonyme (d'un poème)",
+   "en": "anonymous (author of a poem)",
+   "es": "autor anónimo (de un poema)",
+   "de": "Verfasser unbekannt (eines Gedichts)",
+   "it": "autore anonimo (di una poesia)",
+   "ru": "автор неизвестен (о стихотворении)",
+   "pl": "autor nieznany (wiersza)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "「古今和歌集」には、読み人知らずの歌が数多く収められています。",
+     "ruby": "「古今和歌集[こきんわかしゅう]」には、読[よ]み人知[びとし]らずの歌[うた]が数多[かずおお]く収[おさ]められています。",
+     "fr": "Le « Kokin wakashū » contient de très nombreux poèmes anonymes.",
+     "en": "The “Kokin Wakashū” contains a great many anonymous poems.",
+     "es": "El «Kokin wakashū» contiene muchísimos poemas anónimos.",
+     "de": "Das „Kokin wakashū“ enthält sehr viele Gedichte unbekannter Verfasser.",
+     "it": "Il «Kokin wakashū» contiene moltissime poesie anonime.",
+     "ru": "В «Кокинвакасю» собрано множество стихотворений неизвестных авторов.",
+     "pl": "W „Kokin wakashū” zawarto bardzo wiele wierszy nieznanych autorów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.ouse",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "逢瀬",
+   "ruby": "逢瀬[おうせ]",
+   "fr": "rendez-vous amoureux (littéraire)",
+   "en": "lovers' tryst (literary)",
+   "es": "cita amorosa (literario)",
+   "de": "Liebesstelldichein (literarisch)",
+   "it": "appuntamento amoroso (letterario)",
+   "ru": "любовное свидание (книжн.)",
+   "pl": "randka zakochanych (literacko)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "二人は人目を忍んで逢瀬を重ねました。",
+     "ruby": "二人[ふたり]は人目[ひとめ]を忍[しの]んで逢瀬[おうせ]を重[かさ]ねました。",
+     "fr": "Les deux amants ont multiplié les rendez-vous secrets.",
+     "en": "The two lovers met in secret again and again.",
+     "es": "Los dos amantes multiplicaron sus citas en secreto.",
+     "de": "Die beiden trafen sich immer wieder heimlich.",
+     "it": "I due amanti hanno moltiplicato gli incontri segreti.",
+     "ru": "Влюблённые, скрываясь от чужих глаз, встречались снова и снова.",
+     "pl": "Kochankowie potajemnie spotykali się raz po raz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.semishigure",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "蝉時雨",
+   "ruby": "蝉時雨[せみしぐれ]",
+   "fr": "concert assourdissant des cigales",
+   "en": "deafening chorus of cicadas",
+   "es": "concierto ensordecedor de cigarras",
+   "de": "ohrenbetäubendes Zikadenkonzert",
+   "it": "frastuono delle cicale",
+   "ru": "оглушительный хор цикад",
+   "pl": "ogłuszający koncert cykad",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "蝉時雨の降り注ぐ山道を、一人で歩きました。",
+     "ruby": "蝉時雨[せみしぐれ]の降[ふ]り注[そそ]ぐ山道[やまみち]を、一人[ひとり]で歩[ある]きました。",
+     "fr": "J'ai marché seul sur un sentier de montagne, sous une pluie de chants de cigales.",
+     "en": "I walked alone along a mountain path, under a shower of cicada song.",
+     "es": "Caminé solo por un sendero de montaña bajo una lluvia de cantos de cigarras.",
+     "de": "Ich wanderte allein auf einem Bergpfad, auf den ein Regen aus Zikadengesang niederging.",
+     "it": "Ho camminato da solo su un sentiero di montagna, sotto una pioggia di canti di cicale.",
+     "ru": "Я шёл один по горной тропе под ливнем цикадных голосов.",
+     "pl": "Szedłem sam górską ścieżką, na którą spływał deszcz cykadzich treli."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.utakata",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "うたかた",
+   "fr": "écume, chose éphémère (littéraire)",
+   "en": "foam, something ephemeral (literary)",
+   "es": "espuma, cosa efímera (literario)",
+   "de": "Schaum, etwas Vergängliches (literarisch)",
+   "it": "schiuma, cosa effimera (letterario)",
+   "ru": "пена, нечто эфемерное (книжн.)",
+   "pl": "piana, rzecz nietrwała (literacko)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "権力者の栄華も、うたかたの夢に過ぎませんでした。",
+     "ruby": "権力者[けんりょくしゃ]の栄華[えいが]も、うたかたの夢[ゆめ]に過[す]ぎませんでした。",
+     "fr": "Les splendeurs du puissant n'étaient qu'un songe éphémère.",
+     "en": "Even the glories of the powerful were nothing but a fleeting dream.",
+     "es": "Los esplendores del poderoso no fueron más que un sueño efímero.",
+     "de": "Auch der Glanz des Mächtigen war nur ein flüchtiger Traum.",
+     "it": "Anche gli splendori del potente non erano che un sogno effimero.",
+     "ru": "Великолепие властителя оказалось лишь призрачным сном.",
+     "pl": "Świetność możnowładcy okazała się tylko ulotnym snem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.ikou",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "遺稿",
+   "ruby": "遺稿[いこう]",
+   "fr": "manuscrit posthume",
+   "en": "posthumous manuscript",
+   "es": "manuscrito póstumo",
+   "de": "nachgelassenes Manuskript",
+   "it": "manoscritto postumo",
+   "ru": "посмертная рукопись",
+   "pl": "rękopis pośmiertny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "作家の死後、書斎から未発表の遺稿が見つかりました。",
+     "ruby": "作家[さっか]の死後[しご]、書斎[しょさい]から未発表[みはっぴょう]の遺稿[いこう]が見[み]つかりました。",
+     "fr": "Après la mort de l'écrivain, un manuscrit inédit a été retrouvé dans son bureau.",
+     "en": "After the writer's death, an unpublished manuscript was found in his study.",
+     "es": "Tras la muerte del escritor, se encontró en su despacho un manuscrito inédito.",
+     "de": "Nach dem Tod des Schriftstellers fand man in seinem Arbeitszimmer ein unveröffentlichtes Manuskript.",
+     "it": "Dopo la morte dello scrittore, è stato ritrovato nel suo studio un manoscritto inedito.",
+     "ru": "После смерти писателя в его кабинете нашли неопубликованную рукопись.",
+     "pl": "Po śmierci pisarza w jego gabinecie znaleziono niepublikowany rękopis."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.teikeishi",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "定型詩",
+   "ruby": "定型詩[ていけいし]",
+   "fr": "poème à forme fixe",
+   "en": "fixed-form poem",
+   "es": "poema de forma fija",
+   "de": "Gedicht mit fester Form",
+   "it": "poesia a forma fissa",
+   "ru": "стихотворение с фиксированной формой",
+   "pl": "wiersz o stałej formie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ソネットは、十四行から成る定型詩です。",
+     "ruby": "ソネットは、十四行[じゅうよんぎょう]から成[な]る定型詩[ていけいし]です。",
+     "fr": "Le sonnet est un poème à forme fixe de quatorze vers.",
+     "en": "The sonnet is a fixed-form poem of fourteen lines.",
+     "es": "El soneto es un poema de forma fija de catorce versos.",
+     "de": "Das Sonett ist ein Gedicht mit fester Form und vierzehn Versen.",
+     "it": "Il sonetto è una poesia a forma fissa di quattordici versi.",
+     "ru": "Сонет — стихотворение фиксированной формы из четырнадцати строк.",
+     "pl": "Sonet to wiersz o stałej formie, złożony z czternastu wersów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-classique-et-moderne.banka",
+   "level": "C2",
+   "tags": [
+    "theme:litterature-classique-et-moderne"
+   ],
+   "text": "挽歌",
+   "ruby": "挽歌[ばんか]",
+   "fr": "chant funèbre, élégie",
+   "en": "elegy, funeral song",
+   "es": "canto fúnebre, elegía",
+   "de": "Trauergesang, Elegie",
+   "it": "canto funebre, elegia",
+   "ru": "погребальная песнь, элегия",
+   "pl": "pieśń żałobna, elegia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "柿本人麻呂は、亡き妻を悼む挽歌を詠みました。",
+     "ruby": "柿本人麻呂[かきのもとのひとまろ]は、亡[な]き妻[つま]を悼[いた]む挽歌[ばんか]を詠[よ]みました。",
+     "fr": "Kakinomoto no Hitomaro a composé une élégie pleurant sa défunte épouse.",
+     "en": "Kakinomoto no Hitomaro composed an elegy mourning his late wife.",
+     "es": "Kakinomoto no Hitomaro compuso una elegía llorando a su difunta esposa.",
+     "de": "Kakinomoto no Hitomaro dichtete eine Elegie, in der er seine verstorbene Frau betrauerte.",
+     "it": "Kakinomoto no Hitomaro compose un'elegia in lutto per la defunta moglie.",
+     "ru": "Какиномото-но Хитомаро сочинил элегию, оплакивая умершую жену.",
+     "pl": "Kakinomoto no Hitomaro ułożył elegię opłakującą zmarłą żonę."
+    }
+   ]
+  }
+ ]
 }

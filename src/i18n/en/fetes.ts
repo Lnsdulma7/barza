@@ -18,6 +18,8 @@ export const calendrierFetes = {
   noteSw: 'These holidays come from Tanzania and the Swahili coast. Easter, Idd el-Fitr and Idd el-Hajj change date every year; the two Idds follow the moon and are given to within a day (table for 2027 to 2032). Mwaka Kogwa is placed around July 23.',
   sousJa: 'Japanese holidays and birthdays',
   noteJa: 'These holidays come from Japan. Setsubun and Tōji sometimes shift by a day, and Tsukimi follows the moon (table for 2027 to 2032). Hanami is placed at the end of March: cherry trees bloom earlier in the south, later in the north. Obon is celebrated in July in Tokyo.',
+  sousZh: 'Chinese holidays and birthdays',
+  noteZh: 'These holidays come from China. Lunar New Year, the Lantern Festival, the Dragon Boat Festival, the Double Seventh, the Mid-Autumn Festival and the Double Ninth follow the moon; Qingming and the winter solstice follow the sun. The dates are written out in advance, for 2027 to 2029 (Hong Kong Observatory).',
   sousKo: 'Korean holidays and birthdays',
   noteKo: 'These holidays come from Korea. Seollal, Daeboreum, Seokga, Dano, Boknal, Chuseok and Dongji follow the lunar calendar and change date every year (table for 2027 to 2032); Gimjang is placed in late November, depending on the region.',
   sousEl: 'Greek holidays and birthdays',

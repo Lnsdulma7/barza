@@ -1,1018 +1,1558 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.c1.droit-et-institutions",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Droit et institutions",
-      "en": "Law and institutions"
-    },
-    "level": "C1",
-    "tags": [
-      "theme:droit-et-institutions"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées C1 (japonais standard). C1 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.c1.droit-et-institutions",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Droit et institutions",
+   "en": "Law and institutions"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.rippou",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "立法",
-      "ruby": "立法[りっぽう]",
-      "fr": "(pouvoir) législatif, législation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本では、国会が唯一の立法機関と定められています。",
-          "ruby": "日本[にほん]では、国会[こっかい]が唯一[ゆいいつ]の立法[りっぽう]機関[きかん]と定[さだ]められています。",
-          "fr": "Au Japon, la Diète est définie comme l'unique organe législatif."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.shihou",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "司法",
-      "ruby": "司法[しほう]",
-      "fr": "justice, pouvoir judiciaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "政治家が裁判に口を出せば、司法の独立が損なわれます。",
-          "ruby": "政治家[せいじか]が裁判[さいばん]に口[くち]を出[だ]せば、司法[しほう]の独立[どくりつ]が損[そこ]なわれます。",
-          "fr": "Si les politiques se mêlent des procès, l'indépendance de la justice est compromise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.sankenbunritsu",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "三権分立",
-      "ruby": "三権分立[さんけんぶんりつ]",
-      "fr": "séparation des pouvoirs",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "三権分立は、権力の集中を防ぐための仕組みです。",
-          "ruby": "三権分立[さんけんぶんりつ]は、権力[けんりょく]の集中[しゅうちゅう]を防[ふせ]ぐための仕組[しく]みです。",
-          "fr": "La séparation des pouvoirs est un mécanisme destiné à éviter leur concentration."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.koufusuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "公布する",
-      "ruby": "公布[こうふ]する",
-      "fr": "promulguer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "日本国憲法は、千九百四十六年に公布されました。",
-          "ruby": "日本国憲法[にほんこくけんぽう]は、千九百四十六年[せんきゅうひゃくよんじゅうろくねん]に公布[こうふ]されました。",
-          "fr": "La Constitution du Japon a été promulguée en 1946."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.hanrei",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "判例",
-      "ruby": "判例[はんれい]",
-      "fr": "jurisprudence, précédent judiciaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "弁護士は似たような事件の判例を調べています。",
-          "ruby": "弁護士[べんごし]は似[に]たような事件[じけん]の判例[はんれい]を調[しら]べています。",
-          "fr": "L'avocat étudie la jurisprudence d'affaires similaires."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.soshou",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "訴訟",
-      "ruby": "訴訟[そしょう]",
-      "fr": "procès, action en justice",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "訴訟を起こすには、費用も時間もかかります。",
-          "ruby": "訴訟[そしょう]を起[お]こすには、費用[ひよう]も時間[じかん]もかかります。",
-          "fr": "Intenter un procès demande de l'argent et du temps."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.genkoku",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "原告",
-      "ruby": "原告[げんこく]",
-      "fr": "plaignant, demandeur (au procès)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "裁判所は原告の訴えを全面的に認めました。",
-          "ruby": "裁判所[さいばんしょ]は原告[げんこく]の訴[うった]えを全面的[ぜんめんてき]に認[みと]めました。",
-          "fr": "Le tribunal a donné entièrement raison au plaignant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.kousosuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "控訴する",
-      "ruby": "控訴[こうそ]する",
-      "fr": "accusé (usage des médias), défendeur (au civil)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "判決に納得できず、被告は控訴しました。",
-          "ruby": "判決[はんけつ]に納得[なっとく]できず、被告[ひこく]は控訴[こうそ]しました。",
-          "fr": "N'acceptant pas le jugement, l'accusé a fait appel."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.kikyakusuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "棄却する",
-      "ruby": "棄却[ききゃく]する",
-      "fr": "rejeter (une demande, sur le fond)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "最高裁が上告を棄却したため、判決が確定しました。",
-          "ruby": "最高裁[さいこうさい]が上告[じょうこく]を棄却[ききゃく]したため、判決[はんけつ]が確定[かくてい]しました。",
-          "fr": "La Cour suprême ayant rejeté le recours, le jugement est devenu définitif."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.kisosuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "起訴する",
-      "ruby": "起訴[きそ]する",
-      "fr": "poursuivre en justice, engager des poursuites (pénales) contre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "検察は、証拠が不十分だとして容疑者を起訴しませんでした。",
-          "ruby": "検察[けんさつ]は、証拠[しょうこ]が不十分[ふじゅうぶん]だとして容疑者[ようぎしゃ]を起訴[きそ]しませんでした。",
-          "fr": "Estimant les preuves insuffisantes, le parquet n'a pas poursuivi le suspect."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.enzai",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "冤罪",
-      "ruby": "冤罪[えんざい]",
-      "fr": "erreur judiciaire, condamnation d'un innocent",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "自白だけに頼る捜査は、冤罪を生む危険があります。",
-          "ruby": "自白[じはく]だけに頼[たよ]る捜査[そうさ]は、冤罪[えんざい]を生[う]む危険[きけん]があります。",
-          "fr": "Une enquête fondée uniquement sur les aveux risque de conduire à une erreur judiciaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.jikou",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "時効",
-      "ruby": "時効[じこう]",
-      "fr": "prescription (juridique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "借金にも時効があることは、あまり知られていません。",
-          "ruby": "借金[しゃっきん]にも時効[じこう]があることは、あまり知[し]られていません。",
-          "fr": "On sait peu que les dettes aussi sont soumises à prescription."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.shikkouyuuyo",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "執行猶予",
-      "ruby": "執行猶予[しっこうゆうよ]",
-      "fr": "sursis (peine)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "初めての犯罪だったので、判決には執行猶予が付きました。",
-          "ruby": "初[はじ]めての犯罪[はんざい]だったので、判決[はんけつ]には執行猶予[しっこうゆうよ]が付[つ]きました。",
-          "fr": "Comme c'était un premier délit, la peine a été assortie d'un sursis."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.baishou",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "賠償",
-      "ruby": "賠償[ばいしょう]",
-      "fr": "indemnisation, réparation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "工場は、被害を受けた農家に賠償を行いました。",
-          "ruby": "工場[こうじょう]は、被害[ひがい]を受[う]けた農家[のうか]に賠償[ばいしょう]を行[おこな]いました。",
-          "fr": "L'usine a indemnisé les agriculteurs touchés."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.jidan",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "示談",
-      "ruby": "示談[じだん]",
-      "fr": "arrangement à l'amiable",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "交通事故の件は、裁判をせずに示談で解決しました。",
-          "ruby": "交通事故[こうつうじこ]の件[けん]は、裁判[さいばん]をせずに示談[じだん]で解決[かいけつ]しました。",
-          "fr": "L'affaire de l'accident de la route s'est réglée à l'amiable, sans procès."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.kokuhatsusuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "告発する",
-      "ruby": "告発[こくはつ]する",
-      "fr": "dénoncer (à la justice, au public)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "会社の不正を告発した社員は、法律によって保護されます。",
-          "ruby": "会社[かいしゃ]の不正[ふせい]を告発[こくはつ]した社員[しゃいん]は、法律[ほうりつ]によって保護[ほご]されます。",
-          "fr": "Les employés qui dénoncent les fraudes de leur entreprise sont protégés par la loi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.mokuhiken",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "黙秘権",
-      "ruby": "黙秘権[もくひけん]",
-      "fr": "droit de garder le silence",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "取り調べの前に、黙秘権があることを告げられました。",
-          "ruby": "取[と]り調[しら]べの前[まえ]に、黙秘権[もくひけん]があることを告[つ]げられました。",
-          "fr": "Avant l'interrogatoire, on m'a informé de mon droit de garder le silence."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.kyoujutsu",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "供述",
-      "ruby": "供述[きょうじゅつ]",
-      "fr": "déposition, déclaration (à la police)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "容疑者の供述は、目撃者の話と食い違っています。",
-          "ruby": "容疑者[ようぎしゃ]の供述[きょうじゅつ]は、目撃者[もくげきしゃ]の話[はなし]と食[く]い違[ちが]っています。",
-          "fr": "La déposition du suspect ne concorde pas avec le récit du témoin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.oushuusuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "押収する",
-      "ruby": "押収[おうしゅう]する",
-      "fr": "saisir (des pièces à conviction)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "警察は事務所から大量の書類を押収しました。",
-          "ruby": "警察[けいさつ]は事務所[じむしょ]から大量[たいりょう]の書類[しょるい]を押収[おうしゅう]しました。",
-          "fr": "La police a saisi une grande quantité de documents dans les bureaux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.katakusousaku",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "家宅捜索",
-      "ruby": "家宅捜索[かたくそうさく]",
-      "fr": "perquisition",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "早朝から社長の自宅で家宅捜索が行われています。",
-          "ruby": "早朝[そうちょう]から社長[しゃちょう]の自宅[じたく]で家宅捜索[かたくそうさく]が行[おこな]われています。",
-          "fr": "Une perquisition est en cours depuis l'aube au domicile du PDG."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.shakuhousuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "釈放する",
-      "ruby": "釈放[しゃくほう]する",
-      "fr": "libérer, relâcher",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "人質は三日後に全員無事に釈放されました。",
-          "ruby": "人質[ひとじち]は三日後[みっかご]に全員[ぜんいん]無事[ぶじ]に釈放[しゃくほう]されました。",
-          "fr": "Les otages ont tous été relâchés sains et saufs trois jours plus tard."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.sashiosaeru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "差し押さえる",
-      "ruby": "差[さ]し押[お]さえる",
-      "fr": "saisir (des biens)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "税金を長く払わないと、財産を差し押さえられることがあります。",
-          "ruby": "税金[ぜいきん]を長[なが]く払[はら]わないと、財産[ざいさん]を差[さ]し押[お]さえられることがあります。",
-          "fr": "Si l'on tarde trop à payer ses impôts, on peut se faire saisir ses biens."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.iken",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "違憲",
-      "ruby": "違憲[いけん]",
-      "fr": "inconstitutionnalité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この法律は違憲だと主張する学者もいます。",
-          "ruby": "この法律[ほうりつ]は違憲[いけん]だと主張[しゅちょう]する学者[がくしゃ]もいます。",
-          "fr": "Certains universitaires soutiennent que cette loi est anticonstitutionnelle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.gouhou",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "合法",
-      "ruby": "合法[ごうほう]",
-      "fr": "légal, licite",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "ある国で合法なことが、別の国では犯罪になる場合があります。",
-          "ruby": "ある国[くに]で合法[ごうほう]なことが、別[べつ]の国[くに]では犯罪[はんざい]になる場合[ばあい]があります。",
-          "fr": "Ce qui est légal dans un pays peut constituer un délit dans un autre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.shingaisuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "侵害する",
-      "ruby": "侵害[しんがい]する",
-      "fr": "porter atteinte à, violer (un droit)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "他人のプライバシーを侵害する記事は掲載できません。",
-          "ruby": "他人[たにん]のプライバシーを侵害[しんがい]する記事[きじ]は掲載[けいさい]できません。",
-          "fr": "Nous ne pouvons pas publier d'articles qui portent atteinte à la vie privée d'autrui."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.souzoku",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "相続",
-      "ruby": "相続[そうぞく]",
-      "fr": "succession, héritage",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "相続をめぐって兄弟の仲が悪くなりました。",
-          "ruby": "相続[そうぞく]をめぐって兄弟[きょうだい]の仲[なか]が悪[わる]くなりました。",
-          "fr": "Les frères se sont brouillés pour une question d'héritage."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.yuigon",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "遺言",
-      "ruby": "遺言[ゆいごん]",
-      "fr": "testament, dernières volontés",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "祖父の遺言に従い、蔵書はすべて図書館に寄付しました。",
-          "ruby": "祖父[そふ]の遺言[ゆいごん]に従[したが]い、蔵書[ぞうしょ]はすべて図書館[としょかん]に寄付[きふ]しました。",
-          "fr": "Conformément aux dernières volontés de mon grand-père, nous avons donné tous ses livres à la bibliothèque."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.saimu",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "債務",
-      "ruby": "債務[さいむ]",
-      "fr": "dette, obligation (juridique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "事業に失敗し、多額の債務を抱えることになりました。",
-          "ruby": "事業[じぎょう]に失敗[しっぱい]し、多額[たがく]の債務[さいむ]を抱[かか]えることになりました。",
-          "fr": "Après l'échec de son affaire, il s'est retrouvé avec des dettes considérables."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.ouryou",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "横領",
-      "ruby": "横領[おうりょう]",
-      "fr": "détournement de fonds",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "経理の担当者が、横領の疑いで逮捕されました。",
-          "ruby": "経理[けいり]の担当者[たんとうしゃ]が、横領[おうりょう]の疑[うたが]いで逮捕[たいほ]されました。",
-          "fr": "Le responsable de la comptabilité a été arrêté pour détournement de fonds présumé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.wairo",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "賄賂",
-      "ruby": "賄賂[わいろ]",
-      "fr": "pot-de-vin",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "公務員が業者から賄賂を受け取ることは犯罪です。",
-          "ruby": "公務員[こうむいん]が業者[ぎょうしゃ]から賄賂[わいろ]を受[う]け取[と]ることは犯罪[はんざい]です。",
-          "fr": "Accepter un pot-de-vin d'une entreprise est un délit pour un fonctionnaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.oshoku",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "汚職",
-      "ruby": "汚職[おしょく]",
-      "fr": "corruption (de fonctionnaires, d'élus)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "相次ぐ汚職に、国民の怒りが爆発しました。",
-          "ruby": "相次[あいつ]ぐ汚職[おしょく]に、国民[こくみん]の怒[いか]りが爆発[ばくはつ]しました。",
-          "fr": "Devant les affaires de corruption à répétition, la colère de la population a explosé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.gizousuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "偽造する",
-      "ruby": "偽造[ぎぞう]する",
-      "fr": "falsifier, contrefaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "パスポートを偽造していた組織が摘発されました。",
-          "ruby": "パスポートを偽造[ぎぞう]していた組織[そしき]が摘発[てきはつ]されました。",
-          "fr": "Un réseau qui fabriquait de faux passeports a été démantelé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.kashitsu",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "過失",
-      "ruby": "過失[かしつ]",
-      "fr": "négligence, faute involontaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今回の事故は、運転手の過失によるものと判断されました。",
-          "ruby": "今回[こんかい]の事故[じこ]は、運転手[うんてんしゅ]の過失[かしつ]によるものと判断[はんだん]されました。",
-          "fr": "Il a été établi que l'accident était dû à la négligence du conducteur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.seitoubouei",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "正当防衛",
-      "ruby": "正当防衛[せいとうぼうえい]",
-      "fr": "légitime défense",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "先に襲われたことが証明され、正当防衛が認められました。",
-          "ruby": "先[さき]に襲[おそ]われたことが証明[しょうめい]され、正当防衛[せいとうぼうえい]が認[みと]められました。",
-          "fr": "Il a été prouvé qu'il avait été attaqué le premier, et la légitime défense a été reconnue."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.rikousuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "履行する",
-      "ruby": "履行[りこう]する",
-      "fr": "exécuter, remplir (une obligation)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "相手が契約を履行しない場合は、契約を解除できます。",
-          "ruby": "相手[あいて]が契約[けいやく]を履行[りこう]しない場合[ばあい]は、契約[けいやく]を解除[かいじょ]できます。",
-          "fr": "Si l'autre partie n'exécute pas le contrat, on peut le résilier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.junshusuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "遵守する",
-      "ruby": "遵守[じゅんしゅ]する",
-      "fr": "respecter, observer (des règles)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "安全規則を遵守するよう、作業員に指導しています。",
-          "ruby": "安全規則[あんぜんきそく]を遵守[じゅんしゅ]するよう、作業員[さぎょういん]に指導[しどう]しています。",
-          "fr": "Nous formons les ouvriers au respect des consignes de sécurité."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.teishokusuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "抵触する",
-      "ruby": "抵触[ていしょく]する",
-      "fr": "contrevenir à, être en conflit avec (la loi)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この広告の表現は、法律に抵触する恐れがあります。",
-          "ruby": "この広告[こうこく]の表現[ひょうげん]は、法律[ほうりつ]に抵触[ていしょく]する恐[おそ]れがあります。",
-          "fr": "La formulation de cette publicité risque de contrevenir à la loi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.teppaisuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "撤廃する",
-      "ruby": "撤廃[てっぱい]する",
-      "fr": "abolir, supprimer (une restriction)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "年齢による制限を撤廃した結果、応募者が倍に増えました。",
-          "ruby": "年齢[ねんれい]による制限[せいげん]を撤廃[てっぱい]した結果[けっか]、応募者[おうぼしゃ]が倍[ばい]に増[ふ]えました。",
-          "fr": "La suppression de la limite d'âge a fait doubler le nombre de candidats."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.himensuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "罷免する",
-      "ruby": "罷免[ひめん]する",
-      "fr": "révoquer, destituer (d'une charge publique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "内閣総理大臣は、国務大臣を罷免することができます。",
-          "ruby": "内閣総理大臣[ないかくそうりだいじん]は、国務大臣[こくむだいじん]を罷免[ひめん]することができます。",
-          "fr": "Le Premier ministre peut révoquer les ministres d'État."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.nureginu",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "濡れ衣",
-      "ruby": "濡[ぬ]れ衣[ぎぬ]",
-      "fr": "fausse accusation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "同僚の証言のおかげで、濡れ衣を晴らすことができました。",
-          "ruby": "同僚[どうりょう]の証言[しょうげん]のおかげで、濡[ぬ]れ衣[ぎぬ]を晴[は]らすことができました。",
-          "fr": "Grâce au témoignage d'un collègue, j'ai pu me laver de cette fausse accusation."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.droit-et-institutions.shirokurotsukeru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "白黒つける",
-      "ruby": "白黒[しろくろ]つける",
-      "fr": "trancher, tirer (une affaire) au clair",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "この問題は、裁判で白黒つけるしかありません。",
-          "ruby": "この問題[もんだい]は、裁判[さいばん]で白黒[しろくろ]つけるしかありません。",
-          "fr": "Il n'y a que la justice pour trancher cette affaire."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.droit-et-institutions.nakineirisuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "泣き寝入りする",
-      "ruby": "泣[な]き寝入[ねい]りする",
-      "fr": "se résigner, subir en silence",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "被害に遭っても、泣き寝入りしないで専門家に相談してください。",
-          "ruby": "被害[ひがい]に遭[あ]っても、泣[な]き寝入[ねい]りしないで専門家[せんもんか]に相談[そうだん]してください。",
-          "fr": "Si vous êtes victime, ne vous résignez pas en silence : consultez un spécialiste."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.meiyokison",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "名誉毀損",
-      "ruby": "名誉毀損[めいよきそん]",
-      "fr": "diffamation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "根拠のないうわさを広めると、名誉毀損で訴えられるかもしれません。",
-          "ruby": "根拠[こんきょ]のないうわさを広[ひろ]めると、名誉毀損[めいよきそん]で訴[うった]えられるかもしれません。",
-          "fr": "En répandant des rumeurs infondées, on s'expose à des poursuites pour diffamation."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.joujoushakuryou",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "情状酌量",
-      "ruby": "情状酌量[じょうじょうしゃくりょう]",
-      "fr": "prise en compte des circonstances atténuantes",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "家庭の事情を考えると、情状酌量の余地があります。",
-          "ruby": "家庭[かてい]の事情[じじょう]を考[かんが]えると、情状酌量[じょうじょうしゃくりょう]の余地[よち]があります。",
-          "fr": "Au vu de sa situation familiale, il y a lieu de lui accorder des circonstances atténuantes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-institutions.seiteisuru",
-      "level": "C1",
-      "tags": [
-        "theme:droit-et-institutions"
-      ],
-      "text": "制定する",
-      "ruby": "制定[せいてい]する",
-      "fr": "instituer, édicter (une loi)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "障害者への差別をなくすための法律が制定されました。",
-          "ruby": "障害者[しょうがいしゃ]への差別[さべつ]をなくすための法律[ほうりつ]が制定[せいてい]されました。",
-          "fr": "Une loi visant à éliminer les discriminations envers les personnes handicapées a été édictée."
-        }
-      ]
-    }
+  "level": "C1",
+  "tags": [
+   "theme:droit-et-institutions"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées C1 (japonais standard). C1 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.rippou",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "立法",
+   "ruby": "立法[りっぽう]",
+   "fr": "(pouvoir) législatif, législation",
+   "en": "legislature, legislation",
+   "es": "(poder) legislativo, legislación",
+   "de": "Legislative, Gesetzgebung",
+   "it": "(potere) legislativo, legislazione",
+   "ru": "(власть) законодательная, законодательство",
+   "pl": "(władza) ustawodawcza, ustawodawstwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本では、国会が唯一の立法機関と定められています。",
+     "ruby": "日本[にほん]では、国会[こっかい]が唯一[ゆいいつ]の立法[りっぽう]機関[きかん]と定[さだ]められています。",
+     "fr": "Au Japon, la Diète est définie comme l'unique organe législatif.",
+     "en": "In Japan, the Diet is established as the sole legislative body.",
+     "es": "En Japón, la Dieta está establecida como el único órgano legislativo.",
+     "de": "In Japan ist das Parlament als einziges gesetzgebendes Organ festgelegt.",
+     "it": "In Giappone la Dieta è stabilita come unico organo legislativo.",
+     "ru": "В Японии парламент определён как единственный законодательный орган.",
+     "pl": "W Japonii Sejm jest określony jako jedyny organ ustawodawczy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.shihou",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "司法",
+   "ruby": "司法[しほう]",
+   "fr": "justice, pouvoir judiciaire",
+   "en": "judiciary, the courts",
+   "es": "justicia, poder judicial",
+   "de": "Justiz, Judikative",
+   "it": "giustizia, potere giudiziario",
+   "ru": "правосудие, судебная власть",
+   "pl": "sądownictwo, władza sądownicza",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "政治家が裁判に口を出せば、司法の独立が損なわれます。",
+     "ruby": "政治家[せいじか]が裁判[さいばん]に口[くち]を出[だ]せば、司法[しほう]の独立[どくりつ]が損[そこ]なわれます。",
+     "fr": "Si les politiques se mêlent des procès, l'indépendance de la justice est compromise.",
+     "en": "If politicians meddle in trials, the independence of the judiciary is undermined.",
+     "es": "Si los políticos se inmiscuyen en los juicios, se daña la independencia del poder judicial.",
+     "de": "Wenn sich Politiker in Prozesse einmischen, wird die Unabhängigkeit der Justiz beeinträchtigt.",
+     "it": "Se i politici si intromettono nei processi, l'indipendenza della giustizia viene compromessa.",
+     "ru": "Если политики вмешиваются в судебные процессы, независимость правосудия ставится под угрозу.",
+     "pl": "Jeśli politycy ingerują w procesy, niezawisłość sądownictwa zostaje naruszona."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.sankenbunritsu",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "三権分立",
+   "ruby": "三権分立[さんけんぶんりつ]",
+   "fr": "séparation des pouvoirs",
+   "en": "separation of powers",
+   "es": "separación de poderes",
+   "de": "Gewaltenteilung",
+   "it": "separazione dei poteri",
+   "ru": "разделение властей",
+   "pl": "trójpodział władzy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "三権分立は、権力の集中を防ぐための仕組みです。",
+     "ruby": "三権分立[さんけんぶんりつ]は、権力[けんりょく]の集中[しゅうちゅう]を防[ふせ]ぐための仕組[しく]みです。",
+     "fr": "La séparation des pouvoirs est un mécanisme destiné à éviter leur concentration.",
+     "en": "The separation of powers is a mechanism designed to prevent the concentration of power.",
+     "es": "La separación de poderes es un mecanismo para evitar la concentración del poder.",
+     "de": "Die Gewaltenteilung ist ein Mechanismus, der eine Konzentration der Macht verhindern soll.",
+     "it": "La separazione dei poteri è un meccanismo pensato per evitare la concentrazione del potere.",
+     "ru": "Разделение властей — механизм, предотвращающий концентрацию власти.",
+     "pl": "Trójpodział władzy to mechanizm zapobiegający koncentracji władzy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.koufusuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "公布する",
+   "ruby": "公布[こうふ]する",
+   "fr": "promulguer",
+   "en": "to promulgate",
+   "es": "promulgar",
+   "de": "verkünden, promulgieren",
+   "it": "promulgare",
+   "ru": "обнародовать, промульгировать",
+   "pl": "promulgować, ogłaszać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "日本国憲法は、千九百四十六年に公布されました。",
+     "ruby": "日本国憲法[にほんこくけんぽう]は、千九百四十六年[せんきゅうひゃくよんじゅうろくねん]に公布[こうふ]されました。",
+     "fr": "La Constitution du Japon a été promulguée en 1946.",
+     "en": "The Constitution of Japan was promulgated in 1946.",
+     "es": "La Constitución de Japón fue promulgada en 1946.",
+     "de": "Die Verfassung Japans wurde 1946 verkündet.",
+     "it": "La Costituzione del Giappone è stata promulgata nel 1946.",
+     "ru": "Конституция Японии была обнародована в 1946 году.",
+     "pl": "Konstytucja Japonii została ogłoszona w 1946 roku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.hanrei",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "判例",
+   "ruby": "判例[はんれい]",
+   "fr": "jurisprudence, précédent judiciaire",
+   "en": "case law, judicial precedent",
+   "es": "jurisprudencia, precedente judicial",
+   "de": "Rechtsprechung, Präzedenzfall",
+   "it": "giurisprudenza, precedente giudiziario",
+   "ru": "судебная практика, судебный прецедент",
+   "pl": "orzecznictwo, precedens sądowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "弁護士は似たような事件の判例を調べています。",
+     "ruby": "弁護士[べんごし]は似[に]たような事件[じけん]の判例[はんれい]を調[しら]べています。",
+     "fr": "L'avocat étudie la jurisprudence d'affaires similaires.",
+     "en": "The lawyer is researching case law from similar cases.",
+     "es": "El abogado estudia la jurisprudencia de casos similares.",
+     "de": "Der Anwalt untersucht die Rechtsprechung in ähnlichen Fällen.",
+     "it": "L'avvocato studia la giurisprudenza di casi simili.",
+     "ru": "Адвокат изучает судебную практику по аналогичным делам.",
+     "pl": "Adwokat bada orzecznictwo w podobnych sprawach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.soshou",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "訴訟",
+   "ruby": "訴訟[そしょう]",
+   "fr": "procès, action en justice",
+   "en": "lawsuit, litigation",
+   "es": "proceso, demanda judicial",
+   "de": "Prozess, Klage",
+   "it": "processo, azione legale",
+   "ru": "судебный процесс, иск",
+   "pl": "proces, postępowanie sądowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "訴訟を起こすには、費用も時間もかかります。",
+     "ruby": "訴訟[そしょう]を起[お]こすには、費用[ひよう]も時間[じかん]もかかります。",
+     "fr": "Intenter un procès demande de l'argent et du temps.",
+     "en": "Filing a lawsuit takes both money and time.",
+     "es": "Entablar un proceso requiere dinero y tiempo.",
+     "de": "Eine Klage zu erheben kostet Geld und Zeit.",
+     "it": "Intentare una causa richiede denaro e tempo.",
+     "ru": "Подача иска требует и денег, и времени.",
+     "pl": "Wszczęcie procesu wymaga pieniędzy i czasu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.genkoku",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "原告",
+   "ruby": "原告[げんこく]",
+   "fr": "plaignant, demandeur (au procès)",
+   "en": "plaintiff (in a trial)",
+   "es": "demandante (en un juicio)",
+   "de": "Kläger (im Prozess)",
+   "it": "querelante, attore (nel processo)",
+   "ru": "истец (в суде)",
+   "pl": "powód (w procesie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "裁判所は原告の訴えを全面的に認めました。",
+     "ruby": "裁判所[さいばんしょ]は原告[げんこく]の訴[うった]えを全面的[ぜんめんてき]に認[みと]めました。",
+     "fr": "Le tribunal a donné entièrement raison au plaignant.",
+     "en": "The court fully upheld the plaintiff's claim.",
+     "es": "El tribunal dio plenamente la razón al demandante.",
+     "de": "Das Gericht gab dem Kläger in vollem Umfang recht.",
+     "it": "Il tribunale ha dato pienamente ragione al querelante.",
+     "ru": "Суд полностью удовлетворил требования истца.",
+     "pl": "Sąd w pełni przyznał rację powodowi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.kousosuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "控訴する",
+   "ruby": "控訴[こうそ]する",
+   "fr": "accusé (usage des médias), défendeur (au civil)",
+   "en": "to defendant (media usage, criminal); (civil) defendant",
+   "es": "acusado (uso en los medios), demandado (en lo civil)",
+   "de": "Angeklagter (Mediensprachgebrauch), Beklagter (Zivilrecht)",
+   "it": "imputato (uso dei media), convenuto (in sede civile)",
+   "ru": "обвиняемый (в СМИ), ответчик (в гражданском деле)",
+   "pl": "oskarżony (w mediach), pozwany (w sprawie cywilnej)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "判決に納得できず、被告は控訴しました。",
+     "ruby": "判決[はんけつ]に納得[なっとく]できず、被告[ひこく]は控訴[こうそ]しました。",
+     "fr": "N'acceptant pas le jugement, l'accusé a fait appel.",
+     "en": "Unable to accept the verdict, the defendant appealed.",
+     "es": "Al no aceptar la sentencia, el acusado apeló.",
+     "de": "Da er das Urteil nicht akzeptieren konnte, legte der Angeklagte Berufung ein.",
+     "it": "Non accettando la sentenza, l'imputato ha fatto appello.",
+     "ru": "Не согласившись с приговором, подсудимый подал апелляцию.",
+     "pl": "Nie zgadzając się z wyrokiem, oskarżony wniósł apelację."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.kikyakusuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "棄却する",
+   "ruby": "棄却[ききゃく]する",
+   "fr": "rejeter (une demande, sur le fond)",
+   "en": "to dismiss (a claim, on the merits)",
+   "es": "desestimar (una demanda, en cuanto al fondo)",
+   "de": "abweisen (einen Antrag, in der Sache)",
+   "it": "respingere (una richiesta, nel merito)",
+   "ru": "отклонить (ходатайство, по существу)",
+   "pl": "oddalić (wniosek, co do istoty)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "最高裁が上告を棄却したため、判決が確定しました。",
+     "ruby": "最高裁[さいこうさい]が上告[じょうこく]を棄却[ききゃく]したため、判決[はんけつ]が確定[かくてい]しました。",
+     "fr": "La Cour suprême ayant rejeté le recours, le jugement est devenu définitif.",
+     "en": "Because the Supreme Court dismissed the appeal, the judgment became final.",
+     "es": "Como el Tribunal Supremo desestimó el recurso, la sentencia se volvió firme.",
+     "de": "Da der Oberste Gerichtshof die Revision abgewiesen hat, wurde das Urteil rechtskräftig.",
+     "it": "Poiché la Corte suprema ha respinto il ricorso, la sentenza è diventata definitiva.",
+     "ru": "Верховный суд отклонил кассационную жалобу, и приговор вступил в силу.",
+     "pl": "Ponieważ Sąd Najwyższy oddalił skargę, wyrok stał się prawomocny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.kisosuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "起訴する",
+   "ruby": "起訴[きそ]する",
+   "fr": "poursuivre en justice, engager des poursuites (pénales) contre",
+   "en": "to prosecute, to indict",
+   "es": "procesar, iniciar acciones (penales) contra",
+   "de": "anklagen, (strafrechtlich) verfolgen",
+   "it": "perseguire in giudizio, avviare un procedimento (penale) contro",
+   "ru": "предъявить обвинение, возбудить уголовное преследование",
+   "pl": "postawić w stan oskarżenia, wnieść oskarżenie (karne) przeciwko",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "検察は、証拠が不十分だとして容疑者を起訴しませんでした。",
+     "ruby": "検察[けんさつ]は、証拠[しょうこ]が不十分[ふじゅうぶん]だとして容疑者[ようぎしゃ]を起訴[きそ]しませんでした。",
+     "fr": "Estimant les preuves insuffisantes, le parquet n'a pas poursuivi le suspect.",
+     "en": "Considering the evidence insufficient, the prosecutors did not indict the suspect.",
+     "es": "Al considerar insuficientes las pruebas, la fiscalía no procesó al sospechoso.",
+     "de": "Die Staatsanwaltschaft hielt die Beweise für unzureichend und erhob keine Anklage gegen den Verdächtigen.",
+     "it": "Ritenendo le prove insufficienti, la procura non ha incriminato il sospettato.",
+     "ru": "Сочтя улики недостаточными, прокуратура не стала предъявлять обвинение подозреваемому.",
+     "pl": "Uznając dowody za niewystarczające, prokuratura nie oskarżyła podejrzanego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.enzai",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "冤罪",
+   "ruby": "冤罪[えんざい]",
+   "fr": "erreur judiciaire, condamnation d'un innocent",
+   "en": "wrongful conviction",
+   "es": "error judicial, condena de un inocente",
+   "de": "Justizirrtum, Verurteilung eines Unschuldigen",
+   "it": "errore giudiziario, condanna di un innocente",
+   "ru": "судебная ошибка, осуждение невиновного",
+   "pl": "pomyłka sądowa, skazanie niewinnego",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "自白だけに頼る捜査は、冤罪を生む危険があります。",
+     "ruby": "自白[じはく]だけに頼[たよ]る捜査[そうさ]は、冤罪[えんざい]を生[う]む危険[きけん]があります。",
+     "fr": "Une enquête fondée uniquement sur les aveux risque de conduire à une erreur judiciaire.",
+     "en": "An investigation relying only on confessions risks producing wrongful convictions.",
+     "es": "Una investigación basada solo en confesiones corre el riesgo de provocar un error judicial.",
+     "de": "Ermittlungen, die sich allein auf Geständnisse stützen, können zu einem Justizirrtum führen.",
+     "it": "Un'indagine basata solo sulle confessioni rischia di portare a un errore giudiziario.",
+     "ru": "Следствие, опирающееся только на признание, рискует привести к судебной ошибке.",
+     "pl": "Śledztwo oparte wyłącznie na przyznaniu się grozi pomyłką sądową."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.jikou",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "時効",
+   "ruby": "時効[じこう]",
+   "fr": "prescription (juridique)",
+   "en": "statute of limitations (legal)",
+   "es": "prescripción (jurídica)",
+   "de": "Verjährung (juristisch)",
+   "it": "prescrizione (giuridica)",
+   "ru": "срок давности (юридический)",
+   "pl": "przedawnienie (prawne)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "借金にも時効があることは、あまり知られていません。",
+     "ruby": "借金[しゃっきん]にも時効[じこう]があることは、あまり知[し]られていません。",
+     "fr": "On sait peu que les dettes aussi sont soumises à prescription.",
+     "en": "It is little known that debts are also subject to a statute of limitations.",
+     "es": "Se sabe poco que las deudas también prescriben.",
+     "de": "Dass auch Schulden der Verjährung unterliegen, ist wenig bekannt.",
+     "it": "Si sa poco che anche i debiti sono soggetti a prescrizione.",
+     "ru": "Мало кто знает, что у долгов тоже есть срок давности.",
+     "pl": "Mało kto wie, że długi również się przedawniają."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.shikkouyuuyo",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "執行猶予",
+   "ruby": "執行猶予[しっこうゆうよ]",
+   "fr": "sursis (peine)",
+   "en": "suspended sentence",
+   "es": "suspensión de la pena",
+   "de": "Bewährung (Strafe)",
+   "it": "sospensione condizionale (della pena)",
+   "ru": "условное наказание (отсрочка исполнения)",
+   "pl": "zawieszenie (kary)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "初めての犯罪だったので、判決には執行猶予が付きました。",
+     "ruby": "初[はじ]めての犯罪[はんざい]だったので、判決[はんけつ]には執行猶予[しっこうゆうよ]が付[つ]きました。",
+     "fr": "Comme c'était un premier délit, la peine a été assortie d'un sursis.",
+     "en": "Since it was a first offense, the sentence was suspended.",
+     "es": "Al ser el primer delito, la sentencia incluyó la suspensión de la pena.",
+     "de": "Da es die erste Straftat war, wurde das Urteil zur Bewährung ausgesetzt.",
+     "it": "Trattandosi di un primo reato, la pena è stata accompagnata dalla sospensione condizionale.",
+     "ru": "Поскольку это было первое преступление, приговор был условным.",
+     "pl": "Ponieważ było to pierwsze przestępstwo, wyrok został zawieszony."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.baishou",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "賠償",
+   "ruby": "賠償[ばいしょう]",
+   "fr": "indemnisation, réparation",
+   "en": "compensation, reparation",
+   "es": "indemnización, reparación",
+   "de": "Schadenersatz, Entschädigung",
+   "it": "risarcimento, indennizzo",
+   "ru": "возмещение, компенсация",
+   "pl": "odszkodowanie, wynagrodzenie szkody",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "工場は、被害を受けた農家に賠償を行いました。",
+     "ruby": "工場[こうじょう]は、被害[ひがい]を受[う]けた農家[のうか]に賠償[ばいしょう]を行[おこな]いました。",
+     "fr": "L'usine a indemnisé les agriculteurs touchés.",
+     "en": "The factory paid compensation to the affected farmers.",
+     "es": "La fábrica indemnizó a los agricultores afectados.",
+     "de": "Die Fabrik hat die betroffenen Landwirte entschädigt.",
+     "it": "La fabbrica ha risarcito gli agricoltori colpiti.",
+     "ru": "Завод выплатил компенсацию пострадавшим фермерам.",
+     "pl": "Fabryka wypłaciła odszkodowanie poszkodowanym rolnikom."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.jidan",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "示談",
+   "ruby": "示談[じだん]",
+   "fr": "arrangement à l'amiable",
+   "en": "out-of-court settlement",
+   "es": "acuerdo amistoso",
+   "de": "außergerichtliche Einigung",
+   "it": "accordo extragiudiziale",
+   "ru": "мировое соглашение",
+   "pl": "ugoda pozasądowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "交通事故の件は、裁判をせずに示談で解決しました。",
+     "ruby": "交通事故[こうつうじこ]の件[けん]は、裁判[さいばん]をせずに示談[じだん]で解決[かいけつ]しました。",
+     "fr": "L'affaire de l'accident de la route s'est réglée à l'amiable, sans procès.",
+     "en": "The traffic accident case was settled out of court, without a trial.",
+     "es": "El caso del accidente de tráfico se resolvió mediante un acuerdo amistoso, sin juicio.",
+     "de": "Der Verkehrsunfall wurde ohne Prozess außergerichtlich beigelegt.",
+     "it": "Il caso dell'incidente stradale si è risolto con un accordo extragiudiziale, senza processo.",
+     "ru": "Дело о дорожной аварии было урегулировано мировым соглашением, без суда.",
+     "pl": "Sprawa wypadku drogowego została załatwiona ugodą, bez procesu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.kokuhatsusuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "告発する",
+   "ruby": "告発[こくはつ]する",
+   "fr": "dénoncer (à la justice, au public)",
+   "en": "to file a complaint against, to expose (legally, publicly)",
+   "es": "denunciar (ante la justicia, ante el público)",
+   "de": "anzeigen (bei der Justiz, öffentlich)",
+   "it": "denunciare (alla giustizia, al pubblico)",
+   "ru": "заявить (властям, публично), разоблачить",
+   "pl": "zgłosić (do organów ścigania, opinii publicznej), donieść",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "会社の不正を告発した社員は、法律によって保護されます。",
+     "ruby": "会社[かいしゃ]の不正[ふせい]を告発[こくはつ]した社員[しゃいん]は、法律[ほうりつ]によって保護[ほご]されます。",
+     "fr": "Les employés qui dénoncent les fraudes de leur entreprise sont protégés par la loi.",
+     "en": "Employees who report their company's misconduct are protected by law.",
+     "es": "Los empleados que denuncian los fraudes de su empresa están protegidos por la ley.",
+     "de": "Angestellte, die Missstände in ihrem Unternehmen anzeigen, sind gesetzlich geschützt.",
+     "it": "I dipendenti che denunciano le frodi della propria azienda sono protetti dalla legge.",
+     "ru": "Сотрудники, разоблачившие махинации своей компании, защищены законом.",
+     "pl": "Pracownicy, którzy zgłaszają nieprawidłowości w swojej firmie, są chronieni prawem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.mokuhiken",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "黙秘権",
+   "ruby": "黙秘権[もくひけん]",
+   "fr": "droit de garder le silence",
+   "en": "right to remain silent",
+   "es": "derecho a guardar silencio",
+   "de": "Aussageverweigerungsrecht, Recht zu schweigen",
+   "it": "diritto al silenzio",
+   "ru": "право хранить молчание",
+   "pl": "prawo do odmowy składania zeznań",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "取り調べの前に、黙秘権があることを告げられました。",
+     "ruby": "取[と]り調[しら]べの前[まえ]に、黙秘権[もくひけん]があることを告[つ]げられました。",
+     "fr": "Avant l'interrogatoire, on m'a informé de mon droit de garder le silence.",
+     "en": "Before the interrogation, I was informed of my right to remain silent.",
+     "es": "Antes del interrogatorio, me informaron de mi derecho a guardar silencio.",
+     "de": "Vor der Vernehmung wurde ich über mein Recht zu schweigen belehrt.",
+     "it": "Prima dell'interrogatorio mi hanno informato del mio diritto al silenzio.",
+     "ru": "Перед допросом мне сообщили о праве хранить молчание.",
+     "pl": "Przed przesłuchaniem poinformowano mnie o prawie do odmowy składania zeznań."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.kyoujutsu",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "供述",
+   "ruby": "供述[きょうじゅつ]",
+   "fr": "déposition, déclaration (à la police)",
+   "en": "statement, testimony (to the police)",
+   "es": "declaración (ante la policía)",
+   "de": "Aussage (bei der Polizei)",
+   "it": "deposizione, dichiarazione (alla polizia)",
+   "ru": "показания (в полиции)",
+   "pl": "zeznanie, oświadczenie (na policji)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "容疑者の供述は、目撃者の話と食い違っています。",
+     "ruby": "容疑者[ようぎしゃ]の供述[きょうじゅつ]は、目撃者[もくげきしゃ]の話[はなし]と食[く]い違[ちが]っています。",
+     "fr": "La déposition du suspect ne concorde pas avec le récit du témoin.",
+     "en": "The suspect's statement contradicts the witness's account.",
+     "es": "La declaración del sospechoso no concuerda con el relato del testigo.",
+     "de": "Die Aussage des Verdächtigen deckt sich nicht mit dem Bericht des Zeugen.",
+     "it": "La deposizione del sospettato non concorda con il racconto del testimone.",
+     "ru": "Показания подозреваемого расходятся с рассказом свидетеля.",
+     "pl": "Zeznanie podejrzanego rozmija się z relacją świadka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.oushuusuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "押収する",
+   "ruby": "押収[おうしゅう]する",
+   "fr": "saisir (des pièces à conviction)",
+   "en": "to seize (evidence)",
+   "es": "incautar (pruebas)",
+   "de": "beschlagnahmen (Beweismittel)",
+   "it": "sequestrare (prove, reperti)",
+   "ru": "изымать (вещественные доказательства)",
+   "pl": "zająć (dowody rzeczowe)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "警察は事務所から大量の書類を押収しました。",
+     "ruby": "警察[けいさつ]は事務所[じむしょ]から大量[たいりょう]の書類[しょるい]を押収[おうしゅう]しました。",
+     "fr": "La police a saisi une grande quantité de documents dans les bureaux.",
+     "en": "The police seized a large quantity of documents from the offices.",
+     "es": "La policía incautó una gran cantidad de documentos de las oficinas.",
+     "de": "Die Polizei hat aus den Büroräumen eine große Menge Unterlagen beschlagnahmt.",
+     "it": "La polizia ha sequestrato dagli uffici una grande quantità di documenti.",
+     "ru": "Полиция изъяла из офиса большое количество документов.",
+     "pl": "Policja zajęła z biur ogromną ilość dokumentów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.katakusousaku",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "家宅捜索",
+   "ruby": "家宅捜索[かたくそうさく]",
+   "fr": "perquisition",
+   "en": "search (of a residence)",
+   "es": "registro domiciliario",
+   "de": "Durchsuchung, Hausdurchsuchung",
+   "it": "perquisizione",
+   "ru": "обыск",
+   "pl": "rewizja, przeszukanie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "早朝から社長の自宅で家宅捜索が行われています。",
+     "ruby": "早朝[そうちょう]から社長[しゃちょう]の自宅[じたく]で家宅捜索[かたくそうさく]が行[おこな]われています。",
+     "fr": "Une perquisition est en cours depuis l'aube au domicile du PDG.",
+     "en": "A search has been under way since dawn at the CEO's home.",
+     "es": "Desde el amanecer se está realizando un registro en el domicilio del director general.",
+     "de": "Seit dem Morgengrauen läuft eine Hausdurchsuchung beim Privathaus des Firmenchefs.",
+     "it": "Dall'alba è in corso una perquisizione nell'abitazione dell'amministratore delegato.",
+     "ru": "С самого утра в доме президента компании идёт обыск.",
+     "pl": "Od świtu trwa przeszukanie w domu prezesa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.shakuhousuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "釈放する",
+   "ruby": "釈放[しゃくほう]する",
+   "fr": "libérer, relâcher",
+   "en": "to release, to set free",
+   "es": "liberar, poner en libertad",
+   "de": "freilassen, entlassen",
+   "it": "rilasciare, liberare",
+   "ru": "освободить, отпустить",
+   "pl": "zwolnić, wypuścić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "人質は三日後に全員無事に釈放されました。",
+     "ruby": "人質[ひとじち]は三日後[みっかご]に全員[ぜんいん]無事[ぶじ]に釈放[しゃくほう]されました。",
+     "fr": "Les otages ont tous été relâchés sains et saufs trois jours plus tard.",
+     "en": "The hostages were all released safe and sound three days later.",
+     "es": "Los rehenes fueron liberados todos sanos y salvos tres días después.",
+     "de": "Die Geiseln wurden drei Tage später alle unversehrt freigelassen.",
+     "it": "Tre giorni dopo gli ostaggi sono stati tutti rilasciati sani e salvi.",
+     "ru": "Через три дня все заложники были освобождены целыми и невредимыми.",
+     "pl": "Wszyscy zakładnicy zostali trzy dni później wypuszczeni cali i zdrowi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.sashiosaeru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "差し押さえる",
+   "ruby": "差[さ]し押[お]さえる",
+   "fr": "saisir (des biens)",
+   "en": "to seize (property)",
+   "es": "embargar (bienes)",
+   "de": "pfänden (Vermögen)",
+   "it": "pignorare (beni)",
+   "ru": "арестовывать (имущество)",
+   "pl": "zająć (mienie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "税金を長く払わないと、財産を差し押さえられることがあります。",
+     "ruby": "税金[ぜいきん]を長[なが]く払[はら]わないと、財産[ざいさん]を差[さ]し押[お]さえられることがあります。",
+     "fr": "Si l'on tarde trop à payer ses impôts, on peut se faire saisir ses biens.",
+     "en": "If you go too long without paying your taxes, your property may be seized.",
+     "es": "Si tardas demasiado en pagar los impuestos, pueden embargarte los bienes.",
+     "de": "Wenn man seine Steuern lange nicht zahlt, kann das Vermögen gepfändet werden.",
+     "it": "Se si tarda troppo a pagare le tasse, si può subire il pignoramento dei beni.",
+     "ru": "Если долго не платить налоги, можно лишиться имущества по описи.",
+     "pl": "Jeśli długo nie płaci się podatków, można stracić majątek przez zajęcie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.iken",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "違憲",
+   "ruby": "違憲[いけん]",
+   "fr": "inconstitutionnalité",
+   "en": "unconstitutionality",
+   "es": "inconstitucionalidad",
+   "de": "Verfassungswidrigkeit",
+   "it": "incostituzionalità",
+   "ru": "неконституционность",
+   "pl": "niezgodność z konstytucją",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この法律は違憲だと主張する学者もいます。",
+     "ruby": "この法律[ほうりつ]は違憲[いけん]だと主張[しゅちょう]する学者[がくしゃ]もいます。",
+     "fr": "Certains universitaires soutiennent que cette loi est anticonstitutionnelle.",
+     "en": "Some scholars argue that this law is unconstitutional.",
+     "es": "Algunos académicos sostienen que esta ley es inconstitucional.",
+     "de": "Manche Wissenschaftler behaupten, dieses Gesetz sei verfassungswidrig.",
+     "it": "Alcuni studiosi sostengono che questa legge sia incostituzionale.",
+     "ru": "Некоторые учёные утверждают, что этот закон неконституционен.",
+     "pl": "Niektórzy uczeni twierdzą, że ta ustawa jest niezgodna z konstytucją."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.gouhou",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "合法",
+   "ruby": "合法[ごうほう]",
+   "fr": "légal, licite",
+   "en": "legal, lawful",
+   "es": "legal, lícito",
+   "de": "legal, rechtmäßig",
+   "it": "legale, lecito",
+   "ru": "законный, правомерный",
+   "pl": "legalny, zgodny z prawem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "ある国で合法なことが、別の国では犯罪になる場合があります。",
+     "ruby": "ある国[くに]で合法[ごうほう]なことが、別[べつ]の国[くに]では犯罪[はんざい]になる場合[ばあい]があります。",
+     "fr": "Ce qui est légal dans un pays peut constituer un délit dans un autre.",
+     "en": "What is legal in one country can be a crime in another.",
+     "es": "Lo que es legal en un país puede constituir un delito en otro.",
+     "de": "Was in einem Land legal ist, kann in einem anderen Land eine Straftat sein.",
+     "it": "Ciò che è legale in un paese può costituire reato in un altro.",
+     "ru": "То, что законно в одной стране, в другой может быть преступлением.",
+     "pl": "To, co jest legalne w jednym kraju, w innym może być przestępstwem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.shingaisuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "侵害する",
+   "ruby": "侵害[しんがい]する",
+   "fr": "porter atteinte à, violer (un droit)",
+   "en": "to infringe on, to violate (a right)",
+   "es": "atentar contra, vulnerar (un derecho)",
+   "de": "verletzen, beeinträchtigen (ein Recht)",
+   "it": "violare, ledere (un diritto)",
+   "ru": "нарушать (право), посягать на",
+   "pl": "naruszać (prawo), godzić w",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "他人のプライバシーを侵害する記事は掲載できません。",
+     "ruby": "他人[たにん]のプライバシーを侵害[しんがい]する記事[きじ]は掲載[けいさい]できません。",
+     "fr": "Nous ne pouvons pas publier d'articles qui portent atteinte à la vie privée d'autrui.",
+     "en": "We cannot publish articles that infringe on other people's privacy.",
+     "es": "No podemos publicar artículos que atenten contra la privacidad de los demás.",
+     "de": "Artikel, die die Privatsphäre anderer verletzen, können wir nicht veröffentlichen.",
+     "it": "Non possiamo pubblicare articoli che violano la privacy altrui.",
+     "ru": "Мы не можем публиковать статьи, нарушающие частную жизнь других людей.",
+     "pl": "Nie możemy publikować artykułów naruszających prywatność innych osób."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.souzoku",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "相続",
+   "ruby": "相続[そうぞく]",
+   "fr": "succession, héritage",
+   "en": "inheritance, succession",
+   "es": "sucesión, herencia",
+   "de": "Erbfolge, Erbschaft",
+   "it": "successione, eredità",
+   "ru": "наследование, наследство",
+   "pl": "dziedziczenie, spadek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "相続をめぐって兄弟の仲が悪くなりました。",
+     "ruby": "相続[そうぞく]をめぐって兄弟[きょうだい]の仲[なか]が悪[わる]くなりました。",
+     "fr": "Les frères se sont brouillés pour une question d'héritage.",
+     "en": "The brothers fell out over the inheritance.",
+     "es": "Los hermanos se enemistaron por una cuestión de herencia.",
+     "de": "Wegen der Erbschaft hat sich das Verhältnis der Brüder verschlechtert.",
+     "it": "I fratelli hanno litigato per una questione di eredità.",
+     "ru": "Братья рассорились из-за наследства.",
+     "pl": "Bracia się poróżnili z powodu spadku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.yuigon",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "遺言",
+   "ruby": "遺言[ゆいごん]",
+   "fr": "testament, dernières volontés",
+   "en": "will, last wishes",
+   "es": "testamento, últimas voluntades",
+   "de": "Testament, letzter Wille",
+   "it": "testamento, ultime volontà",
+   "ru": "завещание, последняя воля",
+   "pl": "testament, ostatnia wola",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祖父の遺言に従い、蔵書はすべて図書館に寄付しました。",
+     "ruby": "祖父[そふ]の遺言[ゆいごん]に従[したが]い、蔵書[ぞうしょ]はすべて図書館[としょかん]に寄付[きふ]しました。",
+     "fr": "Conformément aux dernières volontés de mon grand-père, nous avons donné tous ses livres à la bibliothèque.",
+     "en": "In accordance with my grandfather's will, we donated all his books to the library.",
+     "es": "Conforme al testamento de mi abuelo, donamos todos sus libros a la biblioteca.",
+     "de": "Entsprechend dem letzten Willen meines Großvaters haben wir seine gesamte Büchersammlung der Bibliothek gespendet.",
+     "it": "Secondo le ultime volontà di mio nonno, abbiamo donato tutti i suoi libri alla biblioteca.",
+     "ru": "Согласно завещанию дедушки, мы передали все его книги в библиотеку.",
+     "pl": "Zgodnie z testamentem dziadka przekazaliśmy wszystkie jego książki do biblioteki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.saimu",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "債務",
+   "ruby": "債務[さいむ]",
+   "fr": "dette, obligation (juridique)",
+   "en": "debt, obligation (legal)",
+   "es": "deuda, obligación (jurídica)",
+   "de": "Schulden, Verbindlichkeit (juristisch)",
+   "it": "debito, obbligazione (giuridica)",
+   "ru": "долг, обязательство (юридическое)",
+   "pl": "zobowiązanie, dług (prawny)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "事業に失敗し、多額の債務を抱えることになりました。",
+     "ruby": "事業[じぎょう]に失敗[しっぱい]し、多額[たがく]の債務[さいむ]を抱[かか]えることになりました。",
+     "fr": "Après l'échec de son affaire, il s'est retrouvé avec des dettes considérables.",
+     "en": "After his business failed, he ended up with a large debt.",
+     "es": "Tras el fracaso de su negocio, se quedó con deudas considerables.",
+     "de": "Nach dem Scheitern seines Unternehmens blieb er auf hohen Schulden sitzen.",
+     "it": "Dopo il fallimento della sua attività, si è ritrovato con debiti ingenti.",
+     "ru": "После провала бизнеса он оказался обременён крупными долгами.",
+     "pl": "Po niepowodzeniu interesu został obciążony ogromnymi długami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.ouryou",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "横領",
+   "ruby": "横領[おうりょう]",
+   "fr": "détournement de fonds",
+   "en": "embezzlement",
+   "es": "malversación de fondos",
+   "de": "Unterschlagung",
+   "it": "appropriazione indebita",
+   "ru": "растрата",
+   "pl": "defraudacja, sprzeniewierzenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "経理の担当者が、横領の疑いで逮捕されました。",
+     "ruby": "経理[けいり]の担当者[たんとうしゃ]が、横領[おうりょう]の疑[うたが]いで逮捕[たいほ]されました。",
+     "fr": "Le responsable de la comptabilité a été arrêté pour détournement de fonds présumé.",
+     "en": "The accounting officer was arrested on suspicion of embezzlement.",
+     "es": "El responsable de contabilidad fue detenido por presunta malversación.",
+     "de": "Der zuständige Mitarbeiter der Buchhaltung wurde wegen des Verdachts der Unterschlagung verhaftet.",
+     "it": "Il responsabile della contabilità è stato arrestato con il sospetto di appropriazione indebita.",
+     "ru": "Сотрудник бухгалтерии арестован по подозрению в растрате.",
+     "pl": "Księgowy został aresztowany pod zarzutem sprzeniewierzenia środków."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.wairo",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "賄賂",
+   "ruby": "賄賂[わいろ]",
+   "fr": "pot-de-vin",
+   "en": "bribe",
+   "es": "soborno",
+   "de": "Bestechungsgeld",
+   "it": "tangente",
+   "ru": "взятка",
+   "pl": "łapówka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "公務員が業者から賄賂を受け取ることは犯罪です。",
+     "ruby": "公務員[こうむいん]が業者[ぎょうしゃ]から賄賂[わいろ]を受[う]け取[と]ることは犯罪[はんざい]です。",
+     "fr": "Accepter un pot-de-vin d'une entreprise est un délit pour un fonctionnaire.",
+     "en": "Accepting a bribe from a contractor is a crime for a public official.",
+     "es": "Aceptar un soborno de una empresa es un delito para un funcionario.",
+     "de": "Für einen Beamten ist es eine Straftat, von einem Unternehmen Bestechungsgelder anzunehmen.",
+     "it": "Per un funzionario pubblico, accettare una tangente da un'impresa è reato.",
+     "ru": "Для государственного служащего получить взятку от подрядчика — преступление.",
+     "pl": "Przyjmowanie łapówki od firmy jest dla urzędnika przestępstwem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.oshoku",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "汚職",
+   "ruby": "汚職[おしょく]",
+   "fr": "corruption (de fonctionnaires, d'élus)",
+   "en": "corruption (of officials, elected representatives)",
+   "es": "corrupción (de funcionarios, de cargos electos)",
+   "de": "Korruption (von Beamten, Abgeordneten)",
+   "it": "corruzione (di funzionari, di eletti)",
+   "ru": "коррупция (чиновников, выборных лиц)",
+   "pl": "korupcja (urzędników, polityków)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "相次ぐ汚職に、国民の怒りが爆発しました。",
+     "ruby": "相次[あいつ]ぐ汚職[おしょく]に、国民[こくみん]の怒[いか]りが爆発[ばくはつ]しました。",
+     "fr": "Devant les affaires de corruption à répétition, la colère de la population a explosé.",
+     "en": "Faced with repeated corruption scandals, public anger exploded.",
+     "es": "Ante los casos de corrupción que se suceden, la ira de la población estalló.",
+     "de": "Angesichts der sich häufenden Korruptionsfälle ist der Zorn der Bevölkerung explodiert.",
+     "it": "Di fronte ai continui scandali di corruzione, la rabbia della popolazione è esplosa.",
+     "ru": "Из-за непрекращающихся коррупционных дел гнев народа вспыхнул с новой силой.",
+     "pl": "Wobec kolejnych afer korupcyjnych gniew obywateli wybuchł."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.gizousuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "偽造する",
+   "ruby": "偽造[ぎぞう]する",
+   "fr": "falsifier, contrefaire",
+   "en": "to forge, to counterfeit",
+   "es": "falsificar, falsear",
+   "de": "fälschen, nachahmen",
+   "it": "falsificare, contraffare",
+   "ru": "подделывать, фальсифицировать",
+   "pl": "fałszować, podrabiać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "パスポートを偽造していた組織が摘発されました。",
+     "ruby": "パスポートを偽造[ぎぞう]していた組織[そしき]が摘発[てきはつ]されました。",
+     "fr": "Un réseau qui fabriquait de faux passeports a été démantelé.",
+     "en": "A ring that was forging passports has been busted.",
+     "es": "Se desmanteló una red que falsificaba pasaportes.",
+     "de": "Eine Organisation, die gefälschte Reisepässe herstellte, wurde aufgedeckt.",
+     "it": "È stata smantellata un'organizzazione che falsificava passaporti.",
+     "ru": "Раскрыта организация, подделывавшая паспорта.",
+     "pl": "Rozbito grupę, która podrabiała paszporty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.kashitsu",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "過失",
+   "ruby": "過失[かしつ]",
+   "fr": "négligence, faute involontaire",
+   "en": "negligence, unintentional fault",
+   "es": "negligencia, falta involuntaria",
+   "de": "Fahrlässigkeit, unbeabsichtigter Fehler",
+   "it": "negligenza, colpa (non intenzionale)",
+   "ru": "небрежность, неосторожность",
+   "pl": "niedbalstwo, wina nieumyślna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今回の事故は、運転手の過失によるものと判断されました。",
+     "ruby": "今回[こんかい]の事故[じこ]は、運転手[うんてんしゅ]の過失[かしつ]によるものと判断[はんだん]されました。",
+     "fr": "Il a été établi que l'accident était dû à la négligence du conducteur.",
+     "en": "The accident was judged to be due to the driver's negligence.",
+     "es": "Se determinó que el accidente se debió a la negligencia del conductor.",
+     "de": "Es wurde festgestellt, dass der Unfall auf die Fahrlässigkeit des Fahrers zurückzuführen ist.",
+     "it": "È stato stabilito che l'incidente era dovuto alla negligenza del conducente.",
+     "ru": "Было установлено, что авария произошла по неосторожности водителя.",
+     "pl": "Ustalono, że wypadek był spowodowany niedbalstwem kierowcy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.seitoubouei",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "正当防衛",
+   "ruby": "正当防衛[せいとうぼうえい]",
+   "fr": "légitime défense",
+   "en": "self-defense",
+   "es": "legítima defensa",
+   "de": "Notwehr",
+   "it": "legittima difesa",
+   "ru": "необходимая оборона",
+   "pl": "obrona konieczna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "先に襲われたことが証明され、正当防衛が認められました。",
+     "ruby": "先[さき]に襲[おそ]われたことが証明[しょうめい]され、正当防衛[せいとうぼうえい]が認[みと]められました。",
+     "fr": "Il a été prouvé qu'il avait été attaqué le premier, et la légitime défense a été reconnue.",
+     "en": "It was proven that he was attacked first, and self-defense was recognized.",
+     "es": "Se demostró que fue atacado primero y se reconoció la legítima defensa.",
+     "de": "Es wurde bewiesen, dass er zuerst angegriffen worden war, und Notwehr wurde anerkannt.",
+     "it": "È stato dimostrato che era stato aggredito per primo e la legittima difesa è stata riconosciuta.",
+     "ru": "Было доказано, что на него напали первыми, и необходимая оборона была признана.",
+     "pl": "Udowodniono, że to jego zaatakowano pierwszego, i uznano obronę konieczną."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.rikousuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "履行する",
+   "ruby": "履行[りこう]する",
+   "fr": "exécuter, remplir (une obligation)",
+   "en": "to perform, to fulfill (an obligation)",
+   "es": "cumplir, ejecutar (una obligación)",
+   "de": "erfüllen, nachkommen (einer Verpflichtung)",
+   "it": "adempiere, eseguire (un obbligo)",
+   "ru": "исполнять, выполнять (обязательство)",
+   "pl": "wykonywać, wypełniać (zobowiązanie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "相手が契約を履行しない場合は、契約を解除できます。",
+     "ruby": "相手[あいて]が契約[けいやく]を履行[りこう]しない場合[ばあい]は、契約[けいやく]を解除[かいじょ]できます。",
+     "fr": "Si l'autre partie n'exécute pas le contrat, on peut le résilier.",
+     "en": "If the other party does not fulfill the contract, you can terminate it.",
+     "es": "Si la otra parte no cumple el contrato, se puede rescindir.",
+     "de": "Erfüllt die Gegenseite den Vertrag nicht, kann man ihn auflösen.",
+     "it": "Se l'altra parte non adempie il contratto, lo si può risolvere.",
+     "ru": "Если другая сторона не исполняет договор, его можно расторгнуть.",
+     "pl": "Jeśli druga strona nie wykonuje umowy, można ją rozwiązać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.junshusuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "遵守する",
+   "ruby": "遵守[じゅんしゅ]する",
+   "fr": "respecter, observer (des règles)",
+   "en": "to comply with, to observe (rules)",
+   "es": "respetar, observar (normas)",
+   "de": "einhalten, befolgen (Regeln)",
+   "it": "rispettare, osservare (le regole)",
+   "ru": "соблюдать (правила)",
+   "pl": "przestrzegać, stosować się do (zasad)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "安全規則を遵守するよう、作業員に指導しています。",
+     "ruby": "安全規則[あんぜんきそく]を遵守[じゅんしゅ]するよう、作業員[さぎょういん]に指導[しどう]しています。",
+     "fr": "Nous formons les ouvriers au respect des consignes de sécurité.",
+     "en": "We train workers to comply with safety regulations.",
+     "es": "Formamos a los operarios para que respeten las normas de seguridad.",
+     "de": "Wir schulen die Arbeiter darin, die Sicherheitsvorschriften einzuhalten.",
+     "it": "Formiamo gli operai affinché rispettino le norme di sicurezza.",
+     "ru": "Мы обучаем рабочих соблюдению правил безопасности.",
+     "pl": "Szkolimy pracowników w zakresie przestrzegania przepisów bezpieczeństwa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.teishokusuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "抵触する",
+   "ruby": "抵触[ていしょく]する",
+   "fr": "contrevenir à, être en conflit avec (la loi)",
+   "en": "to conflict with, to violate (the law)",
+   "es": "contravenir, entrar en conflicto con (la ley)",
+   "de": "verstoßen gegen, im Widerspruch stehen zu (dem Gesetz)",
+   "it": "essere in contrasto con, violare (la legge)",
+   "ru": "противоречить (закону), вступать в конфликт с",
+   "pl": "naruszać, kolidować z (prawem)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この広告の表現は、法律に抵触する恐れがあります。",
+     "ruby": "この広告[こうこく]の表現[ひょうげん]は、法律[ほうりつ]に抵触[ていしょく]する恐[おそ]れがあります。",
+     "fr": "La formulation de cette publicité risque de contrevenir à la loi.",
+     "en": "The wording of this advertisement may conflict with the law.",
+     "es": "La redacción de este anuncio podría contravenir la ley.",
+     "de": "Die Formulierung dieser Werbung könnte gegen das Gesetz verstoßen.",
+     "it": "La formulazione di questa pubblicità rischia di essere in contrasto con la legge.",
+     "ru": "Формулировка этой рекламы может противоречить закону.",
+     "pl": "Sformułowanie tej reklamy może naruszać prawo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.teppaisuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "撤廃する",
+   "ruby": "撤廃[てっぱい]する",
+   "fr": "abolir, supprimer (une restriction)",
+   "en": "to abolish, to lift (a restriction)",
+   "es": "abolir, suprimir (una restricción)",
+   "de": "abschaffen, aufheben (eine Beschränkung)",
+   "it": "abolire, eliminare (una restrizione)",
+   "ru": "отменять, упразднять (ограничение)",
+   "pl": "znosić, uchylać (ograniczenie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "年齢による制限を撤廃した結果、応募者が倍に増えました。",
+     "ruby": "年齢[ねんれい]による制限[せいげん]を撤廃[てっぱい]した結果[けっか]、応募者[おうぼしゃ]が倍[ばい]に増[ふ]えました。",
+     "fr": "La suppression de la limite d'âge a fait doubler le nombre de candidats.",
+     "en": "After the age limit was abolished, the number of applicants doubled.",
+     "es": "Al suprimir el límite de edad, se duplicó el número de candidatos.",
+     "de": "Nach der Abschaffung der Altersgrenze hat sich die Zahl der Bewerber verdoppelt.",
+     "it": "Con l'abolizione del limite di età, il numero dei candidati è raddoppiato.",
+     "ru": "После отмены возрастного ограничения число кандидатов удвоилось.",
+     "pl": "Po zniesieniu limitu wieku liczba kandydatów się podwoiła."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.himensuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "罷免する",
+   "ruby": "罷免[ひめん]する",
+   "fr": "révoquer, destituer (d'une charge publique)",
+   "en": "to dismiss, to remove (from public office)",
+   "es": "destituir, cesar (de un cargo público)",
+   "de": "absetzen, entlassen (aus einem öffentlichen Amt)",
+   "it": "revocare, destituire (da una carica pubblica)",
+   "ru": "смещать, отстранять (от государственной должности)",
+   "pl": "odwołać, dymisjonować (ze stanowiska publicznego)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "内閣総理大臣は、国務大臣を罷免することができます。",
+     "ruby": "内閣総理大臣[ないかくそうりだいじん]は、国務大臣[こくむだいじん]を罷免[ひめん]することができます。",
+     "fr": "Le Premier ministre peut révoquer les ministres d'État.",
+     "en": "The Prime Minister can dismiss ministers of state.",
+     "es": "El primer ministro puede destituir a los ministros de Estado.",
+     "de": "Der Premierminister kann die Staatsminister entlassen.",
+     "it": "Il Primo ministro può revocare i ministri di Stato.",
+     "ru": "Премьер-министр может отстранять министров от должности.",
+     "pl": "Premier może odwoływać ministrów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.nureginu",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "濡れ衣",
+   "ruby": "濡[ぬ]れ衣[ぎぬ]",
+   "fr": "fausse accusation",
+   "en": "false accusation",
+   "es": "acusación falsa",
+   "de": "falsche Beschuldigung",
+   "it": "falsa accusa",
+   "ru": "ложное обвинение",
+   "pl": "fałszywe oskarżenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "同僚の証言のおかげで、濡れ衣を晴らすことができました。",
+     "ruby": "同僚[どうりょう]の証言[しょうげん]のおかげで、濡[ぬ]れ衣[ぎぬ]を晴[は]らすことができました。",
+     "fr": "Grâce au témoignage d'un collègue, j'ai pu me laver de cette fausse accusation.",
+     "en": "Thanks to a colleague's testimony, I was able to clear myself of the false accusation.",
+     "es": "Gracias al testimonio de un compañero, pude limpiar mi nombre de esa falsa acusación.",
+     "de": "Dank der Aussage eines Kollegen konnte ich mich von dieser falschen Beschuldigung reinwaschen.",
+     "it": "Grazie alla testimonianza di un collega, sono riuscito a scagionarmi da quella falsa accusa.",
+     "ru": "Благодаря показаниям коллеги мне удалось снять с себя ложное обвинение.",
+     "pl": "Dzięki zeznaniu kolegi z pracy udało mi się oczyścić z fałszywego oskarżenia."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.droit-et-institutions.shirokurotsukeru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "白黒つける",
+   "ruby": "白黒[しろくろ]つける",
+   "fr": "trancher, tirer (une affaire) au clair",
+   "en": "to settle (a matter) once and for all",
+   "es": "zanjar, aclarar (un asunto)",
+   "de": "entscheiden, klären (eine Sache)",
+   "it": "chiarire, fare piena luce (su una questione)",
+   "ru": "расставить все точки над «и», выяснить до конца",
+   "pl": "rozstrzygnąć, wyjaśnić do końca (sprawę)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "この問題は、裁判で白黒つけるしかありません。",
+     "ruby": "この問題[もんだい]は、裁判[さいばん]で白黒[しろくろ]つけるしかありません。",
+     "fr": "Il n'y a que la justice pour trancher cette affaire.",
+     "en": "The only way to settle this issue is in court.",
+     "es": "Este asunto solo puede zanjarse en los tribunales.",
+     "de": "Diese Angelegenheit lässt sich nur vor Gericht klären.",
+     "it": "Questa questione si può risolvere solo in tribunale.",
+     "ru": "Этот вопрос можно решить только в суде.",
+     "pl": "Tę sprawę może rozstrzygnąć tylko sąd."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.droit-et-institutions.nakineirisuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "泣き寝入りする",
+   "ruby": "泣[な]き寝入[ねい]りする",
+   "fr": "se résigner, subir en silence",
+   "en": "to suffer in silence, to give up and accept",
+   "es": "resignarse, aguantar en silencio",
+   "de": "sich resigniert fügen, schweigend hinnehmen",
+   "it": "rassegnarsi, subire in silenzio",
+   "ru": "смириться, стерпеть молча",
+   "pl": "pogodzić się z losem, znieść w milczeniu",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "被害に遭っても、泣き寝入りしないで専門家に相談してください。",
+     "ruby": "被害[ひがい]に遭[あ]っても、泣[な]き寝入[ねい]りしないで専門家[せんもんか]に相談[そうだん]してください。",
+     "fr": "Si vous êtes victime, ne vous résignez pas en silence : consultez un spécialiste.",
+     "en": "If you are a victim, don't suffer in silence: consult a specialist.",
+     "es": "Si es víctima, no se resigne en silencio: consulte a un especialista.",
+     "de": "Wenn Sie Opfer geworden sind, fügen Sie sich nicht schweigend: Wenden Sie sich an einen Fachmann.",
+     "it": "Anche se siete vittime, non rassegnatevi in silenzio: consultate uno specialista.",
+     "ru": "Если вы пострадали, не миритесь молча: обратитесь к специалисту.",
+     "pl": "Jeśli padniesz ofiarą, nie godź się z tym w milczeniu, skonsultuj się ze specjalistą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.meiyokison",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "名誉毀損",
+   "ruby": "名誉毀損[めいよきそん]",
+   "fr": "diffamation",
+   "en": "defamation",
+   "es": "difamación",
+   "de": "Verleumdung, Rufschädigung",
+   "it": "diffamazione",
+   "ru": "клевета, диффамация",
+   "pl": "zniesławienie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "根拠のないうわさを広めると、名誉毀損で訴えられるかもしれません。",
+     "ruby": "根拠[こんきょ]のないうわさを広[ひろ]めると、名誉毀損[めいよきそん]で訴[うった]えられるかもしれません。",
+     "fr": "En répandant des rumeurs infondées, on s'expose à des poursuites pour diffamation.",
+     "en": "Spreading baseless rumors may get you sued for defamation.",
+     "es": "Si se difunden rumores infundados, se puede ser demandado por difamación.",
+     "de": "Wer haltlose Gerüchte verbreitet, kann wegen Verleumdung verklagt werden.",
+     "it": "Diffondendo voci infondate si rischia una denuncia per diffamazione.",
+     "ru": "Распространяя необоснованные слухи, можно попасть под суд за клевету.",
+     "pl": "Rozpowszechniając bezpodstawne plotki, można zostać pozwanym za zniesławienie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.joujoushakuryou",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "情状酌量",
+   "ruby": "情状酌量[じょうじょうしゃくりょう]",
+   "fr": "prise en compte des circonstances atténuantes",
+   "en": "leniency for mitigating circumstances",
+   "es": "consideración de las circunstancias atenuantes",
+   "de": "Berücksichtigung mildernder Umstände",
+   "it": "considerazione delle circostanze attenuanti",
+   "ru": "учёт смягчающих обстоятельств",
+   "pl": "uwzględnienie okoliczności łagodzących",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "家庭の事情を考えると、情状酌量の余地があります。",
+     "ruby": "家庭[かてい]の事情[じじょう]を考[かんが]えると、情状酌量[じょうじょうしゃくりょう]の余地[よち]があります。",
+     "fr": "Au vu de sa situation familiale, il y a lieu de lui accorder des circonstances atténuantes.",
+     "en": "Considering his family circumstances, there is room for leniency.",
+     "es": "Dada su situación familiar, cabe aplicar circunstancias atenuantes.",
+     "de": "Angesichts seiner familiären Situation besteht Spielraum für mildernde Umstände.",
+     "it": "Considerando la sua situazione familiare, c'è spazio per concedergli le attenuanti.",
+     "ru": "Учитывая семейные обстоятельства, есть основания для смягчения наказания.",
+     "pl": "Biorąc pod uwagę sytuację rodzinną, są podstawy do uwzględnienia okoliczności łagodzących."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-institutions.seiteisuru",
+   "level": "C1",
+   "tags": [
+    "theme:droit-et-institutions"
+   ],
+   "text": "制定する",
+   "ruby": "制定[せいてい]する",
+   "fr": "instituer, édicter (une loi)",
+   "en": "to establish, to enact (a law)",
+   "es": "instituir, promulgar (una ley)",
+   "de": "erlassen, schaffen (ein Gesetz)",
+   "it": "istituire, emanare (una legge)",
+   "ru": "принимать, издавать (закон)",
+   "pl": "ustanawiać, uchwalać (ustawę)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "障害者への差別をなくすための法律が制定されました。",
+     "ruby": "障害者[しょうがいしゃ]への差別[さべつ]をなくすための法律[ほうりつ]が制定[せいてい]されました。",
+     "fr": "Une loi visant à éliminer les discriminations envers les personnes handicapées a été édictée.",
+     "en": "A law to eliminate discrimination against people with disabilities has been enacted.",
+     "es": "Se promulgó una ley para eliminar la discriminación contra las personas con discapacidad.",
+     "de": "Ein Gesetz zur Beseitigung der Diskriminierung von Menschen mit Behinderung wurde erlassen.",
+     "it": "È stata emanata una legge per eliminare le discriminazioni verso le persone con disabilità.",
+     "ru": "Принят закон, направленный на устранение дискриминации в отношении людей с инвалидностью.",
+     "pl": "Uchwalono ustawę mającą na celu wyeliminowanie dyskryminacji osób niepełnosprawnych."
+    }
+   ]
+  }
+ ]
 }

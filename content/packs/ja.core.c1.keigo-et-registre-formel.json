@@ -1,807 +1,1239 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.c1.keigo-et-registre-formel",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Keigo et registre formel",
-      "en": "Keigo and formal register"
-    },
-    "level": "C1",
-    "tags": [
-      "theme:keigo-et-registre-formel"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 36 entrées C1 (japonais standard). C1 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.c1.keigo-et-registre-formel",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Keigo et registre formel",
+   "en": "Keigo and formal register"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.tamawaru",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "賜る",
-      "ruby": "賜[たまわ]る",
-      "fr": "recevoir (d'un supérieur) ; daigner accorder (très formel)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "皆様から温かいお言葉を賜り、感謝しております。",
-          "ruby": "皆様[みなさま]から温[あたた]かいお言葉[ことば]を賜[たまわ]り、感謝[かんしゃ]しております。",
-          "fr": "Je vous remercie tous des paroles chaleureuses dont vous m'avez honoré."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.haichousuru",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "拝聴する",
-      "ruby": "拝聴[はいちょう]する",
-      "fr": "écouter avec respect (humble)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "先生のご講演を拝聴しました。",
-          "ruby": "先生[せんせい]のご講演[こうえん]を拝聴[はいちょう]しました。",
-          "fr": "J'ai eu l'honneur d'écouter votre conférence."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.haijusuru",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "拝受する",
-      "ruby": "拝受[はいじゅ]する",
-      "fr": "recevoir (humble, à l'écrit)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "お送りいただいた書類を、本日拝受しました。",
-          "ruby": "お送[おく]りいただいた書類[しょるい]を、本日[ほんじつ]拝受[はいじゅ]しました。",
-          "fr": "J'ai bien reçu ce jour les documents que vous m'avez envoyés."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.zonjiageru",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "存じ上げる",
-      "ruby": "存[ぞん]じ上[あ]げる",
-      "fr": "connaître (une personne ; humble)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "林先生のことは、以前から存じ上げております。",
-          "ruby": "林先生[はやしせんせい]のことは、以前[いぜん]から存[ぞん]じ上[あ]げております。",
-          "fr": "Je connais le professeur Hayashi depuis longtemps."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.omenikakeru",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "お目にかける",
-      "ruby": "お目[め]にかける",
-      "fr": "montrer, présenter (humble)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "それでは、新商品をお目にかけましょう。",
-          "ruby": "それでは、新商品[しんしょうひん]をお目[め]にかけましょう。",
-          "fr": "Eh bien, permettez-moi de vous présenter notre nouveau produit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.oitomasuru",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "おいとまする",
-      "fr": "prendre congé (humble)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "もう遅いので、そろそろおいとまします。",
-          "ruby": "もう遅[おそ]いので、そろそろおいとまします。",
-          "fr": "Il se fait tard, je vais prendre congé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.otomosuru",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "お供する",
-      "ruby": "お供[とも]する",
-      "fr": "accompagner (un supérieur ; humble)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "駅まで私がお供します。",
-          "ruby": "駅[えき]まで私[わたし]がお供[とも]します。",
-          "fr": "Je vous accompagne jusqu'à la gare."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.tsutsushinde",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "謹んで",
-      "ruby": "謹[つつし]んで",
-      "fr": "respectueusement (très formel)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "謹んで新年のお喜びを申し上げます。",
-          "ruby": "謹[つつし]んで新年[しんねん]のお喜[よろこ]びを申[もう]し上[あ]げます。",
-          "fr": "Je vous présente respectueusement mes meilleurs vœux de nouvel an."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.makotoni",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "誠に",
-      "ruby": "誠[まこと]に",
-      "fr": "vraiment, sincèrement (formel)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "本日はご来店いただき、誠にありがとうございます。",
-          "ruby": "本日[ほんじつ]はご来店[らいてん]いただき、誠[まこと]にありがとうございます。",
-          "fr": "Nous vous remercions sincèrement de votre visite dans notre magasin aujourd'hui."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.heisoyori",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "平素より",
-      "ruby": "平素[へいそ]より",
-      "fr": "habituellement, depuis toujours (lettre commerciale)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "平素より格別のご支援をいただき、お礼申し上げます。",
-          "ruby": "平素[へいそ]より格別[かくべつ]のご支援[しえん]をいただき、お礼申[れいもう]し上[あ]げます。",
-          "fr": "Nous vous remercions du soutien exceptionnel que vous nous apportez depuis toujours."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.senetsunagara",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "僭越ながら",
-      "ruby": "僭越[せんえつ]ながら",
-      "fr": "sauf votre respect, si je puis me permettre (discours)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "僭越ながら、私が乾杯の挨拶をさせていただきます。",
-          "ruby": "僭越[せんえつ]ながら、私[わたくし]が乾杯[かんぱい]の挨拶[あいさつ]をさせていただきます。",
-          "fr": "Si vous me le permettez, je vais porter le toast."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.gokouran",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "ご高覧",
-      "ruby": "ご高覧[こうらん]",
-      "fr": "fait de regarder, de lire (honorifique, écrit)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "お送りした資料を、ぜひご高覧ください。",
-          "ruby": "お送[おく]りした資料[しりょう]を、ぜひご高覧[こうらん]ください。",
-          "fr": "Nous vous prions de bien vouloir parcourir les documents envoyés."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.gojinryoku",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "ご尽力",
-      "ruby": "ご尽力[じんりょく]",
-      "fr": "vos efforts, votre concours (honorifique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "皆様のご尽力のおかげで、無事に終了しました。",
-          "ruby": "皆様[みなさま]のご尽力[じんりょく]のおかげで、無事[ぶじ]に終了[しゅうりょう]しました。",
-          "fr": "Grâce à vos efforts à tous, tout s'est bien terminé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.goaiko",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "ご愛顧",
-      "ruby": "ご愛顧[あいこ]",
-      "fr": "fidélité (de la clientèle ; formel)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "長年のご愛顧に、心より感謝いたします。",
-          "ruby": "長年[ながねん]のご愛顧[あいこ]に、心[こころ]より感謝[かんしゃ]いたします。",
-          "fr": "Nous vous remercions de tout cœur de vos longues années de fidélité."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.heisha",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "弊社",
-      "ruby": "弊社[へいしゃ]",
-      "fr": "notre société (humble)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "詳しくは、弊社のホームページをご覧ください。",
-          "ruby": "詳[くわ]しくは、弊社[へいしゃ]のホームページをご覧[らん]ください。",
-          "fr": "Pour plus de détails, veuillez consulter le site de notre société."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.kisha",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "貴社",
-      "ruby": "貴社[きしゃ]",
-      "fr": "votre société (écrit)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "貴社のますますのご発展をお祈り申し上げます。",
-          "ruby": "貴社[きしゃ]のますますのご発展[はってん]をお祈[いの]り申[もう]し上[あ]げます。",
-          "fr": "Nous souhaitons à votre société une prospérité toujours croissante."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.soshina",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "粗品",
-      "ruby": "粗品[そしな]",
-      "fr": "petit cadeau, modeste présent (humble)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ご来場の方には粗品を差し上げます。",
-          "ruby": "ご来場[らいじょう]の方[かた]には粗品[そしな]を差[さ]し上[あ]げます。",
-          "fr": "Un petit cadeau sera offert aux visiteurs."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.kakui",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "各位",
-      "ruby": "各位[かくい]",
-      "fr": "à tous, Mesdames et Messieurs (écrit)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "関係者各位にお知らせいたします。",
-          "ruby": "関係者各位[かんけいしゃかくい]にお知[し]らせいたします。",
-          "fr": "Avis à toutes les personnes concernées."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.gohoumei",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "ご芳名",
-      "ruby": "ご芳名[ほうめい]",
-      "fr": "votre nom (honorifique, écrit)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "受付で、こちらにご芳名をお書きください。",
-          "ruby": "受付[うけつけ]で、こちらにご芳名[ほうめい]をお書[か]きください。",
-          "fr": "À l'accueil, veuillez inscrire votre nom ici."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.gorinseki",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "ご臨席",
-      "ruby": "ご臨席[りんせき]",
-      "fr": "votre présence (à une cérémonie ; honorifique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "式典には、市長のご臨席をいただきました。",
-          "ruby": "式典[しきてん]には、市長[しちょう]のご臨席[りんせき]をいただきました。",
-          "fr": "Monsieur le maire nous a fait l'honneur de sa présence à la cérémonie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.setcho",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "拙著",
-      "ruby": "拙著[せっちょ]",
-      "fr": "mon modeste ouvrage (humble)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "拙著をお読みくださり、ありがとうございます。",
-          "ruby": "拙著[せっちょ]をお読[よ]みくださり、ありがとうございます。",
-          "fr": "Merci d'avoir lu mon modeste ouvrage."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.keigo-et-registre-formel.goshisoku",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "ご子息",
-      "ruby": "ご子息[しそく]",
-      "fr": "votre fils (honorifique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ご子息のご結婚、おめでとうございます。",
-          "ruby": "ご子息[しそく]のご結婚[けっこん]、おめでとうございます。",
-          "fr": "Toutes mes félicitations pour le mariage de votre fils."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.keigo-et-registre-formel.gosashuukudasai",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "ご査収ください",
-      "ruby": "ご査収[さしゅう]ください",
-      "fr": "veuillez vérifier et accepter (document joint)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "請求書をお送りしますので、ご査収ください。",
-          "ruby": "請求書[せいきゅうしょ]をお送[おく]りしますので、ご査収[さしゅう]ください。",
-          "fr": "Je vous adresse la facture, dont vous voudrez bien prendre connaissance."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.keigo-et-registre-formel.gosokurouookakeshimasuga",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "ご足労をおかけしますが",
-      "ruby": "ご足労[そくろう]をおかけしますが",
-      "fr": "je vous prie de m'excuser de vous faire déplacer, mais",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "ご足労をおかけしますが、窓口までお越しください。",
-          "ruby": "ご足労[そくろう]をおかけしますが、窓口[まどぐち]までお越[こ]しください。",
-          "fr": "Désolé de vous faire déplacer, mais veuillez vous présenter au guichet."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.keigo-et-registre-formel.goyoushakudasai",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "ご容赦ください",
-      "ruby": "ご容赦[ようしゃ]ください",
-      "fr": "nous vous prions de nous excuser",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "品切れの際は、ご容赦ください。",
-          "ruby": "品切[しなぎ]れの際[さい]は、ご容赦[ようしゃ]ください。",
-          "fr": "En cas de rupture de stock, nous vous prions de nous excuser."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.keigo-et-registre-formel.oosamekudasai",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "お納めください",
-      "ruby": "お納[おさ]めください",
-      "fr": "veuillez accepter (cadeau, paiement)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "ほんの気持ちですが、どうぞお納めください。",
-          "ruby": "ほんの気持[きも]ちですが、どうぞお納[おさ]めください。",
-          "fr": "Ce n'est qu'un petit geste, je vous en prie, acceptez-le."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.keigo-et-registre-formel.gokyoujikudasai",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "ご教示ください",
-      "ruby": "ご教示[きょうじ]ください",
-      "fr": "veuillez m'indiquer, m'éclairer (écrit)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "正しい申込方法をご教示ください。",
-          "ruby": "正[ただ]しい申込方法[もうしこみほうほう]をご教示[きょうじ]ください。",
-          "fr": "Veuillez m'indiquer la bonne procédure d'inscription."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.keigo-et-registre-formel.goseichouarigatougozaimashita",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "ご清聴ありがとうございました",
-      "ruby": "ご清聴[せいちょう]ありがとうございました",
-      "fr": "merci de votre attention (fin de discours)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "発表は以上です。ご清聴ありがとうございました。",
-          "ruby": "発表[はっぴょう]は以上[いじょう]です。ご清聴[せいちょう]ありがとうございました。",
-          "fr": "Ma présentation est terminée. Je vous remercie de votre attention."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.keigo-et-registre-formel.okuyamimoushiagemasu",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "お悔やみ申し上げます",
-      "ruby": "お悔[く]やみ申[もう]し上[あ]げます",
-      "fr": "je vous présente mes condoléances",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "突然のことで、心よりお悔やみ申し上げます。",
-          "ruby": "突然[とつぜん]のことで、心[こころ]よりお悔[く]やみ申[もう]し上[あ]げます。",
-          "fr": "Dans cette épreuve soudaine, je vous présente mes sincères condoléances."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.keigo-et-registre-formel.goshuushousamadeshita",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "ご愁傷様でした",
-      "ruby": "ご愁傷様[しゅうしょうさま]でした",
-      "fr": "toutes mes condoléances",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "お父様のこと、本当にご愁傷様でした。",
-          "ruby": "お父様[とうさま]のこと、本当[ほんとう]にご愁傷様[しゅうしょうさま]でした。",
-          "fr": "Toutes mes condoléances pour votre père."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.keigo-et-registre-formel.otesukinosaini",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "お手すきの際に",
-      "ruby": "お手[て]すきの際[さい]に",
-      "fr": "quand vous aurez un moment",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "お手すきの際に、お電話をいただけますか。",
-          "ruby": "お手[て]すきの際[さい]に、お電話[でんわ]をいただけますか。",
-          "fr": "Pourriez-vous me téléphoner quand vous aurez un moment ?"
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.keigo-et-registre-formel.omishiriokikudasai",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "お見知りおきください",
-      "ruby": "お見知[みし]りおきください",
-      "fr": "je me recommande à votre bon souvenir (présentation)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "新しく担当になりました林です。どうぞお見知りおきください。",
-          "ruby": "新[あたら]しく担当[たんとう]になりました林[はやし]です。どうぞお見知[みし]りおきください。",
-          "fr": "Je suis Hayashi, votre nouveau contact. Enchanté de faire votre connaissance."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.keigo-et-registre-formel.saiwainizonjimasu",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "幸いに存じます",
-      "ruby": "幸[さいわ]いに存[ぞん]じます",
-      "fr": "je vous serais reconnaissant (formel)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "ご返信をいただけましたら幸いに存じます。",
-          "ruby": "ご返信[へんしん]をいただけましたら幸[さいわ]いに存[ぞん]じます。",
-          "fr": "Je vous serais reconnaissant de bien vouloir me répondre."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.keigo-et-registre-formel.toriisogioreimade",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "取り急ぎお礼まで",
-      "ruby": "取[と]り急[いそ]ぎお礼[れい]まで",
-      "fr": "un simple mot pour vous remercier sans tarder (fin de message)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "資料が届きました。取り急ぎお礼まで。",
-          "ruby": "資料[しりょう]が届[とど]きました。取[と]り急[いそ]ぎお礼[れい]まで。",
-          "fr": "Les documents sont arrivés. Ce petit mot pour vous en remercier sans tarder."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.keigo-et-registre-formel.gojiaikudasai",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "ご自愛ください",
-      "ruby": "ご自愛[じあい]ください",
-      "fr": "prenez soin de vous (fin de lettre)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "寒い日が続きますが、どうぞご自愛ください。",
-          "ruby": "寒[さむ]い日[ひ]が続[つづ]きますが、どうぞご自愛[じあい]ください。",
-          "fr": "Le froid persiste ; prenez bien soin de vous."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.keigo-et-registre-formel.ashikarazugoryoushoukudasai",
-      "level": "C1",
-      "tags": [
-        "theme:keigo-et-registre-formel"
-      ],
-      "text": "悪しからずご了承ください",
-      "ruby": "悪[あ]しからずご了承[りょうしょう]ください",
-      "fr": "nous vous prions de ne pas nous en tenir rigueur",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "当日の変更はできません。悪しからずご了承ください。",
-          "ruby": "当日[とうじつ]の変更[へんこう]はできません。悪[あ]しからずご了承[りょうしょう]ください。",
-          "fr": "Aucun changement n'est possible le jour même. Merci de ne pas nous en tenir rigueur."
-        }
-      ]
-    }
+  "level": "C1",
+  "tags": [
+   "theme:keigo-et-registre-formel"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 36 entrées C1 (japonais standard). C1 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.tamawaru",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "賜る",
+   "ruby": "賜[たまわ]る",
+   "fr": "recevoir (d'un supérieur) ; daigner accorder (très formel)",
+   "en": "to receive (from a superior); to graciously bestow (very formal)",
+   "es": "recibir (de un superior); dignarse conceder (muy formal)",
+   "de": "empfangen (von einem Höhergestellten); gewähren (sehr förmlich)",
+   "it": "ricevere (da un superiore); degnarsi di concedere (molto formale)",
+   "ru": "получать (от вышестоящего); соблаговолить даровать (очень официально)",
+   "pl": "otrzymać (od przełożonego); raczyć udzielić (bardzo formalnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "皆様から温かいお言葉を賜り、感謝しております。",
+     "ruby": "皆様[みなさま]から温[あたた]かいお言葉[ことば]を賜[たまわ]り、感謝[かんしゃ]しております。",
+     "fr": "Je vous remercie tous des paroles chaleureuses dont vous m'avez honoré.",
+     "en": "I thank you all for the kind words you have bestowed upon me.",
+     "es": "Les agradezco a todos las cálidas palabras con que me han honrado.",
+     "de": "Ich danke Ihnen allen für die herzlichen Worte, die Sie mir gewidmet haben.",
+     "it": "Ringrazio tutti voi per le calde parole con cui mi avete onorato.",
+     "ru": "Благодарю всех вас за тёплые слова, которыми вы меня удостоили.",
+     "pl": "Dziękuję wam wszystkim za ciepłe słowa, którymi mnie zaszczyciliście."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.haichousuru",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "拝聴する",
+   "ruby": "拝聴[はいちょう]する",
+   "fr": "écouter avec respect (humble)",
+   "en": "to listen respectfully (humble)",
+   "es": "escuchar con respeto (humilde)",
+   "de": "ehrerbietig zuhören (bescheiden)",
+   "it": "ascoltare con rispetto (umile)",
+   "ru": "выслушать с почтением (скромно)",
+   "pl": "wysłuchać z szacunkiem (pokornie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "先生のご講演を拝聴しました。",
+     "ruby": "先生[せんせい]のご講演[こうえん]を拝聴[はいちょう]しました。",
+     "fr": "J'ai eu l'honneur d'écouter votre conférence.",
+     "en": "I had the honor of listening to your lecture.",
+     "es": "Tuve el honor de escuchar su conferencia.",
+     "de": "Ich hatte die Ehre, Ihrem Vortrag zuzuhören.",
+     "it": "Ho avuto l'onore di ascoltare la vostra conferenza.",
+     "ru": "Я имел честь выслушать вашу лекцию.",
+     "pl": "Miałem zaszczyt wysłuchać pańskiego wykładu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.haijusuru",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "拝受する",
+   "ruby": "拝受[はいじゅ]する",
+   "fr": "recevoir (humble, à l'écrit)",
+   "en": "to receive (humble, written)",
+   "es": "recibir (humilde, por escrito)",
+   "de": "empfangen (bescheiden, schriftlich)",
+   "it": "ricevere (umile, per iscritto)",
+   "ru": "получить (скромно, в письме)",
+   "pl": "otrzymać (pokornie, w piśmie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "お送りいただいた書類を、本日拝受しました。",
+     "ruby": "お送[おく]りいただいた書類[しょるい]を、本日[ほんじつ]拝受[はいじゅ]しました。",
+     "fr": "J'ai bien reçu ce jour les documents que vous m'avez envoyés.",
+     "en": "I received the documents you sent me today.",
+     "es": "Hoy he recibido los documentos que tuvo a bien enviarme.",
+     "de": "Die von Ihnen gesandten Unterlagen habe ich heute dankend erhalten.",
+     "it": "Ho ricevuto oggi i documenti che mi avete inviato.",
+     "ru": "Отправленные вами документы получены сегодня.",
+     "pl": "Dziś otrzymałem przesłane przez państwa dokumenty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.zonjiageru",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "存じ上げる",
+   "ruby": "存[ぞん]じ上[あ]げる",
+   "fr": "connaître (une personne ; humble)",
+   "en": "to know (a person; humble)",
+   "es": "conocer (a una persona; humilde)",
+   "de": "kennen (eine Person; bescheiden)",
+   "it": "conoscere (una persona; umile)",
+   "ru": "знать (человека; скромно)",
+   "pl": "znać (osobę; pokornie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "林先生のことは、以前から存じ上げております。",
+     "ruby": "林先生[はやしせんせい]のことは、以前[いぜん]から存[ぞん]じ上[あ]げております。",
+     "fr": "Je connais le professeur Hayashi depuis longtemps.",
+     "en": "I have known Professor Hayashi for a long time.",
+     "es": "Conozco al profesor Hayashi desde hace mucho tiempo.",
+     "de": "Professor Hayashi kenne ich schon seit langem.",
+     "it": "Conosco da tempo il professor Hayashi.",
+     "ru": "Я давно знаю профессора Хаяси.",
+     "pl": "Znam profesora Hayashiego od dawna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.omenikakeru",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "お目にかける",
+   "ruby": "お目[め]にかける",
+   "fr": "montrer, présenter (humble)",
+   "en": "to show, to present (humble)",
+   "es": "mostrar, presentar (humilde)",
+   "de": "zeigen, vorführen (bescheiden)",
+   "it": "mostrare, presentare (umile)",
+   "ru": "показать, представить (скромно)",
+   "pl": "pokazać, przedstawić (pokornie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "それでは、新商品をお目にかけましょう。",
+     "ruby": "それでは、新商品[しんしょうひん]をお目[め]にかけましょう。",
+     "fr": "Eh bien, permettez-moi de vous présenter notre nouveau produit.",
+     "en": "Well then, allow me to show you our new product.",
+     "es": "Bien, permítanme presentarles nuestro nuevo producto.",
+     "de": "Nun, gestatten Sie mir, Ihnen unser neues Produkt vorzustellen.",
+     "it": "Bene, permettetemi di presentarvi il nostro nuovo prodotto.",
+     "ru": "Итак, позвольте представить вам наш новый продукт.",
+     "pl": "A zatem pozwólcie, że przedstawię nasz nowy produkt."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.oitomasuru",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "おいとまする",
+   "fr": "prendre congé (humble)",
+   "en": "to take one's leave (humble)",
+   "es": "despedirse, retirarse (humilde)",
+   "de": "sich verabschieden (bescheiden)",
+   "it": "congedarsi (umile)",
+   "ru": "откланяться (скромно)",
+   "pl": "pożegnać się, wyjść (pokornie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "もう遅いので、そろそろおいとまします。",
+     "ruby": "もう遅[おそ]いので、そろそろおいとまします。",
+     "fr": "Il se fait tard, je vais prendre congé.",
+     "en": "It's getting late, so I'll be taking my leave.",
+     "es": "Se hace tarde, así que me retiro.",
+     "de": "Es ist schon spät, ich werde mich nun verabschieden.",
+     "it": "È tardi, ora mi congedo.",
+     "ru": "Уже поздно, позвольте мне откланяться.",
+     "pl": "Robi się późno, pozwolę sobie się pożegnać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.otomosuru",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "お供する",
+   "ruby": "お供[とも]する",
+   "fr": "accompagner (un supérieur ; humble)",
+   "en": "to accompany (a superior; humble)",
+   "es": "acompañar (a un superior; humilde)",
+   "de": "begleiten (einen Höhergestellten; bescheiden)",
+   "it": "accompagnare (un superiore; umile)",
+   "ru": "сопровождать (вышестоящего; скромно)",
+   "pl": "towarzyszyć (przełożonemu; pokornie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "駅まで私がお供します。",
+     "ruby": "駅[えき]まで私[わたし]がお供[とも]します。",
+     "fr": "Je vous accompagne jusqu'à la gare.",
+     "en": "I will accompany you to the station.",
+     "es": "Yo lo acompaño hasta la estación.",
+     "de": "Ich begleite Sie bis zum Bahnhof.",
+     "it": "Vi accompagno io fino alla stazione.",
+     "ru": "Я провожу вас до станции.",
+     "pl": "Odprowadzę pana na stację."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.tsutsushinde",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "謹んで",
+   "ruby": "謹[つつし]んで",
+   "fr": "respectueusement (très formel)",
+   "en": "respectfully (very formal)",
+   "es": "respetuosamente (muy formal)",
+   "de": "ehrerbietig (sehr förmlich)",
+   "it": "rispettosamente (molto formale)",
+   "ru": "почтительно, с уважением (очень официально)",
+   "pl": "z szacunkiem (bardzo formalnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "謹んで新年のお喜びを申し上げます。",
+     "ruby": "謹[つつし]んで新年[しんねん]のお喜[よろこ]びを申[もう]し上[あ]げます。",
+     "fr": "Je vous présente respectueusement mes meilleurs vœux de nouvel an.",
+     "en": "I respectfully offer you my best wishes for the new year.",
+     "es": "Les presento respetuosamente mis mejores deseos de feliz año nuevo.",
+     "de": "Ich entbiete Ihnen ehrerbietig meine besten Neujahrswünsche.",
+     "it": "Vi porgo rispettosamente i miei migliori auguri di buon anno.",
+     "ru": "Почтительно поздравляю вас с Новым годом.",
+     "pl": "Składam z szacunkiem najlepsze życzenia noworoczne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.makotoni",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "誠に",
+   "ruby": "誠[まこと]に",
+   "fr": "vraiment, sincèrement (formel)",
+   "en": "truly, sincerely (formal)",
+   "es": "verdaderamente, sinceramente (formal)",
+   "de": "wirklich, aufrichtig (förmlich)",
+   "it": "veramente, sinceramente (formale)",
+   "ru": "поистине, искренне (официально)",
+   "pl": "naprawdę, szczerze (formalnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "本日はご来店いただき、誠にありがとうございます。",
+     "ruby": "本日[ほんじつ]はご来店[らいてん]いただき、誠[まこと]にありがとうございます。",
+     "fr": "Nous vous remercions sincèrement de votre visite dans notre magasin aujourd'hui.",
+     "en": "We sincerely thank you for visiting our store today.",
+     "es": "Les agradecemos sinceramente su visita a nuestra tienda el día de hoy.",
+     "de": "Wir danken Ihnen aufrichtig für Ihren Besuch in unserem Geschäft heute.",
+     "it": "Vi ringraziamo sinceramente per la visita al nostro negozio oggi.",
+     "ru": "Искренне благодарим вас за визит в наш магазин сегодня.",
+     "pl": "Serdecznie dziękujemy za dzisiejszą wizytę w naszym sklepie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.heisoyori",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "平素より",
+   "ruby": "平素[へいそ]より",
+   "fr": "habituellement, depuis toujours (lettre commerciale)",
+   "en": "always, as ever (business letter)",
+   "es": "habitualmente, desde siempre (carta comercial)",
+   "de": "üblicherweise, stets (Geschäftsbrief)",
+   "it": "abitualmente, da sempre (lettera commerciale)",
+   "ru": "как всегда, издавна (деловое письмо)",
+   "pl": "od zawsze, jak dotąd (list handlowy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "平素より格別のご支援をいただき、お礼申し上げます。",
+     "ruby": "平素[へいそ]より格別[かくべつ]のご支援[しえん]をいただき、お礼申[れいもう]し上[あ]げます。",
+     "fr": "Nous vous remercions du soutien exceptionnel que vous nous apportez depuis toujours.",
+     "en": "We thank you for the exceptional support you have always given us.",
+     "es": "Le agradecemos el excepcional apoyo que nos brinda desde siempre.",
+     "de": "Wir danken Ihnen für die außerordentliche Unterstützung, die Sie uns stets gewähren.",
+     "it": "Vi ringraziamo per il sostegno straordinario che ci accordate da sempre.",
+     "ru": "Благодарим вас за неизменную и исключительную поддержку.",
+     "pl": "Dziękujemy za wyjątkowe wsparcie, którego nam państwo niezmiennie udzielają."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.senetsunagara",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "僭越ながら",
+   "ruby": "僭越[せんえつ]ながら",
+   "fr": "sauf votre respect, si je puis me permettre (discours)",
+   "en": "if I may be so bold (in a speech)",
+   "es": "con todo respeto, si me permite (discurso)",
+   "de": "mit Verlaub, wenn ich mir erlauben darf (Rede)",
+   "it": "con il vostro permesso, se mi è lecito (discorso)",
+   "ru": "с позволения, если позволите (в речи)",
+   "pl": "pozwolę sobie, śmiem (w przemówieniu)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "僭越ながら、私が乾杯の挨拶をさせていただきます。",
+     "ruby": "僭越[せんえつ]ながら、私[わたくし]が乾杯[かんぱい]の挨拶[あいさつ]をさせていただきます。",
+     "fr": "Si vous me le permettez, je vais porter le toast.",
+     "en": "If I may be so bold, I will offer the toast.",
+     "es": "Si me lo permiten, haré yo el brindis.",
+     "de": "Wenn Sie erlauben, spreche ich den Trinkspruch aus.",
+     "it": "Con il vostro permesso, farò io il brindisi.",
+     "ru": "Если позволите, я произнесу тост.",
+     "pl": "Jeśli państwo pozwolą, wzniosę toast."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.gokouran",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "ご高覧",
+   "ruby": "ご高覧[こうらん]",
+   "fr": "fait de regarder, de lire (honorifique, écrit)",
+   "en": "your perusal (honorific, written)",
+   "es": "hecho de mirar, de leer (honorífico, escrito)",
+   "de": "das Ansehen, Lesen (ehrend, schriftlich)",
+   "it": "atto di guardare, di leggere (onorifico, scritto)",
+   "ru": "просмотр, ознакомление (почтительно, письменно)",
+   "pl": "zapoznanie się, przejrzenie (honoryfikatywnie, w piśmie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お送りした資料を、ぜひご高覧ください。",
+     "ruby": "お送[おく]りした資料[しりょう]を、ぜひご高覧[こうらん]ください。",
+     "fr": "Nous vous prions de bien vouloir parcourir les documents envoyés.",
+     "en": "Please be sure to look over the materials we sent.",
+     "es": "Le rogamos que se sirva revisar los documentos enviados.",
+     "de": "Wir bitten Sie, die übersandten Unterlagen unbedingt durchzusehen.",
+     "it": "Vi preghiamo di voler prendere visione dei documenti inviati.",
+     "ru": "Просим вас непременно ознакомиться с отправленными материалами.",
+     "pl": "Prosimy o zapoznanie się z przesłanymi dokumentami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.gojinryoku",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "ご尽力",
+   "ruby": "ご尽力[じんりょく]",
+   "fr": "vos efforts, votre concours (honorifique)",
+   "en": "your efforts, your assistance (honorific)",
+   "es": "sus esfuerzos, su colaboración (honorífico)",
+   "de": "Ihre Bemühungen, Ihr Einsatz (ehrend)",
+   "it": "i vostri sforzi, il vostro contributo (onorifico)",
+   "ru": "ваши усилия, ваше содействие (почтительно)",
+   "pl": "państwa starania, współpraca (honoryfikatywnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "皆様のご尽力のおかげで、無事に終了しました。",
+     "ruby": "皆様[みなさま]のご尽力[じんりょく]のおかげで、無事[ぶじ]に終了[しゅうりょう]しました。",
+     "fr": "Grâce à vos efforts à tous, tout s'est bien terminé.",
+     "en": "Thanks to the efforts of all of you, everything ended well.",
+     "es": "Gracias a los esfuerzos de todos ustedes, todo terminó bien.",
+     "de": "Dank Ihres Einsatzes, verehrte Anwesende, ist alles gut zu Ende gegangen.",
+     "it": "Grazie agli sforzi di tutti voi, tutto si è concluso bene.",
+     "ru": "Благодаря вашим усилиям всё завершилось благополучно.",
+     "pl": "Dzięki państwa staraniom wszystko zakończyło się pomyślnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.goaiko",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "ご愛顧",
+   "ruby": "ご愛顧[あいこ]",
+   "fr": "fidélité (de la clientèle ; formel)",
+   "en": "patronage (of customers; formal)",
+   "es": "fidelidad (de la clientela; formal)",
+   "de": "Treue (der Kundschaft; förmlich)",
+   "it": "fedeltà (della clientela; formale)",
+   "ru": "благосклонность (клиентов; официально)",
+   "pl": "wierność, lojalność (klientów; formalnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "長年のご愛顧に、心より感謝いたします。",
+     "ruby": "長年[ながねん]のご愛顧[あいこ]に、心[こころ]より感謝[かんしゃ]いたします。",
+     "fr": "Nous vous remercions de tout cœur de vos longues années de fidélité.",
+     "en": "We thank you from the bottom of our hearts for your patronage over the years.",
+     "es": "Les agradecemos de todo corazón su fidelidad durante tantos años.",
+     "de": "Wir danken Ihnen von Herzen für Ihre langjährige Treue.",
+     "it": "Vi ringraziamo di cuore per la vostra fedeltà di lunga data.",
+     "ru": "Сердечно благодарим вас за многолетнюю благосклонность.",
+     "pl": "Z całego serca dziękujemy za wieloletnią lojalność."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.heisha",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "弊社",
+   "ruby": "弊社[へいしゃ]",
+   "fr": "notre société (humble)",
+   "en": "our company (humble)",
+   "es": "nuestra empresa (humilde)",
+   "de": "unser Unternehmen (bescheiden)",
+   "it": "la nostra società (umile)",
+   "ru": "наша компания (скромно)",
+   "pl": "nasza firma (pokornie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "詳しくは、弊社のホームページをご覧ください。",
+     "ruby": "詳[くわ]しくは、弊社[へいしゃ]のホームページをご覧[らん]ください。",
+     "fr": "Pour plus de détails, veuillez consulter le site de notre société.",
+     "en": "For details, please visit our company's website.",
+     "es": "Para más detalles, consulte el sitio web de nuestra empresa.",
+     "de": "Nähere Informationen finden Sie auf der Website unseres Unternehmens.",
+     "it": "Per maggiori dettagli, consultate il sito della nostra società.",
+     "ru": "Подробности смотрите на сайте нашей компании.",
+     "pl": "Szczegóły znajdą państwo na stronie internetowej naszej firmy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.kisha",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "貴社",
+   "ruby": "貴社[きしゃ]",
+   "fr": "votre société (écrit)",
+   "en": "your company (written)",
+   "es": "su empresa (escrito)",
+   "de": "Ihr Unternehmen (schriftlich)",
+   "it": "la vostra società (scritto)",
+   "ru": "ваша компания (письменно)",
+   "pl": "państwa firma (w piśmie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "貴社のますますのご発展をお祈り申し上げます。",
+     "ruby": "貴社[きしゃ]のますますのご発展[はってん]をお祈[いの]り申[もう]し上[あ]げます。",
+     "fr": "Nous souhaitons à votre société une prospérité toujours croissante.",
+     "en": "We wish your company ever greater prosperity.",
+     "es": "Deseamos a su empresa una prosperidad cada vez mayor.",
+     "de": "Wir wünschen Ihrem Unternehmen weiterhin wachsenden Erfolg.",
+     "it": "Auguriamo alla vostra società una prosperità sempre crescente.",
+     "ru": "Желаем вашей компании всё большего процветания.",
+     "pl": "Życzymy państwa firmie coraz większej prosperity."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.soshina",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "粗品",
+   "ruby": "粗品[そしな]",
+   "fr": "petit cadeau, modeste présent (humble)",
+   "en": "small gift, humble present (humble)",
+   "es": "pequeño obsequio, modesto presente (humilde)",
+   "de": "kleines Geschenk, bescheidene Aufmerksamkeit (bescheiden)",
+   "it": "piccolo omaggio, modesto dono (umile)",
+   "ru": "небольшой подарок, скромный презент (скромно)",
+   "pl": "drobny upominek, skromny prezent (pokornie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ご来場の方には粗品を差し上げます。",
+     "ruby": "ご来場[らいじょう]の方[かた]には粗品[そしな]を差[さ]し上[あ]げます。",
+     "fr": "Un petit cadeau sera offert aux visiteurs.",
+     "en": "A small gift will be given to visitors.",
+     "es": "A los visitantes se les obsequiará un pequeño detalle.",
+     "de": "Für die Besucher gibt es eine kleine Aufmerksamkeit.",
+     "it": "Ai visitatori verrà offerto un piccolo omaggio.",
+     "ru": "Посетителям будет вручён небольшой подарок.",
+     "pl": "Odwiedzający otrzymają drobny upominek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.kakui",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "各位",
+   "ruby": "各位[かくい]",
+   "fr": "à tous, Mesdames et Messieurs (écrit)",
+   "en": "Ladies and Gentlemen, all (written)",
+   "es": "a todos, señoras y señores (escrito)",
+   "de": "an alle, sehr geehrte Damen und Herren (schriftlich)",
+   "it": "a tutti, gentili signore e signori (scritto)",
+   "ru": "все, уважаемые дамы и господа (письменно)",
+   "pl": "szanowni państwo (w piśmie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "関係者各位にお知らせいたします。",
+     "ruby": "関係者各位[かんけいしゃかくい]にお知[し]らせいたします。",
+     "fr": "Avis à toutes les personnes concernées.",
+     "en": "Notice to all concerned parties.",
+     "es": "Aviso a todas las personas interesadas.",
+     "de": "Mitteilung an alle Beteiligten.",
+     "it": "Comunicazione a tutte le persone interessate.",
+     "ru": "Извещаем всех заинтересованных лиц.",
+     "pl": "Informujemy wszystkich zainteresowanych."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.gohoumei",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "ご芳名",
+   "ruby": "ご芳名[ほうめい]",
+   "fr": "votre nom (honorifique, écrit)",
+   "en": "your name (honorific, written)",
+   "es": "su nombre (honorífico, escrito)",
+   "de": "Ihr Name (ehrend, schriftlich)",
+   "it": "il vostro nome (onorifico, scritto)",
+   "ru": "ваше имя (почтительно, письменно)",
+   "pl": "państwa imię i nazwisko (honoryfikatywnie, w piśmie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "受付で、こちらにご芳名をお書きください。",
+     "ruby": "受付[うけつけ]で、こちらにご芳名[ほうめい]をお書[か]きください。",
+     "fr": "À l'accueil, veuillez inscrire votre nom ici.",
+     "en": "At the reception desk, please write your name here.",
+     "es": "En la recepción, escriba aquí su nombre.",
+     "de": "Tragen Sie bitte an der Anmeldung hier Ihren Namen ein.",
+     "it": "All'accoglienza, vi preghiamo di scrivere qui il vostro nome.",
+     "ru": "На стойке регистрации, пожалуйста, впишите здесь своё имя.",
+     "pl": "W recepcji prosimy wpisać tutaj swoje imię i nazwisko."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.gorinseki",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "ご臨席",
+   "ruby": "ご臨席[りんせき]",
+   "fr": "votre présence (à une cérémonie ; honorifique)",
+   "en": "your presence (at a ceremony; honorific)",
+   "es": "su presencia (en una ceremonia; honorífico)",
+   "de": "Ihre Anwesenheit (bei einer Zeremonie; ehrend)",
+   "it": "la vostra presenza (a una cerimonia; onorifico)",
+   "ru": "ваше присутствие (на церемонии; почтительно)",
+   "pl": "państwa obecność (na uroczystości; honoryfikatywnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "式典には、市長のご臨席をいただきました。",
+     "ruby": "式典[しきてん]には、市長[しちょう]のご臨席[りんせき]をいただきました。",
+     "fr": "Monsieur le maire nous a fait l'honneur de sa présence à la cérémonie.",
+     "en": "The mayor honored us with his presence at the ceremony.",
+     "es": "El alcalde nos honró con su presencia en la ceremonia.",
+     "de": "Der Bürgermeister beehrte die Zeremonie mit seiner Anwesenheit.",
+     "it": "Il signor sindaco ci ha fatto l'onore della sua presenza alla cerimonia.",
+     "ru": "Мэр удостоил церемонию своим присутствием.",
+     "pl": "Burmistrz zaszczycił uroczystość swoją obecnością."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.setcho",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "拙著",
+   "ruby": "拙著[せっちょ]",
+   "fr": "mon modeste ouvrage (humble)",
+   "en": "my humble work (humble)",
+   "es": "mi humilde obra (humilde)",
+   "de": "mein bescheidenes Werk (bescheiden)",
+   "it": "la mia modesta opera (umile)",
+   "ru": "мой скромный труд (скромно)",
+   "pl": "moja skromna książka (pokornie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "拙著をお読みくださり、ありがとうございます。",
+     "ruby": "拙著[せっちょ]をお読[よ]みくださり、ありがとうございます。",
+     "fr": "Merci d'avoir lu mon modeste ouvrage.",
+     "en": "Thank you for reading my humble work.",
+     "es": "Gracias por leer mi humilde obra.",
+     "de": "Danke, dass Sie mein bescheidenes Werk gelesen haben.",
+     "it": "Grazie per aver letto la mia modesta opera.",
+     "ru": "Благодарю вас за то, что прочитали мой скромный труд.",
+     "pl": "Dziękuję, że zechcieli Państwo przeczytać moją skromną książkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.keigo-et-registre-formel.goshisoku",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "ご子息",
+   "ruby": "ご子息[しそく]",
+   "fr": "votre fils (honorifique)",
+   "en": "your son (honorific)",
+   "es": "su hijo (honorífico)",
+   "de": "Ihr Sohn (ehrend)",
+   "it": "vostro figlio (onorifico)",
+   "ru": "ваш сын (почтительно)",
+   "pl": "państwa syn (honoryfikatywnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ご子息のご結婚、おめでとうございます。",
+     "ruby": "ご子息[しそく]のご結婚[けっこん]、おめでとうございます。",
+     "fr": "Toutes mes félicitations pour le mariage de votre fils.",
+     "en": "Congratulations on your son's marriage.",
+     "es": "Muchas felicidades por la boda de su hijo.",
+     "de": "Herzlichen Glückwunsch zur Hochzeit Ihres Sohnes.",
+     "it": "Tante congratulazioni per il matrimonio di vostro figlio.",
+     "ru": "Искренне поздравляю вас со свадьбой вашего сына.",
+     "pl": "Serdeczne gratulacje z okazji ślubu pańskiego syna."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.keigo-et-registre-formel.gosashuukudasai",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "ご査収ください",
+   "ruby": "ご査収[さしゅう]ください",
+   "fr": "veuillez vérifier et accepter (document joint)",
+   "en": "please check and accept (enclosed document)",
+   "es": "sírvase comprobar y aceptar (documento adjunto)",
+   "de": "bitte prüfen und entgegennehmen (beigefügtes Dokument)",
+   "it": "vogliate verificare e accettare (documento allegato)",
+   "ru": "просим проверить и принять (приложенный документ)",
+   "pl": "proszę sprawdzić i przyjąć (załączony dokument)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "請求書をお送りしますので、ご査収ください。",
+     "ruby": "請求書[せいきゅうしょ]をお送[おく]りしますので、ご査収[さしゅう]ください。",
+     "fr": "Je vous adresse la facture, dont vous voudrez bien prendre connaissance.",
+     "en": "I am sending you the invoice, so please review and accept it.",
+     "es": "Le envío la factura, que le ruego revise.",
+     "de": "Ich sende Ihnen die Rechnung und bitte Sie, sie zu prüfen.",
+     "it": "Vi inviamo la fattura: vogliate prenderne visione.",
+     "ru": "Мы направляем вам счёт, просим ознакомиться и принять.",
+     "pl": "Przesyłam rachunek, z którym proszę się zapoznać."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.keigo-et-registre-formel.gosokurouookakeshimasuga",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "ご足労をおかけしますが",
+   "ruby": "ご足労[そくろう]をおかけしますが",
+   "fr": "je vous prie de m'excuser de vous faire déplacer, mais",
+   "en": "I apologize for troubling you to come, but",
+   "es": "disculpe la molestia de hacerle desplazarse, pero",
+   "de": "ich bitte um Entschuldigung, dass ich Ihnen den Weg zumute, aber",
+   "it": "vi prego di scusarmi se vi faccio scomodare, ma",
+   "ru": "прошу извинить, что беспокою вас визитом, но",
+   "pl": "przepraszam za fatygę, ale",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "ご足労をおかけしますが、窓口までお越しください。",
+     "ruby": "ご足労[そくろう]をおかけしますが、窓口[まどぐち]までお越[こ]しください。",
+     "fr": "Désolé de vous faire déplacer, mais veuillez vous présenter au guichet.",
+     "en": "I apologize for the trouble, but please come to the counter.",
+     "es": "Lamento hacerle desplazarse, pero le ruego que acuda a la ventanilla.",
+     "de": "Es tut mir leid, dass ich Ihnen den Weg zumute, aber bitte kommen Sie zum Schalter.",
+     "it": "Ci dispiace farvi scomodare, ma vi preghiamo di presentarvi allo sportello.",
+     "ru": "Приносим извинения, что вынуждаем вас приехать, но просим подойти к окошку.",
+     "pl": "Przepraszam za fatygę, ale proszę zgłosić się do okienka."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.keigo-et-registre-formel.goyoushakudasai",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "ご容赦ください",
+   "ruby": "ご容赦[ようしゃ]ください",
+   "fr": "nous vous prions de nous excuser",
+   "en": "please forgive us, please bear with us",
+   "es": "les rogamos que nos disculpen",
+   "de": "wir bitten um Nachsicht",
+   "it": "vi preghiamo di scusarci",
+   "ru": "просим нас простить",
+   "pl": "prosimy o wyrozumiałość",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "品切れの際は、ご容赦ください。",
+     "ruby": "品切[しなぎ]れの際[さい]は、ご容赦[ようしゃ]ください。",
+     "fr": "En cas de rupture de stock, nous vous prions de nous excuser.",
+     "en": "If an item is out of stock, please bear with us.",
+     "es": "En caso de agotarse las existencias, les rogamos que nos disculpen.",
+     "de": "Sollte ein Artikel ausverkauft sein, bitten wir um Ihr Verständnis.",
+     "it": "In caso di esaurimento scorte, vi preghiamo di scusarci.",
+     "ru": "В случае отсутствия товара просим нас простить.",
+     "pl": "W razie braku towaru prosimy o wyrozumiałość."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.keigo-et-registre-formel.oosamekudasai",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "お納めください",
+   "ruby": "お納[おさ]めください",
+   "fr": "veuillez accepter (cadeau, paiement)",
+   "en": "please accept (gift, payment)",
+   "es": "sírvase aceptar (obsequio, pago)",
+   "de": "bitte nehmen Sie an (Geschenk, Zahlung)",
+   "it": "vogliate accettare (regalo, pagamento)",
+   "ru": "прошу принять (подарок, платёж)",
+   "pl": "proszę przyjąć (podarunek, zapłatę)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "ほんの気持ちですが、どうぞお納めください。",
+     "ruby": "ほんの気持[きも]ちですが、どうぞお納[おさ]めください。",
+     "fr": "Ce n'est qu'un petit geste, je vous en prie, acceptez-le.",
+     "en": "It's only a small token, but please accept it.",
+     "es": "No es más que un pequeño detalle, se lo ruego, acéptelo.",
+     "de": "Es ist nur eine kleine Geste, bitte nehmen Sie sie an.",
+     "it": "È solo un piccolo pensiero, vi prego, accettatelo.",
+     "ru": "Это лишь скромный знак внимания, прошу вас, примите его.",
+     "pl": "To tylko drobny gest, proszę, niech pan to przyjmie."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.keigo-et-registre-formel.gokyoujikudasai",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "ご教示ください",
+   "ruby": "ご教示[きょうじ]ください",
+   "fr": "veuillez m'indiquer, m'éclairer (écrit)",
+   "en": "please instruct me, please advise me (written)",
+   "es": "le ruego que me indique, que me ilustre (escrito)",
+   "de": "bitte unterweisen Sie mich, klären Sie mich auf (schriftlich)",
+   "it": "vogliate indicarmi, illuminarmi (scritto)",
+   "ru": "прошу указать, просветить (письменно)",
+   "pl": "proszę o wskazówki, o pouczenie (w piśmie)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "正しい申込方法をご教示ください。",
+     "ruby": "正[ただ]しい申込方法[もうしこみほうほう]をご教示[きょうじ]ください。",
+     "fr": "Veuillez m'indiquer la bonne procédure d'inscription.",
+     "en": "Please advise me of the correct application procedure.",
+     "es": "Le ruego que me indique el procedimiento de inscripción correcto.",
+     "de": "Bitte teilen Sie mir das richtige Anmeldeverfahren mit.",
+     "it": "Vogliate indicarmi la corretta procedura di iscrizione.",
+     "ru": "Прошу указать мне правильный порядок записи.",
+     "pl": "Proszę o wskazanie prawidłowej procedury zgłoszenia."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.keigo-et-registre-formel.goseichouarigatougozaimashita",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "ご清聴ありがとうございました",
+   "ruby": "ご清聴[せいちょう]ありがとうございました",
+   "fr": "merci de votre attention (fin de discours)",
+   "en": "thank you for your attention (end of a talk)",
+   "es": "gracias por su atención (final de un discurso)",
+   "de": "danke für Ihre Aufmerksamkeit (Ende einer Rede)",
+   "it": "grazie per l'attenzione (fine di un discorso)",
+   "ru": "благодарю за внимание (конец выступления)",
+   "pl": "dziękuję za uwagę (koniec wystąpienia)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "発表は以上です。ご清聴ありがとうございました。",
+     "ruby": "発表[はっぴょう]は以上[いじょう]です。ご清聴[せいちょう]ありがとうございました。",
+     "fr": "Ma présentation est terminée. Je vous remercie de votre attention.",
+     "en": "That concludes my presentation. Thank you for your attention.",
+     "es": "Mi presentación ha terminado. Gracias por su atención.",
+     "de": "Damit ist meine Präsentation beendet. Vielen Dank für Ihre Aufmerksamkeit.",
+     "it": "La mia presentazione è terminata. Grazie per l'attenzione.",
+     "ru": "Мой доклад окончен. Благодарю за внимание.",
+     "pl": "To koniec mojego wystąpienia. Dziękuję za uwagę."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.keigo-et-registre-formel.okuyamimoushiagemasu",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "お悔やみ申し上げます",
+   "ruby": "お悔[く]やみ申[もう]し上[あ]げます",
+   "fr": "je vous présente mes condoléances",
+   "en": "I offer my condolences",
+   "es": "le acompaño en el sentimiento",
+   "de": "ich spreche Ihnen mein Beileid aus",
+   "it": "porgo le mie condoglianze",
+   "ru": "выражаю соболезнования",
+   "pl": "składam kondolencje",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "突然のことで、心よりお悔やみ申し上げます。",
+     "ruby": "突然[とつぜん]のことで、心[こころ]よりお悔[く]やみ申[もう]し上[あ]げます。",
+     "fr": "Dans cette épreuve soudaine, je vous présente mes sincères condoléances.",
+     "en": "In this sudden loss, I offer my sincere condolences.",
+     "es": "En esta repentina desgracia, le presento mis más sinceras condolencias.",
+     "de": "In dieser plötzlichen Prüfung spreche ich Ihnen mein aufrichtiges Beileid aus.",
+     "it": "In questo improvviso lutto, vi porgo le mie più sincere condoglianze.",
+     "ru": "В столь внезапном горе приношу вам искренние соболезнования.",
+     "pl": "W tak nagłej tragedii składam szczere kondolencje."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.keigo-et-registre-formel.goshuushousamadeshita",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "ご愁傷様でした",
+   "ruby": "ご愁傷様[しゅうしょうさま]でした",
+   "fr": "toutes mes condoléances",
+   "en": "my deepest condolences",
+   "es": "mi más sentido pésame",
+   "de": "mein herzliches Beileid",
+   "it": "le mie condoglianze",
+   "ru": "примите мои соболезнования",
+   "pl": "moje kondolencje",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "お父様のこと、本当にご愁傷様でした。",
+     "ruby": "お父様[とうさま]のこと、本当[ほんとう]にご愁傷様[しゅうしょうさま]でした。",
+     "fr": "Toutes mes condoléances pour votre père.",
+     "en": "My deepest condolences on the loss of your father.",
+     "es": "Mi más sentido pésame por su padre.",
+     "de": "Mein herzliches Beileid zum Tod Ihres Vaters.",
+     "it": "Le mie più sentite condoglianze per la scomparsa di suo padre.",
+     "ru": "Примите мои глубокие соболезнования в связи с кончиной вашего отца.",
+     "pl": "Moje najszczersze kondolencje z powodu śmierci pańskiego ojca."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.keigo-et-registre-formel.otesukinosaini",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "お手すきの際に",
+   "ruby": "お手[て]すきの際[さい]に",
+   "fr": "quand vous aurez un moment",
+   "en": "when you have a moment",
+   "es": "cuando tenga un momento",
+   "de": "wenn Sie einen Moment Zeit haben",
+   "it": "quando avrete un momento libero",
+   "ru": "когда у вас будет свободная минута",
+   "pl": "gdy znajdzie pan chwilę",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "お手すきの際に、お電話をいただけますか。",
+     "ruby": "お手[て]すきの際[さい]に、お電話[でんわ]をいただけますか。",
+     "fr": "Pourriez-vous me téléphoner quand vous aurez un moment ?",
+     "en": "Could you call me when you have a moment?",
+     "es": "¿Podría llamarme cuando tenga un momento?",
+     "de": "Könnten Sie mich anrufen, wenn Sie einen Moment Zeit haben?",
+     "it": "Potrebbe telefonarmi quando avrà un momento libero?",
+     "ru": "Не могли бы вы позвонить мне, когда у вас будет свободная минута?",
+     "pl": "Czy mógłby pan do mnie zadzwonić, gdy znajdzie chwilę?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.keigo-et-registre-formel.omishiriokikudasai",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "お見知りおきください",
+   "ruby": "お見知[みし]りおきください",
+   "fr": "je me recommande à votre bon souvenir (présentation)",
+   "en": "please remember me (introduction)",
+   "es": "le ruego que me tenga presente (presentación)",
+   "de": "ich empfehle mich Ihrem Wohlwollen (Vorstellung)",
+   "it": "mi raccomando alla vostra benevolenza (presentazione)",
+   "ru": "прошу любить и жаловать (при знакомстве)",
+   "pl": "proszę o zachowanie mnie w pamięci (przedstawienie się)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "新しく担当になりました林です。どうぞお見知りおきください。",
+     "ruby": "新[あたら]しく担当[たんとう]になりました林[はやし]です。どうぞお見知[みし]りおきください。",
+     "fr": "Je suis Hayashi, votre nouveau contact. Enchanté de faire votre connaissance.",
+     "en": "I'm Hayashi, your new contact person. It's a pleasure to meet you; please remember me.",
+     "es": "Soy Hayashi, su nuevo contacto. Encantado de conocerle.",
+     "de": "Ich bin Hayashi, Ihr neuer Ansprechpartner. Es freut mich, Sie kennenzulernen.",
+     "it": "Sono Hayashi, il vostro nuovo referente. Piacere di fare la vostra conoscenza.",
+     "ru": "Я Хаяси, ваш новый контактный сотрудник. Рад знакомству, прошу любить и жаловать.",
+     "pl": "Nazywam się Hayashi i jestem państwa nowym opiekunem. Miło mi pana poznać."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.keigo-et-registre-formel.saiwainizonjimasu",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "幸いに存じます",
+   "ruby": "幸[さいわ]いに存[ぞん]じます",
+   "fr": "je vous serais reconnaissant (formel)",
+   "en": "I would be grateful (formal)",
+   "es": "le estaría agradecido (formal)",
+   "de": "ich wäre dankbar (förmlich)",
+   "it": "vi sarei grato (formale)",
+   "ru": "буду признателен (официально)",
+   "pl": "byłbym wdzięczny (formalnie)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "ご返信をいただけましたら幸いに存じます。",
+     "ruby": "ご返信[へんしん]をいただけましたら幸[さいわ]いに存[ぞん]じます。",
+     "fr": "Je vous serais reconnaissant de bien vouloir me répondre.",
+     "en": "I would be grateful if you could reply.",
+     "es": "Le estaría agradecido si tuviera a bien responderme.",
+     "de": "Ich wäre Ihnen dankbar, wenn Sie mir antworten könnten.",
+     "it": "Vi sarei grato se voleste rispondermi.",
+     "ru": "Буду признателен, если вы ответите.",
+     "pl": "Byłbym wdzięczny za odpowiedź."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.keigo-et-registre-formel.toriisogioreimade",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "取り急ぎお礼まで",
+   "ruby": "取[と]り急[いそ]ぎお礼[れい]まで",
+   "fr": "un simple mot pour vous remercier sans tarder (fin de message)",
+   "en": "just a quick note of thanks, sent in haste (end of message)",
+   "es": "una simple nota para agradecerle sin demora (final de un mensaje)",
+   "de": "nur rasch ein Wort des Dankes (Briefschluss)",
+   "it": "un semplice biglietto per ringraziarvi senza indugio (fine di un messaggio)",
+   "ru": "пишу наспех, чтобы поблагодарить (конец сообщения)",
+   "pl": "krótko, by od razu podziękować (koniec wiadomości)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "資料が届きました。取り急ぎお礼まで。",
+     "ruby": "資料[しりょう]が届[とど]きました。取[と]り急[いそ]ぎお礼[れい]まで。",
+     "fr": "Les documents sont arrivés. Ce petit mot pour vous en remercier sans tarder.",
+     "en": "The documents have arrived. Just a quick note to thank you right away.",
+     "es": "Han llegado los documentos. Estas breves líneas son para agradecérselo sin demora.",
+     "de": "Die Unterlagen sind angekommen. Dies nur als rasches Wort des Dankes.",
+     "it": "I documenti sono arrivati. Un rapido messaggio per ringraziarvi.",
+     "ru": "Документы получены. Спешу поблагодарить вас этим кратким письмом.",
+     "pl": "Dokumenty dotarły. Piszę krótko, aby od razu podziękować."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.keigo-et-registre-formel.gojiaikudasai",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "ご自愛ください",
+   "ruby": "ご自愛[じあい]ください",
+   "fr": "prenez soin de vous (fin de lettre)",
+   "en": "please take care of yourself (end of letter)",
+   "es": "cuídese (final de una carta)",
+   "de": "passen Sie auf sich auf (Briefschluss)",
+   "it": "abbiate cura di voi (fine di una lettera)",
+   "ru": "берегите себя (конец письма)",
+   "pl": "proszę o dbanie o siebie (koniec listu)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "寒い日が続きますが、どうぞご自愛ください。",
+     "ruby": "寒[さむ]い日[ひ]が続[つづ]きますが、どうぞご自愛[じあい]ください。",
+     "fr": "Le froid persiste ; prenez bien soin de vous.",
+     "en": "The cold weather continues; please take good care of yourself.",
+     "es": "El frío persiste; cuídese mucho.",
+     "de": "Die kalten Tage halten an; bitte passen Sie gut auf sich auf.",
+     "it": "Il freddo persiste; abbiate molta cura di voi.",
+     "ru": "Холода продолжаются; пожалуйста, берегите себя.",
+     "pl": "Mrozy się utrzymują, proszę o siebie dbać."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.keigo-et-registre-formel.ashikarazugoryoushoukudasai",
+   "level": "C1",
+   "tags": [
+    "theme:keigo-et-registre-formel"
+   ],
+   "text": "悪しからずご了承ください",
+   "ruby": "悪[あ]しからずご了承[りょうしょう]ください",
+   "fr": "nous vous prions de ne pas nous en tenir rigueur",
+   "en": "please understand, and do not hold it against us",
+   "es": "le rogamos que no lo tome a mal",
+   "de": "wir bitten Sie, uns das nicht übelzunehmen",
+   "it": "vi preghiamo di non volercene per questo",
+   "ru": "просим не обессудить",
+   "pl": "prosimy o wyrozumiałość",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "当日の変更はできません。悪しからずご了承ください。",
+     "ruby": "当日[とうじつ]の変更[へんこう]はできません。悪[あ]しからずご了承[りょうしょう]ください。",
+     "fr": "Aucun changement n'est possible le jour même. Merci de ne pas nous en tenir rigueur.",
+     "en": "Changes on the day are not possible. Please understand.",
+     "es": "No es posible hacer cambios el mismo día. Le rogamos que no lo tome a mal.",
+     "de": "Änderungen am selben Tag sind nicht möglich. Wir bitten um Ihr Verständnis.",
+     "it": "Non è possibile alcuna modifica il giorno stesso. Vi preghiamo di comprendere e non volercene.",
+     "ru": "Изменения в день мероприятия невозможны. Просим не обессудить.",
+     "pl": "Zmiany w dniu wydarzenia nie są możliwe. Prosimy o wyrozumiałość."
+    }
+   ]
+  }
+ ]
 }

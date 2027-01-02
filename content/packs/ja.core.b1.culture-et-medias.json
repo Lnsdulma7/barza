@@ -1,910 +1,1390 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b1.culture-et-medias",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Culture et médias",
-      "en": "Culture and media"
-    },
-    "level": "B1",
-    "tags": [
-      "theme:culture-et-medias"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 40 entrées B1 (japonais standard). B1 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b1.culture-et-medias",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Culture et médias",
+   "en": "Culture and media"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.bangumi",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "番組",
-      "ruby": "番組[ばんぐみ]",
-      "fr": "émission (télé, radio)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "毎週見ているテレビ番組があります。",
-          "ruby": "毎週[まいしゅう]見[み]ているテレビ番組[ばんぐみ]があります。",
-          "fr": "Il y a une émission de télévision que je regarde chaque semaine."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.housousuru",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "放送する",
-      "ruby": "放送[ほうそう]する",
-      "fr": "diffuser, émettre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "そのドラマは毎週月曜日の夜に放送されます。",
-          "ruby": "そのドラマは毎週[まいしゅう]月曜日[げつようび]の夜[よる]に放送[ほうそう]されます。",
-          "fr": "Ce feuilleton est diffusé chaque lundi soir."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.shikai",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "司会",
-      "ruby": "司会[しかい]",
-      "fr": "présentateur, animation (d'une émission)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "友達が結婚式の司会をすることになりました。",
-          "ruby": "友達[ともだち]が結婚式[けっこんしき]の司会[しかい]をすることになりました。",
-          "fr": "Mon ami va animer un mariage."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.shichousha",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "視聴者",
-      "ruby": "視聴者[しちょうしゃ]",
-      "fr": "téléspectateur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "視聴者からの意見がたくさん届いています。",
-          "ruby": "視聴者[しちょうしゃ]からの意見[いけん]がたくさん届[とど]いています。",
-          "fr": "De nombreux avis de téléspectateurs sont arrivés."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.haiyuu",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "俳優",
-      "ruby": "俳優[はいゆう]",
-      "fr": "acteur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "私の好きな俳優が新しい映画に出ます。",
-          "ruby": "私[わたし]の好[す]きな俳優[はいゆう]が新[あたら]しい映画[えいが]に出[で]ます。",
-          "fr": "Mon acteur préféré joue dans un nouveau film."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.joyuu",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "女優",
-      "ruby": "女優[じょゆう]",
-      "fr": "actrice",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "あの女優は歌もとても上手です。",
-          "ruby": "あの女優[じょゆう]は歌[うた]もとても上手[じょうず]です。",
-          "fr": "Cette actrice chante aussi très bien."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.sakka",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "作家",
-      "ruby": "作家[さっか]",
-      "fr": "écrivain, auteur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "好きな作家の新しい本を買いました。",
-          "ruby": "好[す]きな作家[さっか]の新[あたら]しい本[ほん]を買[か]いました。",
-          "fr": "J'ai acheté le nouveau livre de mon écrivain préféré."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.shuppansuru",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "出版する",
-      "ruby": "出版[しゅっぱん]する",
-      "fr": "publier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "その作家は先月、新しい本を出版しました。",
-          "ruby": "その作家[さっか]は先月[せんげつ]、新[あたら]しい本[ほん]を出版[しゅっぱん]しました。",
-          "fr": "Cet écrivain a publié un nouveau livre le mois dernier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.geijutsu",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "芸術",
-      "ruby": "芸術[げいじゅつ]",
-      "fr": "art",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "大学で芸術の歴史を勉強しました。",
-          "ruby": "大学[だいがく]で芸術[げいじゅつ]の歴史[れきし]を勉強[べんきょう]しました。",
-          "fr": "J'ai étudié l'histoire de l'art à l'université."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.hyouban",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "評判",
-      "ruby": "評判[ひょうばん]",
-      "fr": "réputation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "あのレストランは評判がいいので、予約したほうがいいです。",
-          "ruby": "あのレストランは評判[ひょうばん]がいいので、予約[よやく]したほうがいいです。",
-          "fr": "Ce restaurant a bonne réputation, alors mieux vaut réserver."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.hihyou",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "批評",
-      "ruby": "批評[ひひょう]",
-      "fr": "critique, commentaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "新聞に、その映画の批評が載っていました。",
-          "ruby": "新聞[しんぶん]に、その映画[えいが]の批評[ひひょう]が載[の]っていました。",
-          "fr": "Il y avait une critique de ce film dans le journal."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.shujinkou",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "主人公",
-      "ruby": "主人公[しゅじんこう]",
-      "fr": "héros, personnage principal",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この小説の主人公は、私と同じ年です。",
-          "ruby": "この小説[しょうせつ]の主人公[しゅじんこう]は、私[わたし]と同[おな]じ年[とし]です。",
-          "fr": "Le héros de ce roman a le même âge que moi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.monogatari",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "物語",
-      "ruby": "物語[ものがたり]",
-      "fr": "récit, histoire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "子どものころ、母がよく物語を読んでくれました。",
-          "ruby": "子[こ]どものころ、母[はは]がよく物語[ものがたり]を読[よ]んでくれました。",
-          "fr": "Enfant, ma mère me lisait souvent des histoires."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.sakuhin",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "作品",
-      "ruby": "作品[さくひん]",
-      "fr": "œuvre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この画家の作品は世界中で人気があります。",
-          "ruby": "この画家[がか]の作品[さくひん]は世界中[せかいじゅう]で人気[にんき]があります。",
-          "fr": "Les œuvres de ce peintre sont populaires dans le monde entier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.butai",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "舞台",
-      "ruby": "舞台[ぶたい]",
-      "fr": "scène, théâtre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "いつか東京で舞台を見てみたいです。",
-          "ruby": "いつか東京[とうきょう]で舞台[ぶたい]を見[み]てみたいです。",
-          "fr": "J'aimerais voir un jour une pièce de théâtre à Tokyo."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.ensousuru",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "演奏する",
-      "ruby": "演奏[えんそう]する",
-      "fr": "jouer (d'un instrument), interpréter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "兄はコンサートでピアノを演奏しました。",
-          "ruby": "兄[あに]はコンサートでピアノを演奏[えんそう]しました。",
-          "fr": "Mon frère a joué du piano pendant le concert."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.kouen",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "公演",
-      "ruby": "公演[こうえん]",
-      "fr": "représentation, spectacle",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "その劇団の公演は、来月から始まります。",
-          "ruby": "その劇団[げきだん]の公演[こうえん]は、来月[らいげつ]から始[はじ]まります。",
-          "fr": "Les représentations de cette troupe commencent le mois prochain."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.jimaku",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "字幕",
-      "ruby": "字幕[じまく]",
-      "fr": "sous-titres",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本語の字幕があれば、外国の映画もわかります。",
-          "ruby": "日本語[にほんご]の字幕[じまく]があれば、外国[がいこく]の映画[えいが]もわかります。",
-          "fr": "S'il y a des sous-titres en japonais, je comprends aussi les films étrangers."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.koukoku",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "広告",
-      "ruby": "広告[こうこく]",
-      "fr": "publicité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "電車の中に、新しい映画の広告がありました。",
-          "ruby": "電車[でんしゃ]の中[なか]に、新[あたら]しい映画[えいが]の広告[こうこく]がありました。",
-          "fr": "Dans le train, il y avait une publicité pour un nouveau film."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.sendensuru",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "宣伝する",
-      "ruby": "宣伝[せんでん]する",
-      "fr": "faire de la publicité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "新しい商品をテレビで宣伝しています。",
-          "ruby": "新[あたら]しい商品[しょうひん]をテレビで宣伝[せんでん]しています。",
-          "fr": "On fait la promotion du nouveau produit à la télévision."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.toukousuru",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "投稿する",
-      "ruby": "投稿[とうこう]する",
-      "fr": "poster (en ligne)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "旅行で撮った写真をブログに投稿しました。",
-          "ruby": "旅行[りょこう]で撮[と]った写真[しゃしん]をブログに投稿[とうこう]しました。",
-          "fr": "J'ai posté sur mon blog des photos prises en voyage."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.haishinsuru",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "配信する",
-      "ruby": "配信[はいしん]する",
-      "fr": "diffuser en ligne, streamer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この番組はインターネットでも配信されています。",
-          "ruby": "この番組[ばんぐみ]はインターネットでも配信[はいしん]されています。",
-          "fr": "Cette émission est aussi diffusée sur Internet."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.geinoujin",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "芸能人",
-      "ruby": "芸能人[げいのうじん]",
-      "fr": "célébrité du showbiz",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼女は有名な芸能人と同じ学校だったそうです。",
-          "ruby": "彼女[かのじょ]は有名[ゆうめい]な芸能人[げいのうじん]と同[おな]じ学校[がっこう]だったそうです。",
-          "fr": "Il paraît qu'elle était dans la même école qu'une célébrité."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.ketsumatsu",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "結末",
-      "ruby": "結末[けつまつ]",
-      "fr": "fin, dénouement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この小説の結末は、誰にも予想できません。",
-          "ruby": "この小説[しょうせつ]の結末[けつまつ]は、誰[だれ]にも予想[よそう]できません。",
-          "fr": "Personne ne peut deviner la fin de ce roman."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.jushousuru",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "受賞する",
-      "ruby": "受賞[じゅしょう]する",
-      "fr": "recevoir un prix",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "その監督は、去年大きな賞を受賞しました。",
-          "ruby": "その監督[かんとく]は、去年[きょねん]大[おお]きな賞[しょう]を受賞[じゅしょう]しました。",
-          "fr": "Ce réalisateur a reçu un grand prix l'an dernier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.bungaku",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "文学",
-      "ruby": "文学[ぶんがく]",
-      "fr": "littérature",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "大学では日本の文学を研究するつもりです。",
-          "ruby": "大学[だいがく]では日本[にほん]の文学[ぶんがく]を研究[けんきゅう]するつもりです。",
-          "fr": "À l'université, je compte étudier la littérature japonaise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.kantoku",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "監督",
-      "ruby": "監督[かんとく]",
-      "fr": "réalisateur, entraîneur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "あの監督の映画は、どれも面白いです。",
-          "ruby": "あの監督[かんとく]の映画[えいが]は、どれも面白[おもしろ]いです。",
-          "fr": "Tous les films de ce réalisateur sont intéressants."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.rakugo",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "落語",
-      "ruby": "落語[らくご]",
-      "fr": "rakugo (conte comique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "落語を聞きに、初めて寄席へ行きました。",
-          "ruby": "落語[らくご]を聞[き]きに、初[はじ]めて寄席[よせ]へ行[い]きました。",
-          "fr": "Je suis allé pour la première fois dans une salle de rakugo."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.ukiyoe",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "浮世絵",
-      "ruby": "浮世絵[うきよえ]",
-      "fr": "estampe ukiyo-e",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "美術館で、有名な浮世絵を見ました。",
-          "ruby": "美術館[びじゅつかん]で、有名[ゆうめい]な浮世絵[うきよえ]を見[み]ました。",
-          "fr": "J'ai vu de célèbres estampes ukiyo-e au musée d'art."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.sekaiisan",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "世界遺産",
-      "ruby": "世界遺産[せかいいさん]",
-      "fr": "patrimoine mondial",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この寺は世界遺産に登録されています。",
-          "ruby": "この寺[てら]は世界遺産[せかいいさん]に登録[とうろく]されています。",
-          "fr": "Ce temple est inscrit au patrimoine mondial."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.nenjuugyouji",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "年中行事",
-      "ruby": "年中行事[ねんじゅうぎょうじ]",
-      "fr": "fêtes et événements annuels",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "お正月やお盆は、日本の大切な年中行事です。",
-          "ruby": "お正月[しょうがつ]やお盆[ぼん]は、日本[にほん]の大切[たいせつ]な年中行事[ねんじゅうぎょうじ]です。",
-          "fr": "Le Nouvel An et Obon sont des événements annuels importants au Japon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.shasetsu",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "社説",
-      "ruby": "社説[しゃせつ]",
-      "fr": "éditorial",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "朝、新聞の社説を読むようにしています。",
-          "ruby": "朝[あさ]、新聞[しんぶん]の社説[しゃせつ]を読[よ]むようにしています。",
-          "fr": "Je m'efforce de lire l'éditorial du journal le matin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.midashi",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "見出し",
-      "ruby": "見出[みだ]し",
-      "fr": "titre (d'un article)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "見出しだけ読んで、記事は読まないことが多いです。",
-          "ruby": "見出[みだ]しだけ読[よ]んで、記事[きじ]は読[よ]まないことが多[おお]いです。",
-          "fr": "Je lis souvent seulement le titre, sans lire l'article."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.shuzaisuru",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "取材する",
-      "ruby": "取材[しゅざい]する",
-      "fr": "enquêter, recueillir des informations (presse)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "記者は、現場に行って取材しました。",
-          "ruby": "記者[きしゃ]は、現場[げんば]に行[い]って取材[しゅざい]しました。",
-          "fr": "Le journaliste s'est rendu sur place pour enquêter."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.rensaisuru",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "連載する",
-      "ruby": "連載[れんさい]する",
-      "fr": "publier en feuilleton",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この雑誌では、有名な作家が小説を連載しています。",
-          "ruby": "この雑誌[ざっし]では、有名[ゆうめい]な作家[さっか]が小説[しょうせつ]を連載[れんさい]しています。",
-          "fr": "Dans ce magazine, un écrivain célèbre publie un roman en feuilleton."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.kyakuhon",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "脚本",
-      "ruby": "脚本[きゃくほん]",
-      "fr": "scénario",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "このドラマの脚本は、有名な作家が書きました。",
-          "ruby": "このドラマの脚本[きゃくほん]は、有名[ゆうめい]な作家[さっか]が書[か]きました。",
-          "fr": "Le scénario de ce feuilleton a été écrit par un écrivain célèbre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.engi",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "演技",
-      "ruby": "演技[えんぎ]",
-      "fr": "jeu d'acteur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "主役の演技がすばらしくて、感動しました。",
-          "ruby": "主役[しゅやく]の演技[えんぎ]がすばらしくて、感動[かんどう]しました。",
-          "fr": "Le jeu de l'acteur principal était superbe, j'ai été ému."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.zokuhen",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "続編",
-      "ruby": "続編[ぞくへん]",
-      "fr": "suite (film, roman)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "あの映画の続編が来年公開されるそうです。",
-          "ruby": "あの映画[えいが]の続編[ぞくへん]が来年[らいねん]公開[こうかい]されるそうです。",
-          "fr": "On dit que la suite de ce film sortira l'an prochain."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.gensaku",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "原作",
-      "ruby": "原作[げんさく]",
-      "fr": "œuvre originale",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "映画を見たあとで、原作の小説も読みました。",
-          "ruby": "映画[えいが]を見[み]たあとで、原作[げんさく]の小説[しょうせつ]も読[よ]みました。",
-          "fr": "Après avoir vu le film, j'ai aussi lu le roman original."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.culture-et-medias.honyakusuru",
-      "level": "B1",
-      "tags": [
-        "theme:culture-et-medias"
-      ],
-      "text": "翻訳する",
-      "ruby": "翻訳[ほんやく]する",
-      "fr": "traduire (un texte)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この小説は、多くの言語に翻訳されています。",
-          "ruby": "この小説[しょうせつ]は、多[おお]くの言語[げんご]に翻訳[ほんやく]されています。",
-          "fr": "Ce roman a été traduit dans de nombreuses langues."
-        }
-      ]
-    }
+  "level": "B1",
+  "tags": [
+   "theme:culture-et-medias"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 40 entrées B1 (japonais standard). B1 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.bangumi",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "番組",
+   "ruby": "番組[ばんぐみ]",
+   "fr": "émission (télé, radio)",
+   "en": "program (TV, radio)",
+   "es": "programa (de televisión, de radio)",
+   "de": "Sendung (Fernsehen, Radio)",
+   "it": "programma (televisivo, radiofonico)",
+   "ru": "передача (на телевидении, радио)",
+   "pl": "program (telewizyjny, radiowy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "毎週見ているテレビ番組があります。",
+     "ruby": "毎週[まいしゅう]見[み]ているテレビ番組[ばんぐみ]があります。",
+     "fr": "Il y a une émission de télévision que je regarde chaque semaine.",
+     "en": "There is a TV program that I watch every week.",
+     "es": "Hay un programa de televisión que veo todas las semanas.",
+     "de": "Es gibt eine Fernsehsendung, die ich jede Woche sehe.",
+     "it": "C'è un programma televisivo che guardo ogni settimana.",
+     "ru": "Есть телепередача, которую я смотрю каждую неделю.",
+     "pl": "Jest taki program telewizyjny, który oglądam co tydzień."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.housousuru",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "放送する",
+   "ruby": "放送[ほうそう]する",
+   "fr": "diffuser, émettre",
+   "en": "to broadcast, to air",
+   "es": "emitir, difundir",
+   "de": "senden, ausstrahlen",
+   "it": "trasmettere, mandare in onda",
+   "ru": "транслировать, передавать в эфир",
+   "pl": "nadawać, transmitować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "そのドラマは毎週月曜日の夜に放送されます。",
+     "ruby": "そのドラマは毎週[まいしゅう]月曜日[げつようび]の夜[よる]に放送[ほうそう]されます。",
+     "fr": "Ce feuilleton est diffusé chaque lundi soir.",
+     "en": "That drama airs every Monday night.",
+     "es": "Esa serie se emite todos los lunes por la noche.",
+     "de": "Diese Serie wird jeden Montagabend ausgestrahlt.",
+     "it": "Quella serie viene trasmessa ogni lunedì sera.",
+     "ru": "Этот сериал показывают каждый понедельник вечером.",
+     "pl": "Ten serial jest nadawany w każdy poniedziałek wieczorem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.shikai",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "司会",
+   "ruby": "司会[しかい]",
+   "fr": "présentateur, animation (d'une émission)",
+   "en": "host, emcee",
+   "es": "presentador, conducción (de un programa)",
+   "de": "Moderator, Moderation (einer Sendung)",
+   "it": "presentatore, conduzione (di un programma)",
+   "ru": "ведущий, проведение (передачи)",
+   "pl": "prowadzący, prowadzenie (programu)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "友達が結婚式の司会をすることになりました。",
+     "ruby": "友達[ともだち]が結婚式[けっこんしき]の司会[しかい]をすることになりました。",
+     "fr": "Mon ami va animer un mariage.",
+     "en": "A friend of mine is going to emcee a wedding.",
+     "es": "Mi amigo va a presentar una boda.",
+     "de": "Mein Freund wird bei einer Hochzeit die Moderation übernehmen.",
+     "it": "Il mio amico farà da presentatore a un matrimonio.",
+     "ru": "Мой друг будет вести свадьбу.",
+     "pl": "Mój przyjaciel będzie prowadzić wesele."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.shichousha",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "視聴者",
+   "ruby": "視聴者[しちょうしゃ]",
+   "fr": "téléspectateur",
+   "en": "viewer",
+   "es": "telespectador",
+   "de": "Zuschauer",
+   "it": "telespettatore",
+   "ru": "телезритель",
+   "pl": "telewidz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "視聴者からの意見がたくさん届いています。",
+     "ruby": "視聴者[しちょうしゃ]からの意見[いけん]がたくさん届[とど]いています。",
+     "fr": "De nombreux avis de téléspectateurs sont arrivés.",
+     "en": "Many opinions from viewers have come in.",
+     "es": "Han llegado muchas opiniones de telespectadores.",
+     "de": "Es sind viele Meinungen von Zuschauern eingegangen.",
+     "it": "Sono arrivati molti pareri dei telespettatori.",
+     "ru": "Пришло много отзывов от телезрителей.",
+     "pl": "Nadeszło wiele opinii od telewidzów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.haiyuu",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "俳優",
+   "ruby": "俳優[はいゆう]",
+   "fr": "acteur",
+   "en": "actor",
+   "es": "actor",
+   "de": "Schauspieler",
+   "it": "attore",
+   "ru": "актёр",
+   "pl": "aktor",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私の好きな俳優が新しい映画に出ます。",
+     "ruby": "私[わたし]の好[す]きな俳優[はいゆう]が新[あたら]しい映画[えいが]に出[で]ます。",
+     "fr": "Mon acteur préféré joue dans un nouveau film.",
+     "en": "My favorite actor is in a new movie.",
+     "es": "Mi actor favorito sale en una película nueva.",
+     "de": "Mein Lieblingsschauspieler spielt in einem neuen Film mit.",
+     "it": "Il mio attore preferito recita in un nuovo film.",
+     "ru": "Мой любимый актёр снимается в новом фильме.",
+     "pl": "Mój ulubiony aktor gra w nowym filmie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.joyuu",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "女優",
+   "ruby": "女優[じょゆう]",
+   "fr": "actrice",
+   "en": "actress",
+   "es": "actriz",
+   "de": "Schauspielerin",
+   "it": "attrice",
+   "ru": "актриса",
+   "pl": "aktorka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "あの女優は歌もとても上手です。",
+     "ruby": "あの女優[じょゆう]は歌[うた]もとても上手[じょうず]です。",
+     "fr": "Cette actrice chante aussi très bien.",
+     "en": "That actress also sings very well.",
+     "es": "Esa actriz también canta muy bien.",
+     "de": "Diese Schauspielerin singt auch sehr gut.",
+     "it": "Quell'attrice canta anche molto bene.",
+     "ru": "Эта актриса очень хорошо поёт.",
+     "pl": "Ta aktorka też bardzo dobrze śpiewa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.sakka",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "作家",
+   "ruby": "作家[さっか]",
+   "fr": "écrivain, auteur",
+   "en": "writer, author",
+   "es": "escritor, autor",
+   "de": "Schriftsteller, Autor",
+   "it": "scrittore, autore",
+   "ru": "писатель, автор",
+   "pl": "pisarz, autor",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "好きな作家の新しい本を買いました。",
+     "ruby": "好[す]きな作家[さっか]の新[あたら]しい本[ほん]を買[か]いました。",
+     "fr": "J'ai acheté le nouveau livre de mon écrivain préféré.",
+     "en": "I bought a new book by my favorite writer.",
+     "es": "Compré el nuevo libro de mi escritor favorito.",
+     "de": "Ich habe das neue Buch meines Lieblingsschriftstellers gekauft.",
+     "it": "Ho comprato il nuovo libro del mio scrittore preferito.",
+     "ru": "Я купил новую книгу любимого писателя.",
+     "pl": "Kupiłem nową książkę mojego ulubionego pisarza."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.shuppansuru",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "出版する",
+   "ruby": "出版[しゅっぱん]する",
+   "fr": "publier",
+   "en": "to publish",
+   "es": "publicar",
+   "de": "veröffentlichen",
+   "it": "pubblicare",
+   "ru": "издавать, публиковать",
+   "pl": "wydawać, publikować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "その作家は先月、新しい本を出版しました。",
+     "ruby": "その作家[さっか]は先月[せんげつ]、新[あたら]しい本[ほん]を出版[しゅっぱん]しました。",
+     "fr": "Cet écrivain a publié un nouveau livre le mois dernier.",
+     "en": "That writer published a new book last month.",
+     "es": "Ese escritor publicó un libro nuevo el mes pasado.",
+     "de": "Dieser Schriftsteller hat letzten Monat ein neues Buch veröffentlicht.",
+     "it": "Quello scrittore ha pubblicato un nuovo libro il mese scorso.",
+     "ru": "Этот писатель издал новую книгу в прошлом месяце.",
+     "pl": "Ten pisarz wydał w zeszłym miesiącu nową książkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.geijutsu",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "芸術",
+   "ruby": "芸術[げいじゅつ]",
+   "fr": "art",
+   "en": "art",
+   "es": "arte",
+   "de": "Kunst",
+   "it": "arte",
+   "ru": "искусство",
+   "pl": "sztuka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大学で芸術の歴史を勉強しました。",
+     "ruby": "大学[だいがく]で芸術[げいじゅつ]の歴史[れきし]を勉強[べんきょう]しました。",
+     "fr": "J'ai étudié l'histoire de l'art à l'université.",
+     "en": "I studied art history at university.",
+     "es": "Estudié historia del arte en la universidad.",
+     "de": "An der Universität habe ich Kunstgeschichte studiert.",
+     "it": "All'università ho studiato storia dell'arte.",
+     "ru": "В университете я изучал историю искусства.",
+     "pl": "Na uniwersytecie uczyłem się historii sztuki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.hyouban",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "評判",
+   "ruby": "評判[ひょうばん]",
+   "fr": "réputation",
+   "en": "reputation",
+   "es": "reputación, fama",
+   "de": "Ruf, Ansehen",
+   "it": "reputazione",
+   "ru": "репутация",
+   "pl": "reputacja, opinia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "あのレストランは評判がいいので、予約したほうがいいです。",
+     "ruby": "あのレストランは評判[ひょうばん]がいいので、予約[よやく]したほうがいいです。",
+     "fr": "Ce restaurant a bonne réputation, alors mieux vaut réserver.",
+     "en": "That restaurant has a good reputation, so you'd better make a reservation.",
+     "es": "Ese restaurante tiene buena fama, así que es mejor reservar.",
+     "de": "Dieses Restaurant hat einen guten Ruf, daher sollte man reservieren.",
+     "it": "Quel ristorante ha una buona reputazione, quindi conviene prenotare.",
+     "ru": "У этого ресторана хорошая репутация, поэтому лучше забронировать.",
+     "pl": "Ta restauracja ma dobrą opinię, więc lepiej zarezerwować stolik."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.hihyou",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "批評",
+   "ruby": "批評[ひひょう]",
+   "fr": "critique, commentaire",
+   "en": "review, criticism",
+   "es": "crítica, comentario",
+   "de": "Kritik, Rezension",
+   "it": "critica, recensione",
+   "ru": "критика, рецензия",
+   "pl": "krytyka, recenzja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "新聞に、その映画の批評が載っていました。",
+     "ruby": "新聞[しんぶん]に、その映画[えいが]の批評[ひひょう]が載[の]っていました。",
+     "fr": "Il y avait une critique de ce film dans le journal.",
+     "en": "There was a review of that movie in the newspaper.",
+     "es": "En el periódico había una crítica de esa película.",
+     "de": "In der Zeitung stand eine Kritik zu diesem Film.",
+     "it": "Sul giornale c'era una recensione di quel film.",
+     "ru": "В газете была рецензия на этот фильм.",
+     "pl": "W gazecie była recenzja tego filmu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.shujinkou",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "主人公",
+   "ruby": "主人公[しゅじんこう]",
+   "fr": "héros, personnage principal",
+   "en": "hero, main character",
+   "es": "protagonista, personaje principal",
+   "de": "Held, Hauptfigur",
+   "it": "eroe, protagonista",
+   "ru": "герой, главный персонаж",
+   "pl": "bohater, główna postać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この小説の主人公は、私と同じ年です。",
+     "ruby": "この小説[しょうせつ]の主人公[しゅじんこう]は、私[わたし]と同[おな]じ年[とし]です。",
+     "fr": "Le héros de ce roman a le même âge que moi.",
+     "en": "The main character of this novel is the same age as me.",
+     "es": "El protagonista de esta novela tiene mi misma edad.",
+     "de": "Der Held dieses Romans ist so alt wie ich.",
+     "it": "Il protagonista di questo romanzo ha la mia stessa età.",
+     "ru": "Главный герой этого романа мой ровесник.",
+     "pl": "Bohater tej powieści jest w moim wieku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.monogatari",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "物語",
+   "ruby": "物語[ものがたり]",
+   "fr": "récit, histoire",
+   "en": "story, tale",
+   "es": "relato, historia",
+   "de": "Erzählung, Geschichte",
+   "it": "racconto, storia",
+   "ru": "повествование, рассказ",
+   "pl": "opowieść, historia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "子どものころ、母がよく物語を読んでくれました。",
+     "ruby": "子[こ]どものころ、母[はは]がよく物語[ものがたり]を読[よ]んでくれました。",
+     "fr": "Enfant, ma mère me lisait souvent des histoires.",
+     "en": "When I was a child, my mother often read me stories.",
+     "es": "De niño, mi madre me leía a menudo cuentos.",
+     "de": "Als Kind hat meine Mutter mir oft Geschichten vorgelesen.",
+     "it": "Da bambino, mia madre mi leggeva spesso delle storie.",
+     "ru": "В детстве мама часто читала мне истории.",
+     "pl": "Jako dziecko często czytała mi mama opowieści."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.sakuhin",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "作品",
+   "ruby": "作品[さくひん]",
+   "fr": "œuvre",
+   "en": "work (of art)",
+   "es": "obra",
+   "de": "Werk",
+   "it": "opera",
+   "ru": "произведение",
+   "pl": "dzieło, utwór",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この画家の作品は世界中で人気があります。",
+     "ruby": "この画家[がか]の作品[さくひん]は世界中[せかいじゅう]で人気[にんき]があります。",
+     "fr": "Les œuvres de ce peintre sont populaires dans le monde entier.",
+     "en": "This painter's works are popular all over the world.",
+     "es": "Las obras de este pintor son populares en todo el mundo.",
+     "de": "Die Werke dieses Malers sind auf der ganzen Welt beliebt.",
+     "it": "Le opere di questo pittore sono popolari in tutto il mondo.",
+     "ru": "Произведения этого художника популярны во всём мире.",
+     "pl": "Dzieła tego malarza cieszą się popularnością na całym świecie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.butai",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "舞台",
+   "ruby": "舞台[ぶたい]",
+   "fr": "scène, théâtre",
+   "en": "stage, theater",
+   "es": "escenario, teatro",
+   "de": "Bühne, Theater",
+   "it": "scena, teatro",
+   "ru": "сцена, театр",
+   "pl": "scena, teatr",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "いつか東京で舞台を見てみたいです。",
+     "ruby": "いつか東京[とうきょう]で舞台[ぶたい]を見[み]てみたいです。",
+     "fr": "J'aimerais voir un jour une pièce de théâtre à Tokyo.",
+     "en": "I'd like to see a stage play in Tokyo someday.",
+     "es": "Me gustaría ver algún día una obra de teatro en Tokio.",
+     "de": "Ich möchte eines Tages in Tokyo ein Theaterstück sehen.",
+     "it": "Vorrei vedere prima o poi uno spettacolo teatrale a Tokyo.",
+     "ru": "Когда-нибудь я хотел бы посмотреть спектакль в Токио.",
+     "pl": "Chciałbym kiedyś zobaczyć w Tokio sztukę teatralną."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.ensousuru",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "演奏する",
+   "ruby": "演奏[えんそう]する",
+   "fr": "jouer (d'un instrument), interpréter",
+   "en": "to perform (an instrument), to play",
+   "es": "tocar (un instrumento), interpretar",
+   "de": "spielen (ein Instrument), vortragen",
+   "it": "suonare (uno strumento), eseguire",
+   "ru": "исполнять (на инструменте)",
+   "pl": "grać (na instrumencie), wykonywać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "兄はコンサートでピアノを演奏しました。",
+     "ruby": "兄[あに]はコンサートでピアノを演奏[えんそう]しました。",
+     "fr": "Mon frère a joué du piano pendant le concert.",
+     "en": "My brother played the piano at the concert.",
+     "es": "Mi hermano tocó el piano en el concierto.",
+     "de": "Mein Bruder hat beim Konzert Klavier gespielt.",
+     "it": "Mio fratello maggiore ha suonato il pianoforte durante il concerto.",
+     "ru": "Мой брат играл на пианино на концерте.",
+     "pl": "Mój brat zagrał na pianinie podczas koncertu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.kouen",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "公演",
+   "ruby": "公演[こうえん]",
+   "fr": "représentation, spectacle",
+   "en": "performance, show",
+   "es": "representación, espectáculo",
+   "de": "Aufführung, Vorstellung",
+   "it": "rappresentazione, spettacolo",
+   "ru": "представление, спектакль",
+   "pl": "przedstawienie, występ",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "その劇団の公演は、来月から始まります。",
+     "ruby": "その劇団[げきだん]の公演[こうえん]は、来月[らいげつ]から始[はじ]まります。",
+     "fr": "Les représentations de cette troupe commencent le mois prochain.",
+     "en": "That theater company's performances start next month.",
+     "es": "Las representaciones de esa compañía empiezan el mes que viene.",
+     "de": "Die Aufführungen dieser Theatertruppe beginnen nächsten Monat.",
+     "it": "Gli spettacoli di quella compagnia cominciano il mese prossimo.",
+     "ru": "Выступления этой труппы начинаются в следующем месяце.",
+     "pl": "Przedstawienia tego zespołu teatralnego zaczynają się w przyszłym miesiącu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.jimaku",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "字幕",
+   "ruby": "字幕[じまく]",
+   "fr": "sous-titres",
+   "en": "subtitles",
+   "es": "subtítulos",
+   "de": "Untertitel",
+   "it": "sottotitoli",
+   "ru": "субтитры",
+   "pl": "napisy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本語の字幕があれば、外国の映画もわかります。",
+     "ruby": "日本語[にほんご]の字幕[じまく]があれば、外国[がいこく]の映画[えいが]もわかります。",
+     "fr": "S'il y a des sous-titres en japonais, je comprends aussi les films étrangers.",
+     "en": "If there are Japanese subtitles, I can understand foreign movies too.",
+     "es": "Si hay subtítulos en japonés, entiendo también las películas extranjeras.",
+     "de": "Wenn es japanische Untertitel gibt, verstehe ich auch ausländische Filme.",
+     "it": "Se ci sono i sottotitoli in giapponese, capisco anche i film stranieri.",
+     "ru": "Если есть японские субтитры, я понимаю и иностранные фильмы.",
+     "pl": "Jeśli są japońskie napisy, rozumiem też filmy zagraniczne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.koukoku",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "広告",
+   "ruby": "広告[こうこく]",
+   "fr": "publicité",
+   "en": "advertisement",
+   "es": "publicidad",
+   "de": "Werbung, Anzeige",
+   "it": "pubblicità",
+   "ru": "реклама",
+   "pl": "reklama",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "電車の中に、新しい映画の広告がありました。",
+     "ruby": "電車[でんしゃ]の中[なか]に、新[あたら]しい映画[えいが]の広告[こうこく]がありました。",
+     "fr": "Dans le train, il y avait une publicité pour un nouveau film.",
+     "en": "On the train, there was an advertisement for a new movie.",
+     "es": "En el tren había un anuncio de una película nueva.",
+     "de": "Im Zug hing eine Werbung für einen neuen Film.",
+     "it": "Sul treno c'era una pubblicità di un nuovo film.",
+     "ru": "В поезде была реклама нового фильма.",
+     "pl": "W pociągu była reklama nowego filmu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.sendensuru",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "宣伝する",
+   "ruby": "宣伝[せんでん]する",
+   "fr": "faire de la publicité",
+   "en": "to advertise, to promote",
+   "es": "hacer publicidad",
+   "de": "werben, Werbung machen",
+   "it": "fare pubblicità",
+   "ru": "рекламировать",
+   "pl": "reklamować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "新しい商品をテレビで宣伝しています。",
+     "ruby": "新[あたら]しい商品[しょうひん]をテレビで宣伝[せんでん]しています。",
+     "fr": "On fait la promotion du nouveau produit à la télévision.",
+     "en": "They are promoting the new product on television.",
+     "es": "Se hace publicidad del nuevo producto en la televisión.",
+     "de": "Das neue Produkt wird im Fernsehen beworben.",
+     "it": "Si fa pubblicità al nuovo prodotto in televisione.",
+     "ru": "Новый товар рекламируют по телевизору.",
+     "pl": "Nowy produkt jest reklamowany w telewizji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.toukousuru",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "投稿する",
+   "ruby": "投稿[とうこう]する",
+   "fr": "poster (en ligne)",
+   "en": "to post (online)",
+   "es": "publicar (en línea)",
+   "de": "veröffentlichen (online)",
+   "it": "pubblicare (online), postare",
+   "ru": "публиковать (в интернете)",
+   "pl": "opublikować (w internecie), zamieścić wpis",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "旅行で撮った写真をブログに投稿しました。",
+     "ruby": "旅行[りょこう]で撮[と]った写真[しゃしん]をブログに投稿[とうこう]しました。",
+     "fr": "J'ai posté sur mon blog des photos prises en voyage.",
+     "en": "I posted photos taken on my trip on my blog.",
+     "es": "Publiqué en mi blog las fotos que saqué en el viaje.",
+     "de": "Ich habe die auf der Reise gemachten Fotos in meinem Blog gepostet.",
+     "it": "Ho pubblicato sul mio blog le foto scattate durante il viaggio.",
+     "ru": "Я выложил в блоге фотографии, сделанные в поездке.",
+     "pl": "Na blogu zamieściłem zdjęcia zrobione podczas podróży."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.haishinsuru",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "配信する",
+   "ruby": "配信[はいしん]する",
+   "fr": "diffuser en ligne, streamer",
+   "en": "to stream, to distribute online",
+   "es": "emitir en línea, hacer streaming",
+   "de": "online übertragen, streamen",
+   "it": "trasmettere online, fare streaming",
+   "ru": "транслировать онлайн, стримить",
+   "pl": "transmitować online, streamować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この番組はインターネットでも配信されています。",
+     "ruby": "この番組[ばんぐみ]はインターネットでも配信[はいしん]されています。",
+     "fr": "Cette émission est aussi diffusée sur Internet.",
+     "en": "This program is also streamed on the internet.",
+     "es": "Este programa también se emite por internet.",
+     "de": "Diese Sendung wird auch im Internet übertragen.",
+     "it": "Questo programma viene trasmesso anche su internet.",
+     "ru": "Эта передача транслируется и в интернете.",
+     "pl": "Ten program jest też transmitowany w internecie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.geinoujin",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "芸能人",
+   "ruby": "芸能人[げいのうじん]",
+   "fr": "célébrité du showbiz",
+   "en": "celebrity, entertainer",
+   "es": "famoso del mundo del espectáculo",
+   "de": "Prominenter, Showbusiness-Star",
+   "it": "personaggio dello spettacolo",
+   "ru": "знаменитость шоу-бизнеса",
+   "pl": "osobistość show-biznesu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼女は有名な芸能人と同じ学校だったそうです。",
+     "ruby": "彼女[かのじょ]は有名[ゆうめい]な芸能人[げいのうじん]と同[おな]じ学校[がっこう]だったそうです。",
+     "fr": "Il paraît qu'elle était dans la même école qu'une célébrité.",
+     "en": "I hear she went to the same school as a famous celebrity.",
+     "es": "Dicen que ella fue a la misma escuela que un famoso del espectáculo.",
+     "de": "Sie soll dieselbe Schule besucht haben wie ein berühmter Prominenter.",
+     "it": "Pare che lei fosse nella stessa scuola di un noto personaggio dello spettacolo.",
+     "ru": "Говорят, она училась в одной школе со знаменитостью.",
+     "pl": "Podobno chodziła do tej samej szkoły co znana osobistość show-biznesu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.ketsumatsu",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "結末",
+   "ruby": "結末[けつまつ]",
+   "fr": "fin, dénouement",
+   "en": "ending, conclusion",
+   "es": "final, desenlace",
+   "de": "Schluss, Ausgang",
+   "it": "finale, epilogo",
+   "ru": "финал, развязка",
+   "pl": "zakończenie, rozwiązanie fabuły",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この小説の結末は、誰にも予想できません。",
+     "ruby": "この小説[しょうせつ]の結末[けつまつ]は、誰[だれ]にも予想[よそう]できません。",
+     "fr": "Personne ne peut deviner la fin de ce roman.",
+     "en": "No one can guess the ending of this novel.",
+     "es": "Nadie puede adivinar el final de esta novela.",
+     "de": "Das Ende dieses Romans kann niemand vorhersagen.",
+     "it": "Nessuno riesce a indovinare il finale di questo romanzo.",
+     "ru": "Никто не может предугадать финал этого романа.",
+     "pl": "Nikt nie jest w stanie przewidzieć zakończenia tej powieści."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.jushousuru",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "受賞する",
+   "ruby": "受賞[じゅしょう]する",
+   "fr": "recevoir un prix",
+   "en": "to receive an award",
+   "es": "recibir un premio",
+   "de": "einen Preis erhalten",
+   "it": "ricevere un premio",
+   "ru": "получить премию",
+   "pl": "otrzymać nagrodę",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "その監督は、去年大きな賞を受賞しました。",
+     "ruby": "その監督[かんとく]は、去年[きょねん]大[おお]きな賞[しょう]を受賞[じゅしょう]しました。",
+     "fr": "Ce réalisateur a reçu un grand prix l'an dernier.",
+     "en": "That director won a major award last year.",
+     "es": "Ese director recibió un gran premio el año pasado.",
+     "de": "Dieser Regisseur hat letztes Jahr einen großen Preis erhalten.",
+     "it": "Quel regista ha ricevuto un importante premio l'anno scorso.",
+     "ru": "Этот режиссёр получил крупную премию в прошлом году.",
+     "pl": "Ten reżyser otrzymał w zeszłym roku dużą nagrodę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.bungaku",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "文学",
+   "ruby": "文学[ぶんがく]",
+   "fr": "littérature",
+   "en": "literature",
+   "es": "literatura",
+   "de": "Literatur",
+   "it": "letteratura",
+   "ru": "литература",
+   "pl": "literatura",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大学では日本の文学を研究するつもりです。",
+     "ruby": "大学[だいがく]では日本[にほん]の文学[ぶんがく]を研究[けんきゅう]するつもりです。",
+     "fr": "À l'université, je compte étudier la littérature japonaise.",
+     "en": "At university, I plan to study Japanese literature.",
+     "es": "En la universidad, pienso estudiar literatura japonesa.",
+     "de": "An der Universität habe ich vor, japanische Literatur zu studieren.",
+     "it": "All'università ho intenzione di studiare la letteratura giapponese.",
+     "ru": "В университете я собираюсь изучать японскую литературу.",
+     "pl": "Na uniwersytecie zamierzam studiować literaturę japońską."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.kantoku",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "監督",
+   "ruby": "監督[かんとく]",
+   "fr": "réalisateur, entraîneur",
+   "en": "director, coach",
+   "es": "director, entrenador",
+   "de": "Regisseur, Trainer",
+   "it": "regista, allenatore",
+   "ru": "режиссёр, тренер",
+   "pl": "reżyser, trener",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "あの監督の映画は、どれも面白いです。",
+     "ruby": "あの監督[かんとく]の映画[えいが]は、どれも面白[おもしろ]いです。",
+     "fr": "Tous les films de ce réalisateur sont intéressants.",
+     "en": "All of that director's movies are interesting.",
+     "es": "Todas las películas de ese director son interesantes.",
+     "de": "Alle Filme dieses Regisseurs sind interessant.",
+     "it": "Tutti i film di quel regista sono interessanti.",
+     "ru": "Все фильмы этого режиссёра интересные.",
+     "pl": "Wszystkie filmy tego reżysera są ciekawe."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.rakugo",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "落語",
+   "ruby": "落語[らくご]",
+   "fr": "rakugo (conte comique)",
+   "en": "rakugo (comic storytelling)",
+   "es": "rakugo (relato cómico)",
+   "de": "Rakugo (komische Erzählkunst)",
+   "it": "rakugo (racconto comico)",
+   "ru": "ракуго (комический рассказ)",
+   "pl": "rakugo (komiczna opowieść)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "落語を聞きに、初めて寄席へ行きました。",
+     "ruby": "落語[らくご]を聞[き]きに、初[はじ]めて寄席[よせ]へ行[い]きました。",
+     "fr": "Je suis allé pour la première fois dans une salle de rakugo.",
+     "en": "I went to a rakugo theater for the first time to hear rakugo.",
+     "es": "Fui por primera vez a una sala de rakugo.",
+     "de": "Ich war zum ersten Mal in einem Rakugo-Theater, um Rakugo zu hören.",
+     "it": "Sono andato per la prima volta in un teatro di rakugo.",
+     "ru": "Я впервые пошёл в театр ракуго.",
+     "pl": "Po raz pierwszy poszedłem do sali rakugo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.ukiyoe",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "浮世絵",
+   "ruby": "浮世絵[うきよえ]",
+   "fr": "estampe ukiyo-e",
+   "en": "ukiyo-e print",
+   "es": "estampa ukiyo-e",
+   "de": "Ukiyo-e-Holzschnitt",
+   "it": "stampa ukiyo-e",
+   "ru": "гравюра укиё-э",
+   "pl": "drzeworyt ukiyo-e",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "美術館で、有名な浮世絵を見ました。",
+     "ruby": "美術館[びじゅつかん]で、有名[ゆうめい]な浮世絵[うきよえ]を見[み]ました。",
+     "fr": "J'ai vu de célèbres estampes ukiyo-e au musée d'art.",
+     "en": "I saw famous ukiyo-e prints at the art museum.",
+     "es": "Vi famosas estampas ukiyo-e en el museo de arte.",
+     "de": "Im Kunstmuseum habe ich berühmte Ukiyo-e-Holzschnitte gesehen.",
+     "it": "Al museo d'arte ho visto famose stampe ukiyo-e.",
+     "ru": "В художественном музее я видел знаменитые гравюры укиё-э.",
+     "pl": "W muzeum sztuki zobaczyłem słynne drzeworyty ukiyo-e."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.sekaiisan",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "世界遺産",
+   "ruby": "世界遺産[せかいいさん]",
+   "fr": "patrimoine mondial",
+   "en": "World Heritage site",
+   "es": "patrimonio mundial",
+   "de": "Weltkulturerbe",
+   "it": "patrimonio mondiale",
+   "ru": "всемирное наследие",
+   "pl": "światowe dziedzictwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この寺は世界遺産に登録されています。",
+     "ruby": "この寺[てら]は世界遺産[せかいいさん]に登録[とうろく]されています。",
+     "fr": "Ce temple est inscrit au patrimoine mondial.",
+     "en": "This temple is registered as a World Heritage site.",
+     "es": "Este templo está inscrito en el patrimonio mundial.",
+     "de": "Dieser Tempel ist als Weltkulturerbe eingetragen.",
+     "it": "Questo tempio è iscritto nel patrimonio mondiale.",
+     "ru": "Этот храм внесён в список всемирного наследия.",
+     "pl": "Ta świątynia jest wpisana na listę światowego dziedzictwa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.nenjuugyouji",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "年中行事",
+   "ruby": "年中行事[ねんじゅうぎょうじ]",
+   "fr": "fêtes et événements annuels",
+   "en": "annual events and festivals",
+   "es": "fiestas y eventos anuales",
+   "de": "jährliche Feste und Bräuche",
+   "it": "feste ed eventi annuali",
+   "ru": "ежегодные праздники и события",
+   "pl": "doroczne święta i wydarzenia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お正月やお盆は、日本の大切な年中行事です。",
+     "ruby": "お正月[しょうがつ]やお盆[ぼん]は、日本[にほん]の大切[たいせつ]な年中行事[ねんじゅうぎょうじ]です。",
+     "fr": "Le Nouvel An et Obon sont des événements annuels importants au Japon.",
+     "en": "New Year and Obon are important annual events in Japan.",
+     "es": "Año Nuevo y Obon son importantes eventos anuales en Japón.",
+     "de": "Neujahr und Obon sind in Japan wichtige jährliche Feste.",
+     "it": "Il Capodanno e l'Obon sono importanti eventi annuali in Giappone.",
+     "ru": "Новый год и Обон — важные ежегодные события в Японии.",
+     "pl": "Nowy Rok i Obon to ważne doroczne wydarzenia w Japonii."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.shasetsu",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "社説",
+   "ruby": "社説[しゃせつ]",
+   "fr": "éditorial",
+   "en": "editorial",
+   "es": "editorial",
+   "de": "Leitartikel",
+   "it": "editoriale",
+   "ru": "передовая статья",
+   "pl": "artykuł wstępny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "朝、新聞の社説を読むようにしています。",
+     "ruby": "朝[あさ]、新聞[しんぶん]の社説[しゃせつ]を読[よ]むようにしています。",
+     "fr": "Je m'efforce de lire l'éditorial du journal le matin.",
+     "en": "I try to read the newspaper editorial in the morning.",
+     "es": "Procuro leer por la mañana el editorial del periódico.",
+     "de": "Ich bemühe mich, morgens den Leitartikel der Zeitung zu lesen.",
+     "it": "Cerco di leggere l'editoriale del giornale al mattino.",
+     "ru": "Утром я стараюсь читать передовицу в газете.",
+     "pl": "Staram się rano czytać artykuł wstępny w gazecie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.midashi",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "見出し",
+   "ruby": "見出[みだ]し",
+   "fr": "titre (d'un article)",
+   "en": "headline",
+   "es": "titular (de un artículo)",
+   "de": "Überschrift (eines Artikels)",
+   "it": "titolo (di un articolo)",
+   "ru": "заголовок (статьи)",
+   "pl": "nagłówek (artykułu)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "見出しだけ読んで、記事は読まないことが多いです。",
+     "ruby": "見出[みだ]しだけ読[よ]んで、記事[きじ]は読[よ]まないことが多[おお]いです。",
+     "fr": "Je lis souvent seulement le titre, sans lire l'article.",
+     "en": "I often read only the headline and not the article.",
+     "es": "A menudo leo solo el titular, sin leer el artículo.",
+     "de": "Oft lese ich nur die Überschrift und nicht den Artikel.",
+     "it": "Spesso leggo solo il titolo, senza leggere l'articolo.",
+     "ru": "Я часто читаю только заголовок, не читая статьи.",
+     "pl": "Często czytam tylko nagłówek, a artykułu nie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.shuzaisuru",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "取材する",
+   "ruby": "取材[しゅざい]する",
+   "fr": "enquêter, recueillir des informations (presse)",
+   "en": "to report, to gather information (press)",
+   "es": "investigar, recabar información (prensa)",
+   "de": "recherchieren, Informationen sammeln (Presse)",
+   "it": "fare un'inchiesta, raccogliere informazioni (stampa)",
+   "ru": "собирать материал, брать интервью (пресса)",
+   "pl": "zbierać informacje, robić wywiad (prasa)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "記者は、現場に行って取材しました。",
+     "ruby": "記者[きしゃ]は、現場[げんば]に行[い]って取材[しゅざい]しました。",
+     "fr": "Le journaliste s'est rendu sur place pour enquêter.",
+     "en": "The reporter went to the scene to gather information.",
+     "es": "El periodista fue al lugar de los hechos a recabar información.",
+     "de": "Der Journalist ist zum Recherchieren an den Ort des Geschehens gefahren.",
+     "it": "Il giornalista si è recato sul posto per raccogliere informazioni.",
+     "ru": "Журналист выехал на место и собрал материал.",
+     "pl": "Dziennikarz pojechał na miejsce, żeby zebrać informacje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.rensaisuru",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "連載する",
+   "ruby": "連載[れんさい]する",
+   "fr": "publier en feuilleton",
+   "en": "to serialize",
+   "es": "publicar por entregas",
+   "de": "als Fortsetzungsreihe veröffentlichen",
+   "it": "pubblicare a puntate",
+   "ru": "публиковать частями",
+   "pl": "publikować w odcinkach",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この雑誌では、有名な作家が小説を連載しています。",
+     "ruby": "この雑誌[ざっし]では、有名[ゆうめい]な作家[さっか]が小説[しょうせつ]を連載[れんさい]しています。",
+     "fr": "Dans ce magazine, un écrivain célèbre publie un roman en feuilleton.",
+     "en": "In this magazine, a famous writer is serializing a novel.",
+     "es": "En esta revista, un escritor famoso publica una novela por entregas.",
+     "de": "In dieser Zeitschrift veröffentlicht ein berühmter Schriftsteller einen Roman in Fortsetzungen.",
+     "it": "In questa rivista uno scrittore famoso pubblica un romanzo a puntate.",
+     "ru": "В этом журнале известный писатель публикует роман с продолжением.",
+     "pl": "W tym czasopiśmie znany pisarz publikuje powieść w odcinkach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.kyakuhon",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "脚本",
+   "ruby": "脚本[きゃくほん]",
+   "fr": "scénario",
+   "en": "screenplay, script",
+   "es": "guion",
+   "de": "Drehbuch",
+   "it": "sceneggiatura",
+   "ru": "сценарий",
+   "pl": "scenariusz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "このドラマの脚本は、有名な作家が書きました。",
+     "ruby": "このドラマの脚本[きゃくほん]は、有名[ゆうめい]な作家[さっか]が書[か]きました。",
+     "fr": "Le scénario de ce feuilleton a été écrit par un écrivain célèbre.",
+     "en": "The screenplay for this drama was written by a famous writer.",
+     "es": "El guion de esta serie lo escribió un escritor famoso.",
+     "de": "Das Drehbuch dieser Serie hat ein berühmter Schriftsteller geschrieben.",
+     "it": "La sceneggiatura di questa serie è stata scritta da uno scrittore famoso.",
+     "ru": "Сценарий этого сериала написал известный писатель.",
+     "pl": "Scenariusz tego serialu napisał znany pisarz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.engi",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "演技",
+   "ruby": "演技[えんぎ]",
+   "fr": "jeu d'acteur",
+   "en": "acting, performance",
+   "es": "interpretación (de un actor)",
+   "de": "schauspielerische Leistung",
+   "it": "recitazione",
+   "ru": "актёрская игра",
+   "pl": "gra aktorska",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "主役の演技がすばらしくて、感動しました。",
+     "ruby": "主役[しゅやく]の演技[えんぎ]がすばらしくて、感動[かんどう]しました。",
+     "fr": "Le jeu de l'acteur principal était superbe, j'ai été ému.",
+     "en": "The lead actor's performance was superb, and I was moved.",
+     "es": "La interpretación del protagonista fue magnífica y me emocionó.",
+     "de": "Die Leistung des Hauptdarstellers war großartig, ich war gerührt.",
+     "it": "La recitazione dell'attore principale era splendida, mi sono commosso.",
+     "ru": "Игра главного актёра была великолепной, я был тронут.",
+     "pl": "Gra głównego aktora była wspaniała i byłem wzruszony."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.zokuhen",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "続編",
+   "ruby": "続編[ぞくへん]",
+   "fr": "suite (film, roman)",
+   "en": "sequel",
+   "es": "continuación, secuela (película, novela)",
+   "de": "Fortsetzung (Film, Roman)",
+   "it": "seguito (film, romanzo)",
+   "ru": "продолжение (фильма, романа)",
+   "pl": "kontynuacja (film, powieść)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "あの映画の続編が来年公開されるそうです。",
+     "ruby": "あの映画[えいが]の続編[ぞくへん]が来年[らいねん]公開[こうかい]されるそうです。",
+     "fr": "On dit que la suite de ce film sortira l'an prochain.",
+     "en": "I hear the sequel to that movie will be released next year.",
+     "es": "Dicen que la secuela de esa película se estrenará el año que viene.",
+     "de": "Die Fortsetzung dieses Films soll nächstes Jahr herauskommen.",
+     "it": "Pare che il seguito di quel film uscirà l'anno prossimo.",
+     "ru": "Говорят, продолжение этого фильма выйдет в следующем году.",
+     "pl": "Podobno kontynuacja tego filmu wejdzie na ekrany w przyszłym roku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.gensaku",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "原作",
+   "ruby": "原作[げんさく]",
+   "fr": "œuvre originale",
+   "en": "original work",
+   "es": "obra original",
+   "de": "Originalwerk, Vorlage",
+   "it": "opera originale",
+   "ru": "первоисточник",
+   "pl": "oryginał (dzieło)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "映画を見たあとで、原作の小説も読みました。",
+     "ruby": "映画[えいが]を見[み]たあとで、原作[げんさく]の小説[しょうせつ]も読[よ]みました。",
+     "fr": "Après avoir vu le film, j'ai aussi lu le roman original.",
+     "en": "After seeing the movie, I also read the original novel.",
+     "es": "Después de ver la película, también leí la novela original.",
+     "de": "Nachdem ich den Film gesehen hatte, habe ich auch den Roman als Vorlage gelesen.",
+     "it": "Dopo aver visto il film, ho letto anche il romanzo originale.",
+     "ru": "После просмотра фильма я прочитал и роман-первоисточник.",
+     "pl": "Po obejrzeniu filmu przeczytałem też powieść, na której się opiera."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.culture-et-medias.honyakusuru",
+   "level": "B1",
+   "tags": [
+    "theme:culture-et-medias"
+   ],
+   "text": "翻訳する",
+   "ruby": "翻訳[ほんやく]する",
+   "fr": "traduire (un texte)",
+   "en": "to translate (a text)",
+   "es": "traducir (un texto)",
+   "de": "übersetzen (einen Text)",
+   "it": "tradurre (un testo)",
+   "ru": "переводить (текст)",
+   "pl": "tłumaczyć (tekst)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この小説は、多くの言語に翻訳されています。",
+     "ruby": "この小説[しょうせつ]は、多[おお]くの言語[げんご]に翻訳[ほんやく]されています。",
+     "fr": "Ce roman a été traduit dans de nombreuses langues.",
+     "en": "This novel has been translated into many languages.",
+     "es": "Esta novela ha sido traducida a muchos idiomas.",
+     "de": "Dieser Roman wurde in viele Sprachen übersetzt.",
+     "it": "Questo romanzo è stato tradotto in molte lingue.",
+     "ru": "Этот роман переведён на многие языки.",
+     "pl": "Ta powieść została przetłumaczona na wiele języków."
+    }
+   ]
+  }
+ ]
 }

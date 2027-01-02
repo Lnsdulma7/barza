@@ -1,800 +1,1220 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b2.vie-professionnelle-et-administration",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Vie professionnelle et administration",
-      "en": "Work life and administration"
-    },
-    "level": "B2",
-    "tags": [
-      "theme:vie-professionnelle-et-administration"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 35 entrées B2 (japonais standard). B2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b2.vie-professionnelle-et-administration",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Vie professionnelle et administration",
+   "en": "Work life and administration"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.tsutomesaki",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "勤め先",
-      "ruby": "勤[つと]め先[さき]",
-      "fr": "lieu de travail, employeur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "勤め先の住所をここに書いてください。",
-          "ruby": "勤[つと]め先[さき]の住所[じゅうしょ]をここに書[か]いてください。",
-          "fr": "Écrivez ici l'adresse de votre employeur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.shoukyuu",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "昇給",
-      "ruby": "昇給[しょうきゅう]",
-      "fr": "augmentation de salaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この会社では、年に一回昇給があります。",
-          "ruby": "この会社[かいしゃ]では、年[ねん]に一回[いっかい]昇給[しょうきゅう]があります。",
-          "fr": "Dans cette entreprise, il y a une augmentation de salaire par an."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.juugyouin",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "従業員",
-      "ruby": "従業員[じゅうぎょういん]",
-      "fr": "employé, personnel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この工場には三百人の従業員がいます。",
-          "ruby": "この工場[こうじょう]には三百人[さんびゃくにん]の従業員[じゅうぎょういん]がいます。",
-          "fr": "Cette usine compte trois cents employés."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.roudou",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "労働",
-      "ruby": "労働[ろうどう]",
-      "fr": "travail (au sens économique, juridique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "長時間の労働は体によくありません。",
-          "ruby": "長時間[ちょうじかん]の労働[ろうどう]は体[からだ]によくありません。",
-          "fr": "Travailler de longues heures est mauvais pour la santé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.teate",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "手当",
-      "ruby": "手当[てあて]",
-      "fr": "indemnité, prime ; soins",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "給料のほかに、住宅手当がもらえます。",
-          "ruby": "給料[きゅうりょう]のほかに、住宅[じゅうたく]手当[てあて]がもらえます。",
-          "fr": "En plus du salaire, on touche une allocation logement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.shinseisuru",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "申請する",
-      "ruby": "申請[しんせい]する",
-      "fr": "faire une demande (officielle)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ビザの延長を申請しました。",
-          "ruby": "ビザの延長[えんちょう]を申請[しんせい]しました。",
-          "fr": "J'ai fait une demande de prolongation de visa."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.douisuru",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "同意する",
-      "ruby": "同意[どうい]する",
-      "fr": "consentir, donner son accord",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "内容に同意する場合は、サインしてください。",
-          "ruby": "内容[ないよう]に同意[どうい]する場合[ばあい]は、サインしてください。",
-          "fr": "Si vous acceptez le contenu, veuillez signer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.shouninsuru",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "承認する",
-      "ruby": "承認[しょうにん]する",
-      "fr": "approuver, valider",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "部長が今回の計画を承認しました。",
-          "ruby": "部長[ぶちょう]が今回[こんかい]の計画[けいかく]を承認[しょうにん]しました。",
-          "fr": "Le directeur a approuvé ce projet."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.kanchou",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "官庁",
-      "ruby": "官庁[かんちょう]",
-      "fr": "administration centrale, ministères",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この辺には官庁の建物が集まっています。",
-          "ruby": "この辺[へん]には官庁[かんちょう]の建物[たてもの]が集[あつ]まっています。",
-          "fr": "Les bâtiments ministériels sont regroupés dans ce quartier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.kekkinsuru",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "欠勤する",
-      "ruby": "欠勤[けっきん]する",
-      "fr": "s'absenter du travail",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "熱が出たので、昨日は欠勤しました。",
-          "ruby": "熱[ねつ]が出[で]たので、昨日[きのう]は欠勤[けっきん]しました。",
-          "fr": "J'avais de la fièvre et je ne suis pas allé travailler hier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.soutaisuru",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "早退する",
-      "ruby": "早退[そうたい]する",
-      "fr": "partir plus tôt (travail, école)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "気分が悪いので、早退してもいいですか。",
-          "ruby": "気分[きぶん]が悪[わる]いので、早退[そうたい]してもいいですか。",
-          "fr": "Je ne me sens pas bien, puis-je partir plus tôt ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.teiseisuru",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "訂正する",
-      "ruby": "訂正[ていせい]する",
-      "fr": "corriger, rectifier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "住所が間違っていたので、訂正しました。",
-          "ruby": "住所[じゅうしょ]が間違[まちが]っていたので、訂正[ていせい]しました。",
-          "fr": "L'adresse était erronée, je l'ai corrigée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.shimei",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "氏名",
-      "ruby": "氏名[しめい]",
-      "fr": "nom et prénom (formel)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "こちらに氏名をご記入ください。",
-          "ruby": "こちらに氏名[しめい]をご記入[きにゅう]ください。",
-          "fr": "Veuillez inscrire vos nom et prénom ici."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.koseki",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "戸籍",
-      "ruby": "戸籍[こせき]",
-      "fr": "registre d'état civil",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本では、結婚すると、普通は新しい戸籍が作られます。",
-          "ruby": "日本[にほん]では、結婚[けっこん]すると、普通[ふつう]は新[あたら]しい戸籍[こせき]が作[つく]られます。",
-          "fr": "Au Japon, un nouveau registre d'état civil est généralement créé quand on se marie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.meibo",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "名簿",
-      "ruby": "名簿[めいぼ]",
-      "fr": "liste de noms",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "参加者の名簿を作ってください。",
-          "ruby": "参加者[さんかしゃ]の名簿[めいぼ]を作[つく]ってください。",
-          "fr": "Dressez la liste des participants, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.kaneru",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "兼ねる",
-      "ruby": "兼[か]ねる",
-      "fr": "cumuler, faire aussi office de",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この部屋は食堂と会議室を兼ねています。",
-          "ruby": "この部屋[へや]は食堂[しょくどう]と会議室[かいぎしつ]を兼[か]ねています。",
-          "fr": "Cette salle sert à la fois de cantine et de salle de réunion."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.chii",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "地位",
-      "ruby": "地位[ちい]",
-      "fr": "position, rang, statut",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼は会社で高い地位に就いています。",
-          "ruby": "彼[かれ]は会社[かいしゃ]で高[たか]い地位[ちい]に就[つ]いています。",
-          "fr": "Il occupe un poste élevé dans l'entreprise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.hikitsugu",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "引き継ぐ",
-      "ruby": "引[ひ]き継[つ]ぐ",
-      "fr": "reprendre, prendre la suite de",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "来月から、彼女の仕事を引き継ぎます。",
-          "ruby": "来月[らいげつ]から、彼女[かのじょ]の仕事[しごと]を引[ひ]き継[つ]ぎます。",
-          "fr": "À partir du mois prochain, je reprends son travail."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.gidai",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "議題",
-      "ruby": "議題[ぎだい]",
-      "fr": "sujet à l'ordre du jour",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今日の会議の議題は三つあります。",
-          "ruby": "今日[きょう]の会議[かいぎ]の議題[ぎだい]は三[みっ]つあります。",
-          "fr": "Il y a trois points à l'ordre du jour de la réunion d'aujourd'hui."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.iraisuru",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "依頼する",
-      "ruby": "依頼[いらい]する",
-      "fr": "demander, confier (une tâche)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "専門の会社に調査を依頼しました。",
-          "ruby": "専門[せんもん]の会社[かいしゃ]に調査[ちょうさ]を依頼[いらい]しました。",
-          "fr": "Nous avons confié l'enquête à une société spécialisée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.tehaisuru",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "手配する",
-      "ruby": "手配[てはい]する",
-      "fr": "organiser, réserver, prendre des dispositions",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "出張のホテルはこちらで手配します。",
-          "ruby": "出張[しゅっちょう]のホテルはこちらで手配[てはい]します。",
-          "fr": "Nous nous chargeons de réserver l'hôtel pour le déplacement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.teinen",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "定年",
-      "ruby": "定年[ていねん]",
-      "fr": "âge de la retraite",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "父は来年定年を迎えます。",
-          "ruby": "父[ちち]は来年[らいねん]定年[ていねん]を迎[むか]えます。",
-          "fr": "Mon père atteindra l'âge de la retraite l'an prochain."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.kakitome",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "書留",
-      "ruby": "書留[かきとめ]",
-      "fr": "courrier recommandé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "大切な書類なので、書留で送ってください。",
-          "ruby": "大切[たいせつ]な書類[しょるい]なので、書留[かきとめ]で送[おく]ってください。",
-          "fr": "Ce sont des documents importants, envoyez-les en recommandé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.tsuuchisuru",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "通知する",
-      "ruby": "通知[つうち]する",
-      "fr": "notifier, informer officiellement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "試験の結果は一週間後に通知します。",
-          "ruby": "試験[しけん]の結果[けっか]は一週間後[いっしゅうかんご]に通知[つうち]します。",
-          "fr": "Les résultats de l'examen vous seront communiqués dans une semaine."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.kaikosuru",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "解雇する",
-      "ruby": "解雇[かいこ]する",
-      "fr": "licencier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "会社は五十人の社員を解雇しました。",
-          "ruby": "会社[かいしゃ]は五十人[ごじゅうにん]の社員[しゃいん]を解雇[かいこ]しました。",
-          "fr": "L'entreprise a licencié cinquante employés."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.shouyo",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "賞与",
-      "ruby": "賞与[しょうよ]",
-      "fr": "prime, bonus (formel)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "賞与は六月と十二月に支払われます。",
-          "ruby": "賞与[しょうよ]は六月[ろくがつ]と十二月[じゅうにがつ]に支払[しはら]われます。",
-          "fr": "Les primes sont versées en juin et en décembre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.gijiroku",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "議事録",
-      "ruby": "議事録[ぎじろく]",
-      "fr": "compte rendu de réunion",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "会議の議事録を明日までに送ります。",
-          "ruby": "会議[かいぎ]の議事録[ぎじろく]を明日[あした]までに送[おく]ります。",
-          "fr": "J'enverrai le compte rendu de la réunion d'ici demain."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.katagaki",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "肩書き",
-      "ruby": "肩書[かたが]き",
-      "fr": "titre (professionnel)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "名刺に新しい肩書きが書いてあります。",
-          "ruby": "名刺[めいし]に新[あたら]しい肩書[かたが]きが書[か]いてあります。",
-          "fr": "Son nouveau titre figure sur sa carte de visite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.kounin",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "後任",
-      "ruby": "後任[こうにん]",
-      "fr": "successeur (à un poste)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "部長の後任はまだ決まっていません。",
-          "ruby": "部長[ぶちょう]の後任[こうにん]はまだ決[き]まっていません。",
-          "fr": "Le successeur du directeur n'a pas encore été désigné."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.gyoumu",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "業務",
-      "ruby": "業務[ぎょうむ]",
-      "fr": "activité, tâches (professionnelles)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "本日の業務は午後六時に終了します。",
-          "ruby": "本日[ほんじつ]の業務[ぎょうむ]は午後[ごご]六時[ろくじ]に終了[しゅうりょう]します。",
-          "fr": "Nos services ferment aujourd'hui à dix-huit heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.nittei",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "日程",
-      "ruby": "日程[にってい]",
-      "fr": "calendrier, programme (dates)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "面接の日程が決まったら、ご連絡します。",
-          "ruby": "面接[めんせつ]の日程[にってい]が決[き]まったら、ご連絡[れんらく]します。",
-          "fr": "Nous vous contacterons une fois la date de l'entretien fixée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.naitei",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "内定",
-      "ruby": "内定[ないてい]",
-      "fr": "promesse d'embauche",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "第一志望の会社から内定をもらいました。",
-          "ruby": "第一[だいいち]志望[しぼう]の会社[かいしゃ]から内定[ないてい]をもらいました。",
-          "fr": "J'ai reçu une promesse d'embauche de l'entreprise que je visais en priorité."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.koutsuuhi",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "交通費",
-      "ruby": "交通費[こうつうひ]",
-      "fr": "frais de transport",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "交通費は会社が払ってくれます。",
-          "ruby": "交通費[こうつうひ]は会社[かいしゃ]が払[はら]ってくれます。",
-          "fr": "L'entreprise prend en charge les frais de transport."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.shusshasuru",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "出社する",
-      "ruby": "出社[しゅっしゃ]する",
-      "fr": "aller au bureau, se rendre au travail",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "週に三日だけ出社しています。",
-          "ruby": "週[しゅう]に三日[みっか]だけ出社[しゅっしゃ]しています。",
-          "fr": "Je ne vais au bureau que trois jours par semaine."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.vie-professionnelle-et-administration.yuukoukigen",
-      "level": "B2",
-      "tags": [
-        "theme:vie-professionnelle-et-administration"
-      ],
-      "text": "有効期限",
-      "ruby": "有効期限[ゆうこうきげん]",
-      "fr": "date d'expiration, durée de validité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "パスポートの有効期限を確認してください。",
-          "ruby": "パスポートの有効期限[ゆうこうきげん]を確認[かくにん]してください。",
-          "fr": "Vérifiez la date d'expiration de votre passeport."
-        }
-      ]
-    }
+  "level": "B2",
+  "tags": [
+   "theme:vie-professionnelle-et-administration"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 35 entrées B2 (japonais standard). B2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.tsutomesaki",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "勤め先",
+   "ruby": "勤[つと]め先[さき]",
+   "fr": "lieu de travail, employeur",
+   "en": "workplace, employer",
+   "es": "lugar de trabajo, empleador",
+   "de": "Arbeitsplatz, Arbeitgeber",
+   "it": "luogo di lavoro, datore di lavoro",
+   "ru": "место работы, работодатель",
+   "pl": "miejsce pracy, pracodawca",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "勤め先の住所をここに書いてください。",
+     "ruby": "勤[つと]め先[さき]の住所[じゅうしょ]をここに書[か]いてください。",
+     "fr": "Écrivez ici l'adresse de votre employeur.",
+     "en": "Write your employer's address here.",
+     "es": "Escriba aquí la dirección de su empleador.",
+     "de": "Schreiben Sie hier die Adresse Ihres Arbeitgebers auf.",
+     "it": "Scriva qui l'indirizzo del Suo datore di lavoro.",
+     "ru": "Напишите здесь адрес вашего места работы.",
+     "pl": "Proszę tu wpisać adres swojego pracodawcy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.shoukyuu",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "昇給",
+   "ruby": "昇給[しょうきゅう]",
+   "fr": "augmentation de salaire",
+   "en": "pay raise",
+   "es": "aumento de sueldo",
+   "de": "Gehaltserhöhung",
+   "it": "aumento di stipendio",
+   "ru": "повышение зарплаты",
+   "pl": "podwyżka płacy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この会社では、年に一回昇給があります。",
+     "ruby": "この会社[かいしゃ]では、年[ねん]に一回[いっかい]昇給[しょうきゅう]があります。",
+     "fr": "Dans cette entreprise, il y a une augmentation de salaire par an.",
+     "en": "In this company, there is a pay raise once a year.",
+     "es": "En esta empresa hay un aumento de sueldo al año.",
+     "de": "In dieser Firma gibt es einmal im Jahr eine Gehaltserhöhung.",
+     "it": "In questa azienda c'è un aumento di stipendio all'anno.",
+     "ru": "В этой компании зарплату повышают раз в год.",
+     "pl": "W tej firmie podwyżka płac jest raz w roku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.juugyouin",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "従業員",
+   "ruby": "従業員[じゅうぎょういん]",
+   "fr": "employé, personnel",
+   "en": "employee, staff",
+   "es": "empleado, personal",
+   "de": "Angestellter, Belegschaft",
+   "it": "dipendente, personale",
+   "ru": "сотрудник, персонал",
+   "pl": "pracownik, personel",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この工場には三百人の従業員がいます。",
+     "ruby": "この工場[こうじょう]には三百人[さんびゃくにん]の従業員[じゅうぎょういん]がいます。",
+     "fr": "Cette usine compte trois cents employés.",
+     "en": "This factory has three hundred employees.",
+     "es": "Esta fábrica cuenta con trescientos empleados.",
+     "de": "In dieser Fabrik gibt es dreihundert Beschäftigte.",
+     "it": "Questa fabbrica ha trecento dipendenti.",
+     "ru": "На этом заводе работает триста сотрудников.",
+     "pl": "W tej fabryce pracuje trzystu pracowników."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.roudou",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "労働",
+   "ruby": "労働[ろうどう]",
+   "fr": "travail (au sens économique, juridique)",
+   "en": "labor (economic, legal sense)",
+   "es": "trabajo (en sentido económico, jurídico)",
+   "de": "Arbeit (im wirtschaftlichen, rechtlichen Sinn)",
+   "it": "lavoro (in senso economico, giuridico)",
+   "ru": "труд (в экономическом, юридическом смысле)",
+   "pl": "praca (w sensie ekonomicznym, prawnym)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "長時間の労働は体によくありません。",
+     "ruby": "長時間[ちょうじかん]の労働[ろうどう]は体[からだ]によくありません。",
+     "fr": "Travailler de longues heures est mauvais pour la santé.",
+     "en": "Long working hours are bad for your health.",
+     "es": "Trabajar muchas horas es malo para la salud.",
+     "de": "Lange Arbeitszeiten sind schlecht für die Gesundheit.",
+     "it": "Lavorare per molte ore è dannoso per la salute.",
+     "ru": "Длительный труд вреден для здоровья.",
+     "pl": "Długie godziny pracy szkodzą zdrowiu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.teate",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "手当",
+   "ruby": "手当[てあて]",
+   "fr": "indemnité, prime ; soins",
+   "en": "allowance, bonus; treatment",
+   "es": "complemento, plus; cuidados",
+   "de": "Zulage, Zuschlag; Behandlung",
+   "it": "indennità, premio; cure",
+   "ru": "надбавка, доплата; лечение",
+   "pl": "dodatek, premia; opieka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "給料のほかに、住宅手当がもらえます。",
+     "ruby": "給料[きゅうりょう]のほかに、住宅[じゅうたく]手当[てあて]がもらえます。",
+     "fr": "En plus du salaire, on touche une allocation logement.",
+     "en": "In addition to salary, you receive a housing allowance.",
+     "es": "Además del salario, se cobra un plus de vivienda.",
+     "de": "Zusätzlich zum Gehalt erhält man eine Wohnungszulage.",
+     "it": "Oltre allo stipendio, si riceve un'indennità di alloggio.",
+     "ru": "Помимо зарплаты выплачивается жилищная надбавка.",
+     "pl": "Oprócz pensji otrzymuje się dodatek mieszkaniowy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.shinseisuru",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "申請する",
+   "ruby": "申請[しんせい]する",
+   "fr": "faire une demande (officielle)",
+   "en": "to apply (officially)",
+   "es": "hacer una solicitud (oficial)",
+   "de": "beantragen (offiziell)",
+   "it": "presentare una domanda (ufficiale)",
+   "ru": "подавать заявление (официально)",
+   "pl": "składać wniosek (oficjalny)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ビザの延長を申請しました。",
+     "ruby": "ビザの延長[えんちょう]を申請[しんせい]しました。",
+     "fr": "J'ai fait une demande de prolongation de visa.",
+     "en": "I applied for a visa extension.",
+     "es": "Solicité la prórroga del visado.",
+     "de": "Ich habe eine Verlängerung meines Visums beantragt.",
+     "it": "Ho presentato domanda di proroga del visto.",
+     "ru": "Я подал заявление на продление визы.",
+     "pl": "Złożyłem wniosek o przedłużenie wizy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.douisuru",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "同意する",
+   "ruby": "同意[どうい]する",
+   "fr": "consentir, donner son accord",
+   "en": "to agree, to consent",
+   "es": "consentir, dar su acuerdo",
+   "de": "zustimmen, einwilligen",
+   "it": "acconsentire, dare il proprio consenso",
+   "ru": "соглашаться, давать согласие",
+   "pl": "wyrażać zgodę, zgadzać się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "内容に同意する場合は、サインしてください。",
+     "ruby": "内容[ないよう]に同意[どうい]する場合[ばあい]は、サインしてください。",
+     "fr": "Si vous acceptez le contenu, veuillez signer.",
+     "en": "If you agree to the contents, please sign.",
+     "es": "Si está de acuerdo con el contenido, firme, por favor.",
+     "de": "Wenn Sie dem Inhalt zustimmen, unterschreiben Sie bitte.",
+     "it": "Se accetta il contenuto, firmi.",
+     "ru": "Если вы согласны с содержанием, пожалуйста, подпишите.",
+     "pl": "Jeśli akceptują Państwo treść, proszę podpisać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.shouninsuru",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "承認する",
+   "ruby": "承認[しょうにん]する",
+   "fr": "approuver, valider",
+   "en": "to approve",
+   "es": "aprobar, validar",
+   "de": "genehmigen, bestätigen",
+   "it": "approvare, convalidare",
+   "ru": "утверждать, одобрять",
+   "pl": "zatwierdzać, akceptować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "部長が今回の計画を承認しました。",
+     "ruby": "部長[ぶちょう]が今回[こんかい]の計画[けいかく]を承認[しょうにん]しました。",
+     "fr": "Le directeur a approuvé ce projet.",
+     "en": "The manager approved this plan.",
+     "es": "El director aprobó este proyecto.",
+     "de": "Der Abteilungsleiter hat dieses Vorhaben genehmigt.",
+     "it": "Il direttore ha approvato questo progetto.",
+     "ru": "Начальник отдела утвердил этот проект.",
+     "pl": "Dyrektor zatwierdził ten projekt."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.kanchou",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "官庁",
+   "ruby": "官庁[かんちょう]",
+   "fr": "administration centrale, ministères",
+   "en": "government offices, ministries",
+   "es": "administración central, ministerios",
+   "de": "Behörde, Ministerien",
+   "it": "amministrazione centrale, ministeri",
+   "ru": "государственные учреждения, министерства",
+   "pl": "urzędy centralne, ministerstwa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この辺には官庁の建物が集まっています。",
+     "ruby": "この辺[へん]には官庁[かんちょう]の建物[たてもの]が集[あつ]まっています。",
+     "fr": "Les bâtiments ministériels sont regroupés dans ce quartier.",
+     "en": "Government buildings are clustered in this area.",
+     "es": "En este barrio se concentran los edificios ministeriales.",
+     "de": "In dieser Gegend sind die Ministeriumsgebäude konzentriert.",
+     "it": "In questa zona sono concentrati gli edifici ministeriali.",
+     "ru": "В этом районе сосредоточены здания министерств.",
+     "pl": "W tej okolicy skupiają się budynki ministerstw."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.kekkinsuru",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "欠勤する",
+   "ruby": "欠勤[けっきん]する",
+   "fr": "s'absenter du travail",
+   "en": "to be absent from work",
+   "es": "ausentarse del trabajo",
+   "de": "der Arbeit fernbleiben",
+   "it": "assentarsi dal lavoro",
+   "ru": "не выходить на работу, прогуливать",
+   "pl": "nie przyjść do pracy, być nieobecnym w pracy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "熱が出たので、昨日は欠勤しました。",
+     "ruby": "熱[ねつ]が出[で]たので、昨日[きのう]は欠勤[けっきん]しました。",
+     "fr": "J'avais de la fièvre et je ne suis pas allé travailler hier.",
+     "en": "I had a fever, so I didn't go to work yesterday.",
+     "es": "Tenía fiebre y ayer no fui a trabajar.",
+     "de": "Ich hatte Fieber und bin gestern nicht zur Arbeit gegangen.",
+     "it": "Avevo la febbre e ieri non sono andato a lavorare.",
+     "ru": "У меня поднялась температура, и вчера я не вышел на работу.",
+     "pl": "Dostałem gorączki i wczoraj nie poszedłem do pracy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.soutaisuru",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "早退する",
+   "ruby": "早退[そうたい]する",
+   "fr": "partir plus tôt (travail, école)",
+   "en": "to leave early (work, school)",
+   "es": "salir antes (trabajo, escuela)",
+   "de": "früher gehen (Arbeit, Schule)",
+   "it": "andarsene prima (lavoro, scuola)",
+   "ru": "уходить пораньше (с работы, из школы)",
+   "pl": "wyjść wcześniej (z pracy, szkoły)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "気分が悪いので、早退してもいいですか。",
+     "ruby": "気分[きぶん]が悪[わる]いので、早退[そうたい]してもいいですか。",
+     "fr": "Je ne me sens pas bien, puis-je partir plus tôt ?",
+     "en": "I don't feel well. May I leave early?",
+     "es": "No me encuentro bien, ¿puedo salir antes?",
+     "de": "Mir ist nicht gut, darf ich früher gehen?",
+     "it": "Non mi sento bene, posso uscire prima?",
+     "ru": "Мне нехорошо, можно мне уйти пораньше?",
+     "pl": "Źle się czuję, czy mogę wyjść wcześniej?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.teiseisuru",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "訂正する",
+   "ruby": "訂正[ていせい]する",
+   "fr": "corriger, rectifier",
+   "en": "to correct, to amend",
+   "es": "corregir, rectificar",
+   "de": "korrigieren, berichtigen",
+   "it": "correggere, rettificare",
+   "ru": "исправлять, вносить поправку",
+   "pl": "poprawiać, korygować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "住所が間違っていたので、訂正しました。",
+     "ruby": "住所[じゅうしょ]が間違[まちが]っていたので、訂正[ていせい]しました。",
+     "fr": "L'adresse était erronée, je l'ai corrigée.",
+     "en": "The address was wrong, so I corrected it.",
+     "es": "La dirección era errónea, así que la corregí.",
+     "de": "Die Adresse war falsch, deshalb habe ich sie korrigiert.",
+     "it": "L'indirizzo era sbagliato, l'ho corretto.",
+     "ru": "Адрес был неверным, и я его исправил.",
+     "pl": "Adres był błędny, więc go poprawiłem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.shimei",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "氏名",
+   "ruby": "氏名[しめい]",
+   "fr": "nom et prénom (formel)",
+   "en": "full name (formal)",
+   "es": "nombre y apellidos (formal)",
+   "de": "vollständiger Name (formell)",
+   "it": "nome e cognome (formale)",
+   "ru": "фамилия и имя (формальное)",
+   "pl": "imię i nazwisko (formalnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "こちらに氏名をご記入ください。",
+     "ruby": "こちらに氏名[しめい]をご記入[きにゅう]ください。",
+     "fr": "Veuillez inscrire vos nom et prénom ici.",
+     "en": "Please write your full name here.",
+     "es": "Escriba aquí su nombre y apellidos.",
+     "de": "Tragen Sie bitte hier Ihren vollständigen Namen ein.",
+     "it": "Scriva qui il Suo nome e cognome.",
+     "ru": "Пожалуйста, впишите здесь фамилию и имя.",
+     "pl": "Proszę wpisać tutaj swoje imię i nazwisko."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.koseki",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "戸籍",
+   "ruby": "戸籍[こせき]",
+   "fr": "registre d'état civil",
+   "en": "family register",
+   "es": "registro civil",
+   "de": "Familienregister",
+   "it": "registro dello stato civile",
+   "ru": "реестр актов гражданского состояния (косэки)",
+   "pl": "księga stanu cywilnego, rejestr rodziny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本では、結婚すると、普通は新しい戸籍が作られます。",
+     "ruby": "日本[にほん]では、結婚[けっこん]すると、普通[ふつう]は新[あたら]しい戸籍[こせき]が作[つく]られます。",
+     "fr": "Au Japon, un nouveau registre d'état civil est généralement créé quand on se marie.",
+     "en": "In Japan, when you marry, a new family register is usually created.",
+     "es": "En Japón, al casarse suele crearse un nuevo registro familiar.",
+     "de": "In Japan wird bei der Heirat in der Regel ein neues Familienregister angelegt.",
+     "it": "In Giappone, quando ci si sposa, di solito si crea un nuovo registro di stato civile.",
+     "ru": "В Японии при вступлении в брак обычно создаётся новая запись в реестре гражданского состояния.",
+     "pl": "W Japonii po ślubie zwykle zakłada się nowy rejestr rodziny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.meibo",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "名簿",
+   "ruby": "名簿[めいぼ]",
+   "fr": "liste de noms",
+   "en": "list of names, roster",
+   "es": "lista de nombres",
+   "de": "Namensliste",
+   "it": "elenco di nomi",
+   "ru": "список имён",
+   "pl": "lista imienna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "参加者の名簿を作ってください。",
+     "ruby": "参加者[さんかしゃ]の名簿[めいぼ]を作[つく]ってください。",
+     "fr": "Dressez la liste des participants, s'il vous plaît.",
+     "en": "Please make a list of the participants.",
+     "es": "Haga la lista de los participantes, por favor.",
+     "de": "Erstellen Sie bitte eine Liste der Teilnehmer.",
+     "it": "Compili l'elenco dei partecipanti, per favore.",
+     "ru": "Составьте, пожалуйста, список участников.",
+     "pl": "Proszę sporządzić listę uczestników."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.kaneru",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "兼ねる",
+   "ruby": "兼[か]ねる",
+   "fr": "cumuler, faire aussi office de",
+   "en": "to serve also as, to combine",
+   "es": "compaginar, hacer también de",
+   "de": "zugleich dienen als, verbinden",
+   "it": "cumulare, fare anche da",
+   "ru": "совмещать, служить также в качестве",
+   "pl": "łączyć funkcje, pełnić także rolę",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この部屋は食堂と会議室を兼ねています。",
+     "ruby": "この部屋[へや]は食堂[しょくどう]と会議室[かいぎしつ]を兼[か]ねています。",
+     "fr": "Cette salle sert à la fois de cantine et de salle de réunion.",
+     "en": "This room serves as both a cafeteria and a meeting room.",
+     "es": "Esta sala hace de comedor y de sala de reuniones.",
+     "de": "Dieser Raum dient zugleich als Kantine und als Besprechungsraum.",
+     "it": "Questa sala funge sia da mensa sia da sala riunioni.",
+     "ru": "Эта комната служит и столовой, и залом заседаний.",
+     "pl": "Ta sala pełni jednocześnie funkcję stołówki i sali konferencyjnej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.chii",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "地位",
+   "ruby": "地位[ちい]",
+   "fr": "position, rang, statut",
+   "en": "position, rank, status",
+   "es": "posición, rango, estatus",
+   "de": "Stellung, Rang, Status",
+   "it": "posizione, rango, status",
+   "ru": "положение, ранг, статус",
+   "pl": "pozycja, ranga, status",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼は会社で高い地位に就いています。",
+     "ruby": "彼[かれ]は会社[かいしゃ]で高[たか]い地位[ちい]に就[つ]いています。",
+     "fr": "Il occupe un poste élevé dans l'entreprise.",
+     "en": "He holds a high position in the company.",
+     "es": "Ocupa un puesto alto en la empresa.",
+     "de": "Er hat in der Firma eine hohe Stellung inne.",
+     "it": "Occupa una posizione elevata nell'azienda.",
+     "ru": "Он занимает в компании высокую должность.",
+     "pl": "Zajmuje wysokie stanowisko w firmie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.hikitsugu",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "引き継ぐ",
+   "ruby": "引[ひ]き継[つ]ぐ",
+   "fr": "reprendre, prendre la suite de",
+   "en": "to take over, to succeed to",
+   "es": "hacerse cargo de, tomar el relevo de",
+   "de": "übernehmen, die Nachfolge antreten",
+   "it": "subentrare, prendere il testimone da",
+   "ru": "принимать дела, перенимать",
+   "pl": "przejmować, obejmować po kimś",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "来月から、彼女の仕事を引き継ぎます。",
+     "ruby": "来月[らいげつ]から、彼女[かのじょ]の仕事[しごと]を引[ひ]き継[つ]ぎます。",
+     "fr": "À partir du mois prochain, je reprends son travail.",
+     "en": "From next month, I'm taking over her work.",
+     "es": "A partir del mes que viene, retomo su trabajo.",
+     "de": "Ab nächstem Monat übernehme ich ihre Arbeit.",
+     "it": "Dal mese prossimo subentro nel suo lavoro.",
+     "ru": "Со следующего месяца я принимаю её дела.",
+     "pl": "Od przyszłego miesiąca przejmuję jej pracę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.gidai",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "議題",
+   "ruby": "議題[ぎだい]",
+   "fr": "sujet à l'ordre du jour",
+   "en": "agenda item, topic for discussion",
+   "es": "tema del orden del día",
+   "de": "Tagesordnungspunkt",
+   "it": "argomento all'ordine del giorno",
+   "ru": "вопрос повестки дня",
+   "pl": "punkt porządku obrad",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今日の会議の議題は三つあります。",
+     "ruby": "今日[きょう]の会議[かいぎ]の議題[ぎだい]は三[みっ]つあります。",
+     "fr": "Il y a trois points à l'ordre du jour de la réunion d'aujourd'hui.",
+     "en": "There are three items on the agenda for today's meeting.",
+     "es": "Hay tres puntos en el orden del día de la reunión de hoy.",
+     "de": "Die heutige Besprechung hat drei Tagesordnungspunkte.",
+     "it": "All'ordine del giorno della riunione di oggi ci sono tre punti.",
+     "ru": "В повестке сегодняшнего совещания три вопроса.",
+     "pl": "W porządku dzisiejszego zebrania są trzy punkty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.iraisuru",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "依頼する",
+   "ruby": "依頼[いらい]する",
+   "fr": "demander, confier (une tâche)",
+   "en": "to request, to commission (a task)",
+   "es": "solicitar, encargar (una tarea)",
+   "de": "beauftragen, in Auftrag geben",
+   "it": "richiedere, affidare (un incarico)",
+   "ru": "просить, поручать (задачу)",
+   "pl": "zlecać, prosić o wykonanie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "専門の会社に調査を依頼しました。",
+     "ruby": "専門[せんもん]の会社[かいしゃ]に調査[ちょうさ]を依頼[いらい]しました。",
+     "fr": "Nous avons confié l'enquête à une société spécialisée.",
+     "en": "We commissioned a specialized company to conduct the survey.",
+     "es": "Le encargamos la investigación a una empresa especializada.",
+     "de": "Wir haben eine Fachfirma mit der Untersuchung beauftragt.",
+     "it": "Abbiamo affidato l'indagine a una società specializzata.",
+     "ru": "Мы поручили исследование специализированной компании.",
+     "pl": "Zleciliśmy badanie wyspecjalizowanej firmie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.tehaisuru",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "手配する",
+   "ruby": "手配[てはい]する",
+   "fr": "organiser, réserver, prendre des dispositions",
+   "en": "to arrange, to book, to make preparations",
+   "es": "organizar, reservar, hacer gestiones",
+   "de": "organisieren, buchen, Vorkehrungen treffen",
+   "it": "organizzare, prenotare, prendere accordi",
+   "ru": "организовывать, бронировать, делать необходимые приготовления",
+   "pl": "organizować, rezerwować, zadbać o",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "出張のホテルはこちらで手配します。",
+     "ruby": "出張[しゅっちょう]のホテルはこちらで手配[てはい]します。",
+     "fr": "Nous nous chargeons de réserver l'hôtel pour le déplacement.",
+     "en": "We will arrange the hotel for the business trip.",
+     "es": "Nosotros nos encargamos de reservar el hotel del viaje de trabajo.",
+     "de": "Das Hotel für die Dienstreise buchen wir.",
+     "it": "Alla prenotazione dell'hotel per la trasferta pensiamo noi.",
+     "ru": "Гостиницу для командировки мы забронируем сами.",
+     "pl": "Hotel na czas podróży służbowej zarezerwujemy my."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.teinen",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "定年",
+   "ruby": "定年[ていねん]",
+   "fr": "âge de la retraite",
+   "en": "retirement age",
+   "es": "edad de jubilación",
+   "de": "Rentenalter, Pensionsalter",
+   "it": "età pensionabile",
+   "ru": "пенсионный возраст",
+   "pl": "wiek emerytalny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "父は来年定年を迎えます。",
+     "ruby": "父[ちち]は来年[らいねん]定年[ていねん]を迎[むか]えます。",
+     "fr": "Mon père atteindra l'âge de la retraite l'an prochain.",
+     "en": "My father will reach retirement age next year.",
+     "es": "Mi padre alcanzará la edad de jubilación el año que viene.",
+     "de": "Mein Vater erreicht nächstes Jahr das Rentenalter.",
+     "it": "Mio padre raggiungerà l'età pensionabile l'anno prossimo.",
+     "ru": "Мой отец достигнет пенсионного возраста в следующем году.",
+     "pl": "Mój ojciec osiągnie wiek emerytalny w przyszłym roku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.kakitome",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "書留",
+   "ruby": "書留[かきとめ]",
+   "fr": "courrier recommandé",
+   "en": "registered mail",
+   "es": "correo certificado",
+   "de": "Einschreiben",
+   "it": "posta raccomandata",
+   "ru": "заказное письмо",
+   "pl": "list polecony",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大切な書類なので、書留で送ってください。",
+     "ruby": "大切[たいせつ]な書類[しょるい]なので、書留[かきとめ]で送[おく]ってください。",
+     "fr": "Ce sont des documents importants, envoyez-les en recommandé.",
+     "en": "These are important documents, so please send them by registered mail.",
+     "es": "Son documentos importantes, envíelos por correo certificado.",
+     "de": "Das sind wichtige Unterlagen, schicken Sie sie bitte per Einschreiben.",
+     "it": "Sono documenti importanti, li spedisca con raccomandata.",
+     "ru": "Это важные документы, отправьте их заказным письмом.",
+     "pl": "To ważne dokumenty, proszę wysłać je listem poleconym."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.tsuuchisuru",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "通知する",
+   "ruby": "通知[つうち]する",
+   "fr": "notifier, informer officiellement",
+   "en": "to notify, to inform officially",
+   "es": "notificar, informar oficialmente",
+   "de": "mitteilen, benachrichtigen",
+   "it": "notificare, informare ufficialmente",
+   "ru": "уведомлять, официально сообщать",
+   "pl": "powiadamiać, informować oficjalnie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "試験の結果は一週間後に通知します。",
+     "ruby": "試験[しけん]の結果[けっか]は一週間後[いっしゅうかんご]に通知[つうち]します。",
+     "fr": "Les résultats de l'examen vous seront communiqués dans une semaine.",
+     "en": "The exam results will be announced in one week.",
+     "es": "Los resultados del examen se le comunicarán dentro de una semana.",
+     "de": "Die Prüfungsergebnisse teilen wir Ihnen in einer Woche mit.",
+     "it": "I risultati dell'esame Le saranno comunicati tra una settimana.",
+     "ru": "О результатах экзамена вам сообщат через неделю.",
+     "pl": "Wyniki egzaminu zostaną podane za tydzień."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.kaikosuru",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "解雇する",
+   "ruby": "解雇[かいこ]する",
+   "fr": "licencier",
+   "en": "to dismiss, to lay off",
+   "es": "despedir",
+   "de": "kündigen, entlassen",
+   "it": "licenziare",
+   "ru": "увольнять",
+   "pl": "zwalniać (z pracy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "会社は五十人の社員を解雇しました。",
+     "ruby": "会社[かいしゃ]は五十人[ごじゅうにん]の社員[しゃいん]を解雇[かいこ]しました。",
+     "fr": "L'entreprise a licencié cinquante employés.",
+     "en": "The company laid off fifty employees.",
+     "es": "La empresa despidió a cincuenta empleados.",
+     "de": "Das Unternehmen hat fünfzig Mitarbeiter entlassen.",
+     "it": "L'azienda ha licenziato cinquanta dipendenti.",
+     "ru": "Компания уволила пятьдесят сотрудников.",
+     "pl": "Firma zwolniła pięćdziesięciu pracowników."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.shouyo",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "賞与",
+   "ruby": "賞与[しょうよ]",
+   "fr": "prime, bonus (formel)",
+   "en": "bonus (formal)",
+   "es": "prima, bonificación (formal)",
+   "de": "Bonus, Prämie (formell)",
+   "it": "premio, bonus (formale)",
+   "ru": "премия, бонус (формальное)",
+   "pl": "premia, bonus (formalnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "賞与は六月と十二月に支払われます。",
+     "ruby": "賞与[しょうよ]は六月[ろくがつ]と十二月[じゅうにがつ]に支払[しはら]われます。",
+     "fr": "Les primes sont versées en juin et en décembre.",
+     "en": "Bonuses are paid in June and December.",
+     "es": "Las primas se pagan en junio y en diciembre.",
+     "de": "Die Boni werden im Juni und im Dezember gezahlt.",
+     "it": "I premi vengono versati a giugno e a dicembre.",
+     "ru": "Премии выплачиваются в июне и декабре.",
+     "pl": "Premie są wypłacane w czerwcu i w grudniu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.gijiroku",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "議事録",
+   "ruby": "議事録[ぎじろく]",
+   "fr": "compte rendu de réunion",
+   "en": "minutes (of a meeting)",
+   "es": "acta de reunión",
+   "de": "Sitzungsprotokoll",
+   "it": "verbale di riunione",
+   "ru": "протокол совещания",
+   "pl": "protokół z zebrania",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "会議の議事録を明日までに送ります。",
+     "ruby": "会議[かいぎ]の議事録[ぎじろく]を明日[あした]までに送[おく]ります。",
+     "fr": "J'enverrai le compte rendu de la réunion d'ici demain.",
+     "en": "I will send the meeting minutes by tomorrow.",
+     "es": "Enviaré el acta de la reunión antes de mañana.",
+     "de": "Ich schicke das Protokoll der Besprechung bis morgen.",
+     "it": "Invierò il verbale della riunione entro domani.",
+     "ru": "Протокол совещания я отправлю до завтра.",
+     "pl": "Protokół z zebrania wyślę do jutra."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.katagaki",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "肩書き",
+   "ruby": "肩書[かたが]き",
+   "fr": "titre (professionnel)",
+   "en": "title, job title",
+   "es": "cargo (profesional)",
+   "de": "Titel, Position (beruflich)",
+   "it": "qualifica (professionale)",
+   "ru": "должность, титул (профессиональный)",
+   "pl": "tytuł, stanowisko (zawodowe)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "名刺に新しい肩書きが書いてあります。",
+     "ruby": "名刺[めいし]に新[あたら]しい肩書[かたが]きが書[か]いてあります。",
+     "fr": "Son nouveau titre figure sur sa carte de visite.",
+     "en": "His new title is written on his business card.",
+     "es": "Su nuevo cargo figura en su tarjeta de visita.",
+     "de": "Auf der Visitenkarte steht seine neue Position.",
+     "it": "Sul biglietto da visita c'è scritta la sua nuova qualifica.",
+     "ru": "На визитке указана его новая должность.",
+     "pl": "Jego nowe stanowisko jest wpisane na wizytówce."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.kounin",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "後任",
+   "ruby": "後任[こうにん]",
+   "fr": "successeur (à un poste)",
+   "en": "successor (in a post)",
+   "es": "sucesor (en un puesto)",
+   "de": "Nachfolger (in einem Amt)",
+   "it": "successore (in un incarico)",
+   "ru": "преемник (на должности)",
+   "pl": "następca (na stanowisku)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "部長の後任はまだ決まっていません。",
+     "ruby": "部長[ぶちょう]の後任[こうにん]はまだ決[き]まっていません。",
+     "fr": "Le successeur du directeur n'a pas encore été désigné.",
+     "en": "The manager's successor has not been decided yet.",
+     "es": "El sucesor del director todavía no ha sido designado.",
+     "de": "Der Nachfolger des Abteilungsleiters steht noch nicht fest.",
+     "it": "Il successore del direttore non è ancora stato scelto.",
+     "ru": "Преемник начальника отдела пока не назначен.",
+     "pl": "Następca dyrektora nie został jeszcze wyznaczony."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.gyoumu",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "業務",
+   "ruby": "業務[ぎょうむ]",
+   "fr": "activité, tâches (professionnelles)",
+   "en": "operations, duties (professional)",
+   "es": "actividad, tareas (profesionales)",
+   "de": "Geschäftsbetrieb, Aufgaben (beruflich)",
+   "it": "attività, mansioni (professionali)",
+   "ru": "служебные дела, деятельность (профессиональная)",
+   "pl": "działalność, obowiązki (zawodowe)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "本日の業務は午後六時に終了します。",
+     "ruby": "本日[ほんじつ]の業務[ぎょうむ]は午後[ごご]六時[ろくじ]に終了[しゅうりょう]します。",
+     "fr": "Nos services ferment aujourd'hui à dix-huit heures.",
+     "en": "Our operations for today end at six p.m.",
+     "es": "Nuestros servicios cierran hoy a las dieciocho horas.",
+     "de": "Unser Geschäftsbetrieb endet heute um achtzehn Uhr.",
+     "it": "I nostri servizi oggi terminano alle diciotto.",
+     "ru": "Сегодня наша работа завершается в восемнадцать часов.",
+     "pl": "Nasza dzisiejsza działalność kończy się o osiemnastej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.nittei",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "日程",
+   "ruby": "日程[にってい]",
+   "fr": "calendrier, programme (dates)",
+   "en": "schedule, dates",
+   "es": "calendario, programa (fechas)",
+   "de": "Terminplan, Zeitplan",
+   "it": "calendario, programma (date)",
+   "ru": "график, расписание (даты)",
+   "pl": "harmonogram, terminarz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "面接の日程が決まったら、ご連絡します。",
+     "ruby": "面接[めんせつ]の日程[にってい]が決[き]まったら、ご連絡[れんらく]します。",
+     "fr": "Nous vous contacterons une fois la date de l'entretien fixée.",
+     "en": "We will contact you once the interview date is decided.",
+     "es": "Nos pondremos en contacto con usted cuando se fije la fecha de la entrevista.",
+     "de": "Sobald der Termin des Vorstellungsgesprächs feststeht, melden wir uns bei Ihnen.",
+     "it": "La contatteremo non appena sarà fissata la data del colloquio.",
+     "ru": "Когда дата собеседования будет определена, мы с вами свяжемся.",
+     "pl": "Skontaktujemy się z panem, gdy ustalimy termin rozmowy kwalifikacyjnej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.naitei",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "内定",
+   "ruby": "内定[ないてい]",
+   "fr": "promesse d'embauche",
+   "en": "informal job offer",
+   "es": "promesa de contratación",
+   "de": "vorläufige Einstellungszusage",
+   "it": "promessa di assunzione",
+   "ru": "предварительное согласие на приём на работу",
+   "pl": "wstępna obietnica zatrudnienia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "第一志望の会社から内定をもらいました。",
+     "ruby": "第一[だいいち]志望[しぼう]の会社[かいしゃ]から内定[ないてい]をもらいました。",
+     "fr": "J'ai reçu une promesse d'embauche de l'entreprise que je visais en priorité.",
+     "en": "I received an informal job offer from my first-choice company.",
+     "es": "Recibí una promesa de contratación de la empresa que era mi primera opción.",
+     "de": "Ich habe von meiner Wunschfirma eine Einstellungszusage bekommen.",
+     "it": "Ho ricevuto una promessa di assunzione dall'azienda che era la mia prima scelta.",
+     "ru": "Я получил предварительное согласие от компании, которую выбрал первой.",
+     "pl": "Dostałem wstępną obietnicę zatrudnienia od firmy, która była moim pierwszym wyborem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.koutsuuhi",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "交通費",
+   "ruby": "交通費[こうつうひ]",
+   "fr": "frais de transport",
+   "en": "transportation costs",
+   "es": "gastos de transporte",
+   "de": "Fahrtkosten",
+   "it": "spese di trasporto",
+   "ru": "транспортные расходы",
+   "pl": "koszty dojazdu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "交通費は会社が払ってくれます。",
+     "ruby": "交通費[こうつうひ]は会社[かいしゃ]が払[はら]ってくれます。",
+     "fr": "L'entreprise prend en charge les frais de transport.",
+     "en": "The company pays the transportation costs.",
+     "es": "La empresa me paga los gastos de transporte.",
+     "de": "Die Fahrtkosten bezahlt die Firma.",
+     "it": "Le spese di trasporto sono pagate dall'azienda.",
+     "ru": "Транспортные расходы оплачивает компания.",
+     "pl": "Koszty dojazdu pokrywa firma."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.shusshasuru",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "出社する",
+   "ruby": "出社[しゅっしゃ]する",
+   "fr": "aller au bureau, se rendre au travail",
+   "en": "to go to the office, to go to work",
+   "es": "ir a la oficina, acudir al trabajo",
+   "de": "ins Büro gehen, zur Arbeit gehen",
+   "it": "andare in ufficio, recarsi al lavoro",
+   "ru": "приходить в офис, являться на работу",
+   "pl": "przychodzić do biura, jechać do pracy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "週に三日だけ出社しています。",
+     "ruby": "週[しゅう]に三日[みっか]だけ出社[しゅっしゃ]しています。",
+     "fr": "Je ne vais au bureau que trois jours par semaine.",
+     "en": "I only go to the office three days a week.",
+     "es": "Solo voy a la oficina tres días a la semana.",
+     "de": "Ich gehe nur drei Tage pro Woche ins Büro.",
+     "it": "Vado in ufficio solo tre giorni a settimana.",
+     "ru": "В офис я хожу только три дня в неделю.",
+     "pl": "Do biura chodzę tylko trzy dni w tygodniu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.vie-professionnelle-et-administration.yuukoukigen",
+   "level": "B2",
+   "tags": [
+    "theme:vie-professionnelle-et-administration"
+   ],
+   "text": "有効期限",
+   "ruby": "有効期限[ゆうこうきげん]",
+   "fr": "date d'expiration, durée de validité",
+   "en": "expiration date, period of validity",
+   "es": "fecha de caducidad, período de validez",
+   "de": "Ablaufdatum, Gültigkeitsdauer",
+   "it": "data di scadenza, periodo di validità",
+   "ru": "срок действия",
+   "pl": "termin ważności",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "パスポートの有効期限を確認してください。",
+     "ruby": "パスポートの有効期限[ゆうこうきげん]を確認[かくにん]してください。",
+     "fr": "Vérifiez la date d'expiration de votre passeport.",
+     "en": "Please check the expiration date of your passport.",
+     "es": "Compruebe la fecha de caducidad de su pasaporte.",
+     "de": "Überprüfen Sie bitte das Ablaufdatum Ihres Reisepasses.",
+     "it": "Controlli la data di scadenza del Suo passaporto.",
+     "ru": "Проверьте срок действия вашего паспорта.",
+     "pl": "Proszę sprawdzić termin ważności paszportu."
+    }
+   ]
+  }
+ ]
 }

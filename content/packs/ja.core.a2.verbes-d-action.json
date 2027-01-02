@@ -1,888 +1,1356 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a2.verbes-d-action",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Verbes d'action",
-      "en": "Action verbs"
-    },
-    "level": "A2",
-    "tags": [
-      "theme:verbes-d-action"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 39 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a2.verbes-d-action",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Verbes d'action",
+   "en": "Action verbs"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.osu",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "押す",
-      "ruby": "押[お]す",
-      "fr": "pousser, appuyer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ボタンを押してください。",
-          "ruby": "ボタンを押[お]してください。",
-          "fr": "Appuyez sur le bouton, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.hiku",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "引く",
-      "ruby": "引[ひ]く",
-      "fr": "tirer ; consulter (un dictionnaire)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ドアを引いてください。",
-          "ruby": "ドアを引[ひ]いてください。",
-          "fr": "Tirez la porte, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.motsu",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "持つ",
-      "ruby": "持[も]つ",
-      "fr": "tenir, porter, avoir sur soi",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "かばんを持ちます。",
-          "ruby": "かばんを持[も]ちます。",
-          "fr": "Je porte mon sac."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.toru",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "取る",
-      "ruby": "取[と]る",
-      "fr": "prendre, saisir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "あの本を取ってください。",
-          "ruby": "あの本[ほん]を取[と]ってください。",
-          "fr": "Passez-moi ce livre, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.oku",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "置く",
-      "ruby": "置[お]く",
-      "fr": "poser, mettre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "かばんを机の上に置きます。",
-          "ruby": "かばんを机[つくえ]の上[うえ]に置[お]きます。",
-          "fr": "Je pose mon sac sur le bureau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.watasu",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "渡す",
-      "ruby": "渡[わた]す",
-      "fr": "remettre, donner en main",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "先生に手紙を渡します。",
-          "ruby": "先生[せんせい]に手紙[てがみ]を渡[わた]します。",
-          "fr": "Je remets une lettre au professeur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.okuru",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "送る",
-      "ruby": "送[おく]る",
-      "fr": "envoyer ; accompagner",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "友達に荷物を送りました。",
-          "ruby": "友達[ともだち]に荷物[にもつ]を送[おく]りました。",
-          "fr": "J'ai envoyé un colis à un ami."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.todokeru",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "届ける",
-      "ruby": "届[とど]ける",
-      "fr": "livrer, apporter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この荷物を田中さんに届けます。",
-          "ruby": "この荷物[にもつ]を田中[たなか]さんに届[とど]けます。",
-          "fr": "Je vais apporter ce colis à M. Tanaka."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.hakobu",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "運ぶ",
-      "ruby": "運[はこ]ぶ",
-      "fr": "transporter, porter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "重い荷物を運びます。",
-          "ruby": "重[おも]い荷物[にもつ]を運[はこ]びます。",
-          "fr": "Je porte des bagages lourds."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.hirou",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "拾う",
-      "ruby": "拾[ひろ]う",
-      "fr": "ramasser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "道でお金を拾いました。",
-          "ruby": "道[みち]でお金[かね]を拾[ひろ]いました。",
-          "fr": "J'ai ramassé de l'argent dans la rue."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.otosu",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "落とす",
-      "ruby": "落[お]とす",
-      "fr": "faire tomber, perdre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "財布を落としました。",
-          "ruby": "財布[さいふ]を落[お]としました。",
-          "fr": "J'ai perdu mon portefeuille."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.sagasu",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "探す",
-      "ruby": "探[さが]す",
-      "fr": "chercher",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "かぎを探しています。",
-          "ruby": "かぎを探[さが]しています。",
-          "fr": "Je cherche ma clé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.mitsukeru",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "見つける",
-      "ruby": "見[み]つける",
-      "fr": "trouver, découvrir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "いい店を見つけました。",
-          "ruby": "いい店[みせ]を見[み]つけました。",
-          "fr": "J'ai trouvé un bon magasin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.kasu",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "貸す",
-      "ruby": "貸[か]す",
-      "fr": "prêter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ペンを貸してください。",
-          "ruby": "ペンを貸[か]してください。",
-          "fr": "Prêtez-moi un stylo, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.kariru",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "借りる",
-      "ruby": "借[か]りる",
-      "fr": "emprunter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "図書館で本を借ります。",
-          "ruby": "図書館[としょかん]で本[ほん]を借[か]ります。",
-          "fr": "J'emprunte des livres à la bibliothèque."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.kaesu",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "返す",
-      "ruby": "返[かえ]す",
-      "fr": "rendre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "明日、本を返します。",
-          "ruby": "明日[あした]、本[ほん]を返[かえ]します。",
-          "fr": "Demain, je rends le livre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.yobu",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "呼ぶ",
-      "ruby": "呼[よ]ぶ",
-      "fr": "appeler",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "タクシーを呼びます。",
-          "ruby": "タクシーを呼[よ]びます。",
-          "fr": "J'appelle un taxi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.kotaeru",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "答える",
-      "ruby": "答[こた]える",
-      "fr": "répondre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "先生の質問に答えます。",
-          "ruby": "先生[せんせい]の質問[しつもん]に答[こた]えます。",
-          "fr": "Je réponds à la question du professeur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.hashiru",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "走る",
-      "ruby": "走[はし]る",
-      "fr": "courir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "毎朝、公園を走ります。",
-          "ruby": "毎朝[まいあさ]、公園[こうえん]を走[はし]ります。",
-          "fr": "Tous les matins, je cours dans le parc."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.oyogu",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "泳ぐ",
-      "ruby": "泳[およ]ぐ",
-      "fr": "nager",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "夏は海で泳ぎます。",
-          "ruby": "夏[なつ]は海[うみ]で泳[およ]ぎます。",
-          "fr": "En été, je nage à la mer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.utau",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "歌う",
-      "ruby": "歌[うた]う",
-      "fr": "chanter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "カラオケで歌います。",
-          "ruby": "カラオケで歌[うた]います。",
-          "fr": "Je chante au karaoké."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.warau",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "笑う",
-      "ruby": "笑[わら]う",
-      "fr": "rire, sourire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "みんなで笑いました。",
-          "ruby": "みんなで笑[わら]いました。",
-          "fr": "Nous avons tous ri ensemble."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.naku",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "泣く",
-      "ruby": "泣[な]く",
-      "fr": "pleurer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "赤ちゃんが泣いています。",
-          "ruby": "赤[あか]ちゃんが泣[な]いています。",
-          "fr": "Le bébé pleure."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.kangaeru",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "考える",
-      "ruby": "考[かんが]える",
-      "fr": "réfléchir, penser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "もう少し考えさせてください。",
-          "ruby": "もう少[すこ]し考[かんが]えさせてください。",
-          "fr": "Laissez-moi y réfléchir encore un peu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.omou",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "思う",
-      "ruby": "思[おも]う",
-      "fr": "penser, croire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "明日は雨だと思います。",
-          "ruby": "明日[あした]は雨[あめ]だと思[おも]います。",
-          "fr": "Je pense qu'il pleuvra demain."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.narau",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "習う",
-      "ruby": "習[なら]う",
-      "fr": "apprendre (auprès de quelqu'un)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "日本語を習っています。",
-          "ruby": "日本語[にほんご]を習[なら]っています。",
-          "fr": "J'apprends le japonais."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.shiraberu",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "調べる",
-      "ruby": "調[しら]べる",
-      "fr": "chercher (une information), vérifier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "辞書で言葉の意味を調べます。",
-          "ruby": "辞書[じしょ]で言葉[ことば]の意味[いみ]を調[しら]べます。",
-          "fr": "Je cherche le sens du mot dans le dictionnaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.nageru",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "投げる",
-      "ruby": "投[な]げる",
-      "fr": "lancer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ボールを投げます。",
-          "ruby": "ボールを投[な]げます。",
-          "fr": "Je lance la balle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.wataru",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "渡る",
-      "ruby": "渡[わた]る",
-      "fr": "traverser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "橋を渡ります。",
-          "ruby": "橋[はし]を渡[わた]ります。",
-          "fr": "Je traverse le pont."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.magaru",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "曲がる",
-      "ruby": "曲[ま]がる",
-      "fr": "tourner",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "次の角を右に曲がってください。",
-          "ruby": "次[つぎ]の角[かど]を右[みぎ]に曲[ま]がってください。",
-          "fr": "Tournez à droite au prochain coin, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.tomaru",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "泊まる",
-      "ruby": "泊[と]まる",
-      "fr": "passer la nuit, loger",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "京都のホテルに泊まります。",
-          "ruby": "京都[きょうと]のホテルに泊[と]まります。",
-          "fr": "Je loge dans un hôtel de Kyoto."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.narabu",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "並ぶ",
-      "ruby": "並[なら]ぶ",
-      "fr": "faire la queue, s'aligner",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "店の前に人が並んでいます。",
-          "ruby": "店[みせ]の前[まえ]に人[ひと]が並[なら]んでいます。",
-          "fr": "Des gens font la queue devant le magasin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.atsumeru",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "集める",
-      "ruby": "集[あつ]める",
-      "fr": "rassembler, collectionner",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "私は古い切手を集めています。",
-          "ruby": "私[わたし]は古[ふる]い切手[きって]を集[あつ]めています。",
-          "fr": "Je collectionne les vieux timbres."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.kaku",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "描く",
-      "ruby": "描[か]く",
-      "fr": "dessiner, peindre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "娘は絵を描くのが好きです。",
-          "ruby": "娘[むすめ]は絵[え]を描[か]くのが好[す]きです。",
-          "fr": "Ma fille aime dessiner."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.toru-2",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "撮る",
-      "ruby": "撮[と]る",
-      "fr": "prendre (une photo)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ここで写真を撮ってもいいですか。",
-          "ruby": "ここで写真[しゃしん]を撮[と]ってもいいですか。",
-          "fr": "Puis-je prendre une photo ici ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.hiku-2",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "弾く",
-      "ruby": "弾[ひ]く",
-      "fr": "jouer (piano, guitare)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ピアノを弾きます。",
-          "ruby": "ピアノを弾[ひ]きます。",
-          "fr": "Je joue du piano."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.migaku",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "磨く",
-      "ruby": "磨[みが]く",
-      "fr": "brosser, polir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "寝る前に歯を磨きます。",
-          "ruby": "寝[ね]る前[まえ]に歯[は]を磨[みが]きます。",
-          "fr": "Je me brosse les dents avant de dormir."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.sawaru",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "触る",
-      "ruby": "触[さわ]る",
-      "fr": "toucher",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この絵に触らないでください。",
-          "ruby": "この絵[え]に触[さわ]らないでください。",
-          "fr": "Ne touchez pas ce tableau, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes-d-action.wasureru",
-      "level": "A2",
-      "tags": [
-        "theme:verbes-d-action"
-      ],
-      "text": "忘れる",
-      "ruby": "忘[わす]れる",
-      "fr": "oublier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "傘を忘れました。",
-          "ruby": "傘[かさ]を忘[わす]れました。",
-          "fr": "J'ai oublié mon parapluie."
-        }
-      ]
-    }
+  "level": "A2",
+  "tags": [
+   "theme:verbes-d-action"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 39 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.osu",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "押す",
+   "ruby": "押[お]す",
+   "fr": "pousser, appuyer",
+   "en": "to push, to press",
+   "es": "empujar, pulsar",
+   "de": "drücken, schieben",
+   "it": "spingere, premere",
+   "ru": "толкать, нажимать",
+   "pl": "pchać, naciskać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ボタンを押してください。",
+     "ruby": "ボタンを押[お]してください。",
+     "fr": "Appuyez sur le bouton, s'il vous plaît.",
+     "en": "Please press the button.",
+     "es": "Pulse el botón, por favor.",
+     "de": "Drücken Sie bitte den Knopf.",
+     "it": "Prema il pulsante, per favore.",
+     "ru": "Нажмите на кнопку, пожалуйста.",
+     "pl": "Proszę nacisnąć przycisk."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.hiku",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "引く",
+   "ruby": "引[ひ]く",
+   "fr": "tirer ; consulter (un dictionnaire)",
+   "en": "to pull; to look up (in a dictionary)",
+   "es": "tirar; consultar (un diccionario)",
+   "de": "ziehen; nachschlagen (in einem Wörterbuch)",
+   "it": "tirare; consultare (un dizionario)",
+   "ru": "тянуть; искать (в словаре)",
+   "pl": "ciągnąć; sprawdzać (w słowniku)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ドアを引いてください。",
+     "ruby": "ドアを引[ひ]いてください。",
+     "fr": "Tirez la porte, s'il vous plaît.",
+     "en": "Please pull the door.",
+     "es": "Tire de la puerta, por favor.",
+     "de": "Ziehen Sie bitte die Tür auf.",
+     "it": "Tiri la porta, per favore.",
+     "ru": "Потяните дверь на себя, пожалуйста.",
+     "pl": "Proszę pociągnąć drzwi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.motsu",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "持つ",
+   "ruby": "持[も]つ",
+   "fr": "tenir, porter, avoir sur soi",
+   "en": "to hold, to carry, to have with you",
+   "es": "sostener, llevar, tener consigo",
+   "de": "halten, tragen, bei sich haben",
+   "it": "tenere, portare, avere con sé",
+   "ru": "держать, нести, иметь при себе",
+   "pl": "trzymać, nieść, mieć przy sobie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "かばんを持ちます。",
+     "ruby": "かばんを持[も]ちます。",
+     "fr": "Je porte mon sac.",
+     "en": "I carry my bag.",
+     "es": "Llevo mi bolso.",
+     "de": "Ich trage meine Tasche.",
+     "it": "Porto la mia borsa.",
+     "ru": "Я несу сумку.",
+     "pl": "Niosę torbę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.toru",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "取る",
+   "ruby": "取[と]る",
+   "fr": "prendre, saisir",
+   "en": "to take, to grab",
+   "es": "coger, tomar",
+   "de": "nehmen, greifen",
+   "it": "prendere, afferrare",
+   "ru": "брать, взять",
+   "pl": "brać, chwytać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "あの本を取ってください。",
+     "ruby": "あの本[ほん]を取[と]ってください。",
+     "fr": "Passez-moi ce livre, s'il vous plaît.",
+     "en": "Please pass me that book.",
+     "es": "Alcánceme ese libro, por favor.",
+     "de": "Reichen Sie mir bitte das Buch dort.",
+     "it": "Mi passi quel libro, per favore.",
+     "ru": "Подайте мне, пожалуйста, ту книгу.",
+     "pl": "Proszę podać mi tę książkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.oku",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "置く",
+   "ruby": "置[お]く",
+   "fr": "poser, mettre",
+   "en": "to put, to place",
+   "es": "poner, dejar",
+   "de": "legen, stellen",
+   "it": "posare, mettere",
+   "ru": "класть, ставить",
+   "pl": "kłaść, stawiać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "かばんを机の上に置きます。",
+     "ruby": "かばんを机[つくえ]の上[うえ]に置[お]きます。",
+     "fr": "Je pose mon sac sur le bureau.",
+     "en": "I put my bag on the desk.",
+     "es": "Dejo el bolso sobre el escritorio.",
+     "de": "Ich lege meine Tasche auf den Schreibtisch.",
+     "it": "Poso la borsa sulla scrivania.",
+     "ru": "Я кладу сумку на стол.",
+     "pl": "Kładę torbę na biurku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.watasu",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "渡す",
+   "ruby": "渡[わた]す",
+   "fr": "remettre, donner en main",
+   "en": "to hand over, to give",
+   "es": "entregar, pasar en mano",
+   "de": "übergeben, aushändigen",
+   "it": "consegnare, dare in mano",
+   "ru": "передавать, вручать",
+   "pl": "wręczać, przekazywać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "先生に手紙を渡します。",
+     "ruby": "先生[せんせい]に手紙[てがみ]を渡[わた]します。",
+     "fr": "Je remets une lettre au professeur.",
+     "en": "I hand a letter to the teacher.",
+     "es": "Le entrego una carta al profesor.",
+     "de": "Ich übergebe dem Lehrer einen Brief.",
+     "it": "Consegno una lettera al professore.",
+     "ru": "Я передаю письмо учителю.",
+     "pl": "Wręczam nauczycielowi list."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.okuru",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "送る",
+   "ruby": "送[おく]る",
+   "fr": "envoyer ; accompagner",
+   "en": "to send; to see off, to accompany",
+   "es": "enviar; acompañar",
+   "de": "schicken, senden; begleiten",
+   "it": "inviare; accompagnare",
+   "ru": "отправлять; провожать",
+   "pl": "wysyłać; odprowadzać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "友達に荷物を送りました。",
+     "ruby": "友達[ともだち]に荷物[にもつ]を送[おく]りました。",
+     "fr": "J'ai envoyé un colis à un ami.",
+     "en": "I sent a package to a friend.",
+     "es": "Envié un paquete a un amigo.",
+     "de": "Ich habe einem Freund ein Paket geschickt.",
+     "it": "Ho spedito un pacco a un amico.",
+     "ru": "Я отправил другу посылку.",
+     "pl": "Wysłałem przyjacielowi paczkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.todokeru",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "届ける",
+   "ruby": "届[とど]ける",
+   "fr": "livrer, apporter",
+   "en": "to deliver, to bring",
+   "es": "entregar, llevar",
+   "de": "liefern, überbringen",
+   "it": "recapitare, portare",
+   "ru": "доставлять, приносить",
+   "pl": "dostarczać, zanosić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この荷物を田中さんに届けます。",
+     "ruby": "この荷物[にもつ]を田中[たなか]さんに届[とど]けます。",
+     "fr": "Je vais apporter ce colis à M. Tanaka.",
+     "en": "I'll deliver this package to Mr. Tanaka.",
+     "es": "Le voy a llevar este paquete al señor Tanaka.",
+     "de": "Ich bringe Herrn Tanaka dieses Paket.",
+     "it": "Porto questo pacco al signor Tanaka.",
+     "ru": "Я отнесу эту посылку господину Танаке.",
+     "pl": "Zaniosę tę paczkę panu Tanace."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.hakobu",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "運ぶ",
+   "ruby": "運[はこ]ぶ",
+   "fr": "transporter, porter",
+   "en": "to transport, to carry",
+   "es": "transportar, llevar",
+   "de": "transportieren, tragen",
+   "it": "trasportare, portare",
+   "ru": "переносить, перевозить",
+   "pl": "przenosić, nosić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "重い荷物を運びます。",
+     "ruby": "重[おも]い荷物[にもつ]を運[はこ]びます。",
+     "fr": "Je porte des bagages lourds.",
+     "en": "I carry heavy luggage.",
+     "es": "Llevo equipaje pesado.",
+     "de": "Ich trage schwere Gepäckstücke.",
+     "it": "Porto bagagli pesanti.",
+     "ru": "Я переношу тяжёлые вещи.",
+     "pl": "Noszę ciężkie bagaże."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.hirou",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "拾う",
+   "ruby": "拾[ひろ]う",
+   "fr": "ramasser",
+   "en": "to pick up",
+   "es": "recoger",
+   "de": "aufheben, auflesen",
+   "it": "raccogliere",
+   "ru": "подбирать",
+   "pl": "podnosić, zbierać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "道でお金を拾いました。",
+     "ruby": "道[みち]でお金[かね]を拾[ひろ]いました。",
+     "fr": "J'ai ramassé de l'argent dans la rue.",
+     "en": "I picked up some money on the street.",
+     "es": "Encontré dinero en la calle.",
+     "de": "Ich habe auf der Straße Geld gefunden.",
+     "it": "Ho trovato dei soldi per strada.",
+     "ru": "Я нашёл на улице деньги.",
+     "pl": "Znalazłem na ulicy pieniądze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.otosu",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "落とす",
+   "ruby": "落[お]とす",
+   "fr": "faire tomber, perdre",
+   "en": "to drop, to lose",
+   "es": "dejar caer, perder",
+   "de": "fallen lassen, verlieren",
+   "it": "far cadere, perdere",
+   "ru": "ронять, терять",
+   "pl": "upuścić, zgubić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "財布を落としました。",
+     "ruby": "財布[さいふ]を落[お]としました。",
+     "fr": "J'ai perdu mon portefeuille.",
+     "en": "I lost my wallet.",
+     "es": "He perdido la cartera.",
+     "de": "Ich habe meine Geldbörse verloren.",
+     "it": "Ho perso il portafoglio.",
+     "ru": "Я потерял кошелёк.",
+     "pl": "Zgubiłem portfel."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.sagasu",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "探す",
+   "ruby": "探[さが]す",
+   "fr": "chercher",
+   "en": "to look for",
+   "es": "buscar",
+   "de": "suchen",
+   "it": "cercare",
+   "ru": "искать",
+   "pl": "szukać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "かぎを探しています。",
+     "ruby": "かぎを探[さが]しています。",
+     "fr": "Je cherche ma clé.",
+     "en": "I'm looking for my key.",
+     "es": "Busco mi llave.",
+     "de": "Ich suche meinen Schlüssel.",
+     "it": "Sto cercando la mia chiave.",
+     "ru": "Я ищу свой ключ.",
+     "pl": "Szukam klucza."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.mitsukeru",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "見つける",
+   "ruby": "見[み]つける",
+   "fr": "trouver, découvrir",
+   "en": "to find, to discover",
+   "es": "encontrar, descubrir",
+   "de": "finden, entdecken",
+   "it": "trovare, scoprire",
+   "ru": "находить, обнаруживать",
+   "pl": "znajdować, odkrywać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "いい店を見つけました。",
+     "ruby": "いい店[みせ]を見[み]つけました。",
+     "fr": "J'ai trouvé un bon magasin.",
+     "en": "I found a good shop.",
+     "es": "He encontrado una buena tienda.",
+     "de": "Ich habe ein gutes Geschäft entdeckt.",
+     "it": "Ho trovato un buon negozio.",
+     "ru": "Я нашёл хороший магазин.",
+     "pl": "Znalazłem dobry sklep."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.kasu",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "貸す",
+   "ruby": "貸[か]す",
+   "fr": "prêter",
+   "en": "to lend",
+   "es": "prestar",
+   "de": "leihen, verleihen",
+   "it": "prestare",
+   "ru": "одалживать, давать взаймы",
+   "pl": "pożyczać (komuś)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ペンを貸してください。",
+     "ruby": "ペンを貸[か]してください。",
+     "fr": "Prêtez-moi un stylo, s'il vous plaît.",
+     "en": "Please lend me a pen.",
+     "es": "Présteme un bolígrafo, por favor.",
+     "de": "Leihen Sie mir bitte einen Stift.",
+     "it": "Mi presti una penna, per favore.",
+     "ru": "Одолжите мне ручку, пожалуйста.",
+     "pl": "Pożycz mi długopis."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.kariru",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "借りる",
+   "ruby": "借[か]りる",
+   "fr": "emprunter",
+   "en": "to borrow",
+   "es": "pedir prestado",
+   "de": "ausleihen, sich leihen",
+   "it": "prendere in prestito",
+   "ru": "одалживать, брать взаймы",
+   "pl": "pożyczać (od kogoś)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "図書館で本を借ります。",
+     "ruby": "図書館[としょかん]で本[ほん]を借[か]ります。",
+     "fr": "J'emprunte des livres à la bibliothèque.",
+     "en": "I borrow books from the library.",
+     "es": "Pido prestados libros en la biblioteca.",
+     "de": "In der Bibliothek leihe ich Bücher aus.",
+     "it": "Prendo in prestito libri in biblioteca.",
+     "ru": "Я беру книги в библиотеке.",
+     "pl": "Wypożyczam książki w bibliotece."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.kaesu",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "返す",
+   "ruby": "返[かえ]す",
+   "fr": "rendre",
+   "en": "to return, to give back",
+   "es": "devolver",
+   "de": "zurückgeben",
+   "it": "restituire",
+   "ru": "возвращать",
+   "pl": "oddawać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "明日、本を返します。",
+     "ruby": "明日[あした]、本[ほん]を返[かえ]します。",
+     "fr": "Demain, je rends le livre.",
+     "en": "Tomorrow, I'll return the book.",
+     "es": "Mañana devuelvo el libro.",
+     "de": "Morgen gebe ich das Buch zurück.",
+     "it": "Domani restituisco il libro.",
+     "ru": "Завтра я верну книгу.",
+     "pl": "Jutro oddam książkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.yobu",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "呼ぶ",
+   "ruby": "呼[よ]ぶ",
+   "fr": "appeler",
+   "en": "to call",
+   "es": "llamar",
+   "de": "rufen",
+   "it": "chiamare",
+   "ru": "звать, вызывать",
+   "pl": "wołać, przywoływać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "タクシーを呼びます。",
+     "ruby": "タクシーを呼[よ]びます。",
+     "fr": "J'appelle un taxi.",
+     "en": "I call a taxi.",
+     "es": "Llamo a un taxi.",
+     "de": "Ich rufe ein Taxi.",
+     "it": "Chiamo un taxi.",
+     "ru": "Я вызываю такси.",
+     "pl": "Dzwonię po taksówkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.kotaeru",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "答える",
+   "ruby": "答[こた]える",
+   "fr": "répondre",
+   "en": "to answer, to reply",
+   "es": "responder, contestar",
+   "de": "antworten",
+   "it": "rispondere",
+   "ru": "отвечать",
+   "pl": "odpowiadać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "先生の質問に答えます。",
+     "ruby": "先生[せんせい]の質問[しつもん]に答[こた]えます。",
+     "fr": "Je réponds à la question du professeur.",
+     "en": "I answer the teacher's question.",
+     "es": "Respondo a la pregunta del profesor.",
+     "de": "Ich beantworte die Frage des Lehrers.",
+     "it": "Rispondo alla domanda del professore.",
+     "ru": "Я отвечаю на вопрос учителя.",
+     "pl": "Odpowiadam na pytanie nauczyciela."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.hashiru",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "走る",
+   "ruby": "走[はし]る",
+   "fr": "courir",
+   "en": "to run",
+   "es": "correr",
+   "de": "laufen, rennen",
+   "it": "correre",
+   "ru": "бегать, бежать",
+   "pl": "biegać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "毎朝、公園を走ります。",
+     "ruby": "毎朝[まいあさ]、公園[こうえん]を走[はし]ります。",
+     "fr": "Tous les matins, je cours dans le parc.",
+     "en": "Every morning, I run in the park.",
+     "es": "Todas las mañanas corro por el parque.",
+     "de": "Jeden Morgen laufe ich im Park.",
+     "it": "Ogni mattina corro nel parco.",
+     "ru": "Каждое утро я бегаю в парке.",
+     "pl": "Każdego ranka biegam po parku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.oyogu",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "泳ぐ",
+   "ruby": "泳[およ]ぐ",
+   "fr": "nager",
+   "en": "to swim",
+   "es": "nadar",
+   "de": "schwimmen",
+   "it": "nuotare",
+   "ru": "плавать",
+   "pl": "pływać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "夏は海で泳ぎます。",
+     "ruby": "夏[なつ]は海[うみ]で泳[およ]ぎます。",
+     "fr": "En été, je nage à la mer.",
+     "en": "In summer, I swim in the sea.",
+     "es": "En verano nado en el mar.",
+     "de": "Im Sommer schwimme ich im Meer.",
+     "it": "In estate nuoto al mare.",
+     "ru": "Летом я плаваю в море.",
+     "pl": "Latem pływam w morzu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.utau",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "歌う",
+   "ruby": "歌[うた]う",
+   "fr": "chanter",
+   "en": "to sing",
+   "es": "cantar",
+   "de": "singen",
+   "it": "cantare",
+   "ru": "петь",
+   "pl": "śpiewać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "カラオケで歌います。",
+     "ruby": "カラオケで歌[うた]います。",
+     "fr": "Je chante au karaoké.",
+     "en": "I sing at karaoke.",
+     "es": "Canto en el karaoke.",
+     "de": "Ich singe beim Karaoke.",
+     "it": "Canto al karaoke.",
+     "ru": "Я пою в караоке.",
+     "pl": "Śpiewam w karaoke."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.warau",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "笑う",
+   "ruby": "笑[わら]う",
+   "fr": "rire, sourire",
+   "en": "to laugh, to smile",
+   "es": "reír, sonreír",
+   "de": "lachen, lächeln",
+   "it": "ridere, sorridere",
+   "ru": "смеяться, улыбаться",
+   "pl": "śmiać się, uśmiechać się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "みんなで笑いました。",
+     "ruby": "みんなで笑[わら]いました。",
+     "fr": "Nous avons tous ri ensemble.",
+     "en": "We all laughed together.",
+     "es": "Nos reímos todos juntos.",
+     "de": "Wir haben alle zusammen gelacht.",
+     "it": "Abbiamo riso tutti insieme.",
+     "ru": "Мы все вместе посмеялись.",
+     "pl": "Wszyscy razem się śmialiśmy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.naku",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "泣く",
+   "ruby": "泣[な]く",
+   "fr": "pleurer",
+   "en": "to cry",
+   "es": "llorar",
+   "de": "weinen",
+   "it": "piangere",
+   "ru": "плакать",
+   "pl": "płakać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "赤ちゃんが泣いています。",
+     "ruby": "赤[あか]ちゃんが泣[な]いています。",
+     "fr": "Le bébé pleure.",
+     "en": "The baby is crying.",
+     "es": "El bebé llora.",
+     "de": "Das Baby weint.",
+     "it": "Il bambino piange.",
+     "ru": "Ребёнок плачет.",
+     "pl": "Niemowlę płacze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.kangaeru",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "考える",
+   "ruby": "考[かんが]える",
+   "fr": "réfléchir, penser",
+   "en": "to think, to consider",
+   "es": "reflexionar, pensar",
+   "de": "nachdenken, überlegen",
+   "it": "riflettere, pensare",
+   "ru": "думать, размышлять",
+   "pl": "zastanawiać się, myśleć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "もう少し考えさせてください。",
+     "ruby": "もう少[すこ]し考[かんが]えさせてください。",
+     "fr": "Laissez-moi y réfléchir encore un peu.",
+     "en": "Let me think about it a little more.",
+     "es": "Déjeme pensarlo un poco más.",
+     "de": "Lassen Sie mich noch ein wenig darüber nachdenken.",
+     "it": "Mi lasci pensarci ancora un po'.",
+     "ru": "Позвольте мне подумать ещё немного.",
+     "pl": "Proszę dać mi jeszcze trochę czasu do namysłu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.omou",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "思う",
+   "ruby": "思[おも]う",
+   "fr": "penser, croire",
+   "en": "to think, to believe",
+   "es": "pensar, creer",
+   "de": "denken, glauben",
+   "it": "pensare, credere",
+   "ru": "думать, полагать",
+   "pl": "myśleć, sądzić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "明日は雨だと思います。",
+     "ruby": "明日[あした]は雨[あめ]だと思[おも]います。",
+     "fr": "Je pense qu'il pleuvra demain.",
+     "en": "I think it will rain tomorrow.",
+     "es": "Creo que mañana lloverá.",
+     "de": "Ich denke, morgen regnet es.",
+     "it": "Penso che domani pioverà.",
+     "ru": "Думаю, завтра будет дождь.",
+     "pl": "Myślę, że jutro będzie padać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.narau",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "習う",
+   "ruby": "習[なら]う",
+   "fr": "apprendre (auprès de quelqu'un)",
+   "en": "to learn (from someone)",
+   "es": "aprender (de alguien)",
+   "de": "lernen (bei jemandem)",
+   "it": "imparare (da qualcuno)",
+   "ru": "учиться (у кого-либо)",
+   "pl": "uczyć się (od kogoś)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "日本語を習っています。",
+     "ruby": "日本語[にほんご]を習[なら]っています。",
+     "fr": "J'apprends le japonais.",
+     "en": "I'm learning Japanese.",
+     "es": "Estudio japonés.",
+     "de": "Ich lerne Japanisch.",
+     "it": "Studio il giapponese.",
+     "ru": "Я изучаю японский язык.",
+     "pl": "Uczę się japońskiego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.shiraberu",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "調べる",
+   "ruby": "調[しら]べる",
+   "fr": "chercher (une information), vérifier",
+   "en": "to look up (information), to check",
+   "es": "buscar (una información), comprobar",
+   "de": "nachschlagen, nachsehen, prüfen",
+   "it": "cercare (un'informazione), verificare",
+   "ru": "искать (информацию), проверять",
+   "pl": "sprawdzać, szukać (informacji)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "辞書で言葉の意味を調べます。",
+     "ruby": "辞書[じしょ]で言葉[ことば]の意味[いみ]を調[しら]べます。",
+     "fr": "Je cherche le sens du mot dans le dictionnaire.",
+     "en": "I look up the meaning of the word in the dictionary.",
+     "es": "Busco el significado de la palabra en el diccionario.",
+     "de": "Ich schlage die Bedeutung des Wortes im Wörterbuch nach.",
+     "it": "Cerco il significato della parola nel dizionario.",
+     "ru": "Я ищу значение слова в словаре.",
+     "pl": "Szukam znaczenia słowa w słowniku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.nageru",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "投げる",
+   "ruby": "投[な]げる",
+   "fr": "lancer",
+   "en": "to throw",
+   "es": "lanzar",
+   "de": "werfen",
+   "it": "lanciare",
+   "ru": "бросать",
+   "pl": "rzucać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ボールを投げます。",
+     "ruby": "ボールを投[な]げます。",
+     "fr": "Je lance la balle.",
+     "en": "I throw the ball.",
+     "es": "Lanzo la pelota.",
+     "de": "Ich werfe den Ball.",
+     "it": "Lancio la palla.",
+     "ru": "Я бросаю мяч.",
+     "pl": "Rzucam piłkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.wataru",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "渡る",
+   "ruby": "渡[わた]る",
+   "fr": "traverser",
+   "en": "to cross",
+   "es": "cruzar",
+   "de": "überqueren",
+   "it": "attraversare",
+   "ru": "переходить, пересекать",
+   "pl": "przechodzić przez, przekraczać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "橋を渡ります。",
+     "ruby": "橋[はし]を渡[わた]ります。",
+     "fr": "Je traverse le pont.",
+     "en": "I cross the bridge.",
+     "es": "Cruzo el puente.",
+     "de": "Ich überquere die Brücke.",
+     "it": "Attraverso il ponte.",
+     "ru": "Я перехожу мост.",
+     "pl": "Przechodzę przez most."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.magaru",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "曲がる",
+   "ruby": "曲[ま]がる",
+   "fr": "tourner",
+   "en": "to turn",
+   "es": "girar, doblar",
+   "de": "abbiegen",
+   "it": "girare, svoltare",
+   "ru": "поворачивать",
+   "pl": "skręcać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "次の角を右に曲がってください。",
+     "ruby": "次[つぎ]の角[かど]を右[みぎ]に曲[ま]がってください。",
+     "fr": "Tournez à droite au prochain coin, s'il vous plaît.",
+     "en": "Please turn right at the next corner.",
+     "es": "Gire a la derecha en la próxima esquina, por favor.",
+     "de": "Biegen Sie bitte an der nächsten Ecke rechts ab.",
+     "it": "Svolti a destra al prossimo angolo, per favore.",
+     "ru": "Поверните направо на следующем углу, пожалуйста.",
+     "pl": "Proszę skręcić w prawo na następnym rogu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.tomaru",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "泊まる",
+   "ruby": "泊[と]まる",
+   "fr": "passer la nuit, loger",
+   "en": "to stay overnight, to lodge",
+   "es": "pasar la noche, alojarse",
+   "de": "übernachten, wohnen (vorübergehend)",
+   "it": "pernottare, alloggiare",
+   "ru": "ночевать, останавливаться",
+   "pl": "nocować, zatrzymać się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "京都のホテルに泊まります。",
+     "ruby": "京都[きょうと]のホテルに泊[と]まります。",
+     "fr": "Je loge dans un hôtel de Kyoto.",
+     "en": "I'm staying at a hotel in Kyoto.",
+     "es": "Me alojo en un hotel de Kioto.",
+     "de": "Ich übernachte in einem Hotel in Kyoto.",
+     "it": "Alloggio in un albergo di Kyoto.",
+     "ru": "Я остановлюсь в отеле в Киото.",
+     "pl": "Zatrzymam się w hotelu w Kioto."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.narabu",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "並ぶ",
+   "ruby": "並[なら]ぶ",
+   "fr": "faire la queue, s'aligner",
+   "en": "to line up, to queue",
+   "es": "hacer cola, alinearse",
+   "de": "sich anstellen, in einer Reihe stehen",
+   "it": "mettersi in fila, allinearsi",
+   "ru": "стоять в очереди, выстраиваться",
+   "pl": "stać w kolejce, ustawiać się w rzędzie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "店の前に人が並んでいます。",
+     "ruby": "店[みせ]の前[まえ]に人[ひと]が並[なら]んでいます。",
+     "fr": "Des gens font la queue devant le magasin.",
+     "en": "People are lined up in front of the shop.",
+     "es": "Hay gente haciendo cola delante de la tienda.",
+     "de": "Vor dem Geschäft stehen Leute Schlange.",
+     "it": "Davanti al negozio c'è gente in fila.",
+     "ru": "Перед магазином стоит очередь.",
+     "pl": "Przed sklepem stoją ludzie w kolejce."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.atsumeru",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "集める",
+   "ruby": "集[あつ]める",
+   "fr": "rassembler, collectionner",
+   "en": "to gather, to collect",
+   "es": "reunir, coleccionar",
+   "de": "sammeln, zusammentragen",
+   "it": "raccogliere, collezionare",
+   "ru": "собирать, коллекционировать",
+   "pl": "zbierać, gromadzić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "私は古い切手を集めています。",
+     "ruby": "私[わたし]は古[ふる]い切手[きって]を集[あつ]めています。",
+     "fr": "Je collectionne les vieux timbres.",
+     "en": "I collect old stamps.",
+     "es": "Colecciono sellos antiguos.",
+     "de": "Ich sammle alte Briefmarken.",
+     "it": "Colleziono vecchi francobolli.",
+     "ru": "Я собираю старые марки.",
+     "pl": "Zbieram stare znaczki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.kaku",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "描く",
+   "ruby": "描[か]く",
+   "fr": "dessiner, peindre",
+   "en": "to draw, to paint",
+   "es": "dibujar, pintar",
+   "de": "zeichnen, malen",
+   "it": "disegnare, dipingere",
+   "ru": "рисовать",
+   "pl": "rysować, malować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "娘は絵を描くのが好きです。",
+     "ruby": "娘[むすめ]は絵[え]を描[か]くのが好[す]きです。",
+     "fr": "Ma fille aime dessiner.",
+     "en": "My daughter likes drawing.",
+     "es": "A mi hija le gusta dibujar.",
+     "de": "Meine Tochter zeichnet gern.",
+     "it": "A mia figlia piace disegnare.",
+     "ru": "Моя дочь любит рисовать.",
+     "pl": "Moja córka lubi rysować."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.toru-2",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "撮る",
+   "ruby": "撮[と]る",
+   "fr": "prendre (une photo)",
+   "en": "to take (a photo)",
+   "es": "sacar (una foto)",
+   "de": "aufnehmen (ein Foto machen)",
+   "it": "scattare (una foto)",
+   "ru": "снимать (фото)",
+   "pl": "robić (zdjęcie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ここで写真を撮ってもいいですか。",
+     "ruby": "ここで写真[しゃしん]を撮[と]ってもいいですか。",
+     "fr": "Puis-je prendre une photo ici ?",
+     "en": "May I take a photo here?",
+     "es": "¿Puedo hacer una foto aquí?",
+     "de": "Darf ich hier fotografieren?",
+     "it": "Posso scattare una foto qui?",
+     "ru": "Можно здесь сфотографировать?",
+     "pl": "Czy mogę tu zrobić zdjęcie?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.hiku-2",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "弾く",
+   "ruby": "弾[ひ]く",
+   "fr": "jouer (piano, guitare)",
+   "en": "to play (piano, guitar)",
+   "es": "tocar (piano, guitarra)",
+   "de": "spielen (Klavier, Gitarre)",
+   "it": "suonare (pianoforte, chitarra)",
+   "ru": "играть (на пианино, гитаре)",
+   "pl": "grać (na pianinie, gitarze)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ピアノを弾きます。",
+     "ruby": "ピアノを弾[ひ]きます。",
+     "fr": "Je joue du piano.",
+     "en": "I play the piano.",
+     "es": "Toco el piano.",
+     "de": "Ich spiele Klavier.",
+     "it": "Suono il pianoforte.",
+     "ru": "Я играю на пианино.",
+     "pl": "Gram na pianinie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.migaku",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "磨く",
+   "ruby": "磨[みが]く",
+   "fr": "brosser, polir",
+   "en": "to brush, to polish",
+   "es": "cepillar, pulir",
+   "de": "putzen, polieren",
+   "it": "spazzolare, lucidare",
+   "ru": "чистить, полировать",
+   "pl": "szczotkować, polerować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "寝る前に歯を磨きます。",
+     "ruby": "寝[ね]る前[まえ]に歯[は]を磨[みが]きます。",
+     "fr": "Je me brosse les dents avant de dormir.",
+     "en": "I brush my teeth before sleeping.",
+     "es": "Me cepillo los dientes antes de dormir.",
+     "de": "Vor dem Schlafengehen putze ich mir die Zähne.",
+     "it": "Mi lavo i denti prima di dormire.",
+     "ru": "Перед сном я чищу зубы.",
+     "pl": "Przed snem myję zęby."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.sawaru",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "触る",
+   "ruby": "触[さわ]る",
+   "fr": "toucher",
+   "en": "to touch",
+   "es": "tocar",
+   "de": "berühren, anfassen",
+   "it": "toccare",
+   "ru": "трогать, касаться",
+   "pl": "dotykać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この絵に触らないでください。",
+     "ruby": "この絵[え]に触[さわ]らないでください。",
+     "fr": "Ne touchez pas ce tableau, s'il vous plaît.",
+     "en": "Please don't touch this painting.",
+     "es": "No toque este cuadro, por favor.",
+     "de": "Bitte berühren Sie dieses Bild nicht.",
+     "it": "Non tocchi questo quadro, per favore.",
+     "ru": "Не трогайте, пожалуйста, эту картину.",
+     "pl": "Proszę nie dotykać tego obrazu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes-d-action.wasureru",
+   "level": "A2",
+   "tags": [
+    "theme:verbes-d-action"
+   ],
+   "text": "忘れる",
+   "ruby": "忘[わす]れる",
+   "fr": "oublier",
+   "en": "to forget",
+   "es": "olvidar",
+   "de": "vergessen",
+   "it": "dimenticare",
+   "ru": "забывать",
+   "pl": "zapominać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "傘を忘れました。",
+     "ruby": "傘[かさ]を忘[わす]れました。",
+     "fr": "J'ai oublié mon parapluie.",
+     "en": "I forgot my umbrella.",
+     "es": "Me he olvidado el paraguas.",
+     "de": "Ich habe meinen Regenschirm vergessen.",
+     "it": "Ho dimenticato l'ombrello.",
+     "ru": "Я забыл зонт.",
+     "pl": "Zapomniałem parasola."
+    }
+   ]
+  }
+ ]
 }

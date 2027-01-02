@@ -1,892 +1,1372 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a1.nourriture",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Nourriture",
-      "en": "Food"
-    },
-    "level": "A1",
-    "tags": [
-      "theme:nourriture"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 40 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a1.nourriture",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Nourriture",
+   "en": "Food"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.gohan",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "ご飯",
-      "ruby": "ご飯[はん]",
-      "fr": "riz cuit ; repas",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ご飯を食べます。",
-          "ruby": "ご飯[はん]を食[た]べます。",
-          "fr": "Je mange du riz."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.pan",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "パン",
-      "fr": "pain",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "朝はパンを食べます。",
-          "ruby": "朝[あさ]はパンを食[た]べます。",
-          "fr": "Le matin, je mange du pain."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.niku",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "肉",
-      "ruby": "肉[にく]",
-      "fr": "viande",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "私は肉が好きです。",
-          "ruby": "私[わたし]は肉[にく]が好[す]きです。",
-          "fr": "J'aime la viande."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.sakana",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "魚",
-      "ruby": "魚[さかな]",
-      "fr": "poisson",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本では魚をよく食べます。",
-          "ruby": "日本[にほん]では魚[さかな]をよく食[た]べます。",
-          "fr": "Au Japon, on mange souvent du poisson."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.yasai",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "野菜",
-      "ruby": "野菜[やさい]",
-      "fr": "légumes",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "毎日野菜を食べます。",
-          "ruby": "毎日[まいにち]野菜[やさい]を食[た]べます。",
-          "fr": "Je mange des légumes tous les jours."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.kudamono",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "果物",
-      "ruby": "果物[くだもの]",
-      "fr": "fruits",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "果物は何が好きですか。",
-          "ruby": "果物[くだもの]は何[なに]が好[す]きですか。",
-          "fr": "Quels fruits aimez-vous ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.tamago",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "卵",
-      "ruby": "卵[たまご]",
-      "fr": "œuf",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "朝ご飯に卵を食べます。",
-          "ruby": "朝[あさ]ご飯[はん]に卵[たまご]を食[た]べます。",
-          "fr": "Au petit-déjeuner, je mange un œuf."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.gyuuniku",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "牛肉",
-      "ruby": "牛肉[ぎゅうにく]",
-      "fr": "bœuf",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "牛肉は高いです。",
-          "ruby": "牛肉[ぎゅうにく]は高[たか]いです。",
-          "fr": "Le bœuf est cher."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.toriniku",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "鶏肉",
-      "ruby": "鶏肉[とりにく]",
-      "fr": "poulet (viande)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "鶏肉は安いです。",
-          "ruby": "鶏肉[とりにく]は安[やす]いです。",
-          "fr": "Le poulet est bon marché."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.ringo",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "りんご",
-      "fr": "pomme",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "りんごを一個食べます。",
-          "ruby": "りんごを一個[いっこ]食[た]べます。",
-          "fr": "Je mange une pomme."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.banana",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "バナナ",
-      "fr": "banane",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "バナナは朝によく食べます。",
-          "ruby": "バナナは朝[あさ]によく食[た]べます。",
-          "fr": "Je mange souvent des bananes le matin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.mikan",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "みかん",
-      "fr": "mandarine",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "冬はみかんを食べます。",
-          "ruby": "冬[ふゆ]はみかんを食[た]べます。",
-          "fr": "En hiver, je mange des mandarines."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.ichigo",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "いちご",
-      "fr": "fraise",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "いちごが好きです。",
-          "ruby": "いちごが好[す]きです。",
-          "fr": "J'aime les fraises."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.tomato",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "トマト",
-      "fr": "tomate",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "トマトのサラダを作ります。",
-          "ruby": "トマトのサラダを作[つく]ります。",
-          "fr": "Je prépare une salade de tomates."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.jagaimo",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "じゃがいも",
-      "fr": "pomme de terre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "じゃがいもを買いました。",
-          "ruby": "じゃがいもを買[か]いました。",
-          "fr": "J'ai acheté des pommes de terre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.kome",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "米",
-      "ruby": "米[こめ]",
-      "fr": "riz (cru, grain)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本の米はおいしいです。",
-          "ruby": "日本[にほん]の米[こめ]はおいしいです。",
-          "fr": "Le riz japonais est délicieux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.udon",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "うどん",
-      "fr": "udon (gros nouilles de blé)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昼ご飯にうどんを食べます。",
-          "ruby": "昼[ひる]ご飯[はん]にうどんを食[た]べます。",
-          "fr": "Au déjeuner, je mange des udon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.soba",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "そば",
-      "fr": "soba (nouilles de sarrasin)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "そばを食べに行きましょう。",
-          "ruby": "そばを食[た]べに行[い]きましょう。",
-          "fr": "Allons manger des soba."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.raamen",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "ラーメン",
-      "fr": "ramen",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ラーメンが大好きです。",
-          "ruby": "ラーメンが大好[だいす]きです。",
-          "fr": "J'adore les ramen."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.sushi",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "寿司",
-      "ruby": "寿司[すし]",
-      "fr": "sushi",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "寿司は好きですか。",
-          "ruby": "寿司[すし]は好[す]きですか。",
-          "fr": "Aimez-vous les sushis ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.karee",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "カレー",
-      "fr": "curry",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今日の晩ご飯はカレーです。",
-          "ruby": "今日[きょう]の晩[ばん]ご飯[はん]はカレーです。",
-          "fr": "Ce soir, on mange du curry."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.sarada",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "サラダ",
-      "fr": "salade",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "サラダをお願いします。",
-          "ruby": "サラダをお願[ねが]いします。",
-          "fr": "Une salade, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.suupu",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "スープ",
-      "fr": "soupe",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "熱いスープを飲みます。",
-          "ruby": "熱[あつ]いスープを飲[の]みます。",
-          "fr": "Je prends une soupe chaude."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.misoshiru",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "味噌汁",
-      "ruby": "味噌汁[みそしる]",
-      "fr": "soupe miso",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "朝ご飯に味噌汁を飲みます。",
-          "ruby": "朝[あさ]ご飯[はん]に味噌汁[みそしる]を飲[の]みます。",
-          "fr": "Au petit-déjeuner, je prends une soupe miso."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.keeki",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "ケーキ",
-      "fr": "gâteau",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ケーキを二つ買いました。",
-          "ruby": "ケーキを二[ふた]つ買[か]いました。",
-          "fr": "J'ai acheté deux gâteaux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.chokoreeto",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "チョコレート",
-      "fr": "chocolat",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "チョコレートは甘いです。",
-          "ruby": "チョコレートは甘[あま]いです。",
-          "fr": "Le chocolat est sucré."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.chiizu",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "チーズ",
-      "fr": "fromage",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "フランスのチーズが好きです。",
-          "ruby": "フランスのチーズが好[す]きです。",
-          "fr": "J'aime le fromage français."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.shio",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "塩",
-      "ruby": "塩[しお]",
-      "fr": "sel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "塩をください。",
-          "ruby": "塩[しお]をください。",
-          "fr": "Du sel, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.satou",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "砂糖",
-      "ruby": "砂糖[さとう]",
-      "fr": "sucre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "砂糖は好きではありません。",
-          "ruby": "砂糖[さとう]は好[す]きではありません。",
-          "fr": "Je n'aime pas le sucre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.asagohan",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "朝ご飯",
-      "ruby": "朝[あさ]ご飯[はん]",
-      "fr": "petit-déjeuner",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "朝ご飯は七時です。",
-          "ruby": "朝[あさ]ご飯[はん]は七時[しちじ]です。",
-          "fr": "Le petit-déjeuner est à sept heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.hirugohan",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "昼ご飯",
-      "ruby": "昼[ひる]ご飯[はん]",
-      "fr": "déjeuner",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昼ご飯を食べましたか。",
-          "ruby": "昼[ひる]ご飯[はん]を食[た]べましたか。",
-          "fr": "Avez-vous déjeuné ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.bangohan",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "晩ご飯",
-      "ruby": "晩[ばん]ご飯[はん]",
-      "fr": "dîner",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "晩ご飯は何ですか。",
-          "ruby": "晩[ばん]ご飯[はん]は何[なん]ですか。",
-          "fr": "Qu'est-ce qu'il y a pour le dîner ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.bentou",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "弁当",
-      "ruby": "弁当[べんとう]",
-      "fr": "bento, panier-repas",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昼は弁当を食べます。",
-          "ruby": "昼[ひる]は弁当[べんとう]を食[た]べます。",
-          "fr": "À midi, je mange un bento."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.ryouri",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "料理",
-      "ruby": "料理[りょうり]",
-      "fr": "cuisine, plat (cuisiner, verbe composé avec « faire »)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本の料理はおいしいです。",
-          "ruby": "日本[にほん]の料理[りょうり]はおいしいです。",
-          "fr": "La cuisine japonaise est délicieuse."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.tabemono",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "食べ物",
-      "ruby": "食[た]べ物[もの]",
-      "fr": "nourriture",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "好きな食べ物は何ですか。",
-          "ruby": "好[す]きな食[た]べ物[もの]は何[なん]ですか。",
-          "fr": "Quelle est votre nourriture préférée ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.taberu",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "食べる",
-      "ruby": "食[た]べる",
-      "fr": "manger",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "毎日ご飯を食べます。",
-          "ruby": "毎日[まいにち]ご飯[はん]を食[た]べます。",
-          "fr": "Je mange du riz tous les jours."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.oishii",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "おいしい",
-      "fr": "délicieux, bon",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この料理はとてもおいしいです。",
-          "ruby": "この料理[りょうり]はとてもおいしいです。",
-          "fr": "Ce plat est très bon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.amai",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "甘い",
-      "ruby": "甘[あま]い",
-      "fr": "sucré",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この果物は甘いです。",
-          "ruby": "この果物[くだもの]は甘[あま]いです。",
-          "fr": "Ce fruit est sucré."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nourriture.karai",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "辛い",
-      "ruby": "辛[から]い",
-      "fr": "épicé, piquant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "このカレーは辛いです。",
-          "ruby": "このカレーは辛[から]いです。",
-          "fr": "Ce curry est épicé."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.nourriture.onakagasukimashita",
-      "level": "A1",
-      "tags": [
-        "theme:nourriture"
-      ],
-      "text": "お腹がすきました",
-      "ruby": "お腹[なか]がすきました",
-      "fr": "j'ai faim",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "お腹がすきました。何か食べましょう。",
-          "ruby": "お腹[なか]がすきました。何[なに]か食[た]べましょう。",
-          "fr": "J'ai faim. Mangeons quelque chose."
-        }
-      ]
-    }
+  "level": "A1",
+  "tags": [
+   "theme:nourriture"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 40 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.gohan",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "ご飯",
+   "ruby": "ご飯[はん]",
+   "fr": "riz cuit ; repas",
+   "en": "cooked rice; meal",
+   "es": "arroz cocido; comida",
+   "de": "gekochter Reis; Mahlzeit",
+   "it": "riso cotto; pasto",
+   "ru": "варёный рис; еда, трапеза",
+   "pl": "gotowany ryż; posiłek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ご飯を食べます。",
+     "ruby": "ご飯[はん]を食[た]べます。",
+     "fr": "Je mange du riz.",
+     "en": "I eat rice.",
+     "es": "Como arroz.",
+     "de": "Ich esse Reis.",
+     "it": "Mangio il riso.",
+     "ru": "Я ем рис.",
+     "pl": "Jem ryż."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.pan",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "パン",
+   "fr": "pain",
+   "en": "bread",
+   "es": "pan",
+   "de": "Brot",
+   "it": "pane",
+   "ru": "хлеб",
+   "pl": "chleb",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "朝はパンを食べます。",
+     "ruby": "朝[あさ]はパンを食[た]べます。",
+     "fr": "Le matin, je mange du pain.",
+     "en": "In the morning, I eat bread.",
+     "es": "Por la mañana como pan.",
+     "de": "Morgens esse ich Brot.",
+     "it": "La mattina mangio il pane.",
+     "ru": "Утром я ем хлеб.",
+     "pl": "Rano jem chleb."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.niku",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "肉",
+   "ruby": "肉[にく]",
+   "fr": "viande",
+   "en": "meat",
+   "es": "carne",
+   "de": "Fleisch",
+   "it": "carne",
+   "ru": "мясо",
+   "pl": "mięso",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私は肉が好きです。",
+     "ruby": "私[わたし]は肉[にく]が好[す]きです。",
+     "fr": "J'aime la viande.",
+     "en": "I like meat.",
+     "es": "Me gusta la carne.",
+     "de": "Ich mag Fleisch.",
+     "it": "Mi piace la carne.",
+     "ru": "Я люблю мясо.",
+     "pl": "Lubię mięso."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.sakana",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "魚",
+   "ruby": "魚[さかな]",
+   "fr": "poisson",
+   "en": "fish",
+   "es": "pescado",
+   "de": "Fisch",
+   "it": "pesce",
+   "ru": "рыба",
+   "pl": "ryba",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本では魚をよく食べます。",
+     "ruby": "日本[にほん]では魚[さかな]をよく食[た]べます。",
+     "fr": "Au Japon, on mange souvent du poisson.",
+     "en": "In Japan, people often eat fish.",
+     "es": "En Japón se come pescado a menudo.",
+     "de": "In Japan isst man oft Fisch.",
+     "it": "In Giappone si mangia spesso il pesce.",
+     "ru": "В Японии часто едят рыбу.",
+     "pl": "W Japonii często je się ryby."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.yasai",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "野菜",
+   "ruby": "野菜[やさい]",
+   "fr": "légumes",
+   "en": "vegetables",
+   "es": "verduras",
+   "de": "Gemüse",
+   "it": "verdura",
+   "ru": "овощи",
+   "pl": "warzywa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "毎日野菜を食べます。",
+     "ruby": "毎日[まいにち]野菜[やさい]を食[た]べます。",
+     "fr": "Je mange des légumes tous les jours.",
+     "en": "I eat vegetables every day.",
+     "es": "Como verduras todos los días.",
+     "de": "Ich esse jeden Tag Gemüse.",
+     "it": "Mangio verdura ogni giorno.",
+     "ru": "Я ем овощи каждый день.",
+     "pl": "Codziennie jem warzywa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.kudamono",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "果物",
+   "ruby": "果物[くだもの]",
+   "fr": "fruits",
+   "en": "fruit",
+   "es": "fruta",
+   "de": "Obst",
+   "it": "frutta",
+   "ru": "фрукты",
+   "pl": "owoce",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "果物は何が好きですか。",
+     "ruby": "果物[くだもの]は何[なに]が好[す]きですか。",
+     "fr": "Quels fruits aimez-vous ?",
+     "en": "What fruit do you like?",
+     "es": "¿Qué fruta le gusta?",
+     "de": "Welches Obst mögen Sie?",
+     "it": "Che frutta le piace?",
+     "ru": "Какие фрукты вы любите?",
+     "pl": "Jakie owoce lubisz?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.tamago",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "卵",
+   "ruby": "卵[たまご]",
+   "fr": "œuf",
+   "en": "egg",
+   "es": "huevo",
+   "de": "Ei",
+   "it": "uovo",
+   "ru": "яйцо",
+   "pl": "jajko",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "朝ご飯に卵を食べます。",
+     "ruby": "朝[あさ]ご飯[はん]に卵[たまご]を食[た]べます。",
+     "fr": "Au petit-déjeuner, je mange un œuf.",
+     "en": "For breakfast, I eat an egg.",
+     "es": "En el desayuno como un huevo.",
+     "de": "Zum Frühstück esse ich ein Ei.",
+     "it": "A colazione mangio un uovo.",
+     "ru": "На завтрак я ем яйцо.",
+     "pl": "Na śniadanie jem jajko."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.gyuuniku",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "牛肉",
+   "ruby": "牛肉[ぎゅうにく]",
+   "fr": "bœuf",
+   "en": "beef",
+   "es": "carne de vaca",
+   "de": "Rindfleisch",
+   "it": "manzo",
+   "ru": "говядина",
+   "pl": "wołowina",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "牛肉は高いです。",
+     "ruby": "牛肉[ぎゅうにく]は高[たか]いです。",
+     "fr": "Le bœuf est cher.",
+     "en": "Beef is expensive.",
+     "es": "La carne de vaca es cara.",
+     "de": "Rindfleisch ist teuer.",
+     "it": "Il manzo è caro.",
+     "ru": "Говядина дорогая.",
+     "pl": "Wołowina jest droga."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.toriniku",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "鶏肉",
+   "ruby": "鶏肉[とりにく]",
+   "fr": "poulet (viande)",
+   "en": "chicken (meat)",
+   "es": "pollo (carne)",
+   "de": "Hühnerfleisch",
+   "it": "pollo (carne)",
+   "ru": "курица (мясо)",
+   "pl": "kurczak (mięso)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "鶏肉は安いです。",
+     "ruby": "鶏肉[とりにく]は安[やす]いです。",
+     "fr": "Le poulet est bon marché.",
+     "en": "Chicken is cheap.",
+     "es": "El pollo es barato.",
+     "de": "Hühnerfleisch ist billig.",
+     "it": "Il pollo costa poco.",
+     "ru": "Курица недорогая.",
+     "pl": "Kurczak jest tani."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.ringo",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "りんご",
+   "fr": "pomme",
+   "en": "apple",
+   "es": "manzana",
+   "de": "Apfel",
+   "it": "mela",
+   "ru": "яблоко",
+   "pl": "jabłko",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "りんごを一個食べます。",
+     "ruby": "りんごを一個[いっこ]食[た]べます。",
+     "fr": "Je mange une pomme.",
+     "en": "I eat one apple.",
+     "es": "Como una manzana.",
+     "de": "Ich esse einen Apfel.",
+     "it": "Mangio una mela.",
+     "ru": "Я ем одно яблоко.",
+     "pl": "Jem jedno jabłko."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.banana",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "バナナ",
+   "fr": "banane",
+   "en": "banana",
+   "es": "plátano",
+   "de": "Banane",
+   "it": "banana",
+   "ru": "банан",
+   "pl": "banan",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "バナナは朝によく食べます。",
+     "ruby": "バナナは朝[あさ]によく食[た]べます。",
+     "fr": "Je mange souvent des bananes le matin.",
+     "en": "I often eat bananas in the morning.",
+     "es": "Por la mañana como plátanos a menudo.",
+     "de": "Bananen esse ich oft morgens.",
+     "it": "La mattina mangio spesso le banane.",
+     "ru": "Я часто ем бананы по утрам.",
+     "pl": "Rano często jem banany."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.mikan",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "みかん",
+   "fr": "mandarine",
+   "en": "mandarin orange",
+   "es": "mandarina",
+   "de": "Mandarine",
+   "it": "mandarino",
+   "ru": "мандарин",
+   "pl": "mandarynka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "冬はみかんを食べます。",
+     "ruby": "冬[ふゆ]はみかんを食[た]べます。",
+     "fr": "En hiver, je mange des mandarines.",
+     "en": "In winter, I eat mandarin oranges.",
+     "es": "En invierno como mandarinas.",
+     "de": "Im Winter esse ich Mandarinen.",
+     "it": "In inverno mangio i mandarini.",
+     "ru": "Зимой я ем мандарины.",
+     "pl": "Zimą jem mandarynki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.ichigo",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "いちご",
+   "fr": "fraise",
+   "en": "strawberry",
+   "es": "fresa",
+   "de": "Erdbeere",
+   "it": "fragola",
+   "ru": "клубника",
+   "pl": "truskawka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "いちごが好きです。",
+     "ruby": "いちごが好[す]きです。",
+     "fr": "J'aime les fraises.",
+     "en": "I like strawberries.",
+     "es": "Me gustan las fresas.",
+     "de": "Ich mag Erdbeeren.",
+     "it": "Mi piacciono le fragole.",
+     "ru": "Я люблю клубнику.",
+     "pl": "Lubię truskawki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.tomato",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "トマト",
+   "fr": "tomate",
+   "en": "tomato",
+   "es": "tomate",
+   "de": "Tomate",
+   "it": "pomodoro",
+   "ru": "помидор",
+   "pl": "pomidor",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "トマトのサラダを作ります。",
+     "ruby": "トマトのサラダを作[つく]ります。",
+     "fr": "Je prépare une salade de tomates.",
+     "en": "I make a tomato salad.",
+     "es": "Preparo una ensalada de tomate.",
+     "de": "Ich mache einen Tomatensalat.",
+     "it": "Preparo un'insalata di pomodori.",
+     "ru": "Я готовлю салат из помидоров.",
+     "pl": "Przygotowuję sałatkę z pomidorów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.jagaimo",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "じゃがいも",
+   "fr": "pomme de terre",
+   "en": "potato",
+   "es": "patata",
+   "de": "Kartoffel",
+   "it": "patata",
+   "ru": "картофель",
+   "pl": "ziemniak",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "じゃがいもを買いました。",
+     "ruby": "じゃがいもを買[か]いました。",
+     "fr": "J'ai acheté des pommes de terre.",
+     "en": "I bought potatoes.",
+     "es": "Compré patatas.",
+     "de": "Ich habe Kartoffeln gekauft.",
+     "it": "Ho comprato delle patate.",
+     "ru": "Я купил картофель.",
+     "pl": "Kupiłem ziemniaki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.kome",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "米",
+   "ruby": "米[こめ]",
+   "fr": "riz (cru, grain)",
+   "en": "rice (uncooked, grains)",
+   "es": "arroz (crudo, grano)",
+   "de": "Reis (roh, Korn)",
+   "it": "riso (crudo, chicchi)",
+   "ru": "рис (сырой, зерно)",
+   "pl": "ryż (surowy, ziarno)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本の米はおいしいです。",
+     "ruby": "日本[にほん]の米[こめ]はおいしいです。",
+     "fr": "Le riz japonais est délicieux.",
+     "en": "Japanese rice is delicious.",
+     "es": "El arroz japonés es delicioso.",
+     "de": "Japanischer Reis ist köstlich.",
+     "it": "Il riso giapponese è delizioso.",
+     "ru": "Японский рис очень вкусный.",
+     "pl": "Japoński ryż jest pyszny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.udon",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "うどん",
+   "fr": "udon (gros nouilles de blé)",
+   "en": "udon (thick wheat noodles)",
+   "es": "udon (fideos gruesos de trigo)",
+   "de": "Udon (dicke Weizennudeln)",
+   "it": "udon (spessi spaghetti di grano)",
+   "ru": "удон (толстая пшеничная лапша)",
+   "pl": "udon (grube kluski pszenne)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昼ご飯にうどんを食べます。",
+     "ruby": "昼[ひる]ご飯[はん]にうどんを食[た]べます。",
+     "fr": "Au déjeuner, je mange des udon.",
+     "en": "For lunch, I eat udon.",
+     "es": "En el almuerzo como udon.",
+     "de": "Zum Mittagessen esse ich Udon.",
+     "it": "A pranzo mangio gli udon.",
+     "ru": "На обед я ем удон.",
+     "pl": "Na obiad jem udon."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.soba",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "そば",
+   "fr": "soba (nouilles de sarrasin)",
+   "en": "soba (buckwheat noodles)",
+   "es": "soba (fideos de trigo sarraceno)",
+   "de": "Soba (Buchweizennudeln)",
+   "it": "soba (spaghetti di grano saraceno)",
+   "ru": "соба (гречневая лапша)",
+   "pl": "soba (kluski gryczane)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "そばを食べに行きましょう。",
+     "ruby": "そばを食[た]べに行[い]きましょう。",
+     "fr": "Allons manger des soba.",
+     "en": "Let's go eat soba.",
+     "es": "Vamos a comer soba.",
+     "de": "Gehen wir Soba essen.",
+     "it": "Andiamo a mangiare i soba.",
+     "ru": "Давайте сходим поесть собу.",
+     "pl": "Chodźmy zjeść soba."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.raamen",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "ラーメン",
+   "fr": "ramen",
+   "en": "ramen",
+   "es": "ramen",
+   "de": "Ramen",
+   "it": "ramen",
+   "ru": "рамэн",
+   "pl": "ramen",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ラーメンが大好きです。",
+     "ruby": "ラーメンが大好[だいす]きです。",
+     "fr": "J'adore les ramen.",
+     "en": "I love ramen.",
+     "es": "Me encanta el ramen.",
+     "de": "Ich liebe Ramen.",
+     "it": "Adoro i ramen.",
+     "ru": "Я обожаю рамэн.",
+     "pl": "Uwielbiam ramen."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.sushi",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "寿司",
+   "ruby": "寿司[すし]",
+   "fr": "sushi",
+   "en": "sushi",
+   "es": "sushi",
+   "de": "Sushi",
+   "it": "sushi",
+   "ru": "суши",
+   "pl": "sushi",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "寿司は好きですか。",
+     "ruby": "寿司[すし]は好[す]きですか。",
+     "fr": "Aimez-vous les sushis ?",
+     "en": "Do you like sushi?",
+     "es": "¿Le gusta el sushi?",
+     "de": "Mögen Sie Sushi?",
+     "it": "Le piace il sushi?",
+     "ru": "Вы любите суши?",
+     "pl": "Lubisz sushi?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.karee",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "カレー",
+   "fr": "curry",
+   "en": "curry",
+   "es": "curry",
+   "de": "Curry",
+   "it": "curry",
+   "ru": "карри",
+   "pl": "curry",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今日の晩ご飯はカレーです。",
+     "ruby": "今日[きょう]の晩[ばん]ご飯[はん]はカレーです。",
+     "fr": "Ce soir, on mange du curry.",
+     "en": "Tonight, we're having curry.",
+     "es": "Esta noche cenamos curry.",
+     "de": "Heute Abend gibt es Curry.",
+     "it": "Stasera si mangia il curry.",
+     "ru": "Сегодня на ужин карри.",
+     "pl": "Dziś na kolację jest curry."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.sarada",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "サラダ",
+   "fr": "salade",
+   "en": "salad",
+   "es": "ensalada",
+   "de": "Salat",
+   "it": "insalata",
+   "ru": "салат",
+   "pl": "sałatka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "サラダをお願いします。",
+     "ruby": "サラダをお願[ねが]いします。",
+     "fr": "Une salade, s'il vous plaît.",
+     "en": "A salad, please.",
+     "es": "Una ensalada, por favor.",
+     "de": "Einen Salat, bitte.",
+     "it": "Un'insalata, per favore.",
+     "ru": "Салат, пожалуйста.",
+     "pl": "Poproszę sałatkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.suupu",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "スープ",
+   "fr": "soupe",
+   "en": "soup",
+   "es": "sopa",
+   "de": "Suppe",
+   "it": "zuppa",
+   "ru": "суп",
+   "pl": "zupa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "熱いスープを飲みます。",
+     "ruby": "熱[あつ]いスープを飲[の]みます。",
+     "fr": "Je prends une soupe chaude.",
+     "en": "I have a bowl of hot soup.",
+     "es": "Tomo una sopa caliente.",
+     "de": "Ich esse eine heiße Suppe.",
+     "it": "Prendo una zuppa calda.",
+     "ru": "Я ем горячий суп.",
+     "pl": "Jem gorącą zupę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.misoshiru",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "味噌汁",
+   "ruby": "味噌汁[みそしる]",
+   "fr": "soupe miso",
+   "en": "miso soup",
+   "es": "sopa de miso",
+   "de": "Miso-Suppe",
+   "it": "zuppa di miso",
+   "ru": "мисо-суп",
+   "pl": "zupa miso",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "朝ご飯に味噌汁を飲みます。",
+     "ruby": "朝[あさ]ご飯[はん]に味噌汁[みそしる]を飲[の]みます。",
+     "fr": "Au petit-déjeuner, je prends une soupe miso.",
+     "en": "For breakfast, I have miso soup.",
+     "es": "En el desayuno tomo sopa de miso.",
+     "de": "Zum Frühstück trinke ich Miso-Suppe.",
+     "it": "A colazione prendo una zuppa di miso.",
+     "ru": "На завтрак я ем мисо-суп.",
+     "pl": "Na śniadanie jem zupę miso."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.keeki",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "ケーキ",
+   "fr": "gâteau",
+   "en": "cake",
+   "es": "pastel",
+   "de": "Kuchen",
+   "it": "torta",
+   "ru": "торт",
+   "pl": "ciasto",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ケーキを二つ買いました。",
+     "ruby": "ケーキを二[ふた]つ買[か]いました。",
+     "fr": "J'ai acheté deux gâteaux.",
+     "en": "I bought two cakes.",
+     "es": "Compré dos pasteles.",
+     "de": "Ich habe zwei Kuchen gekauft.",
+     "it": "Ho comprato due torte.",
+     "ru": "Я купил два торта.",
+     "pl": "Kupiłem dwa ciastka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.chokoreeto",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "チョコレート",
+   "fr": "chocolat",
+   "en": "chocolate",
+   "es": "chocolate",
+   "de": "Schokolade",
+   "it": "cioccolato",
+   "ru": "шоколад",
+   "pl": "czekolada",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "チョコレートは甘いです。",
+     "ruby": "チョコレートは甘[あま]いです。",
+     "fr": "Le chocolat est sucré.",
+     "en": "Chocolate is sweet.",
+     "es": "El chocolate es dulce.",
+     "de": "Schokolade ist süß.",
+     "it": "Il cioccolato è dolce.",
+     "ru": "Шоколад сладкий.",
+     "pl": "Czekolada jest słodka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.chiizu",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "チーズ",
+   "fr": "fromage",
+   "en": "cheese",
+   "es": "queso",
+   "de": "Käse",
+   "it": "formaggio",
+   "ru": "сыр",
+   "pl": "ser",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "フランスのチーズが好きです。",
+     "ruby": "フランスのチーズが好[す]きです。",
+     "fr": "J'aime le fromage français.",
+     "en": "I like French cheese.",
+     "es": "Me gusta el queso francés.",
+     "de": "Ich mag französischen Käse.",
+     "it": "Mi piace il formaggio francese.",
+     "ru": "Я люблю французский сыр.",
+     "pl": "Lubię francuski ser."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.shio",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "塩",
+   "ruby": "塩[しお]",
+   "fr": "sel",
+   "en": "salt",
+   "es": "sal",
+   "de": "Salz",
+   "it": "sale",
+   "ru": "соль",
+   "pl": "sól",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "塩をください。",
+     "ruby": "塩[しお]をください。",
+     "fr": "Du sel, s'il vous plaît.",
+     "en": "Salt, please.",
+     "es": "Sal, por favor.",
+     "de": "Salz, bitte.",
+     "it": "Del sale, per favore.",
+     "ru": "Соль, пожалуйста.",
+     "pl": "Poproszę sól."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.satou",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "砂糖",
+   "ruby": "砂糖[さとう]",
+   "fr": "sucre",
+   "en": "sugar",
+   "es": "azúcar",
+   "de": "Zucker",
+   "it": "zucchero",
+   "ru": "сахар",
+   "pl": "cukier",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "砂糖は好きではありません。",
+     "ruby": "砂糖[さとう]は好[す]きではありません。",
+     "fr": "Je n'aime pas le sucre.",
+     "en": "I don't like sugar.",
+     "es": "No me gusta el azúcar.",
+     "de": "Ich mag keinen Zucker.",
+     "it": "Non mi piace lo zucchero.",
+     "ru": "Я не люблю сахар.",
+     "pl": "Nie lubię cukru."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.asagohan",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "朝ご飯",
+   "ruby": "朝[あさ]ご飯[はん]",
+   "fr": "petit-déjeuner",
+   "en": "breakfast",
+   "es": "desayuno",
+   "de": "Frühstück",
+   "it": "colazione",
+   "ru": "завтрак",
+   "pl": "śniadanie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "朝ご飯は七時です。",
+     "ruby": "朝[あさ]ご飯[はん]は七時[しちじ]です。",
+     "fr": "Le petit-déjeuner est à sept heures.",
+     "en": "Breakfast is at seven o'clock.",
+     "es": "El desayuno es a las siete.",
+     "de": "Das Frühstück ist um sieben Uhr.",
+     "it": "La colazione è alle sette.",
+     "ru": "Завтрак в семь часов.",
+     "pl": "Śniadanie jest o siódmej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.hirugohan",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "昼ご飯",
+   "ruby": "昼[ひる]ご飯[はん]",
+   "fr": "déjeuner",
+   "en": "lunch",
+   "es": "almuerzo",
+   "de": "Mittagessen",
+   "it": "pranzo",
+   "ru": "обед",
+   "pl": "obiad",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昼ご飯を食べましたか。",
+     "ruby": "昼[ひる]ご飯[はん]を食[た]べましたか。",
+     "fr": "Avez-vous déjeuné ?",
+     "en": "Have you had lunch?",
+     "es": "¿Ha almorzado?",
+     "de": "Haben Sie zu Mittag gegessen?",
+     "it": "Ha pranzato?",
+     "ru": "Вы пообедали?",
+     "pl": "Zjadłeś już obiad?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.bangohan",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "晩ご飯",
+   "ruby": "晩[ばん]ご飯[はん]",
+   "fr": "dîner",
+   "en": "dinner",
+   "es": "cena",
+   "de": "Abendessen",
+   "it": "cena",
+   "ru": "ужин",
+   "pl": "kolacja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "晩ご飯は何ですか。",
+     "ruby": "晩[ばん]ご飯[はん]は何[なん]ですか。",
+     "fr": "Qu'est-ce qu'il y a pour le dîner ?",
+     "en": "What's for dinner?",
+     "es": "¿Qué hay para cenar?",
+     "de": "Was gibt es zum Abendessen?",
+     "it": "Che c'è per cena?",
+     "ru": "Что на ужин?",
+     "pl": "Co jest na kolację?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.bentou",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "弁当",
+   "ruby": "弁当[べんとう]",
+   "fr": "bento, panier-repas",
+   "en": "bento, boxed meal",
+   "es": "bento, fiambrera",
+   "de": "Bento, Lunchbox",
+   "it": "bento, cestino del pranzo",
+   "ru": "бэнто, коробка с обедом",
+   "pl": "bento, pudełko z jedzeniem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昼は弁当を食べます。",
+     "ruby": "昼[ひる]は弁当[べんとう]を食[た]べます。",
+     "fr": "À midi, je mange un bento.",
+     "en": "At noon, I eat a bento.",
+     "es": "Al mediodía como un bento.",
+     "de": "Mittags esse ich ein Bento.",
+     "it": "A mezzogiorno mangio un bento.",
+     "ru": "В обед я ем бэнто.",
+     "pl": "W południe jem bento."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.ryouri",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "料理",
+   "ruby": "料理[りょうり]",
+   "fr": "cuisine, plat (cuisiner, verbe composé avec « faire »)",
+   "en": "cooking, dish (to cook, compound verb with “to do”)",
+   "es": "cocina, plato (cocinar, verbo compuesto con «hacer»)",
+   "de": "Küche, Gericht (kochen, zusammengesetztes Verb mit „machen“)",
+   "it": "cucina, piatto (cucinare, verbo composto con «fare»)",
+   "ru": "кухня, блюдо (готовить; составной глагол со «делать»)",
+   "pl": "kuchnia, danie (gotować, czasownik złożony z „robić”)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本の料理はおいしいです。",
+     "ruby": "日本[にほん]の料理[りょうり]はおいしいです。",
+     "fr": "La cuisine japonaise est délicieuse.",
+     "en": "Japanese cuisine is delicious.",
+     "es": "La cocina japonesa es deliciosa.",
+     "de": "Die japanische Küche ist köstlich.",
+     "it": "La cucina giapponese è deliziosa.",
+     "ru": "Японская кухня очень вкусная.",
+     "pl": "Kuchnia japońska jest pyszna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.tabemono",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "食べ物",
+   "ruby": "食[た]べ物[もの]",
+   "fr": "nourriture",
+   "en": "food",
+   "es": "comida",
+   "de": "Essen, Speise",
+   "it": "cibo",
+   "ru": "еда, пища",
+   "pl": "jedzenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "好きな食べ物は何ですか。",
+     "ruby": "好[す]きな食[た]べ物[もの]は何[なん]ですか。",
+     "fr": "Quelle est votre nourriture préférée ?",
+     "en": "What is your favorite food?",
+     "es": "¿Cuál es su comida favorita?",
+     "de": "Was ist Ihr Lieblingsessen?",
+     "it": "Qual è il suo cibo preferito?",
+     "ru": "Какая ваша любимая еда?",
+     "pl": "Jakie jest twoje ulubione jedzenie?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.taberu",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "食べる",
+   "ruby": "食[た]べる",
+   "fr": "manger",
+   "en": "to eat",
+   "es": "comer",
+   "de": "essen",
+   "it": "mangiare",
+   "ru": "есть, кушать",
+   "pl": "jeść",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "毎日ご飯を食べます。",
+     "ruby": "毎日[まいにち]ご飯[はん]を食[た]べます。",
+     "fr": "Je mange du riz tous les jours.",
+     "en": "I eat rice every day.",
+     "es": "Como arroz todos los días.",
+     "de": "Ich esse jeden Tag Reis.",
+     "it": "Mangio il riso ogni giorno.",
+     "ru": "Я ем рис каждый день.",
+     "pl": "Codziennie jem ryż."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.oishii",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "おいしい",
+   "fr": "délicieux, bon",
+   "en": "delicious, tasty",
+   "es": "delicioso, rico",
+   "de": "köstlich, lecker",
+   "it": "delizioso, buono",
+   "ru": "вкусный",
+   "pl": "pyszny, dobry",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この料理はとてもおいしいです。",
+     "ruby": "この料理[りょうり]はとてもおいしいです。",
+     "fr": "Ce plat est très bon.",
+     "en": "This dish is very good.",
+     "es": "Este plato está muy rico.",
+     "de": "Dieses Gericht ist sehr lecker.",
+     "it": "Questo piatto è molto buono.",
+     "ru": "Это блюдо очень вкусное.",
+     "pl": "To danie jest bardzo smaczne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.amai",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "甘い",
+   "ruby": "甘[あま]い",
+   "fr": "sucré",
+   "en": "sweet",
+   "es": "dulce",
+   "de": "süß",
+   "it": "dolce",
+   "ru": "сладкий",
+   "pl": "słodki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この果物は甘いです。",
+     "ruby": "この果物[くだもの]は甘[あま]いです。",
+     "fr": "Ce fruit est sucré.",
+     "en": "This fruit is sweet.",
+     "es": "Esta fruta es dulce.",
+     "de": "Dieses Obst ist süß.",
+     "it": "Questa frutta è dolce.",
+     "ru": "Этот фрукт сладкий.",
+     "pl": "Ten owoc jest słodki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nourriture.karai",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "辛い",
+   "ruby": "辛[から]い",
+   "fr": "épicé, piquant",
+   "en": "spicy, hot",
+   "es": "picante",
+   "de": "scharf, pikant",
+   "it": "piccante",
+   "ru": "острый, пикантный",
+   "pl": "ostry, pikantny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "このカレーは辛いです。",
+     "ruby": "このカレーは辛[から]いです。",
+     "fr": "Ce curry est épicé.",
+     "en": "This curry is spicy.",
+     "es": "Este curry es picante.",
+     "de": "Dieses Curry ist scharf.",
+     "it": "Questo curry è piccante.",
+     "ru": "Это карри острое.",
+     "pl": "To curry jest ostre."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.nourriture.onakagasukimashita",
+   "level": "A1",
+   "tags": [
+    "theme:nourriture"
+   ],
+   "text": "お腹がすきました",
+   "ruby": "お腹[なか]がすきました",
+   "fr": "j'ai faim",
+   "en": "I'm hungry",
+   "es": "tengo hambre",
+   "de": "ich habe Hunger",
+   "it": "ho fame",
+   "ru": "я проголодался",
+   "pl": "jestem głodny",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "お腹がすきました。何か食べましょう。",
+     "ruby": "お腹[なか]がすきました。何[なに]か食[た]べましょう。",
+     "fr": "J'ai faim. Mangeons quelque chose.",
+     "en": "I'm hungry. Let's eat something.",
+     "es": "Tengo hambre. Comamos algo.",
+     "de": "Ich habe Hunger. Lass uns etwas essen.",
+     "it": "Ho fame. Mangiamo qualcosa.",
+     "ru": "Я проголодался. Давайте что-нибудь поедим.",
+     "pl": "Jestem głodny. Zjedzmy coś."
+    }
+   ]
+  }
+ ]
 }

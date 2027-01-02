@@ -1,882 +1,1350 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b1.technologie-et-informatique",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Technologie et informatique",
-      "en": "Technology and computing"
-    },
-    "level": "B1",
-    "tags": [
-      "theme:technologie-et-informatique"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 39 entrées B1 (japonais standard). B1 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b1.technologie-et-informatique",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Technologie et informatique",
+   "en": "Technology and computing"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.gijutsu",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "技術",
-      "ruby": "技術[ぎじゅつ]",
-      "fr": "technique, technologie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本の技術は世界で高く評価されています。",
-          "ruby": "日本[にほん]の技術[ぎじゅつ]は世界[せかい]で高[たか]く評価[ひょうか]されています。",
-          "fr": "La technologie japonaise est très appréciée dans le monde."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.kaihatsusuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "開発する",
-      "ruby": "開発[かいはつ]する",
-      "fr": "développer (un produit)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "会社は新しいアプリを開発しています。",
-          "ruby": "会社[かいしゃ]は新[あたら]しいアプリを開発[かいはつ]しています。",
-          "fr": "L'entreprise développe une nouvelle application."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.jinkouchinou",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "人工知能",
-      "ruby": "人工知能[じんこうちのう]",
-      "fr": "intelligence artificielle",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "人工知能の進歩で、仕事が変わるかもしれません。",
-          "ruby": "人工知能[じんこうちのう]の進歩[しんぽ]で、仕事[しごと]が変[か]わるかもしれません。",
-          "fr": "Avec les progrès de l'intelligence artificielle, le travail va peut-être changer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.kikai",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "機械",
-      "ruby": "機械[きかい]",
-      "fr": "machine",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この機械の使い方を教えてください。",
-          "ruby": "この機械[きかい]の使[つか]い方[かた]を教[おし]えてください。",
-          "fr": "Apprenez-moi à utiliser cette machine, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.souchi",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "装置",
-      "ruby": "装置[そうち]",
-      "fr": "dispositif, appareil",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この装置は自動で温度を調節します。",
-          "ruby": "この装置[そうち]は自動[じどう]で温度[おんど]を調節[ちょうせつ]します。",
-          "fr": "Ce dispositif règle la température automatiquement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.sousasuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "操作する",
-      "ruby": "操作[そうさ]する",
-      "fr": "manipuler, utiliser (un appareil)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "スマホは指で操作します。",
-          "ruby": "スマホは指[ゆび]で操作[そうさ]します。",
-          "fr": "On utilise un smartphone avec les doigts."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.setteisuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "設定する",
-      "ruby": "設定[せってい]する",
-      "fr": "configurer, régler",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "スマホの言語を日本語に設定しました。",
-          "ruby": "スマホの言語[げんご]を日本語[にほんご]に設定[せってい]しました。",
-          "fr": "J'ai réglé la langue du téléphone sur le japonais."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.koushinsuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "更新する",
-      "ruby": "更新[こうしん]する",
-      "fr": "mettre à jour, renouveler",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "パソコンのソフトを更新しないと、動かなくなります。",
-          "ruby": "パソコンのソフトを更新[こうしん]しないと、動[うご]かなくなります。",
-          "fr": "Si on ne met pas à jour le logiciel de l'ordinateur, il ne fonctionnera plus."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.hozonsuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "保存する",
-      "ruby": "保存[ほぞん]する",
-      "fr": "enregistrer, conserver",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ファイルを保存する前にパソコンが止まってしまいました。",
-          "ruby": "ファイルを保存[ほぞん]する前[まえ]にパソコンが止[と]まってしまいました。",
-          "fr": "L'ordinateur s'est arrêté avant que j'aie enregistré le fichier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.sakujosuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "削除する",
-      "ruby": "削除[さくじょ]する",
-      "fr": "supprimer, effacer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "間違えて大切な写真を削除してしまいました。",
-          "ruby": "間違[まちが]えて大切[たいせつ]な写真[しゃしん]を削除[さくじょ]してしまいました。",
-          "fr": "J'ai supprimé par erreur des photos importantes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.soushinsuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "送信する",
-      "ruby": "送信[そうしん]する",
-      "fr": "envoyer (message, données)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "メールを送信したあとで、間違いに気づきました。",
-          "ruby": "メールを送信[そうしん]したあとで、間違[まちが]いに気[き]づきました。",
-          "fr": "Après avoir envoyé le courriel, j'ai remarqué une erreur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.setsuzokusuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "接続する",
-      "ruby": "接続[せつぞく]する",
-      "fr": "connecter, se connecter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ホテルのインターネットに接続できません。",
-          "ruby": "ホテルのインターネットに接続[せつぞく]できません。",
-          "fr": "Je n'arrive pas à me connecter à Internet à l'hôtel."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.riyousuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "利用する",
-      "ruby": "利用[りよう]する",
-      "fr": "utiliser, profiter de (un service)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "このサービスは誰でも無料で利用できます。",
-          "ruby": "このサービスは誰[だれ]でも無料[むりょう]で利用[りよう]できます。",
-          "fr": "Tout le monde peut utiliser ce service gratuitement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.kojinjouhou",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "個人情報",
-      "ruby": "個人情報[こじんじょうほう]",
-      "fr": "données personnelles",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "個人情報は簡単に人に教えないほうがいいです。",
-          "ruby": "個人情報[こじんじょうほう]は簡単[かんたん]に人[ひと]に教[おし]えないほうがいいです。",
-          "fr": "Mieux vaut ne pas donner facilement ses données personnelles."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.moreru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "漏れる",
-      "ruby": "漏[も]れる",
-      "fr": "fuiter, s'échapper",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "会社の情報が外に漏れてしまいました。",
-          "ruby": "会社[かいしゃ]の情報[じょうほう]が外[そと]に漏[も]れてしまいました。",
-          "fr": "Des informations de l'entreprise ont fuité à l'extérieur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.fusei",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "不正",
-      "ruby": "不正[ふせい]",
-      "fr": "fraude, malversation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "不正アクセスがあったので、パスワードを変えました。",
-          "ruby": "不正[ふせい]アクセスがあったので、パスワードを変[か]えました。",
-          "fr": "Il y a eu un accès frauduleux, alors j'ai changé de mot de passe."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.uirusu",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "ウイルス",
-      "fr": "virus (informatique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "パソコンがウイルスに感染してしまいました。",
-          "ruby": "パソコンがウイルスに感染[かんせん]してしまいました。",
-          "fr": "Mon ordinateur a été infecté par un virus."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.sekyuriti",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "セキュリティ",
-      "fr": "sécurité (informatique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "セキュリティが弱いと、情報が盗まれる危険があります。",
-          "ruby": "セキュリティが弱[よわ]いと、情報[じょうほう]が盗[ぬす]まれる危険[きけん]があります。",
-          "fr": "Si la sécurité est faible, il y a un risque que des informations soient volées."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.bakkuappu",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "バックアップ",
-      "fr": "sauvegarde",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "大切なデータは、バックアップを取っておいたほうがいいですよ。",
-          "ruby": "大切[たいせつ]なデータは、バックアップを取[と]っておいたほうがいいですよ。",
-          "fr": "Vous devriez faire une sauvegarde des données importantes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.nettowaaku",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "ネットワーク",
-      "fr": "réseau",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "会社のネットワークに問題があって、メールが送れません。",
-          "ruby": "会社[かいしゃ]のネットワークに問題[もんだい]があって、メールが送[おく]れません。",
-          "fr": "Il y a un problème avec le réseau de l'entreprise et je ne peux pas envoyer de courriels."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.shisutemu",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "システム",
-      "fr": "système",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "新しいシステムは使い方がわかりにくいです。",
-          "ruby": "新[あたら]しいシステムは使[つか]い方[かた]がわかりにくいです。",
-          "fr": "Le fonctionnement du nouveau système est difficile à comprendre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.koshousuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "故障する",
-      "ruby": "故障[こしょう]する",
-      "fr": "tomber en panne",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "エアコンが故障したので、修理を頼みました。",
-          "ruby": "エアコンが故障[こしょう]したので、修理[しゅうり]を頼[たの]みました。",
-          "fr": "La climatisation est tombée en panne, alors j'ai demandé une réparation."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.saikidousuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "再起動する",
-      "ruby": "再起動[さいきどう]する",
-      "fr": "redémarrer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "動かなくなったときは、パソコンを再起動してみてください。",
-          "ruby": "動[うご]かなくなったときは、パソコンを再起動[さいきどう]してみてください。",
-          "fr": "Quand ça ne marche plus, essayez de redémarrer l'ordinateur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.youryou",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "容量",
-      "ruby": "容量[ようりょう]",
-      "fr": "capacité (mémoire)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "写真が多すぎて、スマホの容量がいっぱいです。",
-          "ruby": "写真[しゃしん]が多[おお]すぎて、スマホの容量[ようりょう]がいっぱいです。",
-          "fr": "J'ai trop de photos et la mémoire de mon téléphone est pleine."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.saishin",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "最新",
-      "ruby": "最新[さいしん]",
-      "fr": "le plus récent, dernier cri",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "最新のスマホは、カメラがとてもきれいです。",
-          "ruby": "最新[さいしん]のスマホは、カメラがとてもきれいです。",
-          "fr": "Les smartphones les plus récents ont un appareil photo magnifique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.fukyuusuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "普及する",
-      "ruby": "普及[ふきゅう]する",
-      "fr": "se répandre, se démocratiser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "キャッシュレス決済は、日本でも普及してきました。",
-          "ruby": "キャッシュレス決済[けっさい]は、日本[にほん]でも普及[ふきゅう]してきました。",
-          "fr": "Le paiement sans espèces s'est aussi répandu au Japon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.shinposuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "進歩する",
-      "ruby": "進歩[しんぽ]する",
-      "fr": "progresser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "技術が進歩して、生活が便利になりました。",
-          "ruby": "技術[ぎじゅつ]が進歩[しんぽ]して、生活[せいかつ]が便利[べんり]になりました。",
-          "fr": "La technologie a progressé et la vie est devenue plus pratique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.hatsumeisuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "発明する",
-      "ruby": "発明[はつめい]する",
-      "fr": "inventer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "電話を発明したのは誰ですか。",
-          "ruby": "電話[でんわ]を発明[はつめい]したのは誰[だれ]ですか。",
-          "fr": "Qui a inventé le téléphone ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.robotto",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "ロボット",
-      "fr": "robot",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ホテルで、ロボットが荷物を運んでくれました。",
-          "ruby": "ホテルで、ロボットが荷物[にもつ]を運[はこ]んでくれました。",
-          "fr": "À l'hôtel, un robot a porté mes bagages."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.tanmatsu",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "端末",
-      "ruby": "端末[たんまつ]",
-      "fr": "terminal, appareil",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この端末では、古いアプリは使えません。",
-          "ruby": "この端末[たんまつ]では、古[ふる]いアプリは使[つか]えません。",
-          "fr": "Sur cet appareil, les anciennes applications ne fonctionnent pas."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.musen",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "無線",
-      "ruby": "無線[むせん]",
-      "fr": "sans fil",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "無線のマウスに替えたら、机の上がすっきりしました。",
-          "ruby": "無線[むせん]のマウスに替[か]えたら、机[つくえ]の上[うえ]がすっきりしました。",
-          "fr": "Depuis que je suis passé à une souris sans fil, mon bureau est plus dégagé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.nyuuryokusuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "入力する",
-      "ruby": "入力[にゅうりょく]する",
-      "fr": "saisir (des données)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "名前と住所を入力してください。",
-          "ruby": "名前[なまえ]と住所[じゅうしょ]を入力[にゅうりょく]してください。",
-          "fr": "Veuillez saisir votre nom et votre adresse."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.insatsusuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "印刷する",
-      "ruby": "印刷[いんさつ]する",
-      "fr": "imprimer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "会議の資料を二十部印刷しました。",
-          "ruby": "会議[かいぎ]の資料[しりょう]を二十部[にじゅうぶ]印刷[いんさつ]しました。",
-          "fr": "J'ai imprimé vingt exemplaires des documents de la réunion."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.tenpusuru",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "添付する",
-      "ruby": "添付[てんぷ]する",
-      "fr": "joindre (pièce jointe)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "メールに、写真を添付して送りました。",
-          "ruby": "メールに、写真[しゃしん]を添付[てんぷ]して送[おく]りました。",
-          "fr": "J'ai envoyé un courriel avec une photo en pièce jointe."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.jidouunten",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "自動運転",
-      "ruby": "自動運転[じどううんてん]",
-      "fr": "conduite autonome",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "自動運転の車が、もうすぐ走るようになるかもしれません。",
-          "ruby": "自動運転[じどううんてん]の車[くるま]が、もうすぐ走[はし]るようになるかもしれません。",
-          "fr": "Les voitures à conduite autonome rouleront peut-être bientôt."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.tsuuhan",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "通販",
-      "ruby": "通販[つうはん]",
-      "fr": "vente en ligne, vente par correspondance",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "通販で買った服が、昨日届きました。",
-          "ruby": "通販[つうはん]で買[か]った服[ふく]が、昨日[きのう]届[とど]きました。",
-          "fr": "Le vêtement que j'avais acheté en ligne est arrivé hier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.kessai",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "決済",
-      "ruby": "決済[けっさい]",
-      "fr": "paiement, règlement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この店では、スマホで決済できます。",
-          "ruby": "この店[みせ]では、スマホで決済[けっさい]できます。",
-          "fr": "Dans ce magasin, on peut payer avec son téléphone."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.denshimanee",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "電子マネー",
-      "ruby": "電子[でんし]マネー",
-      "fr": "monnaie électronique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "電子マネーを使うと、小銭を持ち歩かなくていいです。",
-          "ruby": "電子[でんし]マネーを使[つか]うと、小銭[こぜに]を持[も]ち歩[ある]かなくていいです。",
-          "fr": "Avec la monnaie électronique, on n'a pas besoin de transporter de la petite monnaie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-informatique.kaisen",
-      "level": "B1",
-      "tags": [
-        "theme:technologie-et-informatique"
-      ],
-      "text": "回線",
-      "ruby": "回線[かいせん]",
-      "fr": "ligne (de communication)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "工事のあとで、インターネットの回線が速くなりました。",
-          "ruby": "工事[こうじ]のあとで、インターネットの回線[かいせん]が速[はや]くなりました。",
-          "fr": "Après les travaux, la ligne Internet est devenue plus rapide."
-        }
-      ]
-    }
+  "level": "B1",
+  "tags": [
+   "theme:technologie-et-informatique"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 39 entrées B1 (japonais standard). B1 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.gijutsu",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "技術",
+   "ruby": "技術[ぎじゅつ]",
+   "fr": "technique, technologie",
+   "en": "technology, skill",
+   "es": "técnica, tecnología",
+   "de": "Technik, Technologie",
+   "it": "tecnica, tecnologia",
+   "ru": "техника, технология",
+   "pl": "technika, technologia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本の技術は世界で高く評価されています。",
+     "ruby": "日本[にほん]の技術[ぎじゅつ]は世界[せかい]で高[たか]く評価[ひょうか]されています。",
+     "fr": "La technologie japonaise est très appréciée dans le monde.",
+     "en": "Japanese technology is highly regarded around the world.",
+     "es": "La tecnología japonesa es muy valorada en el mundo.",
+     "de": "Japanische Technologie ist weltweit hoch angesehen.",
+     "it": "La tecnologia giapponese è molto apprezzata nel mondo.",
+     "ru": "Японские технологии высоко ценятся в мире.",
+     "pl": "Japońska technologia jest wysoko ceniona na świecie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.kaihatsusuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "開発する",
+   "ruby": "開発[かいはつ]する",
+   "fr": "développer (un produit)",
+   "en": "to develop (a product)",
+   "es": "desarrollar (un producto)",
+   "de": "entwickeln (ein Produkt)",
+   "it": "sviluppare (un prodotto)",
+   "ru": "разрабатывать (продукт)",
+   "pl": "opracowywać (produkt)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "会社は新しいアプリを開発しています。",
+     "ruby": "会社[かいしゃ]は新[あたら]しいアプリを開発[かいはつ]しています。",
+     "fr": "L'entreprise développe une nouvelle application.",
+     "en": "The company is developing a new app.",
+     "es": "La empresa está desarrollando una nueva aplicación.",
+     "de": "Das Unternehmen entwickelt eine neue App.",
+     "it": "L'azienda sta sviluppando una nuova applicazione.",
+     "ru": "Компания разрабатывает новое приложение.",
+     "pl": "Firma opracowuje nową aplikację."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.jinkouchinou",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "人工知能",
+   "ruby": "人工知能[じんこうちのう]",
+   "fr": "intelligence artificielle",
+   "en": "artificial intelligence",
+   "es": "inteligencia artificial",
+   "de": "künstliche Intelligenz",
+   "it": "intelligenza artificiale",
+   "ru": "искусственный интеллект",
+   "pl": "sztuczna inteligencja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "人工知能の進歩で、仕事が変わるかもしれません。",
+     "ruby": "人工知能[じんこうちのう]の進歩[しんぽ]で、仕事[しごと]が変[か]わるかもしれません。",
+     "fr": "Avec les progrès de l'intelligence artificielle, le travail va peut-être changer.",
+     "en": "With the progress of artificial intelligence, work may change.",
+     "es": "Con los avances de la inteligencia artificial, puede que el trabajo cambie.",
+     "de": "Durch den Fortschritt der künstlichen Intelligenz verändert sich die Arbeit vielleicht.",
+     "it": "Con i progressi dell'intelligenza artificiale, il lavoro potrebbe cambiare.",
+     "ru": "С развитием искусственного интеллекта работа, возможно, изменится.",
+     "pl": "Dzięki postępom sztucznej inteligencji praca może się zmienić."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.kikai",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "機械",
+   "ruby": "機械[きかい]",
+   "fr": "machine",
+   "en": "machine",
+   "es": "máquina",
+   "de": "Maschine",
+   "it": "macchina",
+   "ru": "машина, механизм",
+   "pl": "maszyna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この機械の使い方を教えてください。",
+     "ruby": "この機械[きかい]の使[つか]い方[かた]を教[おし]えてください。",
+     "fr": "Apprenez-moi à utiliser cette machine, s'il vous plaît.",
+     "en": "Please teach me how to use this machine.",
+     "es": "Enséñeme a usar esta máquina, por favor.",
+     "de": "Zeigen Sie mir bitte, wie man diese Maschine bedient.",
+     "it": "Mi insegni a usare questa macchina, per favore.",
+     "ru": "Объясните, пожалуйста, как пользоваться этим аппаратом.",
+     "pl": "Proszę pokazać mi, jak obsługiwać tę maszynę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.souchi",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "装置",
+   "ruby": "装置[そうち]",
+   "fr": "dispositif, appareil",
+   "en": "device, apparatus",
+   "es": "dispositivo, aparato",
+   "de": "Gerät, Vorrichtung",
+   "it": "dispositivo, apparecchio",
+   "ru": "устройство, установка",
+   "pl": "urządzenie, aparatura",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この装置は自動で温度を調節します。",
+     "ruby": "この装置[そうち]は自動[じどう]で温度[おんど]を調節[ちょうせつ]します。",
+     "fr": "Ce dispositif règle la température automatiquement.",
+     "en": "This device adjusts the temperature automatically.",
+     "es": "Este dispositivo regula la temperatura automáticamente.",
+     "de": "Dieses Gerät regelt die Temperatur automatisch.",
+     "it": "Questo dispositivo regola la temperatura automaticamente.",
+     "ru": "Это устройство автоматически регулирует температуру.",
+     "pl": "To urządzenie automatycznie reguluje temperaturę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.sousasuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "操作する",
+   "ruby": "操作[そうさ]する",
+   "fr": "manipuler, utiliser (un appareil)",
+   "en": "to operate, to handle (a device)",
+   "es": "manejar, utilizar (un aparato)",
+   "de": "bedienen (ein Gerät)",
+   "it": "maneggiare, usare (un apparecchio)",
+   "ru": "управлять, пользоваться (устройством)",
+   "pl": "obsługiwać (urządzenie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "スマホは指で操作します。",
+     "ruby": "スマホは指[ゆび]で操作[そうさ]します。",
+     "fr": "On utilise un smartphone avec les doigts.",
+     "en": "You operate a smartphone with your fingers.",
+     "es": "El smartphone se maneja con los dedos.",
+     "de": "Ein Smartphone bedient man mit den Fingern.",
+     "it": "Lo smartphone si usa con le dita.",
+     "ru": "Смартфоном управляют пальцами.",
+     "pl": "Smartfon obsługuje się palcami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.setteisuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "設定する",
+   "ruby": "設定[せってい]する",
+   "fr": "configurer, régler",
+   "en": "to set, to configure",
+   "es": "configurar, ajustar",
+   "de": "einstellen, konfigurieren",
+   "it": "configurare, impostare",
+   "ru": "настраивать, задавать параметры",
+   "pl": "ustawiać, konfigurować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "スマホの言語を日本語に設定しました。",
+     "ruby": "スマホの言語[げんご]を日本語[にほんご]に設定[せってい]しました。",
+     "fr": "J'ai réglé la langue du téléphone sur le japonais.",
+     "en": "I set my phone's language to Japanese.",
+     "es": "Configuré el idioma del teléfono en japonés.",
+     "de": "Ich habe die Sprache des Smartphones auf Japanisch eingestellt.",
+     "it": "Ho impostato la lingua del telefono sul giapponese.",
+     "ru": "Я установил на телефоне японский язык.",
+     "pl": "Ustawiłem w telefonie język japoński."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.koushinsuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "更新する",
+   "ruby": "更新[こうしん]する",
+   "fr": "mettre à jour, renouveler",
+   "en": "to update, to renew",
+   "es": "actualizar, renovar",
+   "de": "aktualisieren, erneuern",
+   "it": "aggiornare, rinnovare",
+   "ru": "обновлять",
+   "pl": "aktualizować, odnawiać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "パソコンのソフトを更新しないと、動かなくなります。",
+     "ruby": "パソコンのソフトを更新[こうしん]しないと、動[うご]かなくなります。",
+     "fr": "Si on ne met pas à jour le logiciel de l'ordinateur, il ne fonctionnera plus.",
+     "en": "If you don't update your computer's software, it will stop working.",
+     "es": "Si no se actualiza el software del ordenador, dejará de funcionar.",
+     "de": "Wenn man die Software des Computers nicht aktualisiert, läuft er irgendwann nicht mehr.",
+     "it": "Se non si aggiorna il software del computer, smetterà di funzionare.",
+     "ru": "Если не обновить программы на компьютере, он перестанет работать.",
+     "pl": "Jeśli nie zaktualizujesz oprogramowania komputera, przestanie działać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.hozonsuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "保存する",
+   "ruby": "保存[ほぞん]する",
+   "fr": "enregistrer, conserver",
+   "en": "to save",
+   "es": "guardar, conservar",
+   "de": "speichern",
+   "it": "salvare, conservare",
+   "ru": "сохранять",
+   "pl": "zapisywać, zachowywać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ファイルを保存する前にパソコンが止まってしまいました。",
+     "ruby": "ファイルを保存[ほぞん]する前[まえ]にパソコンが止[と]まってしまいました。",
+     "fr": "L'ordinateur s'est arrêté avant que j'aie enregistré le fichier.",
+     "en": "The computer shut down before I could save the file.",
+     "es": "El ordenador se apagó antes de que guardara el archivo.",
+     "de": "Der Computer ist abgestürzt, bevor ich die Datei speichern konnte.",
+     "it": "Il computer si è bloccato prima che salvassi il file.",
+     "ru": "Компьютер выключился, прежде чем я успел сохранить файл.",
+     "pl": "Komputer wyłączył się, zanim zapisałem plik."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.sakujosuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "削除する",
+   "ruby": "削除[さくじょ]する",
+   "fr": "supprimer, effacer",
+   "en": "to delete",
+   "es": "eliminar, borrar",
+   "de": "löschen",
+   "it": "eliminare, cancellare",
+   "ru": "удалять, стирать",
+   "pl": "usuwać, kasować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "間違えて大切な写真を削除してしまいました。",
+     "ruby": "間違[まちが]えて大切[たいせつ]な写真[しゃしん]を削除[さくじょ]してしまいました。",
+     "fr": "J'ai supprimé par erreur des photos importantes.",
+     "en": "I deleted some important photos by mistake.",
+     "es": "Borré por error unas fotos importantes.",
+     "de": "Ich habe versehentlich wichtige Fotos gelöscht.",
+     "it": "Ho eliminato per errore foto importanti.",
+     "ru": "Я по ошибке удалил важные фотографии.",
+     "pl": "Przez pomyłkę usunąłem ważne zdjęcia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.soushinsuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "送信する",
+   "ruby": "送信[そうしん]する",
+   "fr": "envoyer (message, données)",
+   "en": "to send (message, data)",
+   "es": "enviar (mensaje, datos)",
+   "de": "senden (Nachricht, Daten)",
+   "it": "inviare (messaggio, dati)",
+   "ru": "отправлять (сообщение, данные)",
+   "pl": "wysyłać (wiadomość, dane)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "メールを送信したあとで、間違いに気づきました。",
+     "ruby": "メールを送信[そうしん]したあとで、間違[まちが]いに気[き]づきました。",
+     "fr": "Après avoir envoyé le courriel, j'ai remarqué une erreur.",
+     "en": "After sending the email, I noticed a mistake.",
+     "es": "Después de enviar el correo, me di cuenta de un error.",
+     "de": "Nachdem ich die E-Mail abgeschickt hatte, bemerkte ich einen Fehler.",
+     "it": "Dopo aver inviato l'email, mi sono accorto di un errore.",
+     "ru": "Отправив письмо, я заметил ошибку.",
+     "pl": "Po wysłaniu maila zauważyłem błąd."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.setsuzokusuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "接続する",
+   "ruby": "接続[せつぞく]する",
+   "fr": "connecter, se connecter",
+   "en": "to connect",
+   "es": "conectar, conectarse",
+   "de": "verbinden, sich verbinden",
+   "it": "collegare, collegarsi",
+   "ru": "подключать, подключаться",
+   "pl": "łączyć się, podłączać się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ホテルのインターネットに接続できません。",
+     "ruby": "ホテルのインターネットに接続[せつぞく]できません。",
+     "fr": "Je n'arrive pas à me connecter à Internet à l'hôtel.",
+     "en": "I can't connect to the Internet at the hotel.",
+     "es": "No consigo conectarme a Internet en el hotel.",
+     "de": "Ich kann mich im Hotel nicht mit dem Internet verbinden.",
+     "it": "Non riesco a collegarmi a Internet in hotel.",
+     "ru": "Я не могу подключиться к интернету в отеле.",
+     "pl": "Nie mogę połączyć się z internetem w hotelu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.riyousuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "利用する",
+   "ruby": "利用[りよう]する",
+   "fr": "utiliser, profiter de (un service)",
+   "en": "to use (a service)",
+   "es": "utilizar, aprovechar (un servicio)",
+   "de": "nutzen, in Anspruch nehmen (einen Dienst)",
+   "it": "usare, avvalersi (di un servizio)",
+   "ru": "пользоваться (услугой)",
+   "pl": "korzystać (z usługi)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "このサービスは誰でも無料で利用できます。",
+     "ruby": "このサービスは誰[だれ]でも無料[むりょう]で利用[りよう]できます。",
+     "fr": "Tout le monde peut utiliser ce service gratuitement.",
+     "en": "Anyone can use this service for free.",
+     "es": "Cualquiera puede utilizar este servicio gratis.",
+     "de": "Diesen Dienst kann jeder kostenlos nutzen.",
+     "it": "Tutti possono usare questo servizio gratuitamente.",
+     "ru": "Этой услугой могут бесплатно пользоваться все.",
+     "pl": "Z tej usługi każdy może korzystać za darmo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.kojinjouhou",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "個人情報",
+   "ruby": "個人情報[こじんじょうほう]",
+   "fr": "données personnelles",
+   "en": "personal information",
+   "es": "datos personales",
+   "de": "persönliche Daten",
+   "it": "dati personali",
+   "ru": "личные данные",
+   "pl": "dane osobowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "個人情報は簡単に人に教えないほうがいいです。",
+     "ruby": "個人情報[こじんじょうほう]は簡単[かんたん]に人[ひと]に教[おし]えないほうがいいです。",
+     "fr": "Mieux vaut ne pas donner facilement ses données personnelles.",
+     "en": "It's better not to give out your personal information easily.",
+     "es": "Es mejor no dar los datos personales a la ligera.",
+     "de": "Persönliche Daten gibt man besser nicht leichtfertig weiter.",
+     "it": "È meglio non dare facilmente i propri dati personali.",
+     "ru": "Лучше не сообщать личные данные кому попало.",
+     "pl": "Lepiej nie podawać łatwo innym swoich danych osobowych."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.moreru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "漏れる",
+   "ruby": "漏[も]れる",
+   "fr": "fuiter, s'échapper",
+   "en": "to leak",
+   "es": "filtrarse, escaparse",
+   "de": "durchsickern, entweichen",
+   "it": "trapelare, fuoriuscire",
+   "ru": "утекать, просачиваться",
+   "pl": "wyciekać, przeciekać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "会社の情報が外に漏れてしまいました。",
+     "ruby": "会社[かいしゃ]の情報[じょうほう]が外[そと]に漏[も]れてしまいました。",
+     "fr": "Des informations de l'entreprise ont fuité à l'extérieur.",
+     "en": "Company information leaked outside.",
+     "es": "Se filtró al exterior información de la empresa.",
+     "de": "Informationen der Firma sind nach außen gedrungen.",
+     "it": "Alcune informazioni dell'azienda sono trapelate all'esterno.",
+     "ru": "Информация компании просочилась наружу.",
+     "pl": "Informacje z firmy wyciekły na zewnątrz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.fusei",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "不正",
+   "ruby": "不正[ふせい]",
+   "fr": "fraude, malversation",
+   "en": "fraud, illegal activity",
+   "es": "fraude, irregularidad",
+   "de": "Betrug, unrechtmäßig",
+   "it": "frode, irregolarità",
+   "ru": "нарушение, мошенничество",
+   "pl": "nieprawidłowość, oszustwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "不正アクセスがあったので、パスワードを変えました。",
+     "ruby": "不正[ふせい]アクセスがあったので、パスワードを変[か]えました。",
+     "fr": "Il y a eu un accès frauduleux, alors j'ai changé de mot de passe.",
+     "en": "There was unauthorized access, so I changed my password.",
+     "es": "Hubo un acceso fraudulento, así que cambié la contraseña.",
+     "de": "Es gab einen unbefugten Zugriff, deshalb habe ich das Passwort geändert.",
+     "it": "C'è stato un accesso non autorizzato, così ho cambiato la password.",
+     "ru": "Был несанкционированный доступ, поэтому я сменил пароль.",
+     "pl": "Doszło do nieuprawnionego dostępu, więc zmieniłem hasło."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.uirusu",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "ウイルス",
+   "fr": "virus (informatique)",
+   "en": "virus (computer)",
+   "es": "virus (informático)",
+   "de": "Virus (Computer)",
+   "it": "virus (informatico)",
+   "ru": "вирус (компьютерный)",
+   "pl": "wirus (komputerowy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "パソコンがウイルスに感染してしまいました。",
+     "ruby": "パソコンがウイルスに感染[かんせん]してしまいました。",
+     "fr": "Mon ordinateur a été infecté par un virus.",
+     "en": "My computer got infected with a virus.",
+     "es": "Mi ordenador se infectó con un virus.",
+     "de": "Mein Computer wurde mit einem Virus infiziert.",
+     "it": "Il mio computer è stato infettato da un virus.",
+     "ru": "Мой компьютер заразился вирусом.",
+     "pl": "Mój komputer został zainfekowany wirusem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.sekyuriti",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "セキュリティ",
+   "fr": "sécurité (informatique)",
+   "en": "security (computer)",
+   "es": "seguridad (informática)",
+   "de": "Sicherheit (IT)",
+   "it": "sicurezza (informatica)",
+   "ru": "безопасность (информационная)",
+   "pl": "bezpieczeństwo (informatyczne)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "セキュリティが弱いと、情報が盗まれる危険があります。",
+     "ruby": "セキュリティが弱[よわ]いと、情報[じょうほう]が盗[ぬす]まれる危険[きけん]があります。",
+     "fr": "Si la sécurité est faible, il y a un risque que des informations soient volées.",
+     "en": "If security is weak, there is a risk that information will be stolen.",
+     "es": "Si la seguridad es débil, existe el riesgo de que roben información.",
+     "de": "Bei schwacher Sicherheit besteht die Gefahr, dass Informationen gestohlen werden.",
+     "it": "Se la sicurezza è debole, c'è il rischio che le informazioni vengano rubate.",
+     "ru": "Если защита слабая, существует риск кражи информации.",
+     "pl": "Jeśli zabezpieczenia są słabe, istnieje ryzyko kradzieży informacji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.bakkuappu",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "バックアップ",
+   "fr": "sauvegarde",
+   "en": "backup",
+   "es": "copia de seguridad",
+   "de": "Backup, Datensicherung",
+   "it": "backup",
+   "ru": "резервная копия",
+   "pl": "kopia zapasowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大切なデータは、バックアップを取っておいたほうがいいですよ。",
+     "ruby": "大切[たいせつ]なデータは、バックアップを取[と]っておいたほうがいいですよ。",
+     "fr": "Vous devriez faire une sauvegarde des données importantes.",
+     "en": "You should make a backup of your important data.",
+     "es": "Le conviene hacer una copia de seguridad de los datos importantes.",
+     "de": "Wichtige Daten sollten Sie sichern.",
+     "it": "Sarebbe meglio fare un backup dei dati importanti.",
+     "ru": "Важные данные лучше сохранять в резервной копии.",
+     "pl": "Ważne dane warto zabezpieczyć kopią zapasową."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.nettowaaku",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "ネットワーク",
+   "fr": "réseau",
+   "en": "network",
+   "es": "red",
+   "de": "Netzwerk",
+   "it": "rete",
+   "ru": "сеть",
+   "pl": "sieć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "会社のネットワークに問題があって、メールが送れません。",
+     "ruby": "会社[かいしゃ]のネットワークに問題[もんだい]があって、メールが送[おく]れません。",
+     "fr": "Il y a un problème avec le réseau de l'entreprise et je ne peux pas envoyer de courriels.",
+     "en": "There is a problem with the company network and I can't send emails.",
+     "es": "Hay un problema con la red de la empresa y no puedo enviar correos.",
+     "de": "Es gibt ein Problem mit dem Firmennetzwerk, und ich kann keine E-Mails senden.",
+     "it": "C'è un problema con la rete dell'azienda e non riesco a inviare email.",
+     "ru": "В корпоративной сети неполадки, и я не могу отправлять письма.",
+     "pl": "W sieci firmowej jest problem i nie mogę wysyłać maili."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.shisutemu",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "システム",
+   "fr": "système",
+   "en": "system",
+   "es": "sistema",
+   "de": "System",
+   "it": "sistema",
+   "ru": "система",
+   "pl": "system",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "新しいシステムは使い方がわかりにくいです。",
+     "ruby": "新[あたら]しいシステムは使[つか]い方[かた]がわかりにくいです。",
+     "fr": "Le fonctionnement du nouveau système est difficile à comprendre.",
+     "en": "The new system is hard to figure out how to use.",
+     "es": "El funcionamiento del nuevo sistema es difícil de entender.",
+     "de": "Die Bedienung des neuen Systems ist schwer zu verstehen.",
+     "it": "Il funzionamento del nuovo sistema è difficile da capire.",
+     "ru": "В работе новой системы трудно разобраться.",
+     "pl": "Obsługa nowego systemu jest trudna do zrozumienia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.koshousuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "故障する",
+   "ruby": "故障[こしょう]する",
+   "fr": "tomber en panne",
+   "en": "to break down",
+   "es": "averiarse",
+   "de": "kaputtgehen, ausfallen",
+   "it": "guastarsi",
+   "ru": "ломаться, выходить из строя",
+   "pl": "psuć się, ulegać awarii",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "エアコンが故障したので、修理を頼みました。",
+     "ruby": "エアコンが故障[こしょう]したので、修理[しゅうり]を頼[たの]みました。",
+     "fr": "La climatisation est tombée en panne, alors j'ai demandé une réparation.",
+     "en": "The air conditioner broke down, so I asked for a repair.",
+     "es": "El aire acondicionado se averió, así que pedí que lo repararan.",
+     "de": "Die Klimaanlage ist ausgefallen, deshalb habe ich eine Reparatur in Auftrag gegeben.",
+     "it": "Il condizionatore si è guastato, così ho chiesto una riparazione.",
+     "ru": "Кондиционер сломался, и я заказал ремонт.",
+     "pl": "Klimatyzacja się zepsuła, więc zamówiłem naprawę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.saikidousuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "再起動する",
+   "ruby": "再起動[さいきどう]する",
+   "fr": "redémarrer",
+   "en": "to restart, to reboot",
+   "es": "reiniciar",
+   "de": "neu starten",
+   "it": "riavviare",
+   "ru": "перезагружать",
+   "pl": "uruchomić ponownie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "動かなくなったときは、パソコンを再起動してみてください。",
+     "ruby": "動[うご]かなくなったときは、パソコンを再起動[さいきどう]してみてください。",
+     "fr": "Quand ça ne marche plus, essayez de redémarrer l'ordinateur.",
+     "en": "When it stops working, try restarting the computer.",
+     "es": "Cuando deje de funcionar, pruebe a reiniciar el ordenador.",
+     "de": "Wenn nichts mehr geht, versuchen Sie, den Computer neu zu starten.",
+     "it": "Quando smette di funzionare, provi a riavviare il computer.",
+     "ru": "Если компьютер перестал работать, попробуйте его перезагрузить.",
+     "pl": "Gdy przestanie działać, spróbuj ponownie uruchomić komputer."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.youryou",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "容量",
+   "ruby": "容量[ようりょう]",
+   "fr": "capacité (mémoire)",
+   "en": "capacity (memory)",
+   "es": "capacidad (memoria)",
+   "de": "Kapazität (Speicher)",
+   "it": "capacità (memoria)",
+   "ru": "объём (памяти)",
+   "pl": "pojemność (pamięci)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "写真が多すぎて、スマホの容量がいっぱいです。",
+     "ruby": "写真[しゃしん]が多[おお]すぎて、スマホの容量[ようりょう]がいっぱいです。",
+     "fr": "J'ai trop de photos et la mémoire de mon téléphone est pleine.",
+     "en": "I have too many photos and my phone's storage is full.",
+     "es": "Tengo demasiadas fotos y la memoria del teléfono está llena.",
+     "de": "Ich habe zu viele Fotos, und der Speicher meines Smartphones ist voll.",
+     "it": "Ho troppe foto e la memoria del mio telefono è piena.",
+     "ru": "У меня слишком много фотографий, и память телефона заполнена.",
+     "pl": "Mam za dużo zdjęć i pamięć w telefonie jest pełna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.saishin",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "最新",
+   "ruby": "最新[さいしん]",
+   "fr": "le plus récent, dernier cri",
+   "en": "the latest, state-of-the-art",
+   "es": "el más reciente, de última generación",
+   "de": "der/die/das Neueste, auf dem neuesten Stand",
+   "it": "il più recente, ultimo modello",
+   "ru": "новейший, самый последний",
+   "pl": "najnowszy, ostatni krzyk techniki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "最新のスマホは、カメラがとてもきれいです。",
+     "ruby": "最新[さいしん]のスマホは、カメラがとてもきれいです。",
+     "fr": "Les smartphones les plus récents ont un appareil photo magnifique.",
+     "en": "The latest smartphones have beautiful cameras.",
+     "es": "Los smartphones más recientes tienen una cámara magnífica.",
+     "de": "Die neuesten Smartphones haben eine sehr gute Kamera.",
+     "it": "Gli smartphone più recenti hanno una fotocamera bellissima.",
+     "ru": "У новейших смартфонов очень хорошая камера.",
+     "pl": "Najnowsze smartfony mają wspaniały aparat."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.fukyuusuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "普及する",
+   "ruby": "普及[ふきゅう]する",
+   "fr": "se répandre, se démocratiser",
+   "en": "to spread, to become widespread",
+   "es": "extenderse, generalizarse",
+   "de": "sich verbreiten, sich durchsetzen",
+   "it": "diffondersi, diventare comune",
+   "ru": "распространяться, входить в обиход",
+   "pl": "upowszechniać się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "キャッシュレス決済は、日本でも普及してきました。",
+     "ruby": "キャッシュレス決済[けっさい]は、日本[にほん]でも普及[ふきゅう]してきました。",
+     "fr": "Le paiement sans espèces s'est aussi répandu au Japon.",
+     "en": "Cashless payment has become widespread in Japan as well.",
+     "es": "El pago sin efectivo también se ha ido extendiendo en Japón.",
+     "de": "Auch in Japan hat sich das bargeldlose Bezahlen verbreitet.",
+     "it": "Anche in Giappone si sono diffusi i pagamenti senza contanti.",
+     "ru": "Безналичная оплата стала распространяться и в Японии.",
+     "pl": "Płatności bezgotówkowe upowszechniają się też w Japonii."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.shinposuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "進歩する",
+   "ruby": "進歩[しんぽ]する",
+   "fr": "progresser",
+   "en": "to advance, to make progress",
+   "es": "progresar",
+   "de": "Fortschritte machen",
+   "it": "fare progressi",
+   "ru": "прогрессировать, развиваться",
+   "pl": "robić postępy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "技術が進歩して、生活が便利になりました。",
+     "ruby": "技術[ぎじゅつ]が進歩[しんぽ]して、生活[せいかつ]が便利[べんり]になりました。",
+     "fr": "La technologie a progressé et la vie est devenue plus pratique.",
+     "en": "Technology has advanced and life has become more convenient.",
+     "es": "La tecnología ha progresado y la vida se ha vuelto más cómoda.",
+     "de": "Die Technik hat Fortschritte gemacht, und das Leben ist bequemer geworden.",
+     "it": "La tecnologia ha fatto progressi e la vita è diventata più comoda.",
+     "ru": "Технологии развились, и жизнь стала удобнее.",
+     "pl": "Technologia poszła naprzód i życie stało się wygodniejsze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.hatsumeisuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "発明する",
+   "ruby": "発明[はつめい]する",
+   "fr": "inventer",
+   "en": "to invent",
+   "es": "inventar",
+   "de": "erfinden",
+   "it": "inventare",
+   "ru": "изобретать",
+   "pl": "wynaleźć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "電話を発明したのは誰ですか。",
+     "ruby": "電話[でんわ]を発明[はつめい]したのは誰[だれ]ですか。",
+     "fr": "Qui a inventé le téléphone ?",
+     "en": "Who invented the telephone?",
+     "es": "¿Quién inventó el teléfono?",
+     "de": "Wer hat das Telefon erfunden?",
+     "it": "Chi ha inventato il telefono?",
+     "ru": "Кто изобрёл телефон?",
+     "pl": "Kto wynalazł telefon?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.robotto",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "ロボット",
+   "fr": "robot",
+   "en": "robot",
+   "es": "robot",
+   "de": "Roboter",
+   "it": "robot",
+   "ru": "робот",
+   "pl": "robot",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ホテルで、ロボットが荷物を運んでくれました。",
+     "ruby": "ホテルで、ロボットが荷物[にもつ]を運[はこ]んでくれました。",
+     "fr": "À l'hôtel, un robot a porté mes bagages.",
+     "en": "At the hotel, a robot carried my luggage.",
+     "es": "En el hotel, un robot me llevó el equipaje.",
+     "de": "Im Hotel hat ein Roboter mein Gepäck getragen.",
+     "it": "In hotel, un robot mi ha portato i bagagli.",
+     "ru": "В отеле мой багаж отнёс робот.",
+     "pl": "W hotelu robot zaniósł mi bagaże."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.tanmatsu",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "端末",
+   "ruby": "端末[たんまつ]",
+   "fr": "terminal, appareil",
+   "en": "terminal, device",
+   "es": "terminal, dispositivo",
+   "de": "Endgerät, Gerät",
+   "it": "terminale, dispositivo",
+   "ru": "терминал, устройство",
+   "pl": "urządzenie końcowe, terminal",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この端末では、古いアプリは使えません。",
+     "ruby": "この端末[たんまつ]では、古[ふる]いアプリは使[つか]えません。",
+     "fr": "Sur cet appareil, les anciennes applications ne fonctionnent pas.",
+     "en": "On this device, old apps don't work.",
+     "es": "En este dispositivo no funcionan las aplicaciones antiguas.",
+     "de": "Auf diesem Gerät laufen alte Apps nicht.",
+     "it": "Su questo dispositivo le vecchie app non funzionano.",
+     "ru": "На этом устройстве старые приложения не работают.",
+     "pl": "Na tym urządzeniu stare aplikacje nie działają."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.musen",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "無線",
+   "ruby": "無線[むせん]",
+   "fr": "sans fil",
+   "en": "wireless",
+   "es": "inalámbrico",
+   "de": "drahtlos",
+   "it": "senza fili",
+   "ru": "беспроводной",
+   "pl": "bezprzewodowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "無線のマウスに替えたら、机の上がすっきりしました。",
+     "ruby": "無線[むせん]のマウスに替[か]えたら、机[つくえ]の上[うえ]がすっきりしました。",
+     "fr": "Depuis que je suis passé à une souris sans fil, mon bureau est plus dégagé.",
+     "en": "Since I switched to a wireless mouse, my desk is tidier.",
+     "es": "Desde que cambié a un ratón inalámbrico, mi escritorio está más despejado.",
+     "de": "Seit ich auf eine kabellose Maus umgestiegen bin, ist mein Schreibtisch aufgeräumter.",
+     "it": "Da quando sono passato a un mouse senza fili, la mia scrivania è più in ordine.",
+     "ru": "После перехода на беспроводную мышь на моём столе стало чище.",
+     "pl": "Odkąd przesiadłem się na mysz bezprzewodową, na biurku jest porządniej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.nyuuryokusuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "入力する",
+   "ruby": "入力[にゅうりょく]する",
+   "fr": "saisir (des données)",
+   "en": "to input, to enter (data)",
+   "es": "introducir (datos)",
+   "de": "eingeben (Daten)",
+   "it": "inserire (dati)",
+   "ru": "вводить (данные)",
+   "pl": "wprowadzać (dane)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "名前と住所を入力してください。",
+     "ruby": "名前[なまえ]と住所[じゅうしょ]を入力[にゅうりょく]してください。",
+     "fr": "Veuillez saisir votre nom et votre adresse.",
+     "en": "Please enter your name and address.",
+     "es": "Introduzca su nombre y su dirección.",
+     "de": "Bitte geben Sie Ihren Namen und Ihre Adresse ein.",
+     "it": "Inserisca il suo nome e il suo indirizzo.",
+     "ru": "Введите, пожалуйста, своё имя и адрес.",
+     "pl": "Proszę wpisać imię i nazwisko oraz adres."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.insatsusuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "印刷する",
+   "ruby": "印刷[いんさつ]する",
+   "fr": "imprimer",
+   "en": "to print",
+   "es": "imprimir",
+   "de": "drucken",
+   "it": "stampare",
+   "ru": "печатать, распечатывать",
+   "pl": "drukować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "会議の資料を二十部印刷しました。",
+     "ruby": "会議[かいぎ]の資料[しりょう]を二十部[にじゅうぶ]印刷[いんさつ]しました。",
+     "fr": "J'ai imprimé vingt exemplaires des documents de la réunion.",
+     "en": "I printed twenty copies of the meeting documents.",
+     "es": "Imprimí veinte copias de los documentos de la reunión.",
+     "de": "Ich habe die Besprechungsunterlagen zwanzigmal ausgedruckt.",
+     "it": "Ho stampato venti copie dei documenti della riunione.",
+     "ru": "Я распечатал материалы для совещания в двадцати экземплярах.",
+     "pl": "Wydrukowałem materiały na zebranie w dwudziestu egzemplarzach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.tenpusuru",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "添付する",
+   "ruby": "添付[てんぷ]する",
+   "fr": "joindre (pièce jointe)",
+   "en": "to attach (an attachment)",
+   "es": "adjuntar (archivo adjunto)",
+   "de": "anhängen (Anhang)",
+   "it": "allegare (un file)",
+   "ru": "прикреплять (вложение)",
+   "pl": "załączać (załącznik)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "メールに、写真を添付して送りました。",
+     "ruby": "メールに、写真[しゃしん]を添付[てんぷ]して送[おく]りました。",
+     "fr": "J'ai envoyé un courriel avec une photo en pièce jointe.",
+     "en": "I sent an email with a photo attached.",
+     "es": "Envié un correo con una foto adjunta.",
+     "de": "Ich habe eine E-Mail mit einem Foto im Anhang geschickt.",
+     "it": "Ho inviato un'email con una foto in allegato.",
+     "ru": "Я отправил письмо с прикреплённой фотографией.",
+     "pl": "Wysłałem maila z załączonym zdjęciem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.jidouunten",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "自動運転",
+   "ruby": "自動運転[じどううんてん]",
+   "fr": "conduite autonome",
+   "en": "self-driving, autonomous driving",
+   "es": "conducción autónoma",
+   "de": "autonomes Fahren",
+   "it": "guida autonoma",
+   "ru": "автономное вождение, автопилот",
+   "pl": "jazda autonomiczna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "自動運転の車が、もうすぐ走るようになるかもしれません。",
+     "ruby": "自動運転[じどううんてん]の車[くるま]が、もうすぐ走[はし]るようになるかもしれません。",
+     "fr": "Les voitures à conduite autonome rouleront peut-être bientôt.",
+     "en": "Self-driving cars may soon be on the road.",
+     "es": "Puede que pronto circulen coches de conducción autónoma.",
+     "de": "Vielleicht fahren bald autonome Autos.",
+     "it": "Forse presto circoleranno auto a guida autonoma.",
+     "ru": "Возможно, скоро начнут ездить машины с автопилотом.",
+     "pl": "Samochody autonomiczne mogą wkrótce pojawić się na drogach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.tsuuhan",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "通販",
+   "ruby": "通販[つうはん]",
+   "fr": "vente en ligne, vente par correspondance",
+   "en": "online shopping, mail order",
+   "es": "venta en línea, venta por correspondencia",
+   "de": "Versandhandel, Onlinekauf",
+   "it": "vendita online, vendita per corrispondenza",
+   "ru": "заказ товаров по каталогу или через интернет",
+   "pl": "sprzedaż wysyłkowa, zakupy online",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "通販で買った服が、昨日届きました。",
+     "ruby": "通販[つうはん]で買[か]った服[ふく]が、昨日[きのう]届[とど]きました。",
+     "fr": "Le vêtement que j'avais acheté en ligne est arrivé hier.",
+     "en": "The clothes I bought online arrived yesterday.",
+     "es": "La ropa que compré por Internet llegó ayer.",
+     "de": "Die Kleidung, die ich online gekauft hatte, ist gestern angekommen.",
+     "it": "Il vestito che avevo comprato online è arrivato ieri.",
+     "ru": "Одежда, которую я заказал онлайн, пришла вчера.",
+     "pl": "Ubranie, które kupiłem przez internet, dotarło wczoraj."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.kessai",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "決済",
+   "ruby": "決済[けっさい]",
+   "fr": "paiement, règlement",
+   "en": "payment, settlement",
+   "es": "pago, liquidación",
+   "de": "Bezahlung, Zahlungsabwicklung",
+   "it": "pagamento, regolamento",
+   "ru": "оплата, расчёт",
+   "pl": "płatność, rozliczenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この店では、スマホで決済できます。",
+     "ruby": "この店[みせ]では、スマホで決済[けっさい]できます。",
+     "fr": "Dans ce magasin, on peut payer avec son téléphone.",
+     "en": "At this shop, you can pay with your phone.",
+     "es": "En esta tienda se puede pagar con el teléfono.",
+     "de": "In diesem Geschäft kann man mit dem Smartphone bezahlen.",
+     "it": "In questo negozio si può pagare con il telefono.",
+     "ru": "В этом магазине можно расплатиться телефоном.",
+     "pl": "W tym sklepie można płacić telefonem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.denshimanee",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "電子マネー",
+   "ruby": "電子[でんし]マネー",
+   "fr": "monnaie électronique",
+   "en": "electronic money",
+   "es": "dinero electrónico",
+   "de": "elektronisches Geld",
+   "it": "moneta elettronica",
+   "ru": "электронные деньги",
+   "pl": "pieniądz elektroniczny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "電子マネーを使うと、小銭を持ち歩かなくていいです。",
+     "ruby": "電子[でんし]マネーを使[つか]うと、小銭[こぜに]を持[も]ち歩[ある]かなくていいです。",
+     "fr": "Avec la monnaie électronique, on n'a pas besoin de transporter de la petite monnaie.",
+     "en": "With electronic money, you don't need to carry around coins.",
+     "es": "Con el dinero electrónico no hace falta llevar monedas sueltas.",
+     "de": "Mit elektronischem Geld muss man kein Kleingeld mit sich herumtragen.",
+     "it": "Con la moneta elettronica non serve portarsi dietro gli spiccioli.",
+     "ru": "С электронными деньгами не нужно носить с собой мелочь.",
+     "pl": "Dzięki pieniądzowi elektronicznemu nie trzeba nosić drobnych."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-informatique.kaisen",
+   "level": "B1",
+   "tags": [
+    "theme:technologie-et-informatique"
+   ],
+   "text": "回線",
+   "ruby": "回線[かいせん]",
+   "fr": "ligne (de communication)",
+   "en": "line (communication)",
+   "es": "línea (de comunicación)",
+   "de": "Leitung, Anschluss (Kommunikation)",
+   "it": "linea (di comunicazione)",
+   "ru": "линия (связи)",
+   "pl": "łącze (telekomunikacyjne)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "工事のあとで、インターネットの回線が速くなりました。",
+     "ruby": "工事[こうじ]のあとで、インターネットの回線[かいせん]が速[はや]くなりました。",
+     "fr": "Après les travaux, la ligne Internet est devenue plus rapide.",
+     "en": "After the construction work, the Internet line became faster.",
+     "es": "Después de las obras, la línea de Internet se volvió más rápida.",
+     "de": "Nach den Arbeiten ist die Internetleitung schneller geworden.",
+     "it": "Dopo i lavori, la linea Internet è diventata più veloce.",
+     "ru": "После работ интернет-линия стала быстрее.",
+     "pl": "Po pracach łącze internetowe stało się szybsze."
+    }
+   ]
+  }
+ ]
 }

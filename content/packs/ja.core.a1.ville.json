@@ -1,731 +1,1115 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a1.ville",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Ville et lieux",
-      "en": "Town and places"
-    },
-    "level": "A1",
-    "tags": [
-      "theme:ville"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 32 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a1.ville",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Ville et lieux",
+   "en": "Town and places"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.machi",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "町",
-      "ruby": "町[まち]",
-      "fr": "ville, quartier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "小さい町に住んでいます。",
-          "ruby": "小[ちい]さい町[まち]に住[す]んでいます。",
-          "fr": "J'habite dans une petite ville."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.kuni",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "国",
-      "ruby": "国[くに]",
-      "fr": "pays",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "どこの国から来ましたか。",
-          "ruby": "どこの国[くに]から来[き]ましたか。",
-          "fr": "De quel pays venez-vous ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.michi",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "道",
-      "ruby": "道[みち]",
-      "fr": "chemin, rue",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この道をまっすぐ行きます。",
-          "ruby": "この道[みち]をまっすぐ行[い]きます。",
-          "fr": "On va tout droit par cette rue."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.eki",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "駅",
-      "ruby": "駅[えき]",
-      "fr": "gare, station",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "駅は近いです。",
-          "ruby": "駅[えき]は近[ちか]いです。",
-          "fr": "La gare est proche."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.gakkou",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "学校",
-      "ruby": "学校[がっこう]",
-      "fr": "école",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "学校は九時に始まります。",
-          "ruby": "学校[がっこう]は九時[くじ]に始[はじ]まります。",
-          "fr": "L'école commence à neuf heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.daigaku",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "大学",
-      "ruby": "大学[だいがく]",
-      "fr": "université",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "兄は大学で勉強しています。",
-          "ruby": "兄[あに]は大学[だいがく]で勉強[べんきょう]しています。",
-          "fr": "Mon grand frère étudie à l'université."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.ginkou",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "銀行",
-      "ruby": "銀行[ぎんこう]",
-      "fr": "banque",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "銀行はあそこです。",
-          "ruby": "銀行[ぎんこう]はあそこです。",
-          "fr": "La banque est là-bas."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.yuubinkyoku",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "郵便局",
-      "ruby": "郵便局[ゆうびんきょく]",
-      "fr": "bureau de poste",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "郵便局で切手を買います。",
-          "ruby": "郵便局[ゆうびんきょく]で切手[きって]を買[か]います。",
-          "fr": "J'achète des timbres à la poste."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.toshokan",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "図書館",
-      "ruby": "図書館[としょかん]",
-      "fr": "bibliothèque",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "図書館で本を読みます。",
-          "ruby": "図書館[としょかん]で本[ほん]を読[よ]みます。",
-          "fr": "Je lis des livres à la bibliothèque."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.kouen",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "公園",
-      "ruby": "公園[こうえん]",
-      "fr": "parc, jardin public",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "公園で遊びます。",
-          "ruby": "公園[こうえん]で遊[あそ]びます。",
-          "fr": "Je joue dans le parc."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.hoteru",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "ホテル",
-      "fr": "hôtel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ホテルはどこですか。",
-          "fr": "Où est l'hôtel ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.kuukou",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "空港",
-      "ruby": "空港[くうこう]",
-      "fr": "aéroport",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "空港は遠いです。",
-          "ruby": "空港[くうこう]は遠[とお]いです。",
-          "fr": "L'aéroport est loin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.eigakan",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "映画館",
-      "ruby": "映画館[えいがかん]",
-      "fr": "cinéma (salle)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "映画館で映画を見ます。",
-          "ruby": "映画館[えいがかん]で映画[えいが]を見[み]ます。",
-          "fr": "Je regarde un film au cinéma."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.jinja",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "神社",
-      "ruby": "神社[じんじゃ]",
-      "fr": "sanctuaire shinto",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "神社に行きます。",
-          "ruby": "神社[じんじゃ]に行[い]きます。",
-          "fr": "Je vais au sanctuaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.otera",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "お寺",
-      "ruby": "お寺[てら]",
-      "fr": "temple bouddhiste",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "京都のお寺は有名です。",
-          "ruby": "京都[きょうと]のお寺[てら]は有名[ゆうめい]です。",
-          "fr": "Les temples de Kyoto sont célèbres."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.kouban",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "交番",
-      "ruby": "交番[こうばん]",
-      "fr": "petit poste de police de quartier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "交番で道を聞きます。",
-          "ruby": "交番[こうばん]で道[みち]を聞[き]きます。",
-          "fr": "Je demande mon chemin au poste de police."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.migi",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "右",
-      "ruby": "右[みぎ]",
-      "fr": "droite",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "右に曲がります。",
-          "ruby": "右[みぎ]に曲[ま]がります。",
-          "fr": "Je tourne à droite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.hidari",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "左",
-      "ruby": "左[ひだり]",
-      "fr": "gauche",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "左に銀行があります。",
-          "ruby": "左[ひだり]に銀行[ぎんこう]があります。",
-          "fr": "Il y a une banque à gauche."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.massugu",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "まっすぐ",
-      "fr": "tout droit",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "まっすぐ行きます。",
-          "ruby": "まっすぐ行[い]きます。",
-          "fr": "On va tout droit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.kado",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "角",
-      "ruby": "角[かど]",
-      "fr": "coin (de rue)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "次の角を右に曲がります。",
-          "ruby": "次[つぎ]の角[かど]を右[みぎ]に曲[ま]がります。",
-          "fr": "Je tourne à droite au prochain coin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.chikaku",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "近く",
-      "ruby": "近[ちか]く",
-      "fr": "près, environs",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "近くに駅があります。",
-          "ruby": "近[ちか]くに駅[えき]があります。",
-          "fr": "Il y a une gare tout près."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.tonari",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "隣",
-      "ruby": "隣[となり]",
-      "fr": "à côté, voisin",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "銀行の隣に郵便局があります。",
-          "ruby": "銀行[ぎんこう]の隣[となり]に郵便局[ゆうびんきょく]があります。",
-          "fr": "À côté de la banque, il y a la poste."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.ushiro",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "後ろ",
-      "ruby": "後[うし]ろ",
-      "fr": "derrière",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "学校の後ろに公園があります。",
-          "ruby": "学校[がっこう]の後[うし]ろに公園[こうえん]があります。",
-          "fr": "Il y a un parc derrière l'école."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.ue",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "上",
-      "ruby": "上[うえ]",
-      "fr": "dessus, haut",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "机の上に時計があります。",
-          "ruby": "机[つくえ]の上[うえ]に時計[とけい]があります。",
-          "fr": "Il y a une horloge sur le bureau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.shita",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "下",
-      "ruby": "下[した]",
-      "fr": "dessous, bas",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "テーブルの下に猫がいます。",
-          "ruby": "テーブルの下[した]に猫[ねこ]がいます。",
-          "fr": "Il y a un chat sous la table."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.naka",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "中",
-      "ruby": "中[なか]",
-      "fr": "dedans, intérieur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "かばんの中に財布があります。",
-          "ruby": "かばんの中[なか]に財布[さいふ]があります。",
-          "fr": "Il y a un portefeuille dans le sac."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.soto",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "外",
-      "ruby": "外[そと]",
-      "fr": "dehors, extérieur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "外は寒いです。",
-          "ruby": "外[そと]は寒[さむ]いです。",
-          "fr": "Il fait froid dehors."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.higashi",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "東",
-      "ruby": "東[ひがし]",
-      "fr": "est",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "駅の東に公園があります。",
-          "ruby": "駅[えき]の東[ひがし]に公園[こうえん]があります。",
-          "fr": "Il y a un parc à l'est de la gare."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.nishi",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "西",
-      "ruby": "西[にし]",
-      "fr": "ouest",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "西に山が見えます。",
-          "ruby": "西[にし]に山[やま]が見[み]えます。",
-          "fr": "On voit une montagne à l'ouest."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.minami",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "南",
-      "ruby": "南[みなみ]",
-      "fr": "sud",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "南に海があります。",
-          "ruby": "南[みなみ]に海[うみ]があります。",
-          "fr": "Il y a la mer au sud."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.kita",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "北",
-      "ruby": "北[きた]",
-      "fr": "nord",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "北は寒いです。",
-          "ruby": "北[きた]は寒[さむ]いです。",
-          "fr": "Il fait froid au nord."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.ville.chizu",
-      "level": "A1",
-      "tags": [
-        "theme:ville"
-      ],
-      "text": "地図",
-      "ruby": "地図[ちず]",
-      "fr": "carte, plan",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "地図を見ます。",
-          "ruby": "地図[ちず]を見[み]ます。",
-          "fr": "Je regarde la carte."
-        }
-      ]
-    }
+  "level": "A1",
+  "tags": [
+   "theme:ville"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 32 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.machi",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "町",
+   "ruby": "町[まち]",
+   "fr": "ville, quartier",
+   "en": "town, neighborhood",
+   "es": "ciudad, barrio",
+   "de": "Stadt, Stadtviertel",
+   "it": "città, quartiere",
+   "ru": "город, квартал",
+   "pl": "miasto, dzielnica",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "小さい町に住んでいます。",
+     "ruby": "小[ちい]さい町[まち]に住[す]んでいます。",
+     "fr": "J'habite dans une petite ville.",
+     "en": "I live in a small town.",
+     "es": "Vivo en una ciudad pequeña.",
+     "de": "Ich wohne in einer kleinen Stadt.",
+     "it": "Abito in una piccola città.",
+     "ru": "Я живу в маленьком городке.",
+     "pl": "Mieszkam w małym mieście."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.kuni",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "国",
+   "ruby": "国[くに]",
+   "fr": "pays",
+   "en": "country",
+   "es": "país",
+   "de": "Land",
+   "it": "paese",
+   "ru": "страна",
+   "pl": "kraj",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "どこの国から来ましたか。",
+     "ruby": "どこの国[くに]から来[き]ましたか。",
+     "fr": "De quel pays venez-vous ?",
+     "en": "What country are you from?",
+     "es": "¿De qué país viene usted?",
+     "de": "Aus welchem Land kommen Sie?",
+     "it": "Di quale paese è?",
+     "ru": "Из какой вы страны?",
+     "pl": "Z jakiego kraju Pan/Pani pochodzi?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.michi",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "道",
+   "ruby": "道[みち]",
+   "fr": "chemin, rue",
+   "en": "road, street",
+   "es": "camino, calle",
+   "de": "Weg, Straße",
+   "it": "strada, via",
+   "ru": "дорога, улица",
+   "pl": "droga, ulica",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この道をまっすぐ行きます。",
+     "ruby": "この道[みち]をまっすぐ行[い]きます。",
+     "fr": "On va tout droit par cette rue.",
+     "en": "We go straight along this street.",
+     "es": "Se va todo recto por esta calle.",
+     "de": "Man geht diese Straße geradeaus.",
+     "it": "Si va dritti per questa strada.",
+     "ru": "Мы идём прямо по этой улице.",
+     "pl": "Idziemy prosto tą ulicą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.eki",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "駅",
+   "ruby": "駅[えき]",
+   "fr": "gare, station",
+   "en": "station",
+   "es": "estación",
+   "de": "Bahnhof, Station",
+   "it": "stazione",
+   "ru": "вокзал, станция",
+   "pl": "dworzec, stacja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "駅は近いです。",
+     "ruby": "駅[えき]は近[ちか]いです。",
+     "fr": "La gare est proche.",
+     "en": "The station is near.",
+     "es": "La estación está cerca.",
+     "de": "Der Bahnhof ist nah.",
+     "it": "La stazione è vicina.",
+     "ru": "Станция близко.",
+     "pl": "Dworzec jest blisko."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.gakkou",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "学校",
+   "ruby": "学校[がっこう]",
+   "fr": "école",
+   "en": "school",
+   "es": "escuela",
+   "de": "Schule",
+   "it": "scuola",
+   "ru": "школа",
+   "pl": "szkoła",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "学校は九時に始まります。",
+     "ruby": "学校[がっこう]は九時[くじ]に始[はじ]まります。",
+     "fr": "L'école commence à neuf heures.",
+     "en": "School starts at nine o'clock.",
+     "es": "La escuela empieza a las nueve.",
+     "de": "Die Schule beginnt um neun Uhr.",
+     "it": "La scuola comincia alle nove.",
+     "ru": "Школа начинается в девять часов.",
+     "pl": "Szkoła zaczyna się o dziewiątej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.daigaku",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "大学",
+   "ruby": "大学[だいがく]",
+   "fr": "université",
+   "en": "university",
+   "es": "universidad",
+   "de": "Universität",
+   "it": "università",
+   "ru": "университет",
+   "pl": "uniwersytet",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "兄は大学で勉強しています。",
+     "ruby": "兄[あに]は大学[だいがく]で勉強[べんきょう]しています。",
+     "fr": "Mon grand frère étudie à l'université.",
+     "en": "My older brother studies at university.",
+     "es": "Mi hermano mayor estudia en la universidad.",
+     "de": "Mein großer Bruder studiert an der Universität.",
+     "it": "Mio fratello maggiore studia all'università.",
+     "ru": "Мой старший брат учится в университете.",
+     "pl": "Mój starszy brat studiuje na uniwersytecie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.ginkou",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "銀行",
+   "ruby": "銀行[ぎんこう]",
+   "fr": "banque",
+   "en": "bank",
+   "es": "banco",
+   "de": "Bank",
+   "it": "banca",
+   "ru": "банк",
+   "pl": "bank",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "銀行はあそこです。",
+     "ruby": "銀行[ぎんこう]はあそこです。",
+     "fr": "La banque est là-bas.",
+     "en": "The bank is over there.",
+     "es": "El banco está allí.",
+     "de": "Die Bank ist dort drüben.",
+     "it": "La banca è laggiù.",
+     "ru": "Банк вон там.",
+     "pl": "Bank jest tam."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.yuubinkyoku",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "郵便局",
+   "ruby": "郵便局[ゆうびんきょく]",
+   "fr": "bureau de poste",
+   "en": "post office",
+   "es": "oficina de correos",
+   "de": "Postamt",
+   "it": "ufficio postale",
+   "ru": "почта, почтовое отделение",
+   "pl": "poczta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "郵便局で切手を買います。",
+     "ruby": "郵便局[ゆうびんきょく]で切手[きって]を買[か]います。",
+     "fr": "J'achète des timbres à la poste.",
+     "en": "I buy stamps at the post office.",
+     "es": "Compro sellos en correos.",
+     "de": "Ich kaufe auf der Post Briefmarken.",
+     "it": "Compro i francobolli alla posta.",
+     "ru": "Я покупаю марки на почте.",
+     "pl": "Kupuję znaczki na poczcie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.toshokan",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "図書館",
+   "ruby": "図書館[としょかん]",
+   "fr": "bibliothèque",
+   "en": "library",
+   "es": "biblioteca",
+   "de": "Bibliothek",
+   "it": "biblioteca",
+   "ru": "библиотека",
+   "pl": "biblioteka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "図書館で本を読みます。",
+     "ruby": "図書館[としょかん]で本[ほん]を読[よ]みます。",
+     "fr": "Je lis des livres à la bibliothèque.",
+     "en": "I read books at the library.",
+     "es": "Leo libros en la biblioteca.",
+     "de": "Ich lese in der Bibliothek Bücher.",
+     "it": "Leggo libri in biblioteca.",
+     "ru": "Я читаю книги в библиотеке.",
+     "pl": "Czytam książki w bibliotece."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.kouen",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "公園",
+   "ruby": "公園[こうえん]",
+   "fr": "parc, jardin public",
+   "en": "park, public garden",
+   "es": "parque, jardín público",
+   "de": "Park, Stadtpark",
+   "it": "parco, giardino pubblico",
+   "ru": "парк, сквер",
+   "pl": "park",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "公園で遊びます。",
+     "ruby": "公園[こうえん]で遊[あそ]びます。",
+     "fr": "Je joue dans le parc.",
+     "en": "I play in the park.",
+     "es": "Juego en el parque.",
+     "de": "Ich spiele im Park.",
+     "it": "Gioco nel parco.",
+     "ru": "Я играю в парке.",
+     "pl": "Bawię się w parku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.hoteru",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "ホテル",
+   "fr": "hôtel",
+   "en": "hotel",
+   "es": "hotel",
+   "de": "Hotel",
+   "it": "albergo",
+   "ru": "гостиница",
+   "pl": "hotel",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ホテルはどこですか。",
+     "fr": "Où est l'hôtel ?",
+     "en": "Where is the hotel?",
+     "es": "¿Dónde está el hotel?",
+     "de": "Wo ist das Hotel?",
+     "it": "Dov'è l'albergo?",
+     "ru": "Где гостиница?",
+     "pl": "Gdzie jest hotel?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.kuukou",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "空港",
+   "ruby": "空港[くうこう]",
+   "fr": "aéroport",
+   "en": "airport",
+   "es": "aeropuerto",
+   "de": "Flughafen",
+   "it": "aeroporto",
+   "ru": "аэропорт",
+   "pl": "lotnisko",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "空港は遠いです。",
+     "ruby": "空港[くうこう]は遠[とお]いです。",
+     "fr": "L'aéroport est loin.",
+     "en": "The airport is far.",
+     "es": "El aeropuerto está lejos.",
+     "de": "Der Flughafen ist weit weg.",
+     "it": "L'aeroporto è lontano.",
+     "ru": "Аэропорт далеко.",
+     "pl": "Lotnisko jest daleko."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.eigakan",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "映画館",
+   "ruby": "映画館[えいがかん]",
+   "fr": "cinéma (salle)",
+   "en": "cinema (movie theater)",
+   "es": "cine (sala)",
+   "de": "Kino (Gebäude)",
+   "it": "cinema (sala)",
+   "ru": "кинотеатр",
+   "pl": "kino (sala)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "映画館で映画を見ます。",
+     "ruby": "映画館[えいがかん]で映画[えいが]を見[み]ます。",
+     "fr": "Je regarde un film au cinéma.",
+     "en": "I watch a movie at the cinema.",
+     "es": "Veo una película en el cine.",
+     "de": "Ich sehe mir im Kino einen Film an.",
+     "it": "Guardo un film al cinema.",
+     "ru": "Я смотрю фильм в кинотеатре.",
+     "pl": "Oglądam film w kinie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.jinja",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "神社",
+   "ruby": "神社[じんじゃ]",
+   "fr": "sanctuaire shinto",
+   "en": "Shinto shrine",
+   "es": "santuario sintoísta",
+   "de": "Shinto-Schrein",
+   "it": "santuario shintoista",
+   "ru": "синтоистское святилище",
+   "pl": "świątynia shintoistyczna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "神社に行きます。",
+     "ruby": "神社[じんじゃ]に行[い]きます。",
+     "fr": "Je vais au sanctuaire.",
+     "en": "I go to the shrine.",
+     "es": "Voy al santuario.",
+     "de": "Ich gehe zum Schrein.",
+     "it": "Vado al santuario.",
+     "ru": "Я иду в святилище.",
+     "pl": "Idę do świątyni shintoistycznej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.otera",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "お寺",
+   "ruby": "お寺[てら]",
+   "fr": "temple bouddhiste",
+   "en": "Buddhist temple",
+   "es": "templo budista",
+   "de": "buddhistischer Tempel",
+   "it": "tempio buddhista",
+   "ru": "буддийский храм",
+   "pl": "świątynia buddyjska",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "京都のお寺は有名です。",
+     "ruby": "京都[きょうと]のお寺[てら]は有名[ゆうめい]です。",
+     "fr": "Les temples de Kyoto sont célèbres.",
+     "en": "The temples of Kyoto are famous.",
+     "es": "Los templos de Kioto son famosos.",
+     "de": "Die Tempel von Kyoto sind berühmt.",
+     "it": "I templi di Kyoto sono famosi.",
+     "ru": "Храмы Киото знамениты.",
+     "pl": "Świątynie w Kioto są sławne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.kouban",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "交番",
+   "ruby": "交番[こうばん]",
+   "fr": "petit poste de police de quartier",
+   "en": "small neighborhood police box",
+   "es": "pequeño puesto de policía de barrio",
+   "de": "kleine Polizeiwache im Viertel",
+   "it": "piccolo posto di polizia di quartiere",
+   "ru": "небольшой районный полицейский пост",
+   "pl": "mały posterunek policji",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "交番で道を聞きます。",
+     "ruby": "交番[こうばん]で道[みち]を聞[き]きます。",
+     "fr": "Je demande mon chemin au poste de police.",
+     "en": "I ask for directions at the police box.",
+     "es": "Pregunto el camino en el puesto de policía.",
+     "de": "Ich frage auf der Polizeiwache nach dem Weg.",
+     "it": "Chiedo la strada al posto di polizia.",
+     "ru": "Я спрашиваю дорогу в полицейском посту.",
+     "pl": "Pytam o drogę na posterunku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.migi",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "右",
+   "ruby": "右[みぎ]",
+   "fr": "droite",
+   "en": "right",
+   "es": "derecha",
+   "de": "rechts",
+   "it": "destra",
+   "ru": "право, правая сторона",
+   "pl": "prawa strona",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "右に曲がります。",
+     "ruby": "右[みぎ]に曲[ま]がります。",
+     "fr": "Je tourne à droite.",
+     "en": "I turn right.",
+     "es": "Giro a la derecha.",
+     "de": "Ich biege rechts ab.",
+     "it": "Giro a destra.",
+     "ru": "Я поворачиваю направо.",
+     "pl": "Skręcam w prawo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.hidari",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "左",
+   "ruby": "左[ひだり]",
+   "fr": "gauche",
+   "en": "left",
+   "es": "izquierda",
+   "de": "links",
+   "it": "sinistra",
+   "ru": "лево, левая сторона",
+   "pl": "lewa strona",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "左に銀行があります。",
+     "ruby": "左[ひだり]に銀行[ぎんこう]があります。",
+     "fr": "Il y a une banque à gauche.",
+     "en": "There is a bank on the left.",
+     "es": "Hay un banco a la izquierda.",
+     "de": "Links ist eine Bank.",
+     "it": "A sinistra c'è una banca.",
+     "ru": "Слева есть банк.",
+     "pl": "Po lewej jest bank."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.massugu",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "まっすぐ",
+   "fr": "tout droit",
+   "en": "straight ahead",
+   "es": "todo recto",
+   "de": "geradeaus",
+   "it": "dritto",
+   "ru": "прямо",
+   "pl": "prosto",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "まっすぐ行きます。",
+     "ruby": "まっすぐ行[い]きます。",
+     "fr": "On va tout droit.",
+     "en": "We go straight ahead.",
+     "es": "Se va todo recto.",
+     "de": "Man geht geradeaus.",
+     "it": "Si va dritti.",
+     "ru": "Мы идём прямо.",
+     "pl": "Idziemy prosto."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.kado",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "角",
+   "ruby": "角[かど]",
+   "fr": "coin (de rue)",
+   "en": "corner (of a street)",
+   "es": "esquina (de calle)",
+   "de": "Ecke (einer Straße)",
+   "it": "angolo (di strada)",
+   "ru": "угол (улицы)",
+   "pl": "róg (ulicy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "次の角を右に曲がります。",
+     "ruby": "次[つぎ]の角[かど]を右[みぎ]に曲[ま]がります。",
+     "fr": "Je tourne à droite au prochain coin.",
+     "en": "I turn right at the next corner.",
+     "es": "En la próxima esquina giro a la derecha.",
+     "de": "An der nächsten Ecke biege ich rechts ab.",
+     "it": "Giro a destra al prossimo angolo.",
+     "ru": "На следующем углу я поворачиваю направо.",
+     "pl": "Na następnym rogu skręcam w prawo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.chikaku",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "近く",
+   "ruby": "近[ちか]く",
+   "fr": "près, environs",
+   "en": "nearby, vicinity",
+   "es": "cerca, alrededores",
+   "de": "Nähe, Umgebung",
+   "it": "vicino, dintorni",
+   "ru": "рядом, поблизости",
+   "pl": "blisko, okolica",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "近くに駅があります。",
+     "ruby": "近[ちか]くに駅[えき]があります。",
+     "fr": "Il y a une gare tout près.",
+     "en": "There is a station very close by.",
+     "es": "Hay una estación muy cerca.",
+     "de": "Ganz in der Nähe gibt es einen Bahnhof.",
+     "it": "Qui vicino c'è una stazione.",
+     "ru": "Совсем рядом есть станция.",
+     "pl": "Całkiem blisko jest dworzec."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.tonari",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "隣",
+   "ruby": "隣[となり]",
+   "fr": "à côté, voisin",
+   "en": "next to, neighboring",
+   "es": "al lado, vecino",
+   "de": "nebenan, Nachbar",
+   "it": "accanto, vicino",
+   "ru": "рядом, соседний",
+   "pl": "obok, sąsiedni",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "銀行の隣に郵便局があります。",
+     "ruby": "銀行[ぎんこう]の隣[となり]に郵便局[ゆうびんきょく]があります。",
+     "fr": "À côté de la banque, il y a la poste.",
+     "en": "Next to the bank, there is the post office.",
+     "es": "Al lado del banco hay una oficina de correos.",
+     "de": "Neben der Bank ist die Post.",
+     "it": "Accanto alla banca c'è la posta.",
+     "ru": "Рядом с банком находится почта.",
+     "pl": "Obok banku jest poczta."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.ushiro",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "後ろ",
+   "ruby": "後[うし]ろ",
+   "fr": "derrière",
+   "en": "behind, back",
+   "es": "detrás",
+   "de": "hinten, Rückseite",
+   "it": "dietro",
+   "ru": "сзади, за",
+   "pl": "z tyłu, za",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "学校の後ろに公園があります。",
+     "ruby": "学校[がっこう]の後[うし]ろに公園[こうえん]があります。",
+     "fr": "Il y a un parc derrière l'école.",
+     "en": "There is a park behind the school.",
+     "es": "Hay un parque detrás de la escuela.",
+     "de": "Hinter der Schule ist ein Park.",
+     "it": "Dietro la scuola c'è un parco.",
+     "ru": "За школой есть парк.",
+     "pl": "Za szkołą jest park."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.ue",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "上",
+   "ruby": "上[うえ]",
+   "fr": "dessus, haut",
+   "en": "top, above",
+   "es": "encima, parte de arriba",
+   "de": "oben, auf",
+   "it": "sopra, alto",
+   "ru": "верх, над, на",
+   "pl": "góra, na wierzchu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "机の上に時計があります。",
+     "ruby": "机[つくえ]の上[うえ]に時計[とけい]があります。",
+     "fr": "Il y a une horloge sur le bureau.",
+     "en": "There is a clock on the desk.",
+     "es": "Hay un reloj sobre el escritorio.",
+     "de": "Auf dem Schreibtisch steht eine Uhr.",
+     "it": "Sulla scrivania c'è un orologio.",
+     "ru": "На столе есть часы.",
+     "pl": "Na biurku jest zegar."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.shita",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "下",
+   "ruby": "下[した]",
+   "fr": "dessous, bas",
+   "en": "bottom, below",
+   "es": "debajo, parte de abajo",
+   "de": "unten, unter",
+   "it": "sotto, basso",
+   "ru": "низ, под",
+   "pl": "dół, pod spodem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "テーブルの下に猫がいます。",
+     "ruby": "テーブルの下[した]に猫[ねこ]がいます。",
+     "fr": "Il y a un chat sous la table.",
+     "en": "There is a cat under the table.",
+     "es": "Hay un gato debajo de la mesa.",
+     "de": "Unter dem Tisch ist eine Katze.",
+     "it": "Sotto il tavolo c'è un gatto.",
+     "ru": "Под столом сидит кошка.",
+     "pl": "Pod stołem jest kot."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.naka",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "中",
+   "ruby": "中[なか]",
+   "fr": "dedans, intérieur",
+   "en": "inside",
+   "es": "dentro, interior",
+   "de": "drinnen, Inneres",
+   "it": "dentro, interno",
+   "ru": "внутри",
+   "pl": "wewnątrz, środek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "かばんの中に財布があります。",
+     "ruby": "かばんの中[なか]に財布[さいふ]があります。",
+     "fr": "Il y a un portefeuille dans le sac.",
+     "en": "There is a wallet in the bag.",
+     "es": "Hay una cartera dentro del bolso.",
+     "de": "In der Tasche ist ein Geldbeutel.",
+     "it": "Nella borsa c'è un portafoglio.",
+     "ru": "В сумке есть кошелёк.",
+     "pl": "W torbie jest portfel."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.soto",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "外",
+   "ruby": "外[そと]",
+   "fr": "dehors, extérieur",
+   "en": "outside",
+   "es": "fuera, exterior",
+   "de": "draußen, Äußeres",
+   "it": "fuori, esterno",
+   "ru": "снаружи, на улице",
+   "pl": "na zewnątrz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "外は寒いです。",
+     "ruby": "外[そと]は寒[さむ]いです。",
+     "fr": "Il fait froid dehors.",
+     "en": "It is cold outside.",
+     "es": "Fuera hace frío.",
+     "de": "Draußen ist es kalt.",
+     "it": "Fuori fa freddo.",
+     "ru": "На улице холодно.",
+     "pl": "Na dworze jest zimno."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.higashi",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "東",
+   "ruby": "東[ひがし]",
+   "fr": "est",
+   "en": "east",
+   "es": "este",
+   "de": "Osten",
+   "it": "est",
+   "ru": "восток",
+   "pl": "wschód",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "駅の東に公園があります。",
+     "ruby": "駅[えき]の東[ひがし]に公園[こうえん]があります。",
+     "fr": "Il y a un parc à l'est de la gare.",
+     "en": "There is a park east of the station.",
+     "es": "Hay un parque al este de la estación.",
+     "de": "Östlich des Bahnhofs gibt es einen Park.",
+     "it": "A est della stazione c'è un parco.",
+     "ru": "К востоку от станции есть парк.",
+     "pl": "Na wschód od dworca jest park."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.nishi",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "西",
+   "ruby": "西[にし]",
+   "fr": "ouest",
+   "en": "west",
+   "es": "oeste",
+   "de": "Westen",
+   "it": "ovest",
+   "ru": "запад",
+   "pl": "zachód",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "西に山が見えます。",
+     "ruby": "西[にし]に山[やま]が見[み]えます。",
+     "fr": "On voit une montagne à l'ouest.",
+     "en": "A mountain can be seen to the west.",
+     "es": "Se ve una montaña al oeste.",
+     "de": "Im Westen sieht man einen Berg.",
+     "it": "A ovest si vede una montagna.",
+     "ru": "На западе видна гора.",
+     "pl": "Na zachodzie widać górę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.minami",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "南",
+   "ruby": "南[みなみ]",
+   "fr": "sud",
+   "en": "south",
+   "es": "sur",
+   "de": "Süden",
+   "it": "sud",
+   "ru": "юг",
+   "pl": "południe (strona świata)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "南に海があります。",
+     "ruby": "南[みなみ]に海[うみ]があります。",
+     "fr": "Il y a la mer au sud.",
+     "en": "There is the sea to the south.",
+     "es": "Hay mar al sur.",
+     "de": "Im Süden liegt das Meer.",
+     "it": "A sud c'è il mare.",
+     "ru": "На юге есть море.",
+     "pl": "Na południu jest morze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.kita",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "北",
+   "ruby": "北[きた]",
+   "fr": "nord",
+   "en": "north",
+   "es": "norte",
+   "de": "Norden",
+   "it": "nord",
+   "ru": "север",
+   "pl": "północ",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "北は寒いです。",
+     "ruby": "北[きた]は寒[さむ]いです。",
+     "fr": "Il fait froid au nord.",
+     "en": "It is cold in the north.",
+     "es": "En el norte hace frío.",
+     "de": "Im Norden ist es kalt.",
+     "it": "A nord fa freddo.",
+     "ru": "На севере холодно.",
+     "pl": "Na północy jest zimno."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.ville.chizu",
+   "level": "A1",
+   "tags": [
+    "theme:ville"
+   ],
+   "text": "地図",
+   "ruby": "地図[ちず]",
+   "fr": "carte, plan",
+   "en": "map",
+   "es": "mapa, plano",
+   "de": "Landkarte, Stadtplan",
+   "it": "mappa, cartina",
+   "ru": "карта, план",
+   "pl": "mapa, plan",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "地図を見ます。",
+     "ruby": "地図[ちず]を見[み]ます。",
+     "fr": "Je regarde la carte.",
+     "en": "I look at the map.",
+     "es": "Miro el mapa.",
+     "de": "Ich sehe mir die Karte an.",
+     "it": "Guardo la mappa.",
+     "ru": "Я смотрю на карту.",
+     "pl": "Patrzę na mapę."
+    }
+   ]
+  }
+ ]
 }

@@ -1,7 +1,7 @@
 // Langues de Barza (décision du 2026-12-20) : codes ISO 639-1, mêmes codes pour la langue apprise,
 // la langue de l'interface et les clés des textes du contenu (`{ "ro": "socru", "fr": "beau-père" }`).
 
-export const LANGS = ['ro', 'en', 'fr', 'es', 'de', 'it', 'ru', 'pl', 'el', 'uk', 'sw', 'ja', 'ko'] as const
+export const LANGS = ['ro', 'en', 'fr', 'es', 'de', 'it', 'ru', 'pl', 'el', 'uk', 'sw', 'ja', 'zh', 'ko'] as const
 export type LangCode = (typeof LANGS)[number]
 
 /** Langues d'interface disponibles aujourd'hui, avec leur nom dans leur propre langue (jamais traduit). */
@@ -28,11 +28,13 @@ export const LEARN_LANGS: { code: LangCode; name: string }[] = [
   { code: 'uk', name: 'Українська' },
   { code: 'el', name: 'Ελληνικά' },
   { code: 'sw', name: 'Kiswahili' },
+  { code: 'ja', name: '日本語' },
   { code: 'ko', name: '한국어' },
+  { code: 'zh', name: '中文' },
 ]
 
 /** Nom de chaque langue dans sa propre langue (jamais traduit). */
-export const LANG_NAMES: Record<LangCode, string> = { ro: 'Română', en: 'English', fr: 'Français', es: 'Español', de: 'Deutsch', it: 'Italiano', ru: 'Русский', pl: 'Polski', el: 'Ελληνικά', uk: 'Українська', sw: 'Kiswahili', ja: '日本語', ko: '한국어' }
+export const LANG_NAMES: Record<LangCode, string> = { ro: 'Română', en: 'English', fr: 'Français', es: 'Español', de: 'Deutsch', it: 'Italiano', ru: 'Русский', pl: 'Polski', el: 'Ελληνικά', uk: 'Українська', sw: 'Kiswahili', ja: '日本語', zh: '中文', ko: '한국어' }
 
 /**
  * Langue d'interface à proposer au premier lancement : la première langue du téléphone que l'app propose,
