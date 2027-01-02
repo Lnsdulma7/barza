@@ -49,8 +49,14 @@
   )
   let lu = $derived(!!view?.p && view.p.state !== 'nouvelle')
   let fill = $derived(n ? Math.round(((view?.p?.done ?? 0) / n) * 100) : 0)
+  // Le « ? » ou « ! » français ne reste jamais seul à la ligne.
+  const insecable = (s: string) => s.replace(/ ([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0')
   const bossOf = (themeId: string) => GRAM_BOSSES.find((b) => b.lessons.some((l) => themeOfLesson(l) === themeId))
 </script>
+
+{#snippet fleche()}
+  <svg class="go-l" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+{/snippet}
 
 <section>
   <SubHead title={t('apprendre.portes.grammaire')} subtitle={view ? t('apprendre.portes.leconsAcquises', { n: view.acquired, total: view.total }) : ''} back="#/apprendre" />
@@ -60,7 +66,7 @@
       <button class="hero" onclick={go1}>
         <span class="hk">{t('apprendre.gramPage.kicker', { min: minutes })}</span>
         <span class="gauge" aria-hidden="true"><span><i style:width="{lu ? 100 : 0}%"></i></span><span><i style:width="{fill}%"></i></span></span>
-        <span class="ht">{tx(L.title)}</span>
+        <span class="ht">{insecable(tx(L.title))}</span>
         <span class="hs">{sub}</span>
         <span class="chips" aria-hidden="true"><span class:ok={lu}>{lu ? '✓ ' : ''}{t('apprendre.gramPage.lecon')}</span><span class:on={lu}>{t('apprendre.gramPage.exercices')}</span></span>
         <span class="go" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
@@ -89,23 +95,25 @@
             </button>
             {#if open === th.id}
               <div class="lecs">
-                {#each th.lessons as l (l.id)}
+                {#each th.lessons as l, i (l.id)}
                   {@const s = view.progressOf(l.id)?.state}
                   {@const ok = s === 'acquise' || s === 'arevoir'}
-                  <a class="lec" href="#/apprendre/grammaire/lecon/{encodeURIComponent(l.id)}">
+                  <a class="lec" class:cur={!ok && l.id === L?.id} href="#/apprendre/grammaire/lecon/{encodeURIComponent(l.id)}">
                     <span class="pt" class:ok class:cur={!ok && l.id === L?.id}>
-                      {#if ok}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>{/if}
+                      {#if ok}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>{:else}{i + 1}{/if}
                     </span>
-                    <span class="grow"><span class="t">{tx(l.title)}</span>{#if l.teaser}<span lang="ro" class="ro">{l.teaser}</span>{/if}</span>
+                    <span class="grow"><span class="t">{insecable(tx(l.title))}</span>{#if l.teaser}<span lang="ro" class="ro">{l.teaser}</span>{/if}</span>
                     {#if !ok && l.id === L?.id}<span class="now">{t('apprendre.gramPage.enCours')}</span>{/if}
+                    {@render fleche()}
                   </a>
                 {/each}
                 {#each [bossOf(th.id)] as b}
                   {#if b}
                     <a class="lec bossl" href="#/apprendre/grammaire/boss/{b.id}">
-                      <span class="pt" class:ok={$bossWins?.has(b.id)}></span>
+                      <span class="pt" class:ok={$bossWins?.has(b.id)}>{#if $bossWins?.has(b.id)}<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>{/if}</span>
                       <span class="grow"><span class="t">{t('apprendre.gramPage.defi', { nom: b.name })}</span><span class="s">{t('apprendre.gramPage.defiSous', { n: BOSS_QUESTIONS })}</span></span>
                       <img src={bossSprite(b.id, $bossWins?.has(b.id) ? 'vaincu' : 'defi')} alt="" width="40" height="44" />
+                      {@render fleche()}
                     </a>
                   {/if}
                 {/each}
@@ -149,16 +157,20 @@
   .dots i { width: 10px; height: 10px; border-radius: 999px; background: var(--surface-2); }
   .dots .on { background: var(--juste, #2f7a28); }
   .dots .half { background: var(--accent-btn); }
-  .lecs { padding: 0 14px 10px; }
-  .lec { display: flex; align-items: center; gap: 12px; position: relative; min-height: 60px; padding: 6px 0; text-decoration: none; color: var(--text); }
-  .lec::after { content: ''; position: absolute; left: 11px; top: 50%; height: 100%; width: 2px; background: var(--line); }
-  .lec:last-child::after { display: none; }
+  /* Liste des leçons en cartes à toucher (choix de Léo, 2027-01-02). */
+  .lecs { display: grid; gap: 8px; padding: 2px 10px 12px; }
+  .lec { display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); box-shadow: 0 3px 0 var(--line); text-decoration: none; color: var(--text); }
+  .lec:active { transform: translateY(3px); box-shadow: none; }
+  .lec.cur { border: 2px solid var(--accent-btn); box-shadow: 0 3px 0 var(--accent-btn); }
+  .lec.cur:active { box-shadow: none; }
   .lec .t { font-size: 15.5px; }
-  .pt { width: 24px; height: 24px; flex: none; border-radius: 999px; border: 2px solid var(--text-2); background: var(--surface); display: grid; place-items: center; color: #fff; position: relative; z-index: 1; }
-  .pt.ok { background: #3f7a45; border-color: #3f7a45; }
-  .pt.cur { border: 7px solid var(--accent-btn); }
-  .now { font-size: 14px; font-weight: 700; color: var(--accent); }
+  .pt { width: 28px; height: 28px; flex: none; border-radius: 999px; background: var(--surface-2); display: grid; place-items: center; font-size: 13px; font-weight: 800; color: var(--text-2); }
+  .pt.ok { background: #3f7a45; color: #fff; }
+  .pt.cur { background: var(--accent-btn); color: #fff; }
+  .now { flex: none; font-size: 13px; font-weight: 700; color: var(--accent); }
+  .go-l { flex: none; color: var(--text-2); }
   .bossl img { flex: none; }
+  .bossl .pt:not(.ok) { visibility: hidden; }
   .list { margin-top: 14px; padding: 0; overflow: hidden; }
   .nota { margin: 10px 4px 0; font-size: 14px; }
 </style>
