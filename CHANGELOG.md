@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.339.0 — 2027-01-02 — Coréen : C1 et C2 ouverts, traductions en six langues
+
+- Le coréen est ouvert de A1 à C2 (accord de Léo : « Ouvre C1 c2 et effectue les traductions »).
+- Tout le contenu coréen (≈ 13 000 textes : mots, leçons, exercices, test de niveau, voyage, quête, scènes, histoires, fêtes) est traduit en espagnol, allemand, italien, russe et polonais, en plus de l'anglais. 12 traducteurs puis 12 relecteurs indépendants par langue (non natifs), qui ont corrigé des contresens, des registres (tu/vous) et les articles des noms (de, es, it).
+- Lexiques es, de, it, ru, pl : noms propres et mots coréens romanisés ; mots français cités entre « ».
+- Pas fait : relecture par un locuteur natif.
+
 ## 0.338.0 — 2027-01-02 — Coréen : ouverture A1 à B2
 
 - Le coréen rejoint les langues à apprendre (A1 à B2 en ligne ; C1 et C2 écrits mais retenus jusqu’à l’accord de Léo). Les langues d’interface autres que le français et l’anglais affichent l’anglais en attendant leurs traductions. Test `ko-ouverture`.
