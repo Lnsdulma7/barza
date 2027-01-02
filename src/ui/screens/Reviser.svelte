@@ -70,6 +70,9 @@
   }
   const tabLabel = (id: string) => t(`reviser.onglets.${id as 'mots'}`)
 
+  /** Première visite : aucune carte n'a encore été vue, on ne peut pas dire « tout est revu ». */
+  let premiere = $derived(!!view && view.etat.maitrisees + view.etat.enCours === 0 && view.reviewedToday === 0)
+
   let resume = $derived(
     [view?.reviewedToday ? t('reviser.cartes.faites', { n: view.reviewedToday }) : ''].filter(Boolean).join(' · '),
   )
@@ -120,9 +123,12 @@
         {tab === 'mots' ? t('reviser.paquet.ctaMots', { n: nMots }) : tab === 'lecon' ? t('reviser.paquet.ctaLecon') : t('reviser.paquet.ctaVerbes', { n: nVerbes })}
       </button>
     {:else}
-      <Maitre pose="fier" phraseId="reviseFin" texte={t('reviser.maitre.fin')} />
-      <div class="fin">
-        {#if view.tomorrow}
+      <Maitre pose={premiere ? 'presente' : 'fier'} phraseId={premiere ? 'reviseDebut' : 'reviseFin'} texte={premiere ? t('reviser.maitre.premiere') : t('reviser.maitre.fin')} />
+      <div class="fin" class:neuf={premiere}>
+        {#if premiere}
+          <span class="dw petit">{t('reviser.premiere.titre')}</span>
+          <span class="dh">{t('reviser.premiere.texte')}</span>
+        {:else if view.tomorrow}
           <span class="dk">{t('reviser.fait.titre')}</span>
           <span class="dw petit">{t('reviser.fait.demain', { n: view.tomorrow })}</span>
         {:else}
@@ -203,6 +209,8 @@
 
   .fin { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 8px; margin-top: 14px; padding: 26px 20px; min-height: 180px; border-radius: 22px; background: #397040; color: #fff; }
   .fin .dk, .fin .dh { color: #fff; }
+  .fin.neuf { background: var(--surface); color: var(--text); border: 1px solid var(--card-line, var(--line)); }
+  .fin.neuf .dh { color: var(--text-2); }
 
   .sec { font-size: 17px; font-weight: 700; margin: 28px 2px 10px; }
   .tools { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }

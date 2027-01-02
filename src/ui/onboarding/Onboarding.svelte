@@ -9,6 +9,7 @@
   import Bravo from '../bravo/Bravo.svelte'
   import PlacementResult from './PlacementResult.svelte'
   import Priorites from './etapes/Priorites.svelte'
+  import Pseudo from './etapes/Pseudo.svelte'
   import type { Priorite } from '../../engine/priorites'
   import Haut from './etapes/Haut.svelte'
   import Bulle from './etapes/Bulle.svelte'
@@ -36,7 +37,7 @@
   import { getTargetLang, getUiLang, isLangCode, LANG_NAMES, LEARN_LANGS, UI_LANGS, type LangCode } from '../../engine/langs'
   import { changeTargetLang, changeUiLang } from '../../i18n/ui-lang'
 
-  type Etape = 'langue' | 'ressenti' | 'raisons' | 'encour' | 'rythme' | 'represente' | 'promesse' | 'test' | 'bravo' | 'resultat' | 'priorites'
+  type Etape = 'langue' | 'ressenti' | 'raisons' | 'encour' | 'rythme' | 'represente' | 'promesse' | 'test' | 'bravo' | 'resultat' | 'priorites' | 'pseudo'
   const testOnly = onboarding.mode === 'test'
 
   // Langue apprise choisie à la première étape (appliquée à la fin : changer de langue recharge l'appli).
@@ -65,6 +66,7 @@
   let raisons = $state<RaisonChoix[]>([])
   let minutes = $state<Minutes>(DEFAULT_MINUTES)
   let priorites = $state<Priorite[]>([])
+  let pseudo = $state('')
   /** Le « Refaire le test » du Profil attend d'avoir relu le niveau ressenti et les raisons déjà enregistrés. */
   let pret = $state(!testOnly)
   /** Y a-t-il déjà de la progression ? Alors le rythme choisi ne change rien au jour en cours (il s'applique dès demain). */
@@ -78,6 +80,7 @@
     if (profile?.ressenti) ressenti = profile.ressenti
     if (profile?.raisons) raisons = profile.raisons
     if (profile?.priorites) priorites = profile.priorites
+    if (profile?.prenom) pseudo = profile.prenom
     if (profile?.testEnPause) reprise = await pauseOf(chosenTarget, profile.testEnPause)
     pret = true
   })
@@ -140,6 +143,13 @@
   }
   async function validerPriorites() {
     await patchProfile({ priorites: $state.snapshot(priorites) })
+    window.scrollTo(0, 0)
+    etape = 'pseudo'
+  }
+  /** Dernière page : le pseudo (facultatif), puis la fin du parcours et l'animation de la série. */
+  async function validerPseudo() {
+    const p = pseudo.trim()
+    if (p) await patchProfile({ prenom: p })
     await terminer()
   }
 
@@ -185,6 +195,8 @@
   <PlacementResult {result} {ressenti} lang={chosenTarget} onNext={quitterResultat} />
 {:else if etape === 'priorites'}
   <Priorites bind:valeur={priorites} onsuite={validerPriorites} />
+{:else if etape === 'pseudo'}
+  <Pseudo bind:valeur={pseudo} onsuite={validerPseudo} />
 {:else if etape === 'ressenti'}
   <Ressenti etape={index + 1} total={ORDER.length} bind:valeur={ressenti} {langue} onretour={retour} onsuite={validerRessenti} />
 {:else if etape === 'raisons'}

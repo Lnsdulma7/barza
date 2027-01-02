@@ -1,10 +1,16 @@
 # Changelog
 
-## 0.337.1 — 2027-01-02 — Apprendre : pages blanches, retours et boutons
+## 0.338.1 — 2027-01-02 — Apprendre : pages blanches, retours et boutons
 
 - Pages de conjugaison signalées blanches (boss des irréguliers, fiches de temps, tous les verbes) : leur style est désormais chargé avec l'app ; si une page ne se charge pas, l'app recharge une fois puis l'explique au lieu de rester blanche. Cause exacte non reproduite hors du téléphone.
 - Retour : leçon ouverte depuis le Mémo → Mémo ; Mémo ouvert depuis une leçon → la leçon ; Mémo ouvert depuis Conjugaison → Conjugaison ; flèche d'une leçon → liste des leçons.
 - Apprendre : les trois raccourcis du bas sont retirés ; « Voir les leçons » et « Voir les temps et les verbes » deviennent des boutons.
+
+## 0.338.0 — 2027-01-02 — Première visite d'une langue : corrections
+
+- Accueil : dans une langue autre que le roumain, la carte de conversation IA (voilée), la tuile « Ton niveau » (A1) et la tuile « Préparer mon examen » (« Bientôt disponible » quand la langue n'a pas de sujet) sont affichées. « Pour toi maintenant » devient « Pour aller plus loin ».
+- Réviser : à la première visite, plus de « Tout est revu » : « Rien à revoir pour l'instant ».
+- Parcours d'entrée : nouvelle dernière page « Comment veux-tu qu'on t'appelle ? » (pseudo, facultatif) avant l'animation de la série. Profil : « Ton pseudo », sans explication.
 
 ## 0.337.0 — 2027-01-02 — Mises à jour : la page « Je prépare tes mots… » presque jamais visible
 

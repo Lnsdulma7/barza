@@ -350,27 +350,18 @@
       <StageStrip tile />
     </div>
 
-    <!-- Offre avec IA (roumain seulement : Lilia et le niveau affiché sont ceux du roumain). -->
-    {#if cible === 'ro'}<TuileParler />{/if}
+    <!-- Offre avec IA : pour les autres langues que le roumain, la carte est voilée (« Bientôt disponible »). -->
+    <TuileParler />
     <span class="lab" use:reveal>{t('accueil.pourLePlaisir')}</span>
     <div class="sec jeuSec" use:reveal><CarteJeu /></div>
-    {#if cible === 'ro'}
-      <TonNiveau />
-    {:else}
-      <!-- Bientôt (grisé, pas cliquable) : de quoi comprendre où va l'app, sans faux niveaux. -->
-      <div class="soon" aria-label={t('accueil.bientotDisponible')}>
-        <div class="soon-hd"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>{t('accueil.bientot')}</div>
-        <div class="soon-box">
-          <div class="soon-r"><span class="soon-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg></span><div><b>{t('accueil.parlerAvecLilia')}</b><small>{t('accueil.parlerAvecLiliaSous')}</small></div></div>
-          <div class="soon-r"><span class="soon-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span><div><b>{t('accueil.niveauParCompetence')}</b><small>{t('accueil.niveauParCompetenceSous')}</small></div></div>
-        </div>
-      </div>
-    {/if}
+    <TonNiveau debut={cible !== 'ro'} />
     {#if chest}{@render ruban()}{/if}
     <ProchaineFete />
     {#if examOffert}
       <ExamTile bind:el={tuileExamen} />
       <ExamBadge tile={tuileExamen} />
+    {:else if $exam && !$exam.subjects.length && examP === 'aucun'}
+      <ExamTile bientot />
     {/if}
   {/if}
 </section>
@@ -390,15 +381,6 @@
   .tile .t-big { display: flex; align-items: center; gap: 8px; font-size: 24px; font-weight: 800; }
   .tile .t-ic { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: color-mix(in srgb, var(--accent-btn) 14%, transparent); color: var(--accent-btn); }
   .tile .t-go { margin-top: auto; font-size: 14px; font-weight: 800; }
-  .soon { display: flex; flex-direction: column; gap: 8px; margin-top: 18px; }
-  .soon-hd { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--text-2); }
-  .soon-hd::after { content: ''; flex: 1; height: 1px; background: var(--line); }
-  .soon-box { border: 1.5px dashed var(--line); border-radius: 18px; overflow: hidden; }
-  .soon-r { display: flex; align-items: center; gap: 12px; padding: 12px 14px; color: var(--text-2); }
-  .soon-r + .soon-r { border-top: 1.5px dashed var(--line); }
-  .soon-r b { display: block; font-size: 15px; }
-  .soon-r small { font-size: 13px; }
-  .soon-ic { width: 40px; height: 40px; display: grid; place-items: center; color: var(--text-2); opacity: .7; }
   .home > .ruban { margin-top: 2px; }
   .home :global(.fil) { margin-top: 10px; }
   /* Le ciel vide au-dessus de Barza est rogné (la carte de session est juste au-dessus). */
