@@ -3,6 +3,7 @@ import { svelte } from '@sveltejs/vite-plugin-svelte'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import pkg from './package.json' with { type: 'json' }
+import { packsManifest } from './scripts/packs-manifest.ts'
 
 // Web : l'app est servie par GitHub Pages sous /barza/.
 // Android (Capacitor, BARZA_NATIVE=1) : les fichiers sont dans l'app, à la racine, et le service worker
@@ -22,6 +23,12 @@ export default defineConfig({
       generateBundle() {
         if (!native) this.emitFile({ type: 'asset', fileName: 'version.json', source: JSON.stringify({ version: pkg.version }) })
       },
+    },
+    // Empreinte de chaque pack de contenu : l'app ne recharge au démarrage que les packs dont l'empreinte a changé (src/db/packs-sync.ts).
+    {
+      name: 'barza-packs-manifest',
+      resolveId: (id) => (id === 'virtual:packs-manifest' ? '\0virtual:packs-manifest' : undefined),
+      load: (id) => (id === '\0virtual:packs-manifest' ? `export default ${JSON.stringify(packsManifest())}` : undefined),
     },
     VitePWA({
       disable: native,

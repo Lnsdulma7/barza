@@ -10,15 +10,16 @@ import { readPacks } from './packs-cache'
 
 /**
  * Installe ou met à jour un lot de packs embarqués (sans créer de cartes). Idempotent. Ne lit que les lignes des packs du lot :
- * installer les 1 100 packs par lots de quelques dizaines garde la mémoire basse (l'installation d'un seul bloc la saturait).
+ * installer les packs par lots de quelques dizaines garde la mémoire basse (l'installation d'un seul bloc la saturait).
+ * `forcer` : réécrit les packs donnés même si leur version n'a pas changé (leur contenu a changé, voir db/packs-sync.ts).
  */
-export async function installEmbeddedPacks(packs: Pack[], base: BarzaDB = db, now = new Date(), glossUi?: string) {
+export async function installEmbeddedPacks(packs: Pack[], base: BarzaDB = db, now = new Date(), glossUi?: string, forcer = false) {
   await base.transaction('rw', [base.packs], async () => {
     const lignes = await base.packs.bulkGet(packs.map((p) => p.pack.id))
     const aEcrire: InstalledPack[] = []
     for (const [i, pack] of packs.entries()) {
       const installed = lignes[i]
-      if (!installed || compareSemver(pack.pack.version, installed.version) !== 0 || installed.source !== 'embarqué' || installed.data?.formatVersion !== pack.formatVersion || (glossUi !== undefined && installed.glossUi !== glossUi)) {
+      if (forcer || !installed || compareSemver(pack.pack.version, installed.version) !== 0 || installed.source !== 'embarqué' || installed.data?.formatVersion !== pack.formatVersion || (glossUi !== undefined && installed.glossUi !== glossUi)) {
         if (installed?.source === 'importé' && compareSemver(installed.version, pack.pack.version) > 0) continue
         const row: InstalledPack = { id: pack.pack.id, version: pack.pack.version, source: 'embarqué', installedAt: now, data: pack, ...(glossUi !== undefined ? { glossUi } : {}) }
         aEcrire.push(row)
@@ -26,6 +27,16 @@ export async function installEmbeddedPacks(packs: Pack[], base: BarzaDB = db, no
     }
     if (aEcrire.length) await base.packs.bulkPut(aEcrire)
   })
+}
+
+/**
+ * Les packs à recopier : ceux qui ne sont pas (ou plus) en base, ceux sans empreinte connue (développement) et ceux dont
+ * l'empreinte enregistrée n'est plus celle attendue. `attendues` : id du pack -> empreinte attendue (`undefined` = inconnue).
+ * Ne lit que les clés de la table, jamais le contenu des packs.
+ */
+export async function packsARecopier(attendues: ReadonlyMap<string, string | undefined>, enregistrees: Readonly<Record<string, string>>, base: BarzaDB = db): Promise<string[]> {
+  const enBase = new Set((await base.packs.toCollection().primaryKeys()) as string[])
+  return [...attendues].filter(([id, attendue]) => attendue === undefined || !enBase.has(id) || enregistrees[id] !== attendue).map(([id]) => id)
 }
 
 /** Crée les cartes manquantes de la langue apprise (changer de langue relance cette étape). Ne modifie jamais une carte existante. */

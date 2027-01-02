@@ -1,10 +1,18 @@
 # Changelog
 
-## 0.337.0 — 2027-01-02 — Première visite d'une langue : corrections
+## 0.338.0 — 2027-01-02 — Première visite d'une langue : corrections
 
 - Accueil : dans une langue autre que le roumain, la carte de conversation IA (voilée), la tuile « Ton niveau » (A1) et la tuile « Préparer mon examen » (« Bientôt disponible » quand la langue n'a pas de sujet) sont affichées. « Pour toi maintenant » devient « Pour aller plus loin ».
 - Réviser : à la première visite, plus de « Tout est revu » : « Rien à revoir pour l'instant ».
 - Parcours d'entrée : nouvelle dernière page « Comment veux-tu qu'on t'appelle ? » (pseudo, facultatif) avant l'animation de la série. Profil : « Ton pseudo », sans explication.
+
+## 0.337.0 — 2027-01-02 — Mises à jour : la page « Je prépare tes mots… » presque jamais visible
+
+- Seuls les mots de la langue apprise sont installés sur le téléphone (avant : les 14 langues à chaque mise à jour). Changer de langue apprise installe celle-ci une fois.
+- Après une mise à jour, l'app compare l'empreinte de chaque pack (calculée au build) à celle déjà installée et ne recopie que ceux qui ont changé. La page « Je prépare tes mots… » ne s'affiche que s'il y a plus de 12 packs à recopier (première mise à jour vers cette version, changement de langue, importation d'une sauvegarde).
+- Mesures en simulation (processeur ralenti 4 fois) : 1er lancement de l'ancienne version 11,5 s de page ; première mise à jour vers celle-ci ≈ 1 s (roumain) ; mise à jour suivante sans changement de contenu : aucune page ; un seul pack modifié : seul ce pack est réécrit. Passage au japonais (134 packs) ≈ 4,5 s.
+- Cartes, progression et sauvegardes : inchangées. Les mots des autres langues déjà installés restent en place, ceux des langues jamais ouvertes ne sont plus copiés.
+
 ## 0.336.0 — 2027-01-02 — Coréen : langue, monde, traductions, ouvert de A1 à C2
 
 - Le coréen (`ko`) est ajouté et ouvert de A1 à C2 : 5 004 mots, 57 leçons de grammaire, test de niveau, monde, objets, 12 fêtes et Jeu du jour.
