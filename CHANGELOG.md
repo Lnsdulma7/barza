@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.338.0 — 2027-01-02 — Coréen : ouverture A1 à B2
+
+- Le coréen rejoint les langues à apprendre (A1 à B2 en ligne ; C1 et C2 écrits mais retenus jusqu’à l’accord de Léo). Les langues d’interface autres que le français et l’anglais affichent l’anglais en attendant leurs traductions. Test `ko-ouverture`.
+
 ## 0.337.0 — 2027-01-02 — Coréen : traduction anglaise complète (langue masquée)
 
 - Glose anglaise (`en`) de tout le contenu coréen : 5 004 mots et exemples, 57 leçons et 477 exercices, test de niveau, voyage, quête, 47 scènes, 14 histoires, fêtes (≈ 13 000 textes). Les autres langues d’interface retombent sur l’anglais. 12 traducteurs puis 12 relecteurs indépendants (non natifs) : 102 corrections, et 16 exemples français qui ne correspondaient pas au coréen ont été corrigés.

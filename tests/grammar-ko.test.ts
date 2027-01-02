@@ -7,7 +7,7 @@ const packs = Object.values(import.meta.glob('../content/packs/ko.core.*.munbeop
 const idx = indexGrammar(packs)
 const KO_THEME_IDS = ['kobase', 'koformes', 'koliens', 'koregistres']
 
-describe('leçons de koponais', () => {
+describe('leçons de coréen', () => {
   it('couvrent les quatre thèmes, tous connus de l’app', () => {
     expect(idx.lessons).toHaveLength(57)
     expect(new Set(idx.lessons.map((l) => themeOfLesson(l.id)))).toEqual(new Set(KO_THEME_IDS))
@@ -41,8 +41,8 @@ describe('leçons de koponais', () => {
     expect(niveaux).toEqual([...niveaux].sort())
   })
 
-  it('restent masquées : le koponais n’est pas dans les langues à apprendre', async () => {
+  it('sont en ligne : le coréen est dans les langues à apprendre', async () => {
     const { LEARN_LANGS } = await import('../src/engine/langs')
-    expect(LEARN_LANGS.map((l) => l.code)).not.toContain('ko')
+    expect(LEARN_LANGS.map((l) => l.code)).toContain('ko')
   })
 })
