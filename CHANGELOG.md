@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.337.0 — 2027-01-02 — Niveau « Jamais pratiqué », bilan honnête, bouton d'écoute centré
+
+- Nouveau premier choix au niveau ressenti : « Je n'ai jamais pratiqué {langue} ». Il saute le test de niveau et le bilan, enregistre A1 palier 1 comme point de départ (marqué sans test), puis mène aux priorités et à l'accueil. Les niveaux ressentis 1 à 5 enregistrés gardent leur sens.
+- Bilan : zéro bonne réponse n'affiche plus « Tu comprends quelques mots » ; le bilan dit « On commence par le début » et laisse les jauges vides. Un bloc sans aucune bonne réponse reste vide (« — »). Valable pour toutes les langues apprises.
+- Test d'écoute : le bouton et « Plus lentement » sont de nouveau centrés (une règle des exercices écrasait le conteneur du test).
+- Textes en 8 langues d'interface ; « Je débute » reformulé en espagnol, polonais, roumain et russe pour ne plus ressembler à « jamais pratiqué ».
+
 ## 0.336.0 — 2027-01-02 — Coréen : langue, monde, traductions, ouvert de A1 à C2
 
 - Le coréen (`ko`) est ajouté et ouvert de A1 à C2 : 5 004 mots, 57 leçons de grammaire, test de niveau, monde, objets, 12 fêtes et Jeu du jour.

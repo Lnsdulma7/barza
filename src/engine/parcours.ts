@@ -10,7 +10,7 @@ export const RAISON_CHOIX: readonly RaisonChoix[] = [...RAISONS, 'autre']
 /** Ordre d'affichage de l'écran 3 (planche parcours4). */
 export const RAISONS_ORDRE: readonly RaisonChoix[] = ['famille', 'travail', 'voyage', 'etudes', 'installer', 'culture', 'plaisir', 'autre']
 
-export const RESSENTIS: readonly Ressenti[] = [1, 2, 3, 4, 5]
+export const RESSENTIS: readonly Ressenti[] = [0, 1, 2, 3, 4, 5]
 
 /** Bande de niveau pour les promesses : « Je débute / quelques mots », « conversation simple », « sujets variés et plus ». */
 export type Bande = 'debut' | 'a2' | 'b1'

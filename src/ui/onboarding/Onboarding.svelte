@@ -28,7 +28,7 @@
   import { db, DEFAULT_PROFILE, requestPersistence } from '../../db/db'
   import { finishOnboarding, hasProgress, patchProfile, saveDailyMinutes, savePlacement, crediterTestEntree } from '../../db/onboarding'
   import { feterTest } from '../celebration/host.svelte'
-  import { startLevelFromRessenti, startsAtA1, type PlacementResult as Result, type Ressenti as RessentiNiveau } from '../../engine/placement'
+  import { placementDepart, sansTest, startLevelFromRessenti, startsAtA1, type PlacementResult as Result, type Ressenti as RessentiNiveau } from '../../engine/placement'
   import { raisonsDuTest, type RaisonChoix } from '../../engine/parcours'
   import { DEFAULT_MINUTES, minutesFor, type Minutes } from '../../engine/minutes'
   import { dayKey } from '../../engine/xp'
@@ -88,9 +88,16 @@
   function suite() {
     window.scrollTo(0, 0)
     const apres = ORDER[index + 1]
+    // « Jamais pratiqué » : pas de test de niveau, on enregistre le point de départ et on passe aux priorités.
+    if (!apres && !testOnly && sansTest(ressenti)) return void sansTestFin()
     etape = apres ?? 'test'
     // Sans réseau, la page a son image de secours : rien à signaler ici.
     AVANT_SCENE[etape]?.().catch(() => undefined)
+  }
+  async function sansTestFin() {
+    await savePlacement(placementDepart(), chosenTarget)
+    await patchProfile({ testEnPause: undefined })
+    etape = 'priorites'
   }
   function retour() {
     window.scrollTo(0, 0)

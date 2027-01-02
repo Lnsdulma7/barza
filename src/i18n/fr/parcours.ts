@@ -15,7 +15,7 @@ export const parcours = {
   },
   ressenti: {
     titre: 'Tu as déjà des bases en {langue} ?',
-    niveaux: { '1': 'Je débute en {langue}', '2': 'Je connais quelques mots', '3': 'Je tiens une conversation simple', '4': 'Je parle de sujets variés', '5': 'Je parle de sujets approfondis' },
+    niveaux: { '0': 'Je n’ai jamais pratiqué {langue}', '1': 'Je débute en {langue}', '2': 'Je connais quelques mots', '3': 'Je tiens une conversation simple', '4': 'Je parle de sujets variés', '5': 'Je parle de sujets approfondis' },
   },
   raisons: {
     titre: 'Pourquoi apprends-tu cette langue ?',

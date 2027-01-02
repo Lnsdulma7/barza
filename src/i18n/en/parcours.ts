@@ -15,7 +15,7 @@ export const parcours = {
   },
   ressenti: {
     titre: 'Do you already know some {langue}?',
-    niveaux: { '1': 'I’m a beginner in {langue}', '2': 'I know a few words', '3': 'I can hold a simple conversation', '4': 'I can talk about a range of topics', '5': 'I can talk about topics in depth' },
+    niveaux: { '0': 'I’ve never practised {langue}', '1': 'I’m a beginner in {langue}', '2': 'I know a few words', '3': 'I can hold a simple conversation', '4': 'I can talk about a range of topics', '5': 'I can talk about topics in depth' },
   },
   raisons: {
     titre: 'Why are you learning this language?',
