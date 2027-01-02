@@ -8,6 +8,9 @@ import { LANGS, type LangCode } from '../engine/langs'
 
 const CODES = new Set<string>(LANGS)
 
+/** À augmenter quand la façon d'alléger change : tous les packs installés sont alors recopiés une fois (voir db/packs-sync.ts). */
+export const GLOSS_SLIM_VERSION = 1
+
 /** Langues dont les traductions restent dans les mots et les exemples installés. */
 export function glossesGardees(ui: LangCode, packLang: LangCode): Set<string> {
   return new Set<string>(['fr', 'en', ui, packLang])
