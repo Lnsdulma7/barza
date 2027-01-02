@@ -1,248 +1,272 @@
 {
- "$schema": "../schema/pack-3.schema.json",
- "formatVersion": 3,
- "lang": "ko",
- "sources": [
-  "fr"
- ],
- "pack": {
-  "id": "ko.fete.eobeoinal",
-  "version": "1.0.0",
-  "title": {
-   "fr": "Fête : Le jour des parents"
-  },
-  "level": "A2",
-  "tags": [
-   "theme:fete-eobeoinal"
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
   ],
-  "reviewedAt": "2027-01-01",
-  "changelog": [
-   {
+  "pack": {
+    "id": "ko.fete.eobeoinal",
     "version": "1.0.0",
-    "date": "2027-01-01",
-    "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
-   }
+    "title": {
+      "fr": "Fête : Le jour des parents",
+      "en": "Festival: Parents' Day"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-eobeoinal"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2027-01-01",
+        "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.ko.fete-eobeoinal",
+      "level": "A2",
+      "tags": [
+        "theme:fete-eobeoinal"
+      ],
+      "fr": "Le jour des parents",
+      "title": {
+        "fr": "Le jour des parents",
+        "en": "Parents' Day"
+      },
+      "body": {
+        "fr": "Le 8 mai, on dit merci à ses **부모님**, papa et maman. Petits ou grands, les enfants offrent une **카네이션**, un œillet, et écrivent une **편지**, une lettre. On veut tout simplement **감사하다**, **사랑하다** et **드리다** un petit cadeau, en leur souhaitant une bonne **건강**.",
+        "en": "On May 8, people say thank you to their **부모님**, mom and dad. Young or grown, children give a **카네이션**, a carnation, and write a **편지**, a letter. They simply want to **감사하다**, **사랑하다**, and **드리다** a small gift, wishing them good **건강**."
+      },
+      "en": "Parents' Day"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-eobeoinal.bumonim",
+      "level": "A2",
+      "tags": [
+        "theme:fete-eobeoinal"
+      ],
+      "text": "부모님",
+      "fr": "parents (père et mère)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "부모님은 저를 사랑하세요.",
+          "fr": "Mes parents m’aiment.",
+          "en": "My parents love me."
+        }
+      ],
+      "en": "parents (father and mother)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-eobeoinal.kaneisyeon",
+      "level": "A2",
+      "tags": [
+        "theme:fete-eobeoinal"
+      ],
+      "text": "카네이션",
+      "fr": "œillet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "카네이션을 가슴에 달아요.",
+          "fr": "On épingle un œillet sur la poitrine.",
+          "en": "People pin a carnation on the chest."
+        }
+      ],
+      "en": "carnation"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-eobeoinal.pyeonji",
+      "level": "A2",
+      "tags": [
+        "theme:fete-eobeoinal"
+      ],
+      "text": "편지",
+      "fr": "lettre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "부모님께 편지를 썼어요.",
+          "fr": "J’ai écrit une lettre à mes parents.",
+          "en": "I wrote a letter to my parents."
+        }
+      ],
+      "en": "letter"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-eobeoinal.gamsahada",
+      "level": "A2",
+      "tags": [
+        "theme:fete-eobeoinal"
+      ],
+      "text": "감사하다",
+      "fr": "remercier, être reconnaissant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "늘 감사해요.",
+          "fr": "Merci, toujours.",
+          "en": "Thank you, always."
+        }
+      ],
+      "en": "to thank, to be grateful"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-eobeoinal.saranghada",
+      "level": "A2",
+      "tags": [
+        "theme:fete-eobeoinal"
+      ],
+      "text": "사랑하다",
+      "fr": "aimer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "저는 어머니를 사랑해요.",
+          "fr": "J’aime ma mère.",
+          "en": "I love my mother."
+        }
+      ],
+      "en": "to love"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-eobeoinal.deurida",
+      "level": "A2",
+      "tags": [
+        "theme:fete-eobeoinal"
+      ],
+      "text": "드리다",
+      "fr": "donner, offrir (à une personne que l’on respecte)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "아버지께 꽃을 드려요.",
+          "fr": "J’offre des fleurs à mon père.",
+          "en": "I give flowers to my father."
+        }
+      ],
+      "forms": {
+        "exemple": "드려요"
+      },
+      "en": "to give, to offer (to someone one respects)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-eobeoinal.geongang",
+      "level": "A2",
+      "tags": [
+        "theme:fete-eobeoinal"
+      ],
+      "text": "건강",
+      "fr": "santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "건강이 제일 중요해요.",
+          "fr": "La santé est le plus important.",
+          "en": "Health is the most important thing."
+        }
+      ],
+      "en": "health"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-eobeoinal.bumonim-gamsahamnida",
+      "level": "A2",
+      "tags": [
+        "theme:fete-eobeoinal"
+      ],
+      "text": "부모님, 감사합니다!",
+      "fr": "Papa, maman, merci !",
+      "review": {
+        "status": "doute",
+        "note": "Salut composé par nous, à faire confirmer par un natif."
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "어버이날이에요. 부모님, 감사합니다!",
+          "fr": "C’est le jour des parents. Papa, maman, merci !",
+          "en": "It's Parents' Day. Mom and Dad, thank you!"
+        }
+      ],
+      "en": "Mom and Dad, thank you!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-eobeoinal.hangsang-geonganghaseyo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-eobeoinal"
+      ],
+      "text": "항상 건강하세요.",
+      "fr": "Portez-vous toujours bien.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "부모님, 항상 건강하세요.",
+          "fr": "Papa, maman, portez-vous toujours bien.",
+          "en": "Mom and Dad, please always stay well."
+        }
+      ],
+      "en": "Please always stay well."
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-eobeoinal.kaneisyeon-badeuseyo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-eobeoinal"
+      ],
+      "text": "카네이션 받으세요.",
+      "fr": "Tenez, un œillet pour vous.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "어머니, 카네이션 받으세요.",
+          "fr": "Maman, tenez, un œillet pour vous.",
+          "en": "Mom, here, a carnation for you."
+        }
+      ],
+      "en": "Here, a carnation for you."
+    }
   ]
- },
- "items": [
-  {
-   "type": "culture",
-   "id": "cult.ko.fete-eobeoinal",
-   "level": "A2",
-   "tags": [
-    "theme:fete-eobeoinal"
-   ],
-   "fr": "Le jour des parents",
-   "title": {
-    "fr": "Le jour des parents"
-   },
-   "body": {
-    "fr": "Le 8 mai, on dit merci à ses **부모님**, papa et maman. Petits ou grands, les enfants offrent une **카네이션**, un œillet, et écrivent une **편지**, une lettre. On veut tout simplement **감사하다**, **사랑하다** et **드리다** un petit cadeau, en leur souhaitant une bonne **건강**."
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-eobeoinal.bumonim",
-   "level": "A2",
-   "tags": [
-    "theme:fete-eobeoinal"
-   ],
-   "text": "부모님",
-   "fr": "parents (père et mère)",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "부모님은 저를 사랑하세요.",
-     "fr": "Mes parents m’aiment."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-eobeoinal.kaneisyeon",
-   "level": "A2",
-   "tags": [
-    "theme:fete-eobeoinal"
-   ],
-   "text": "카네이션",
-   "fr": "œillet",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "카네이션을 가슴에 달아요.",
-     "fr": "On épingle un œillet sur la poitrine."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-eobeoinal.pyeonji",
-   "level": "A2",
-   "tags": [
-    "theme:fete-eobeoinal"
-   ],
-   "text": "편지",
-   "fr": "lettre",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "부모님께 편지를 썼어요.",
-     "fr": "J’ai écrit une lettre à mes parents."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-eobeoinal.gamsahada",
-   "level": "A2",
-   "tags": [
-    "theme:fete-eobeoinal"
-   ],
-   "text": "감사하다",
-   "fr": "remercier, être reconnaissant",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "늘 감사해요.",
-     "fr": "Merci, toujours."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-eobeoinal.saranghada",
-   "level": "A2",
-   "tags": [
-    "theme:fete-eobeoinal"
-   ],
-   "text": "사랑하다",
-   "fr": "aimer",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "저는 어머니를 사랑해요.",
-     "fr": "J’aime ma mère."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-eobeoinal.deurida",
-   "level": "A2",
-   "tags": [
-    "theme:fete-eobeoinal"
-   ],
-   "text": "드리다",
-   "fr": "donner, offrir (à une personne que l’on respecte)",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "아버지께 꽃을 드려요.",
-     "fr": "J’offre des fleurs à mon père."
-    }
-   ],
-   "forms": {
-    "exemple": "드려요"
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-eobeoinal.geongang",
-   "level": "A2",
-   "tags": [
-    "theme:fete-eobeoinal"
-   ],
-   "text": "건강",
-   "fr": "santé",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "건강이 제일 중요해요.",
-     "fr": "La santé est le plus important."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-eobeoinal.bumonim-gamsahamnida",
-   "level": "A2",
-   "tags": [
-    "theme:fete-eobeoinal"
-   ],
-   "text": "부모님, 감사합니다!",
-   "fr": "Papa, maman, merci !",
-   "review": {
-    "status": "doute",
-    "note": "Salut composé par nous, à faire confirmer par un natif."
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "어버이날이에요. 부모님, 감사합니다!",
-     "fr": "C’est le jour des parents. Papa, maman, merci !"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-eobeoinal.hangsang-geonganghaseyo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-eobeoinal"
-   ],
-   "text": "항상 건강하세요.",
-   "fr": "Portez-vous toujours bien.",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "부모님, 항상 건강하세요.",
-     "fr": "Papa, maman, portez-vous toujours bien."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-eobeoinal.kaneisyeon-badeuseyo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-eobeoinal"
-   ],
-   "text": "카네이션 받으세요.",
-   "fr": "Tenez, un œillet pour vous.",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "어머니, 카네이션 받으세요.",
-     "fr": "Maman, tenez, un œillet pour vous."
-    }
-   ]
-  }
- ]
 }

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.337.0 — 2027-01-02 — Coréen : traduction anglaise complète (langue masquée)
+
+- Glose anglaise (`en`) de tout le contenu coréen : 5 004 mots et exemples, 57 leçons et 477 exercices, test de niveau, voyage, quête, 47 scènes, 14 histoires, fêtes (≈ 13 000 textes). Les autres langues d’interface retombent sur l’anglais. 12 traducteurs puis 12 relecteurs indépendants (non natifs) : 102 corrections, et 16 exemples français qui ne correspondaient pas au coréen ont été corrigés.
+
 ## 0.336.0 — 2027-01-02 — Objets et 12 fêtes du monde coréen (langue masquée)
 
 - 3 coffres (paulownia, laque à la nacre, bojagi), gochujang à la place du piment, 6 accessoires (gat, bonnet mandarine, bonnet de tigre, éventail, norigae, janggu), 16 médailles ; 12 fêtes (Seollal, Daeboreum, Jour des enfants, Jour des parents, Anniversaire de Bouddha, Dano, Boknal, Chuseok, Jour du hangeul, Gimjang, Dongji, Noël) avec dates par table 2027-2032 pour les fêtes lunaires, skins, cartes, vœux en coréen (non relus par un natif).

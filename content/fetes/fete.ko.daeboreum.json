@@ -1,245 +1,269 @@
 {
- "$schema": "../schema/pack-3.schema.json",
- "formatVersion": 3,
- "lang": "ko",
- "sources": [
-  "fr"
- ],
- "pack": {
-  "id": "ko.fete.daeboreum",
-  "version": "1.0.0",
-  "title": {
-   "fr": "Fête : Daeboreum, la première pleine lune"
-  },
-  "level": "A2",
-  "tags": [
-   "theme:fete-daeboreum"
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
   ],
-  "reviewedAt": "2027-01-01",
-  "changelog": [
-   {
+  "pack": {
+    "id": "ko.fete.daeboreum",
     "version": "1.0.0",
-    "date": "2027-01-01",
-    "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
-   }
+    "title": {
+      "fr": "Fête : Daeboreum, la première pleine lune",
+      "en": "Festival: Daeboreum, the First Full Moon"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-daeboreum"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2027-01-01",
+        "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.ko.fete-daeboreum",
+      "level": "A2",
+      "tags": [
+        "theme:fete-daeboreum"
+      ],
+      "fr": "Daeboreum, la première pleine lune",
+      "title": {
+        "fr": "Daeboreum, la première pleine lune",
+        "en": "Daeboreum, the First Full Moon"
+      },
+      "body": {
+        "fr": "À la première pleine lune de l’année lunaire, on regarde la **보름달** et on fait un **소원**, un vœu. On va **깨물다** des **부럼**, des noix, des châtaignes et des cacahuètes : autrefois, on espérait ainsi éviter les boutons. On mange aussi du **오곡밥**, un riz aux cinq céréales, avec des **나물**. Le soir, tout paraît **환하다**.",
+        "en": "On the first full moon of the lunar year, people look at the **보름달** and make a **소원**, a wish. They **깨물다** **부럼**, walnuts, chestnuts, and peanuts: in the past, people hoped in this way to avoid skin boils. They also eat **오곡밥**, five-grain rice, with **나물**. In the evening, everything looks **환하다**."
+      },
+      "en": "Daeboreum, the First Full Moon"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-daeboreum.boreumdal",
+      "level": "A2",
+      "tags": [
+        "theme:fete-daeboreum"
+      ],
+      "text": "보름달",
+      "fr": "pleine lune",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오늘 밤에 보름달이 떠요.",
+          "fr": "Ce soir, la pleine lune se lève.",
+          "en": "Tonight, the full moon rises."
+        }
+      ],
+      "en": "full moon"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-daeboreum.sowon",
+      "level": "A2",
+      "tags": [
+        "theme:fete-daeboreum"
+      ],
+      "text": "소원",
+      "fr": "vœu, souhait",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "제 소원은 건강이에요.",
+          "fr": "Mon vœu, c’est la santé.",
+          "en": "My wish is good health."
+        }
+      ],
+      "en": "wish, hope"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-daeboreum.burum",
+      "level": "A2",
+      "tags": [
+        "theme:fete-daeboreum"
+      ],
+      "text": "부럼",
+      "fr": "noix et graines que l’on croque à Daeboreum",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "할머니가 부럼을 사 오셨어요.",
+          "fr": "Grand-mère a rapporté des noix.",
+          "en": "Grandma brought back nuts."
+        }
+      ],
+      "en": "nuts and seeds cracked open at Daeboreum"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-daeboreum.ogokbap",
+      "level": "A2",
+      "tags": [
+        "theme:fete-daeboreum"
+      ],
+      "text": "오곡밥",
+      "fr": "riz aux cinq céréales",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오곡밥은 정말 맛있어요.",
+          "fr": "Le riz aux cinq céréales est vraiment bon.",
+          "en": "The five-grain rice is really good."
+        }
+      ],
+      "en": "five-grain rice"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-daeboreum.namul",
+      "level": "A2",
+      "tags": [
+        "theme:fete-daeboreum"
+      ],
+      "text": "나물",
+      "fr": "légumes assaisonnés",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오곡밥과 나물을 먹어요.",
+          "fr": "On mange du riz aux cinq céréales et des légumes assaisonnés.",
+          "en": "We eat five-grain rice and seasoned vegetables."
+        }
+      ],
+      "en": "seasoned vegetables"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-daeboreum.kkaemulda",
+      "level": "A2",
+      "tags": [
+        "theme:fete-daeboreum"
+      ],
+      "text": "깨물다",
+      "fr": "croquer, mordre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "땅콩을 깨물었어요.",
+          "fr": "J’ai croqué une cacahuète.",
+          "en": "I cracked a peanut."
+        }
+      ],
+      "en": "to crack with the teeth, to bite"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-daeboreum.hwanhada",
+      "level": "A2",
+      "tags": [
+        "theme:fete-daeboreum"
+      ],
+      "text": "환하다",
+      "fr": "clair, lumineux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "달이 정말 환해요.",
+          "fr": "La lune est vraiment claire.",
+          "en": "The moon is really bright."
+        }
+      ],
+      "en": "bright, light"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-daeboreum.boreumdal-cheoreom",
+      "level": "A2",
+      "tags": [
+        "theme:fete-daeboreum"
+      ],
+      "text": "보름달처럼 환한 한 해 보내세요!",
+      "fr": "Une année claire comme la pleine lune !",
+      "review": {
+        "status": "doute",
+        "note": "Salut composé par nous, à faire confirmer par un natif."
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "여러분, 보름달처럼 환한 한 해 보내세요!",
+          "fr": "Chers amis, une année claire comme la pleine lune !",
+          "en": "Dear friends, a year as bright as the full moon!"
+        }
+      ],
+      "en": "A year as bright as the full moon!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-daeboreum.sowon-bireoyo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-daeboreum"
+      ],
+      "text": "소원을 빌어요.",
+      "fr": "Je fais un vœu.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "손을 모으고 소원을 빌어요.",
+          "fr": "Les mains jointes, je fais un vœu.",
+          "en": "With my hands together, I make a wish."
+        }
+      ],
+      "en": "I make a wish."
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-daeboreum.dari-balgayo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-daeboreum"
+      ],
+      "text": "달이 정말 밝아요!",
+      "fr": "La lune est vraiment brillante !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "와, 달이 정말 밝아요!",
+          "fr": "Oh, la lune est vraiment brillante !",
+          "en": "Oh, the moon is really bright!"
+        }
+      ],
+      "en": "The moon is really bright!"
+    }
   ]
- },
- "items": [
-  {
-   "type": "culture",
-   "id": "cult.ko.fete-daeboreum",
-   "level": "A2",
-   "tags": [
-    "theme:fete-daeboreum"
-   ],
-   "fr": "Daeboreum, la première pleine lune",
-   "title": {
-    "fr": "Daeboreum, la première pleine lune"
-   },
-   "body": {
-    "fr": "À la première pleine lune de l’année lunaire, on regarde la **보름달** et on fait un **소원**, un vœu. On va **깨물다** des **부럼**, des noix, des châtaignes et des cacahuètes : autrefois, on espérait ainsi éviter les boutons. On mange aussi du **오곡밥**, un riz aux cinq céréales, avec des **나물**. Le soir, tout paraît **환하다**."
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-daeboreum.boreumdal",
-   "level": "A2",
-   "tags": [
-    "theme:fete-daeboreum"
-   ],
-   "text": "보름달",
-   "fr": "pleine lune",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "오늘 밤에 보름달이 떠요.",
-     "fr": "Ce soir, la pleine lune se lève."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-daeboreum.sowon",
-   "level": "A2",
-   "tags": [
-    "theme:fete-daeboreum"
-   ],
-   "text": "소원",
-   "fr": "vœu, souhait",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "제 소원은 건강이에요.",
-     "fr": "Mon vœu, c’est la santé."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-daeboreum.burum",
-   "level": "A2",
-   "tags": [
-    "theme:fete-daeboreum"
-   ],
-   "text": "부럼",
-   "fr": "noix et graines que l’on croque à Daeboreum",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "할머니가 부럼을 사 오셨어요.",
-     "fr": "Grand-mère a rapporté des noix."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-daeboreum.ogokbap",
-   "level": "A2",
-   "tags": [
-    "theme:fete-daeboreum"
-   ],
-   "text": "오곡밥",
-   "fr": "riz aux cinq céréales",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "오곡밥은 정말 맛있어요.",
-     "fr": "Le riz aux cinq céréales est vraiment bon."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-daeboreum.namul",
-   "level": "A2",
-   "tags": [
-    "theme:fete-daeboreum"
-   ],
-   "text": "나물",
-   "fr": "légumes assaisonnés",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "오곡밥과 나물을 먹어요.",
-     "fr": "On mange du riz aux cinq céréales et des légumes assaisonnés."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-daeboreum.kkaemulda",
-   "level": "A2",
-   "tags": [
-    "theme:fete-daeboreum"
-   ],
-   "text": "깨물다",
-   "fr": "croquer, mordre",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "땅콩을 깨물었어요.",
-     "fr": "J’ai croqué une cacahuète."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-daeboreum.hwanhada",
-   "level": "A2",
-   "tags": [
-    "theme:fete-daeboreum"
-   ],
-   "text": "환하다",
-   "fr": "clair, lumineux",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "adjectif",
-   "examples": [
-    {
-     "text": "달이 정말 환해요.",
-     "fr": "La lune est vraiment claire."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-daeboreum.boreumdal-cheoreom",
-   "level": "A2",
-   "tags": [
-    "theme:fete-daeboreum"
-   ],
-   "text": "보름달처럼 환한 한 해 보내세요!",
-   "fr": "Une année claire comme la pleine lune !",
-   "review": {
-    "status": "doute",
-    "note": "Salut composé par nous, à faire confirmer par un natif."
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "여러분, 보름달처럼 환한 한 해 보내세요!",
-     "fr": "Chers amis, une année claire comme la pleine lune !"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-daeboreum.sowon-bireoyo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-daeboreum"
-   ],
-   "text": "소원을 빌어요.",
-   "fr": "Je fais un vœu.",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "손을 모으고 소원을 빌어요.",
-     "fr": "Les mains jointes, je fais un vœu."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-daeboreum.dari-balgayo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-daeboreum"
-   ],
-   "text": "달이 정말 밝아요!",
-   "fr": "La lune est vraiment brillante !",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "와, 달이 정말 밝아요!",
-     "fr": "Oh, la lune est vraiment brillante !"
-    }
-   ]
-  }
- ]
 }

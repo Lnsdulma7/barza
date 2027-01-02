@@ -1,245 +1,269 @@
 {
- "$schema": "../schema/pack-3.schema.json",
- "formatVersion": 3,
- "lang": "ko",
- "sources": [
-  "fr"
- ],
- "pack": {
-  "id": "ko.fete.dano",
-  "version": "1.0.0",
-  "title": {
-   "fr": "Fête : Dano, la fête de la balançoire"
-  },
-  "level": "A2",
-  "tags": [
-   "theme:fete-dano"
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
   ],
-  "reviewedAt": "2027-01-01",
-  "changelog": [
-   {
+  "pack": {
+    "id": "ko.fete.dano",
     "version": "1.0.0",
-    "date": "2027-01-01",
-    "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
-   }
+    "title": {
+      "fr": "Fête : Dano, la fête de la balançoire",
+      "en": "Festival: Dano, the Swing Festival"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-dano"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2027-01-01",
+        "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.ko.fete-dano",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dano"
+      ],
+      "fr": "Dano, la fête de la balançoire",
+      "title": {
+        "fr": "Dano, la fête de la balançoire",
+        "en": "Dano, the Swing Festival"
+      },
+      "body": {
+        "fr": "Le cinquième jour du cinquième mois lunaire, c’est 단오, le début de l’été. Autrefois, on allait **타다** la **그네**, la balançoire, sous les pins. On faisait **감다** ses **머리**, ses cheveux, à l’eau d’**창포**, l’acore, et on offrait un **부채**, un éventail, pour rester **시원하다**.",
+        "en": "The fifth day of the fifth lunar month is 단오, the start of summer. In the past, people would **타다** the **그네**, the swing, under the pine trees. They would **감다** their **머리**, their hair, in **창포** water, sweet flag, and give a **부채**, a fan, to stay **시원하다**."
+      },
+      "en": "Dano, the Swing Festival"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-dano.geune",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dano"
+      ],
+      "text": "그네",
+      "fr": "balançoire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "소나무 아래에 그네가 있어요.",
+          "fr": "Il y a une balançoire sous le pin.",
+          "en": "There is a swing under the pine tree."
+        }
+      ],
+      "en": "swing"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-dano.changpo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dano"
+      ],
+      "text": "창포",
+      "fr": "acore (plante)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "창포 물로 머리를 감아요.",
+          "fr": "On se lave les cheveux à l’eau d’acore.",
+          "en": "People wash their hair with sweet flag water."
+        }
+      ],
+      "en": "sweet flag (plant)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-dano.buchae",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dano"
+      ],
+      "text": "부채",
+      "fr": "éventail",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "여름에는 부채를 써요.",
+          "fr": "En été, on se sert d’un éventail.",
+          "en": "In summer, we use a fan."
+        }
+      ],
+      "en": "fan"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-dano.meori",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dano"
+      ],
+      "text": "머리",
+      "fr": "cheveux, tête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "머리가 길어요.",
+          "fr": "Mes cheveux sont longs.",
+          "en": "My hair is long."
+        }
+      ],
+      "en": "hair, head"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-dano.gamda",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dano"
+      ],
+      "text": "감다",
+      "fr": "laver (ses cheveux)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "아침에 머리를 감았어요.",
+          "fr": "Ce matin, je me suis lavé les cheveux.",
+          "en": "This morning, I washed my hair."
+        }
+      ],
+      "en": "to wash (one's hair)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-dano.tada",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dano"
+      ],
+      "text": "타다",
+      "fr": "monter (sur), faire (de la balançoire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "친구와 그네를 타요.",
+          "fr": "Je fais de la balançoire avec un ami.",
+          "en": "I'm swinging with a friend."
+        }
+      ],
+      "en": "to ride, to get on (to swing)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-dano.siwonhada",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dano"
+      ],
+      "text": "시원하다",
+      "fr": "frais, agréablement frais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "바람이 시원해요.",
+          "fr": "Le vent est frais.",
+          "en": "The wind is cool."
+        }
+      ],
+      "en": "cool, pleasantly cool"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-dano.jeulgeoun-dano",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dano"
+      ],
+      "text": "즐거운 단오 보내세요!",
+      "fr": "Joyeux Dano !",
+      "review": {
+        "status": "doute",
+        "note": "Salut composé par nous, à faire confirmer par un natif."
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "여러분, 즐거운 단오 보내세요!",
+          "fr": "Chers amis, joyeux Dano !",
+          "en": "Dear friends, happy Dano!"
+        }
+      ],
+      "en": "Happy Dano!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-dano.geune-tayo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dano"
+      ],
+      "text": "우리 같이 그네 타요!",
+      "fr": "Faisons de la balançoire ensemble !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "날씨가 좋아요. 우리 같이 그네 타요!",
+          "fr": "Il fait beau. Faisons de la balançoire ensemble !",
+          "en": "The weather is nice. Let's swing together!"
+        }
+      ],
+      "en": "Let's swing together!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-dano.siwonhage-jinaeseyo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dano"
+      ],
+      "text": "시원하게 지내세요.",
+      "fr": "Passez un été bien frais.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "더운 여름, 시원하게 지내세요.",
+          "fr": "Par ces chaleurs, passez un été bien frais.",
+          "en": "In this heat, have a nice, cool summer."
+        }
+      ],
+      "en": "Have a nice, cool summer."
+    }
   ]
- },
- "items": [
-  {
-   "type": "culture",
-   "id": "cult.ko.fete-dano",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dano"
-   ],
-   "fr": "Dano, la fête de la balançoire",
-   "title": {
-    "fr": "Dano, la fête de la balançoire"
-   },
-   "body": {
-    "fr": "Le cinquième jour du cinquième mois lunaire, c’est 단오, le début de l’été. Autrefois, on allait **타다** la **그네**, la balançoire, sous les pins. On faisait **감다** ses **머리**, ses cheveux, à l’eau d’**창포**, l’acore, et on offrait un **부채**, un éventail, pour rester **시원하다**."
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-dano.geune",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dano"
-   ],
-   "text": "그네",
-   "fr": "balançoire",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "소나무 아래에 그네가 있어요.",
-     "fr": "Il y a une balançoire sous le pin."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-dano.changpo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dano"
-   ],
-   "text": "창포",
-   "fr": "acore (plante)",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "창포 물로 머리를 감아요.",
-     "fr": "On se lave les cheveux à l’eau d’acore."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-dano.buchae",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dano"
-   ],
-   "text": "부채",
-   "fr": "éventail",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "여름에는 부채를 써요.",
-     "fr": "En été, on se sert d’un éventail."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-dano.meori",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dano"
-   ],
-   "text": "머리",
-   "fr": "cheveux, tête",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "머리가 길어요.",
-     "fr": "Mes cheveux sont longs."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-dano.gamda",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dano"
-   ],
-   "text": "감다",
-   "fr": "laver (ses cheveux)",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "아침에 머리를 감았어요.",
-     "fr": "Ce matin, je me suis lavé les cheveux."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-dano.tada",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dano"
-   ],
-   "text": "타다",
-   "fr": "monter (sur), faire (de la balançoire)",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "친구와 그네를 타요.",
-     "fr": "Je fais de la balançoire avec un ami."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-dano.siwonhada",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dano"
-   ],
-   "text": "시원하다",
-   "fr": "frais, agréablement frais",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "adjectif",
-   "examples": [
-    {
-     "text": "바람이 시원해요.",
-     "fr": "Le vent est frais."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-dano.jeulgeoun-dano",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dano"
-   ],
-   "text": "즐거운 단오 보내세요!",
-   "fr": "Joyeux Dano !",
-   "review": {
-    "status": "doute",
-    "note": "Salut composé par nous, à faire confirmer par un natif."
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "여러분, 즐거운 단오 보내세요!",
-     "fr": "Chers amis, joyeux Dano !"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-dano.geune-tayo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dano"
-   ],
-   "text": "우리 같이 그네 타요!",
-   "fr": "Faisons de la balançoire ensemble !",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "날씨가 좋아요. 우리 같이 그네 타요!",
-     "fr": "Il fait beau. Faisons de la balançoire ensemble !"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-dano.siwonhage-jinaeseyo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dano"
-   ],
-   "text": "시원하게 지내세요.",
-   "fr": "Passez un été bien frais.",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "더운 여름, 시원하게 지내세요.",
-     "fr": "Par ces chaleurs, passez un été bien frais."
-    }
-   ]
-  }
- ]
 }

@@ -1,227 +1,249 @@
 {
- "$schema": "../schema/pack-3.schema.json",
- "formatVersion": 3,
- "lang": "ko",
- "sources": [
-  "fr"
- ],
- "pack": {
-  "id": "ko.fete.anniversaire",
-  "version": "1.0.0",
-  "title": {
-   "fr": "Fête : Ton anniversaire"
-  },
-  "level": "A2",
-  "tags": [
-   "theme:fete-anniversaire"
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
   ],
-  "reviewedAt": "2027-01-01",
-  "changelog": [
-   {
+  "pack": {
+    "id": "ko.fete.anniversaire",
     "version": "1.0.0",
-    "date": "2027-01-01",
-    "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
-   }
+    "title": {
+      "fr": "Fête : Ton anniversaire",
+      "en": "Festival: Your Birthday"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-anniversaire"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2027-01-01",
+        "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.ko.fete-anniversaire",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "fr": "Ton anniversaire",
+      "title": {
+        "fr": "Ton anniversaire",
+        "en": "Your Birthday"
+      },
+      "body": {
+        "fr": "Ton anniversaire, c’est le jour où tu es né : **태어나다**, naître. Les amis préparent une **파티** et un gâteau, tu fais un vœu et tu vas **불다** pour éteindre les **초** d’un seul souffle. On a envie de **축하하다** un ami avec une petite **카드**. Quel âge as-tu ? Barza ne te le demandera pas.",
+        "en": "Your birthday is the day you were born: **태어나다**, to be born. Friends prepare a **파티** and a cake, you make a wish and go to **불다** to blow out the **초** in one breath. You feel like **축하하다** a friend with a little **카드**. How old are you? Barza won't ask you."
+      },
+      "en": "Your Birthday"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-anniversaire.cho",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "초",
+      "fr": "bougie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "케이크에 초가 다섯 개 있어요.",
+          "fr": "Il y a cinq bougies sur le gâteau.",
+          "en": "There are five candles on the cake."
+        }
+      ],
+      "en": "candle"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-anniversaire.pati",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "파티",
+      "fr": "fête, soirée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "토요일에 생일 파티를 해요.",
+          "fr": "Samedi, nous faisons une fête d’anniversaire.",
+          "en": "On Saturday, we're having a birthday party."
+        }
+      ],
+      "en": "party"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-anniversaire.kadeu",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "카드",
+      "fr": "carte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "친구에게 카드를 썼어요.",
+          "fr": "J’ai écrit une carte à un ami.",
+          "en": "I wrote a card to a friend."
+        }
+      ],
+      "en": "card"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-anniversaire.taeeonada",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "태어나다",
+      "fr": "naître",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "저는 봄에 태어났어요.",
+          "fr": "Je suis né au printemps.",
+          "en": "I was born in the spring."
+        }
+      ],
+      "forms": {
+        "exemple": "태어났어요"
+      },
+      "en": "to be born"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-anniversaire.chukhahada",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "축하하다",
+      "fr": "féliciter, fêter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "친구의 생일을 축하해요.",
+          "fr": "Je fête l’anniversaire d’un ami.",
+          "en": "I'm celebrating a friend's birthday."
+        }
+      ],
+      "en": "to congratulate, to celebrate"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-anniversaire.bulda",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "불다",
+      "fr": "souffler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "초를 불어요.",
+          "fr": "Je souffle les bougies.",
+          "en": "I blow out the candles."
+        }
+      ],
+      "en": "to blow"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-anniversaire.saengil-chukhaeyo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "생일 축하해요!",
+      "fr": "Joyeux anniversaire !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "민준 씨, 생일 축하해요!",
+          "fr": "Min-jun, joyeux anniversaire !",
+          "en": "Min-jun, happy birthday!"
+        }
+      ],
+      "en": "Happy birthday!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-anniversaire.meotjin-han-hae",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "멋진 한 해 보내세요!",
+      "fr": "Passe une merveilleuse année !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "축하해요! 멋진 한 해 보내세요!",
+          "fr": "Félicitations ! Passe une merveilleuse année !",
+          "en": "Congratulations! Have a wonderful year!"
+        }
+      ],
+      "en": "Have a wonderful year!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-anniversaire.seonmul-ieyo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "선물이에요!",
+      "fr": "C’est un cadeau pour toi !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "자, 선물이에요!",
+          "fr": "Tiens, c’est un cadeau pour toi !",
+          "en": "Here, this is a present for you!"
+        }
+      ],
+      "en": "This is a present for you!"
+    }
   ]
- },
- "items": [
-  {
-   "type": "culture",
-   "id": "cult.ko.fete-anniversaire",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "fr": "Ton anniversaire",
-   "title": {
-    "fr": "Ton anniversaire"
-   },
-   "body": {
-    "fr": "Ton anniversaire, c’est le jour où tu es né : **태어나다**, naître. Les amis préparent une **파티** et un gâteau, tu fais un vœu et tu vas **불다** pour éteindre les **초** d’un seul souffle. On a envie de **축하하다** un ami avec une petite **카드**. Quel âge as-tu ? Barza ne te le demandera pas."
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-anniversaire.cho",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "초",
-   "fr": "bougie",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "케이크에 초가 다섯 개 있어요.",
-     "fr": "Il y a cinq bougies sur le gâteau."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-anniversaire.pati",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "파티",
-   "fr": "fête, soirée",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "토요일에 생일 파티를 해요.",
-     "fr": "Samedi, nous faisons une fête d’anniversaire."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-anniversaire.kadeu",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "카드",
-   "fr": "carte",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "친구에게 카드를 썼어요.",
-     "fr": "J’ai écrit une carte à un ami."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-anniversaire.taeeonada",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "태어나다",
-   "fr": "naître",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "저는 봄에 태어났어요.",
-     "fr": "Je suis né au printemps."
-    }
-   ],
-   "forms": {
-    "exemple": "태어났어요"
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-anniversaire.chukhahada",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "축하하다",
-   "fr": "féliciter, fêter",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "친구의 생일을 축하해요.",
-     "fr": "Je fête l’anniversaire d’un ami."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-anniversaire.bulda",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "불다",
-   "fr": "souffler",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "초를 불어요.",
-     "fr": "Je souffle les bougies."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-anniversaire.saengil-chukhaeyo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "생일 축하해요!",
-   "fr": "Joyeux anniversaire !",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "민준 씨, 생일 축하해요!",
-     "fr": "Min-jun, joyeux anniversaire !"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-anniversaire.meotjin-han-hae",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "멋진 한 해 보내세요!",
-   "fr": "Passe une merveilleuse année !",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "축하해요! 멋진 한 해 보내세요!",
-     "fr": "Félicitations ! Passe une merveilleuse année !"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-anniversaire.seonmul-ieyo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "선물이에요!",
-   "fr": "C’est un cadeau pour toi !",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "자, 선물이에요!",
-     "fr": "Tiens, c’est un cadeau pour toi !"
-    }
-   ]
-  }
- ]
 }

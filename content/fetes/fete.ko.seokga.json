@@ -1,245 +1,269 @@
 {
- "$schema": "../schema/pack-3.schema.json",
- "formatVersion": 3,
- "lang": "ko",
- "sources": [
-  "fr"
- ],
- "pack": {
-  "id": "ko.fete.seokga",
-  "version": "1.0.0",
-  "title": {
-   "fr": "Fête : Seokga, les lanternes de lotus"
-  },
-  "level": "A2",
-  "tags": [
-   "theme:fete-seokga"
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
   ],
-  "reviewedAt": "2027-01-01",
-  "changelog": [
-   {
+  "pack": {
+    "id": "ko.fete.seokga",
     "version": "1.0.0",
-    "date": "2027-01-01",
-    "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
-   }
+    "title": {
+      "fr": "Fête : Seokga, les lanternes de lotus",
+      "en": "Festival: Seokga, Lotus Lanterns"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-seokga"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2027-01-01",
+        "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.ko.fete-seokga",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seokga"
+      ],
+      "fr": "Seokga, les lanternes de lotus",
+      "title": {
+        "fr": "Seokga, les lanternes de lotus",
+        "en": "Seokga, Lotus Lanterns"
+      },
+      "body": {
+        "fr": "Le huitième jour du quatrième mois lunaire, des **연등**, des lanternes, s’allument dans la rue. Beaucoup ont la forme d’une **연꽃**, une fleur de lotus, et sont faites de **종이** de couleur. On va **달다** les lanternes aux branches, puis **켜다** la lumière. Le soir, le **거리** devient tout **평안하다**.",
+        "en": "On the eighth day of the fourth lunar month, **연등**, lanterns, light up in the street. Many are shaped like a **연꽃**, a lotus flower, and made of colored **종이**. People **달다** the lanterns on branches, then **켜다** the light. In the evening, the **거리** becomes completely **평안하다**."
+      },
+      "en": "Seokga, Lotus Lanterns"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-seokga.yeondeung",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seokga"
+      ],
+      "text": "연등",
+      "fr": "lanterne de papier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "거리에 연등이 많아요.",
+          "fr": "Il y a beaucoup de lanternes dans la rue.",
+          "en": "There are many lanterns in the street."
+        }
+      ],
+      "en": "paper lantern"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-seokga.yeonkkot",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seokga"
+      ],
+      "text": "연꽃",
+      "fr": "fleur de lotus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "연꽃 모양 등이 예뻐요.",
+          "fr": "Les lanternes en forme de lotus sont jolies.",
+          "en": "The lotus-shaped lanterns are pretty."
+        }
+      ],
+      "en": "lotus flower"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-seokga.jongi",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seokga"
+      ],
+      "text": "종이",
+      "fr": "papier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "종이로 등을 만들어요.",
+          "fr": "On fabrique une lanterne en papier.",
+          "en": "We make a lantern out of paper."
+        }
+      ],
+      "en": "paper"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-seokga.geori",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seokga"
+      ],
+      "text": "거리",
+      "fr": "rue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "저녁에 거리를 걸어요.",
+          "fr": "Le soir, je marche dans la rue.",
+          "en": "In the evening, I walk along the street."
+        }
+      ],
+      "en": "street"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-seokga.dalda",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seokga"
+      ],
+      "text": "달다",
+      "fr": "accrocher, suspendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "나무에 등을 달아요.",
+          "fr": "On accroche des lanternes à l’arbre.",
+          "en": "We hang lanterns on the tree."
+        }
+      ],
+      "en": "to hang, to attach"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-seokga.kyeoda",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seokga"
+      ],
+      "text": "켜다",
+      "fr": "allumer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "밤이 되면 등을 켜요.",
+          "fr": "La nuit venue, on allume les lanternes.",
+          "en": "When night falls, we light the lanterns."
+        }
+      ],
+      "en": "to turn on, to light"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-seokga.pyeongan",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seokga"
+      ],
+      "text": "평안하다",
+      "fr": "paisible, tranquille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "마음이 평안해요.",
+          "fr": "Mon cœur est paisible.",
+          "en": "My heart is peaceful."
+        }
+      ],
+      "en": "peaceful, calm"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-seokga.hwanhago-pyeonganhan",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seokga"
+      ],
+      "text": "환하고 평안한 하루 보내세요!",
+      "fr": "Une journée lumineuse et paisible !",
+      "review": {
+        "status": "doute",
+        "note": "Salut composé par nous, à faire confirmer par un natif."
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "모두 환하고 평안한 하루 보내세요!",
+          "fr": "À tous, une journée lumineuse et paisible !",
+          "en": "A bright and peaceful day to everyone!"
+        }
+      ],
+      "en": "A bright and peaceful day!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-seokga.deung-yeppeoyo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seokga"
+      ],
+      "text": "등이 정말 예뻐요!",
+      "fr": "Les lanternes sont vraiment jolies !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "와, 등이 정말 예뻐요!",
+          "fr": "Oh, les lanternes sont vraiment jolies !",
+          "en": "Oh, the lanterns are really pretty!"
+        }
+      ],
+      "en": "The lanterns are really pretty!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-seokga.georiga-hwanhaeyo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seokga"
+      ],
+      "text": "거리가 환해요!",
+      "fr": "La rue est toute lumineuse !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "연등 덕분에 거리가 환해요!",
+          "fr": "Grâce aux lanternes, la rue est toute lumineuse !",
+          "en": "Thanks to the lanterns, the street is all lit up!"
+        }
+      ],
+      "en": "The street is all lit up!"
+    }
   ]
- },
- "items": [
-  {
-   "type": "culture",
-   "id": "cult.ko.fete-seokga",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seokga"
-   ],
-   "fr": "Seokga, les lanternes de lotus",
-   "title": {
-    "fr": "Seokga, les lanternes de lotus"
-   },
-   "body": {
-    "fr": "Le huitième jour du quatrième mois lunaire, des **연등**, des lanternes, s’allument dans la rue. Beaucoup ont la forme d’une **연꽃**, une fleur de lotus, et sont faites de **종이** de couleur. On va **달다** les lanternes aux branches, puis **켜다** la lumière. Le soir, le **거리** devient tout **평안하다**."
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-seokga.yeondeung",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seokga"
-   ],
-   "text": "연등",
-   "fr": "lanterne de papier",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "거리에 연등이 많아요.",
-     "fr": "Il y a beaucoup de lanternes dans la rue."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-seokga.yeonkkot",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seokga"
-   ],
-   "text": "연꽃",
-   "fr": "fleur de lotus",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "연꽃 모양 등이 예뻐요.",
-     "fr": "Les lanternes en forme de lotus sont jolies."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-seokga.jongi",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seokga"
-   ],
-   "text": "종이",
-   "fr": "papier",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "종이로 등을 만들어요.",
-     "fr": "On fabrique une lanterne en papier."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-seokga.geori",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seokga"
-   ],
-   "text": "거리",
-   "fr": "rue",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "저녁에 거리를 걸어요.",
-     "fr": "Le soir, je marche dans la rue."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-seokga.dalda",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seokga"
-   ],
-   "text": "달다",
-   "fr": "accrocher, suspendre",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "나무에 등을 달아요.",
-     "fr": "On accroche des lanternes à l’arbre."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-seokga.kyeoda",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seokga"
-   ],
-   "text": "켜다",
-   "fr": "allumer",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "밤이 되면 등을 켜요.",
-     "fr": "La nuit venue, on allume les lanternes."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-seokga.pyeongan",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seokga"
-   ],
-   "text": "평안하다",
-   "fr": "paisible, tranquille",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "adjectif",
-   "examples": [
-    {
-     "text": "마음이 평안해요.",
-     "fr": "Mon cœur est paisible."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-seokga.hwanhago-pyeonganhan",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seokga"
-   ],
-   "text": "환하고 평안한 하루 보내세요!",
-   "fr": "Une journée lumineuse et paisible !",
-   "review": {
-    "status": "doute",
-    "note": "Salut composé par nous, à faire confirmer par un natif."
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "모두 환하고 평안한 하루 보내세요!",
-     "fr": "À tous, une journée lumineuse et paisible !"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-seokga.deung-yeppeoyo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seokga"
-   ],
-   "text": "등이 정말 예뻐요!",
-   "fr": "Les lanternes sont vraiment jolies !",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "와, 등이 정말 예뻐요!",
-     "fr": "Oh, les lanternes sont vraiment jolies !"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-seokga.georiga-hwanhaeyo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seokga"
-   ],
-   "text": "거리가 환해요!",
-   "fr": "La rue est toute lumineuse !",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "연등 덕분에 거리가 환해요!",
-     "fr": "Grâce aux lanternes, la rue est toute lumineuse !"
-    }
-   ]
-  }
- ]
 }

@@ -1,244 +1,268 @@
 {
- "$schema": "../schema/pack-3.schema.json",
- "formatVersion": 3,
- "lang": "ko",
- "sources": [
-  "fr"
- ],
- "pack": {
-  "id": "ko.fete.seongtanjeol",
-  "version": "1.0.0",
-  "title": {
-   "fr": "Fête : Noël"
-  },
-  "level": "A2",
-  "tags": [
-   "theme:fete-seongtanjeol"
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
   ],
-  "reviewedAt": "2027-01-01",
-  "changelog": [
-   {
+  "pack": {
+    "id": "ko.fete.seongtanjeol",
     "version": "1.0.0",
-    "date": "2027-01-01",
-    "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
-   }
+    "title": {
+      "fr": "Fête : Noël",
+      "en": "Festival: Christmas"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-seongtanjeol"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2027-01-01",
+        "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.ko.fete-seongtanjeol",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seongtanjeol"
+      ],
+      "fr": "Noël",
+      "title": {
+        "fr": "Noël",
+        "en": "Christmas"
+      },
+      "body": {
+        "fr": "Le 25 décembre, c’est **성탄절** ; beaucoup disent aussi **크리스마스**. Un jour férié : on monte un **트리**, un sapin, avec des **장식** lumineuses, on va **포장하다** les cadeaux dans de jolis papiers, on mange un **케이크**. Si la **눈** tombe, la rue devient toute blanche. On sort souvent entre amis autant qu’en famille.",
+        "en": "December 25 is **성탄절**; many people also say **크리스마스**. It's a public holiday: people put up a **트리**, a tree, with shining **장식**, decorations, **포장하다** gifts in pretty paper, and eat a **케이크**. If **눈** falls, the street turns all white. People often go out with friends as much as with family."
+      },
+      "en": "Christmas"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-seongtanjeol.seongtanjeol",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seongtanjeol"
+      ],
+      "text": "성탄절",
+      "fr": "Noël (nom officiel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "성탄절은 십이월 이십오 일이에요.",
+          "fr": "Noël, c’est le vingt-cinq décembre.",
+          "en": "Christmas is December twenty-fifth."
+        }
+      ],
+      "en": "Christmas (official name)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-seongtanjeol.keuriseumaseu",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seongtanjeol"
+      ],
+      "text": "크리스마스",
+      "fr": "Noël (usage courant)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "크리스마스에 친구를 만나요.",
+          "fr": "À Noël, je retrouve des amis.",
+          "en": "At Christmas, I meet up with friends."
+        }
+      ],
+      "en": "Christmas (common usage)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-seongtanjeol.teuri",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seongtanjeol"
+      ],
+      "text": "트리",
+      "fr": "sapin de Noël",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "거실에 트리가 있어요.",
+          "fr": "Il y a un sapin dans le salon.",
+          "en": "There's a tree in the living room."
+        }
+      ],
+      "en": "Christmas tree"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-seongtanjeol.jangsik",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seongtanjeol"
+      ],
+      "text": "장식",
+      "fr": "décoration",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "트리에 장식을 달아요.",
+          "fr": "On accroche des décorations au sapin.",
+          "en": "We hang decorations on the tree."
+        }
+      ],
+      "en": "decoration"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-seongtanjeol.pojanghada",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seongtanjeol"
+      ],
+      "text": "포장하다",
+      "fr": "emballer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "선물을 예쁘게 포장해요.",
+          "fr": "J’emballe joliment le cadeau.",
+          "en": "I wrap the gift nicely."
+        }
+      ],
+      "en": "to wrap"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-seongtanjeol.nun",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seongtanjeol"
+      ],
+      "text": "눈",
+      "fr": "neige",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "밖에 눈이 와요.",
+          "fr": "Il neige dehors.",
+          "en": "It's snowing outside."
+        }
+      ],
+      "en": "snow"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-seongtanjeol.keikeu",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seongtanjeol"
+      ],
+      "text": "케이크",
+      "fr": "gâteau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "크리스마스 케이크를 먹어요.",
+          "fr": "On mange un gâteau de Noël.",
+          "en": "We eat a Christmas cake."
+        }
+      ],
+      "en": "cake"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-seongtanjeol.meri-keuriseumaseu",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seongtanjeol"
+      ],
+      "text": "메리 크리스마스!",
+      "fr": "Joyeux Noël !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "여러분, 메리 크리스마스!",
+          "fr": "Chers amis, joyeux Noël !",
+          "en": "Dear friends, merry Christmas!"
+        }
+      ],
+      "en": "Merry Christmas!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-seongtanjeol.seonmul-gomawoyo-2",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seongtanjeol"
+      ],
+      "text": "선물 고마워요.",
+      "fr": "Merci pour le cadeau.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "예뻐요! 선물 고마워요.",
+          "fr": "C’est joli ! Merci pour le cadeau.",
+          "en": "It's pretty! Thank you for the gift."
+        }
+      ],
+      "en": "Thank you for the gift."
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-seongtanjeol.jeulgeoun-seongtanjeol",
+      "level": "A2",
+      "tags": [
+        "theme:fete-seongtanjeol"
+      ],
+      "text": "즐거운 성탄절 보내세요.",
+      "fr": "Passez un joyeux Noël.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "가족과 즐거운 성탄절 보내세요.",
+          "fr": "Passez un joyeux Noël en famille.",
+          "en": "Have a merry Christmas with your family."
+        }
+      ],
+      "en": "Have a merry Christmas."
+    }
   ]
- },
- "items": [
-  {
-   "type": "culture",
-   "id": "cult.ko.fete-seongtanjeol",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seongtanjeol"
-   ],
-   "fr": "Noël",
-   "title": {
-    "fr": "Noël"
-   },
-   "body": {
-    "fr": "Le 25 décembre, c’est **성탄절** ; beaucoup disent aussi **크리스마스**. Un jour férié : on monte un **트리**, un sapin, avec des **장식** lumineuses, on va **포장하다** les cadeaux dans de jolis papiers, on mange un **케이크**. Si la **눈** tombe, la rue devient toute blanche. On sort souvent entre amis autant qu’en famille."
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-seongtanjeol.seongtanjeol",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seongtanjeol"
-   ],
-   "text": "성탄절",
-   "fr": "Noël (nom officiel)",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "성탄절은 십이월 이십오 일이에요.",
-     "fr": "Noël, c’est le vingt-cinq décembre."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-seongtanjeol.keuriseumaseu",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seongtanjeol"
-   ],
-   "text": "크리스마스",
-   "fr": "Noël (usage courant)",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "크리스마스에 친구를 만나요.",
-     "fr": "À Noël, je retrouve des amis."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-seongtanjeol.teuri",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seongtanjeol"
-   ],
-   "text": "트리",
-   "fr": "sapin de Noël",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "거실에 트리가 있어요.",
-     "fr": "Il y a un sapin dans le salon."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-seongtanjeol.jangsik",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seongtanjeol"
-   ],
-   "text": "장식",
-   "fr": "décoration",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "트리에 장식을 달아요.",
-     "fr": "On accroche des décorations au sapin."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-seongtanjeol.pojanghada",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seongtanjeol"
-   ],
-   "text": "포장하다",
-   "fr": "emballer",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "선물을 예쁘게 포장해요.",
-     "fr": "J’emballe joliment le cadeau."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-seongtanjeol.nun",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seongtanjeol"
-   ],
-   "text": "눈",
-   "fr": "neige",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "밖에 눈이 와요.",
-     "fr": "Il neige dehors."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-seongtanjeol.keikeu",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seongtanjeol"
-   ],
-   "text": "케이크",
-   "fr": "gâteau",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "크리스마스 케이크를 먹어요.",
-     "fr": "On mange un gâteau de Noël."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-seongtanjeol.meri-keuriseumaseu",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seongtanjeol"
-   ],
-   "text": "메리 크리스마스!",
-   "fr": "Joyeux Noël !",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "여러분, 메리 크리스마스!",
-     "fr": "Chers amis, joyeux Noël !"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-seongtanjeol.seonmul-gomawoyo-2",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seongtanjeol"
-   ],
-   "text": "선물 고마워요.",
-   "fr": "Merci pour le cadeau.",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "예뻐요! 선물 고마워요.",
-     "fr": "C’est joli ! Merci pour le cadeau."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-seongtanjeol.jeulgeoun-seongtanjeol",
-   "level": "A2",
-   "tags": [
-    "theme:fete-seongtanjeol"
-   ],
-   "text": "즐거운 성탄절 보내세요.",
-   "fr": "Passez un joyeux Noël.",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "가족과 즐거운 성탄절 보내세요.",
-     "fr": "Passez un joyeux Noël en famille."
-    }
-   ]
-  }
- ]
 }

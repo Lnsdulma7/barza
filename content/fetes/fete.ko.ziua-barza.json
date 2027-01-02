@@ -1,224 +1,246 @@
 {
- "$schema": "../schema/pack-3.schema.json",
- "formatVersion": 3,
- "lang": "ko",
- "sources": [
-  "fr"
- ],
- "pack": {
-  "id": "ko.fete.ziua-barza",
-  "version": "1.0.0",
-  "title": {
-   "fr": "Fête : Anniversaire de Barza"
-  },
-  "level": "A2",
-  "tags": [
-   "theme:fete-ziua-barza"
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
   ],
-  "reviewedAt": "2027-01-01",
-  "changelog": [
-   {
+  "pack": {
+    "id": "ko.fete.ziua-barza",
     "version": "1.0.0",
-    "date": "2027-01-01",
-    "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
-   }
+    "title": {
+      "fr": "Fête : Anniversaire de Barza",
+      "en": "Festival: Barza's Birthday"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-ziua-barza"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2027-01-01",
+        "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.ko.fete-ziua-barza",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "fr": "Anniversaire de Barza",
+      "title": {
+        "fr": "Anniversaire de Barza",
+        "en": "Barza's Birthday"
+      },
+      "body": {
+        "fr": "Le 9 décembre, c’est l’anniversaire de Barza, la cigogne. Après un long **여행**, elle revient toujours chez elle. Elle a commencé dans un **알**, puis elle a été un tout petit **새끼** au **부리** trop court. Aujourd’hui, une **깃털** blanche est tombée sur ta table. Merci d’apprendre avec nous, jour après jour ! Un jour, elle va **날다** encore plus haut.",
+        "en": "December 9 is the birthday of Barza, the stork. After a long **여행**, she always returns home. She began in an **알**, then was a tiny **새끼** with a **부리** that was too short. Today, a white **깃털** fell on your table. Thank you for learning with us, day after day! One day, she will **날다** even higher."
+      },
+      "en": "Barza's Birthday"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-ziua-barza.gitteol",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "text": "깃털",
+      "fr": "plume",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "하얀 깃털을 찾았어요.",
+          "fr": "J’ai trouvé une plume blanche.",
+          "en": "I found a white feather."
+        }
+      ],
+      "en": "feather"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-ziua-barza.al",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "text": "알",
+      "fr": "œuf (d’oiseau)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "둥지에 알이 두 개 있어요.",
+          "fr": "Il y a deux œufs dans le nid.",
+          "en": "There are two eggs in the nest."
+        }
+      ],
+      "en": "egg (of a bird)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-ziua-barza.saekki",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "text": "새끼",
+      "fr": "petit (d’un animal)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "새끼는 매일 많이 먹어요.",
+          "fr": "Le petit mange beaucoup chaque jour.",
+          "en": "The chick eats a lot every day."
+        }
+      ],
+      "en": "baby animal, chick"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-ziua-barza.buri",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "text": "부리",
+      "fr": "bec",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "황새의 부리는 길어요.",
+          "fr": "Le bec de la cigogne est long.",
+          "en": "The stork's beak is long."
+        }
+      ],
+      "en": "beak"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-ziua-barza.yeohaeng",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "text": "여행",
+      "fr": "voyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "긴 여행이 끝났어요.",
+          "fr": "Le long voyage est terminé.",
+          "en": "The long journey is over."
+        }
+      ],
+      "en": "trip, journey"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-ziua-barza.nalda",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "text": "날다",
+      "fr": "voler (dans les airs)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "새가 바다 위를 날아요.",
+          "fr": "L’oiseau vole au-dessus de la mer.",
+          "en": "The bird flies over the sea."
+        }
+      ],
+      "en": "to fly (in the air)"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-ziua-barza.bareuja-saengil",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "text": "바르자, 생일 축하해요!",
+      "fr": "Joyeux anniversaire, Barza !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "오늘은 특별한 날이에요. 바르자, 생일 축하해요!",
+          "fr": "Aujourd’hui est un jour spécial. Joyeux anniversaire, Barza !",
+          "en": "Today is a special day. Happy birthday, Barza!"
+        }
+      ],
+      "en": "Happy birthday, Barza!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-ziua-barza.eoseo-wayo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "text": "어서 와요, 바르자!",
+      "fr": "Bon retour, Barza !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "긴 여행이었죠? 어서 와요, 바르자!",
+          "fr": "Quel long voyage, n’est-ce pas ? Bon retour, Barza !",
+          "en": "That was a long journey, wasn't it? Welcome back, Barza!"
+        }
+      ],
+      "en": "Welcome back, Barza!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-ziua-barza.nopi-narayo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-ziua-barza"
+      ],
+      "text": "높이 날아요!",
+      "fr": "Vole haut !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "힘내요, 더 높이 날아요!",
+          "fr": "Courage, vole encore plus haut !",
+          "en": "Come on, fly even higher!"
+        }
+      ],
+      "en": "Fly high!"
+    }
   ]
- },
- "items": [
-  {
-   "type": "culture",
-   "id": "cult.ko.fete-ziua-barza",
-   "level": "A2",
-   "tags": [
-    "theme:fete-ziua-barza"
-   ],
-   "fr": "Anniversaire de Barza",
-   "title": {
-    "fr": "Anniversaire de Barza"
-   },
-   "body": {
-    "fr": "Le 9 décembre, c’est l’anniversaire de Barza, la cigogne. Après un long **여행**, elle revient toujours chez elle. Elle a commencé dans un **알**, puis elle a été un tout petit **새끼** au **부리** trop court. Aujourd’hui, une **깃털** blanche est tombée sur ta table. Merci d’apprendre avec nous, jour après jour ! Un jour, elle va **날다** encore plus haut."
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-ziua-barza.gitteol",
-   "level": "A2",
-   "tags": [
-    "theme:fete-ziua-barza"
-   ],
-   "text": "깃털",
-   "fr": "plume",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "하얀 깃털을 찾았어요.",
-     "fr": "J’ai trouvé une plume blanche."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-ziua-barza.al",
-   "level": "A2",
-   "tags": [
-    "theme:fete-ziua-barza"
-   ],
-   "text": "알",
-   "fr": "œuf (d’oiseau)",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "둥지에 알이 두 개 있어요.",
-     "fr": "Il y a deux œufs dans le nid."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-ziua-barza.saekki",
-   "level": "A2",
-   "tags": [
-    "theme:fete-ziua-barza"
-   ],
-   "text": "새끼",
-   "fr": "petit (d’un animal)",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "새끼는 매일 많이 먹어요.",
-     "fr": "Le petit mange beaucoup chaque jour."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-ziua-barza.buri",
-   "level": "A2",
-   "tags": [
-    "theme:fete-ziua-barza"
-   ],
-   "text": "부리",
-   "fr": "bec",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "황새의 부리는 길어요.",
-     "fr": "Le bec de la cigogne est long."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-ziua-barza.yeohaeng",
-   "level": "A2",
-   "tags": [
-    "theme:fete-ziua-barza"
-   ],
-   "text": "여행",
-   "fr": "voyage",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "긴 여행이 끝났어요.",
-     "fr": "Le long voyage est terminé."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-ziua-barza.nalda",
-   "level": "A2",
-   "tags": [
-    "theme:fete-ziua-barza"
-   ],
-   "text": "날다",
-   "fr": "voler (dans les airs)",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "새가 바다 위를 날아요.",
-     "fr": "L’oiseau vole au-dessus de la mer."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-ziua-barza.bareuja-saengil",
-   "level": "A2",
-   "tags": [
-    "theme:fete-ziua-barza"
-   ],
-   "text": "바르자, 생일 축하해요!",
-   "fr": "Joyeux anniversaire, Barza !",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "오늘은 특별한 날이에요. 바르자, 생일 축하해요!",
-     "fr": "Aujourd’hui est un jour spécial. Joyeux anniversaire, Barza !"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-ziua-barza.eoseo-wayo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-ziua-barza"
-   ],
-   "text": "어서 와요, 바르자!",
-   "fr": "Bon retour, Barza !",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "긴 여행이었죠? 어서 와요, 바르자!",
-     "fr": "Quel long voyage, n’est-ce pas ? Bon retour, Barza !"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-ziua-barza.nopi-narayo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-ziua-barza"
-   ],
-   "text": "높이 날아요!",
-   "fr": "Vole haut !",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "힘내요, 더 높이 날아요!",
-     "fr": "Courage, vole encore plus haut !"
-    }
-   ]
-  }
- ]
 }

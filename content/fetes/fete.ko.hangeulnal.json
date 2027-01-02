@@ -1,248 +1,272 @@
 {
- "$schema": "../schema/pack-3.schema.json",
- "formatVersion": 3,
- "lang": "ko",
- "sources": [
-  "fr"
- ],
- "pack": {
-  "id": "ko.fete.hangeulnal",
-  "version": "1.0.0",
-  "title": {
-   "fr": "Fête : Hangeulnal, le jour de l’alphabet"
-  },
-  "level": "A2",
-  "tags": [
-   "theme:fete-hangeulnal"
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
   ],
-  "reviewedAt": "2027-01-01",
-  "changelog": [
-   {
+  "pack": {
+    "id": "ko.fete.hangeulnal",
     "version": "1.0.0",
-    "date": "2027-01-01",
-    "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
-   }
+    "title": {
+      "fr": "Fête : Hangeulnal, le jour de l’alphabet",
+      "en": "Festival: Hangeulnal, Alphabet Day"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-hangeulnal"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2027-01-01",
+        "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.ko.fete-hangeulnal",
+      "level": "A2",
+      "tags": [
+        "theme:fete-hangeulnal"
+      ],
+      "fr": "Hangeulnal, le jour de l’alphabet",
+      "title": {
+        "fr": "Hangeulnal, le jour de l’alphabet",
+        "en": "Hangeulnal, Alphabet Day"
+      },
+      "body": {
+        "fr": "Le 9 octobre, on fête le **한글**, l’alphabet coréen, présenté en 1446 sous le roi Sejong. Chaque **글자** assemble des **자음**, les consonnes, et des **모음**, les voyelles, en une syllabe. Il est facile à **배우다** : on peut vite le **읽다** et le **쓰다**.",
+        "en": "On October 9, people celebrate **한글**, the Korean alphabet, presented in 1446 under King Sejong. Each **글자** combines **자음**, consonants, and **모음**, vowels, into a syllable. It's easy to **배우다**: you can quickly **읽다** and **쓰다**."
+      },
+      "en": "Hangeulnal, Alphabet Day"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-hangeulnal.hangeul",
+      "level": "A2",
+      "tags": [
+        "theme:fete-hangeulnal"
+      ],
+      "text": "한글",
+      "fr": "hangeul, alphabet coréen",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "한글은 우리말 글자예요.",
+          "fr": "Le hangeul est l’écriture du coréen.",
+          "en": "Hangeul is the writing system of Korean."
+        }
+      ],
+      "en": "hangeul, the Korean alphabet"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-hangeulnal.geulja",
+      "level": "A2",
+      "tags": [
+        "theme:fete-hangeulnal"
+      ],
+      "text": "글자",
+      "fr": "lettre, caractère écrit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "글자를 크게 써요.",
+          "fr": "J’écris les lettres en grand.",
+          "en": "I write the letters big."
+        }
+      ],
+      "en": "letter, written character"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-hangeulnal.jaeum",
+      "level": "A2",
+      "tags": [
+        "theme:fete-hangeulnal"
+      ],
+      "text": "자음",
+      "fr": "consonne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "한글에는 자음이 많아요.",
+          "fr": "Le hangeul a beaucoup de consonnes.",
+          "en": "Hangeul has many consonants."
+        }
+      ],
+      "en": "consonant"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-hangeulnal.moeum",
+      "level": "A2",
+      "tags": [
+        "theme:fete-hangeulnal"
+      ],
+      "text": "모음",
+      "fr": "voyelle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "자음과 모음을 합쳐요.",
+          "fr": "On assemble consonnes et voyelles.",
+          "en": "Consonants and vowels are combined."
+        }
+      ],
+      "en": "vowel"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-hangeulnal.sseuda",
+      "level": "A2",
+      "tags": [
+        "theme:fete-hangeulnal"
+      ],
+      "text": "쓰다",
+      "fr": "écrire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "공책에 이름을 써요.",
+          "fr": "J’écris mon nom dans un cahier.",
+          "en": "I write my name in a notebook."
+        }
+      ],
+      "forms": {
+        "exemple": "써요"
+      },
+      "en": "to write"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-hangeulnal.ikda",
+      "level": "A2",
+      "tags": [
+        "theme:fete-hangeulnal"
+      ],
+      "text": "읽다",
+      "fr": "lire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "한글 책을 읽어요.",
+          "fr": "Je lis un livre en hangeul.",
+          "en": "I read a book in hangeul."
+        }
+      ],
+      "en": "to read"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-hangeulnal.baeuda",
+      "level": "A2",
+      "tags": [
+        "theme:fete-hangeulnal"
+      ],
+      "text": "배우다",
+      "fr": "apprendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "한글을 배우고 있어요.",
+          "fr": "J’apprends le hangeul.",
+          "en": "I'm learning hangeul."
+        }
+      ],
+      "en": "to learn"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-hangeulnal.hangeulnal-chukhaeyo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-hangeulnal"
+      ],
+      "text": "한글날을 축하해요!",
+      "fr": "Bonne fête du hangeul !",
+      "review": {
+        "status": "doute",
+        "note": "Salut composé par nous, à faire confirmer par un natif."
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "여러분, 한글날을 축하해요!",
+          "fr": "Chers amis, bonne fête du hangeul !",
+          "en": "Dear friends, happy Hangeul Day!"
+        }
+      ],
+      "en": "Happy Hangeul Day!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-hangeulnal.hangeul-swiwoyo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-hangeulnal"
+      ],
+      "text": "한글은 쉬워요.",
+      "fr": "Le hangeul est facile.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "배워 보세요. 한글은 쉬워요!",
+          "fr": "Essaie de l’apprendre. Le hangeul est facile !",
+          "en": "Try learning it. Hangeul is easy!"
+        }
+      ],
+      "en": "Hangeul is easy."
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-hangeulnal.ireumeul-sseo-boseyo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-hangeulnal"
+      ],
+      "text": "이름을 써 보세요.",
+      "fr": "Essaie d’écrire ton nom.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "여기에 이름을 써 보세요.",
+          "fr": "Essaie d’écrire ton nom ici.",
+          "en": "Try writing your name here."
+        }
+      ],
+      "en": "Try writing your name."
+    }
   ]
- },
- "items": [
-  {
-   "type": "culture",
-   "id": "cult.ko.fete-hangeulnal",
-   "level": "A2",
-   "tags": [
-    "theme:fete-hangeulnal"
-   ],
-   "fr": "Hangeulnal, le jour de l’alphabet",
-   "title": {
-    "fr": "Hangeulnal, le jour de l’alphabet"
-   },
-   "body": {
-    "fr": "Le 9 octobre, on fête le **한글**, l’alphabet coréen, présenté en 1446 sous le roi Sejong. Chaque **글자** assemble des **자음**, les consonnes, et des **모음**, les voyelles, en une syllabe. Il est facile à **배우다** : on peut vite le **읽다** et le **쓰다**."
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-hangeulnal.hangeul",
-   "level": "A2",
-   "tags": [
-    "theme:fete-hangeulnal"
-   ],
-   "text": "한글",
-   "fr": "hangeul, alphabet coréen",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "한글은 우리말 글자예요.",
-     "fr": "Le hangeul est l’écriture du coréen."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-hangeulnal.geulja",
-   "level": "A2",
-   "tags": [
-    "theme:fete-hangeulnal"
-   ],
-   "text": "글자",
-   "fr": "lettre, caractère écrit",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "글자를 크게 써요.",
-     "fr": "J’écris les lettres en grand."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-hangeulnal.jaeum",
-   "level": "A2",
-   "tags": [
-    "theme:fete-hangeulnal"
-   ],
-   "text": "자음",
-   "fr": "consonne",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "한글에는 자음이 많아요.",
-     "fr": "Le hangeul a beaucoup de consonnes."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-hangeulnal.moeum",
-   "level": "A2",
-   "tags": [
-    "theme:fete-hangeulnal"
-   ],
-   "text": "모음",
-   "fr": "voyelle",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "자음과 모음을 합쳐요.",
-     "fr": "On assemble consonnes et voyelles."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-hangeulnal.sseuda",
-   "level": "A2",
-   "tags": [
-    "theme:fete-hangeulnal"
-   ],
-   "text": "쓰다",
-   "fr": "écrire",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "공책에 이름을 써요.",
-     "fr": "J’écris mon nom dans un cahier."
-    }
-   ],
-   "forms": {
-    "exemple": "써요"
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-hangeulnal.ikda",
-   "level": "A2",
-   "tags": [
-    "theme:fete-hangeulnal"
-   ],
-   "text": "읽다",
-   "fr": "lire",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "한글 책을 읽어요.",
-     "fr": "Je lis un livre en hangeul."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-hangeulnal.baeuda",
-   "level": "A2",
-   "tags": [
-    "theme:fete-hangeulnal"
-   ],
-   "text": "배우다",
-   "fr": "apprendre",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "한글을 배우고 있어요.",
-     "fr": "J’apprends le hangeul."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-hangeulnal.hangeulnal-chukhaeyo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-hangeulnal"
-   ],
-   "text": "한글날을 축하해요!",
-   "fr": "Bonne fête du hangeul !",
-   "review": {
-    "status": "doute",
-    "note": "Salut composé par nous, à faire confirmer par un natif."
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "여러분, 한글날을 축하해요!",
-     "fr": "Chers amis, bonne fête du hangeul !"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-hangeulnal.hangeul-swiwoyo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-hangeulnal"
-   ],
-   "text": "한글은 쉬워요.",
-   "fr": "Le hangeul est facile.",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "배워 보세요. 한글은 쉬워요!",
-     "fr": "Essaie de l’apprendre. Le hangeul est facile !"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-hangeulnal.ireumeul-sseo-boseyo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-hangeulnal"
-   ],
-   "text": "이름을 써 보세요.",
-   "fr": "Essaie d’écrire ton nom.",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "여기에 이름을 써 보세요.",
-     "fr": "Essaie d’écrire ton nom ici."
-    }
-   ]
-  }
- ]
 }

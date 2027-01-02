@@ -1,254 +1,278 @@
 {
- "$schema": "../schema/pack-3.schema.json",
- "formatVersion": 3,
- "lang": "ko",
- "sources": [
-  "fr"
- ],
- "pack": {
-  "id": "ko.fete.gimjang",
-  "version": "1.0.0",
-  "title": {
-   "fr": "Fête : Gimjang, le kimchi d’hiver"
-  },
-  "level": "A2",
-  "tags": [
-   "theme:fete-gimjang"
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
   ],
-  "reviewedAt": "2027-01-01",
-  "changelog": [
-   {
+  "pack": {
+    "id": "ko.fete.gimjang",
     "version": "1.0.0",
-    "date": "2027-01-01",
-    "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
-   }
+    "title": {
+      "fr": "Fête : Gimjang, le kimchi d’hiver",
+      "en": "Festival: Gimjang, Winter Kimchi-Making"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-gimjang"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2027-01-01",
+        "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.ko.fete-gimjang",
+      "level": "A2",
+      "tags": [
+        "theme:fete-gimjang"
+      ],
+      "fr": "Gimjang, le kimchi d’hiver",
+      "title": {
+        "fr": "Gimjang, le kimchi d’hiver",
+        "en": "Gimjang, Winter Kimchi-Making"
+      },
+      "body": {
+        "fr": "À la fin de l’automne, familles et voisins préparent ensemble le **김치** de l’hiver. On va **절이다** les **배추**, les choux, avec du sel, puis **버무리다** les feuilles avec la pâte de **고춧가루**, le piment en poudre. Ensuite, on les range dans de grandes **항아리**, des jarres de terre. Ça fait du travail, mais on **돕다** les uns les autres.",
+        "en": "In late autumn, families and neighbors make the winter **김치** together. They **절이다** the **배추**, cabbages, with salt, then **버무리다** the leaves with a paste of **고춧가루**, chili powder. Then they store them in big **항아리**, earthenware jars. It's a lot of work, but everyone **돕다** one another."
+      },
+      "en": "Gimjang, Winter Kimchi-Making"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-gimjang.gimchi",
+      "level": "A2",
+      "tags": [
+        "theme:fete-gimjang"
+      ],
+      "text": "김치",
+      "fr": "kimchi (chou fermenté pimenté)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "김치는 매워요.",
+          "fr": "Le kimchi est épicé.",
+          "en": "The kimchi is spicy."
+        }
+      ],
+      "en": "kimchi (spicy fermented cabbage)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-gimjang.baechu",
+      "level": "A2",
+      "tags": [
+        "theme:fete-gimjang"
+      ],
+      "text": "배추",
+      "fr": "chou chinois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "시장에서 배추를 많이 샀어요.",
+          "fr": "J’ai acheté beaucoup de choux au marché.",
+          "en": "I bought a lot of cabbages at the market."
+        }
+      ],
+      "en": "napa cabbage"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-gimjang.gochutgaru",
+      "level": "A2",
+      "tags": [
+        "theme:fete-gimjang"
+      ],
+      "text": "고춧가루",
+      "fr": "piment en poudre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "고춧가루가 빨개요.",
+          "fr": "La poudre de piment est rouge.",
+          "en": "Chili powder is red."
+        }
+      ],
+      "en": "chili powder"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-gimjang.hangari",
+      "level": "A2",
+      "tags": [
+        "theme:fete-gimjang"
+      ],
+      "text": "항아리",
+      "fr": "jarre de terre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "김치를 항아리에 넣어요.",
+          "fr": "On met le kimchi dans la jarre.",
+          "en": "We put the kimchi in the jar."
+        }
+      ],
+      "en": "earthenware jar"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-gimjang.jeorida",
+      "level": "A2",
+      "tags": [
+        "theme:fete-gimjang"
+      ],
+      "text": "절이다",
+      "fr": "saler (pour attendrir)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "배추를 소금에 절여요.",
+          "fr": "On sale les choux.",
+          "en": "We salt the cabbages."
+        }
+      ],
+      "forms": {
+        "exemple": "절여요"
+      },
+      "en": "to salt (to soften)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-gimjang.beomurida",
+      "level": "A2",
+      "tags": [
+        "theme:fete-gimjang"
+      ],
+      "text": "버무리다",
+      "fr": "mélanger, enrober",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "양념을 배추에 버무려요.",
+          "fr": "On enrobe les choux d’assaisonnement.",
+          "en": "We coat the cabbages with seasoning."
+        }
+      ],
+      "forms": {
+        "exemple": "버무려요"
+      },
+      "en": "to mix, to coat"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.fete-gimjang.dopda",
+      "level": "A2",
+      "tags": [
+        "theme:fete-gimjang"
+      ],
+      "text": "돕다",
+      "fr": "aider",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "이웃이 저를 도와요.",
+          "fr": "Mon voisin m’aide.",
+          "en": "My neighbor helps me."
+        }
+      ],
+      "forms": {
+        "exemple": "도와요"
+      },
+      "en": "to help"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-gimjang.gimjang-masitge",
+      "level": "A2",
+      "tags": [
+        "theme:fete-gimjang"
+      ],
+      "text": "김장 맛있게 담그세요!",
+      "fr": "Bon kimchi d’hiver !",
+      "review": {
+        "status": "doute",
+        "note": "Salut composé par nous, à faire confirmer par un natif."
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "올해도 김장 맛있게 담그세요!",
+          "fr": "Cette année encore, bon kimchi d’hiver !",
+          "en": "This year again, happy winter kimchi-making!"
+        }
+      ],
+      "en": "Happy winter kimchi-making!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-gimjang.jega-dowa-deurilkkayo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-gimjang"
+      ],
+      "text": "제가 도와 드릴까요?",
+      "fr": "Puis-je vous aider ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "김장하세요? 제가 도와 드릴까요?",
+          "fr": "Vous préparez le kimchi ? Puis-je vous aider ?",
+          "en": "You're making kimchi? May I help you?"
+        }
+      ],
+      "en": "May I help you?"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.fete-gimjang.gimchi-masisseoyo",
+      "level": "A2",
+      "tags": [
+        "theme:fete-gimjang"
+      ],
+      "text": "이 김치, 정말 맛있어요!",
+      "fr": "Ce kimchi est vraiment délicieux !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "와, 이 김치, 정말 맛있어요!",
+          "fr": "Oh, ce kimchi est vraiment délicieux !",
+          "en": "Oh, this kimchi is really delicious!"
+        }
+      ],
+      "en": "This kimchi is really delicious!"
+    }
   ]
- },
- "items": [
-  {
-   "type": "culture",
-   "id": "cult.ko.fete-gimjang",
-   "level": "A2",
-   "tags": [
-    "theme:fete-gimjang"
-   ],
-   "fr": "Gimjang, le kimchi d’hiver",
-   "title": {
-    "fr": "Gimjang, le kimchi d’hiver"
-   },
-   "body": {
-    "fr": "À la fin de l’automne, familles et voisins préparent ensemble le **김치** de l’hiver. On va **절이다** les **배추**, les choux, avec du sel, puis **버무리다** les feuilles avec la pâte de **고춧가루**, le piment en poudre. Ensuite, on les range dans de grandes **항아리**, des jarres de terre. Ça fait du travail, mais on **돕다** les uns les autres."
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-gimjang.gimchi",
-   "level": "A2",
-   "tags": [
-    "theme:fete-gimjang"
-   ],
-   "text": "김치",
-   "fr": "kimchi (chou fermenté pimenté)",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "김치는 매워요.",
-     "fr": "Le kimchi est épicé."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-gimjang.baechu",
-   "level": "A2",
-   "tags": [
-    "theme:fete-gimjang"
-   ],
-   "text": "배추",
-   "fr": "chou chinois",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "시장에서 배추를 많이 샀어요.",
-     "fr": "J’ai acheté beaucoup de choux au marché."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-gimjang.gochutgaru",
-   "level": "A2",
-   "tags": [
-    "theme:fete-gimjang"
-   ],
-   "text": "고춧가루",
-   "fr": "piment en poudre",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "고춧가루가 빨개요.",
-     "fr": "La poudre de piment est rouge."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-gimjang.hangari",
-   "level": "A2",
-   "tags": [
-    "theme:fete-gimjang"
-   ],
-   "text": "항아리",
-   "fr": "jarre de terre",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "김치를 항아리에 넣어요.",
-     "fr": "On met le kimchi dans la jarre."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-gimjang.jeorida",
-   "level": "A2",
-   "tags": [
-    "theme:fete-gimjang"
-   ],
-   "text": "절이다",
-   "fr": "saler (pour attendrir)",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "배추를 소금에 절여요.",
-     "fr": "On sale les choux."
-    }
-   ],
-   "forms": {
-    "exemple": "절여요"
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-gimjang.beomurida",
-   "level": "A2",
-   "tags": [
-    "theme:fete-gimjang"
-   ],
-   "text": "버무리다",
-   "fr": "mélanger, enrober",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "양념을 배추에 버무려요.",
-     "fr": "On enrobe les choux d’assaisonnement."
-    }
-   ],
-   "forms": {
-    "exemple": "버무려요"
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.ko.fete-gimjang.dopda",
-   "level": "A2",
-   "tags": [
-    "theme:fete-gimjang"
-   ],
-   "text": "돕다",
-   "fr": "aider",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "이웃이 저를 도와요.",
-     "fr": "Mon voisin m’aide."
-    }
-   ],
-   "forms": {
-    "exemple": "도와요"
-   }
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-gimjang.gimjang-masitge",
-   "level": "A2",
-   "tags": [
-    "theme:fete-gimjang"
-   ],
-   "text": "김장 맛있게 담그세요!",
-   "fr": "Bon kimchi d’hiver !",
-   "review": {
-    "status": "doute",
-    "note": "Salut composé par nous, à faire confirmer par un natif."
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "올해도 김장 맛있게 담그세요!",
-     "fr": "Cette année encore, bon kimchi d’hiver !"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-gimjang.jega-dowa-deurilkkayo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-gimjang"
-   ],
-   "text": "제가 도와 드릴까요?",
-   "fr": "Puis-je vous aider ?",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "김장하세요? 제가 도와 드릴까요?",
-     "fr": "Vous préparez le kimchi ? Puis-je vous aider ?"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.ko.fete-gimjang.gimchi-masisseoyo",
-   "level": "A2",
-   "tags": [
-    "theme:fete-gimjang"
-   ],
-   "text": "이 김치, 정말 맛있어요!",
-   "fr": "Ce kimchi est vraiment délicieux !",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "와, 이 김치, 정말 맛있어요!",
-     "fr": "Oh, ce kimchi est vraiment délicieux !"
-    }
-   ]
-  }
- ]
 }
