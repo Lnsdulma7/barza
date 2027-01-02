@@ -1,12 +1,19 @@
 # Changelog
 
-## 0.337.0 — 2027-01-02 — Niveau « Jamais pratiqué », bilan honnête, bouton d'écoute centré
+## 0.338.0 — 2027-01-02 — Niveau « Jamais pratiqué », bilan honnête, bouton d'écoute centré
 
 - Nouveau premier choix au niveau ressenti : « Je n'ai jamais pratiqué {langue} ». Il saute le test de niveau et le bilan, enregistre A1 palier 1 comme point de départ (marqué sans test), puis mène aux priorités et à l'accueil. Les niveaux ressentis 1 à 5 enregistrés gardent leur sens.
 - Le pur débutant n'a pas de test : il fait à la place 6 étapes de premiers mots (3 mots du pack « Salutations » à découvrir avec écoute et lecture, puis 3 questions à trois choix), sans cœur ni XP perdus. Puis une page « Tes premiers pas en {langue} ! », la série du jour validée, et les priorités.
 - Bilan : zéro bonne réponse n'affiche plus « Tu comprends quelques mots » ; le bilan dit « On commence par le début » et laisse les jauges vides. Un bloc sans aucune bonne réponse reste vide (« — »). Valable pour toutes les langues apprises, roumain compris : zéro bonne réponse donne A1 palier 1.
 - Test d'écoute : le bouton et « Plus lentement » sont de nouveau centrés (une règle des exercices écrasait le conteneur du test).
 - Textes en 8 langues d'interface ; « Je débute » reformulé en espagnol, polonais, roumain et russe pour ne plus ressembler à « jamais pratiqué ».
+
+## 0.337.0 — 2027-01-02 — Mises à jour : la page « Je prépare tes mots… » presque jamais visible
+
+- Seuls les mots de la langue apprise sont installés sur le téléphone (avant : les 14 langues à chaque mise à jour). Changer de langue apprise installe celle-ci une fois.
+- Après une mise à jour, l'app compare l'empreinte de chaque pack (calculée au build) à celle déjà installée et ne recopie que ceux qui ont changé. La page « Je prépare tes mots… » ne s'affiche que s'il y a plus de 12 packs à recopier (première mise à jour vers cette version, changement de langue, importation d'une sauvegarde).
+- Mesures en simulation (processeur ralenti 4 fois) : 1er lancement de l'ancienne version 11,5 s de page ; première mise à jour vers celle-ci ≈ 1 s (roumain) ; mise à jour suivante sans changement de contenu : aucune page ; un seul pack modifié : seul ce pack est réécrit. Passage au japonais (134 packs) ≈ 4,5 s.
+- Cartes, progression et sauvegardes : inchangées. Les mots des autres langues déjà installés restent en place, ceux des langues jamais ouvertes ne sont plus copiés.
 
 ## 0.336.0 — 2027-01-02 — Coréen : langue, monde, traductions, ouvert de A1 à C2
 

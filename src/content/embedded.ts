@@ -15,13 +15,24 @@ const demo = import.meta.env.DEV || import.meta.env.VITE_DEMO === '1'
 let cache: Promise<Pack[]> | undefined
 const byLang = new Map<LangCode, Promise<Pack[]>>()
 
+/** Un chargeur par pack embarqué de cette langue (plus les packs sans langue), indexé par identifiant de pack. */
+export async function chargeursDeLangue(lang: LangCode): Promise<Map<string, () => Promise<Pack>>> {
+  const a = lang === 'ja' || lang === 'ko' || lang === 'zh' ? await asieChargeurs() : {}
+  const chargeurs = new Map<string, () => Promise<Pack>>()
+  for (const [path, load] of Object.entries({ ...real, ...a, ...demo })) {
+    const id = path.split('/').pop()!.replace(/\.json$/, '')
+    const owner = packLangOfId(id)
+    if (owner === undefined || owner === lang) chargeurs.set(id, load)
+  }
+  return chargeurs
+}
+
 /**
- * Les packs embarqués, par lots de `taille` fichiers chargés à la demande : l'installation les traite un lot après l'autre
- * pour ne jamais garder les 1 100 packs en mémoire d'un coup.
+ * Charge les packs demandés par lots de `taille` fichiers : l'installation les traite un lot après l'autre pour ne jamais
+ * garder des centaines de packs en mémoire d'un coup.
  */
-export async function* packsEmbarquesParLots(taille = 40): AsyncGenerator<Pack[]> {
-  const chargeurs = [...Object.values(real), ...Object.values(await asieChargeurs()), ...Object.values(demo)]
-  for (let i = 0; i < chargeurs.length; i += taille) yield Promise.all(chargeurs.slice(i, i + taille).map((load) => load()))
+export async function* packsParLots(ids: readonly string[], chargeurs: ReadonlyMap<string, () => Promise<Pack>>, taille = 40): AsyncGenerator<Pack[]> {
+  for (let i = 0; i < ids.length; i += taille) yield Promise.all(ids.slice(i, i + taille).map((id) => chargeurs.get(id)!()))
 }
 
 /** Tous les packs embarqués (chargés une seule fois, puis gardés en mémoire). */
