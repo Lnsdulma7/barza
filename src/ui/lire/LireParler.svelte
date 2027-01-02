@@ -1,3 +1,8 @@
+<script module lang="ts">
+  // Visite choisie : gardée quand on revient sur la page après une étape.
+  let memorisee: string | null = null
+</script>
+
 <script lang="ts">
   import Cible from '../Cible.svelte'
   // Lire & parler : « la visite en trois temps » (choix de Léo). Une visite = une histoire, une conversation avec le
@@ -21,7 +26,8 @@
   const convs = convLive()
   const journal = liveQuery(() => listJournal())
   const lang = getTargetLang()
-  let chosen = $state<string | null>(null)
+  let chosen = $state<string | null>(memorisee)
+  $effect(() => { memorisee = chosen })
 
   let visits = $derived.by(() => {
     if (!$progress || !$convs || !$journal) return null
@@ -42,7 +48,7 @@
   const total = (v: Visit) => v.story.blocks.length
   const minutes = (v: Visit) => Math.max(1, Math.round(wordCount(v.story) / 90))
   const href = (v: Visit, kind: string): string =>
-    kind === 'lire' ? `#/lire/histoire/${encodeURIComponent(v.story.id)}`
+    kind === 'lire' ? `#/lire/histoire/${encodeURIComponent(v.story.id)}~v`
     : kind === 'parler' ? `#/lire/conversation/${encodeURIComponent(CONV_OF_STORY[v.story.id])}`
     : `#/lire/journal/nouveau~${v.topic}`
   const cta = (v: Visit): string => {

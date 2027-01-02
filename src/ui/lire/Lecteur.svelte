@@ -29,7 +29,12 @@
   import { eclatPourTon } from '../../engine/verdict-fx'
   import { eclatVerdict } from '../fx/verdict'
 
-  let { id }: { id: string } = $props()
+  let { id: idRoute }: { id: string } = $props()
+  // « id~v » : ouvert depuis une visite de Lire & parler, la flèche et le bouton final y ramènent.
+  // svelte-ignore state_referenced_locally
+  const [id, origine] = idRoute.split('~')
+  const retourSub = origine === 'v' ? '' : 'histoires'
+  const retourHref = origine === 'v' ? '#/lire' : '#/lire/histoires'
 
   // Les packs se chargent après le premier affichage : la fiche d'un mot attend qu'ils soient là.
   let itemsOk = $state(false)
@@ -235,11 +240,11 @@
 {/snippet}
 
 {#if !story}
-  <section class="card"><p>{t('lecteur.inexistante')}</p><a href="#/lire/histoires">{t('lecteur.retourHistoires')}</a></section>
+  <section class="card"><p>{t('lecteur.inexistante')}</p><a href={retourHref}>{t('lecteur.retourHistoires')}</a></section>
 {:else if phase === 'lire'}
   <section class="reader" style={`--read-size: ${size}px`}>
     <header class="top">
-      <a href="#/lire/histoires" class="round" aria-label={t('lecteur.retourHistoires')}>
+      <a href={retourHref} class="round" aria-label={t('lecteur.retourHistoires')}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
       </a>
       <div class="titles">
@@ -429,7 +434,7 @@
     {#if choice.size}
       <button class="btn block big" onclick={addChosen}>{t('lecteur.ajouterN', { n: choice.size })}</button>
     {:else}
-      <button class="btn block big" onclick={() => go('lire', 'histoires')}>{t('lecteur.autres')}</button>
+      <button class="btn block big" onclick={() => go('lire', retourSub)}>{t('lecteur.autres')}</button>
     {/if}
     <button class="link" onclick={reread}>{t('lecteur.relire')}</button>
   </section>
