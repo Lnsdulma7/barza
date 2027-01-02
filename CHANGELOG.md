@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.339.3 — 2027-01-02 — Téléchargement allégé : le cache hors-ligne passe de 184 Mo à 77 Mo
+
+- Cause probable du « Service worker : absent » : le service worker (qui permet le hors-ligne) devait télécharger 4 791 fichiers / 184 Mo d'un coup pour s'installer, et l'installation échouait sur le téléphone de Léo depuis la v0.336 (117 Mo en v0.319, où il était actif). Non confirmé sur le téléphone : à vérifier avec le prochain diagnostic.
+- Installé d'un coup : le cœur de l'app, le roumain, le français et l'anglais (2 461 fichiers, 77 Mo). Gardés à la première vue puis préchargés en tâche de fond (une fois par version, jamais en économie de données) : le contenu des 11 autres langues et les dessins de boss du monde joué. Le hors-ligne reste complet pour la langue apprise.
+- Le diagnostic indique maintenant si le service worker est enregistré/actif/en attente et la liste des caches.
+- Nettoyage du cache à la demande à chaque mise à jour (anciens fichiers retirés). Progression et sauvegardes non touchées.
+
 ## 0.339.2 — 2027-01-02 — Accueil moins gourmand : la scène se met au repos quand tu touches
 
 - Mesure (téléphone simulé 4× plus lent, accueil au repos) : la scène animée occupait environ deux tiers du processeur, même sans rien toucher, et retardait les touchers.

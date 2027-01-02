@@ -89,11 +89,15 @@ export async function lancerDiagnostic(onTick: (restant: number) => void): Promi
   const nav = navigator as Navigator & { deviceMemory?: number; connection?: { effectiveType?: string } }
   const pires = [...blocages].sort((a, b) => b.ms - a.ms).slice(0, 12)
   const lents = fps.map((n, i) => ({ s: i, n })).filter((x) => x.n < 40)
+  const reg = await navigator.serviceWorker?.getRegistration?.().catch(() => undefined)
+  const etatSw = reg ? `enregistré (${reg.active ? 'actif' : 'pas actif'}${reg.installing ? ', installation en cours' : ''}${reg.waiting ? ', mise à jour en attente' : ''})` : 'non enregistré'
+  const noms = 'caches' in globalThis ? await caches.keys().catch(() => [] as string[]) : []
   const lignes = [
     `Diagnostic Barza ${__APP_VERSION__} — ${new Date().toISOString()}`,
     `Appareil : ${nav.userAgent}`,
     `Cœurs ${nav.hardwareConcurrency ?? '?'}, mémoire ${nav.deviceMemory ?? '?'} Go, tas JS ${memoire ? Math.round(memoire.usedJSHeapSize / 1e6) + ' Mo' : '?'}, stockage ${estimation?.usage ? Math.round(estimation.usage / 1e6) + ' Mo' : '?'}`,
     `Service worker : ${navigator.serviceWorker?.controller ? 'actif' : 'absent'} ; mode : ${matchMedia('(display-mode: standalone)').matches ? 'app installée' : 'navigateur'}`,
+    `Service worker (détail) : ${etatSw} ; caches : ${noms.length ? noms.join(', ') : 'aucun'}`,
     `Images/s : médiane ${[...fps].sort((a, b) => a - b)[Math.floor(fps.length / 2)] ?? '?'}, min ${Math.min(...fps)}, secondes sous 40 : ${lents.length}/${fps.length}`,
     `Blocages (${aLoaf ? 'images longues' : aTask ? 'tâches longues' : 'mesure indisponible'}) : ${blocages.length}, total ${blocages.reduce((n, b) => n + b.ms, 0)} ms`,
     ...pires.map((b) => `  t=${b.at}s ${b.ecran} ${b.ms} ms (script ${b.script}, rendu ${b.rendu}, bloquant ${b.bloquant}) ${b.scripts.join(' | ')}`),
