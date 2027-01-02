@@ -13,6 +13,8 @@
   import { cri } from '../sfx'
   import { lookLive } from '../look'
   import { endormir } from '../fx/endormir'
+  import { lenteRetenue, mesurerFluidite, surveillerToucherLents } from '../fx/fluidite'
+  import { packsReady } from '../../db/startup'
   import { ABSENCE_MS, sceneCourante } from './sceneChoice'
   import './feu3q/feu3q.css'
   import './feu3q/eau.css'
@@ -93,7 +95,21 @@
   }
   $effect(() => { void charger(choix) })
 
+  // Téléphone qui peine : la scène reste en pose calme (mêmes règles que « réduire les animations », sans toucher au réglage de la personne).
+  const CLE_LENTE = 'barza.sceneLente'
+  let calme = $state(lenteRetenue(CLE_LENTE))
+  $effect(() => {
+    if (!calme) return
+    document.documentElement.classList.add('scene-calme')
+    return () => document.documentElement.classList.remove('scene-calme')
+  })
+
   onMount(() => {
+    // Mesure une fois les mots prêts : l'installation des packs après une mise à jour ne doit pas faire passer un téléphone pour lent.
+    let arreterMesure: (() => void) | undefined
+    let demonte = false
+    const arreterToucher = calme ? undefined : surveillerToucherLents(CLE_LENTE, () => (calme = true))
+    if (!calme) void packsReady.then(() => { if (!demonte) arreterMesure = mesurerFluidite(CLE_LENTE, () => (calme = true)) })
     // Le moment de la journée change (aube, jour, soir, nuit) : on ne remplace la scène que si elle n'est plus valable.
     const tick = setInterval(() => {
       const c = choisir()
@@ -106,7 +122,7 @@
       else if (cache && Date.now() - cache >= ABSENCE_MS) { choix = choisir(true); cache = 0 }
     }
     document.addEventListener('visibilitychange', vis)
-    return () => { clearInterval(tick); document.removeEventListener('visibilitychange', vis) }
+    return () => { demonte = true; arreterMesure?.(); arreterToucher?.(); clearInterval(tick); document.removeEventListener('visibilitychange', vis) }
   })
 
   // Nouvelle saison : Barza l'annonce à la première ouverture de la saison (une fête du jour passe avant).
@@ -229,7 +245,7 @@
 </script>
 
 <div class="scenes" role="group" aria-label={t('feuDeCamp.aria', { scene: t(LABEL[choix.id]), moment: t(LABEL_MOMENT[choix.m]), saison: t(LABEL_SAISON[choix.s]) })}>
-  <div class="scn" class:poke use:endormir={{ defilement: true }}>
+  <div class="scn" class:poke use:endormir={{ defilement: true, toucher: true }}>
     <div class="art" aria-hidden="true">{@html html}</div>
     <button class="hit" style="left:{ZONE[choix.id][0]}%;top:{ZONE[choix.id][1]}%;width:{ZONE[choix.id][2]}%;height:{ZONE[choix.id][3]}%" aria-label={t('feuDeCamp.touche')} onclick={touch}></button>
   </div>
@@ -261,13 +277,13 @@
   .hit:focus-visible { outline: 2px solid var(--ocre); outline-offset: -2px; border-radius: 10px; }
   /* Saut de Barza quand on la touche. */
   .poke :global(.q-pk), .poke :global(.bz), .poke :global(.lvd-pk), .poke :global(.chs-pk), .poke :global(.ecl-pk) { animation: feu-poke .5s ease-out 1 !important; }
-  :global(:root.reduce-motion) .poke :global(.q-pk), :global(:root.reduce-motion) .poke :global(.bz), :global(:root.reduce-motion) .poke :global(.lvd-pk), :global(:root.reduce-motion) .poke :global(.chs-pk), :global(:root.reduce-motion) .poke :global(.ecl-pk) { animation: none !important; }
+  :global(:root:is(.reduce-motion,.scene-calme)) .poke :global(.q-pk), :global(:root:is(.reduce-motion,.scene-calme)) .poke :global(.bz), :global(:root:is(.reduce-motion,.scene-calme)) .poke :global(.lvd-pk), :global(:root:is(.reduce-motion,.scene-calme)) .poke :global(.chs-pk), :global(:root:is(.reduce-motion,.scene-calme)) .poke :global(.ecl-pk) { animation: none !important; }
   /* Lavandes : réglage « réduire les animations » de l'app (le fragment gère déjà celui du système). */
-  :global(:root.reduce-motion .lvd *) { animation: none !important; }
-  :global(:root.reduce-motion .lvd .lvd-hi), :global(:root.reduce-motion .lvd .lvd-he), :global(:root.reduce-motion .lvd .lvd-w1), :global(:root.reduce-motion .lvd .lvd-wv), :global(:root.reduce-motion .lvd i) { opacity: 0; }
+  :global(:root:is(.reduce-motion,.scene-calme) .lvd *) { animation: none !important; }
+  :global(:root:is(.reduce-motion,.scene-calme) .lvd .lvd-hi), :global(:root:is(.reduce-motion,.scene-calme) .lvd .lvd-he), :global(:root:is(.reduce-motion,.scene-calme) .lvd .lvd-w1), :global(:root:is(.reduce-motion,.scene-calme) .lvd .lvd-wv), :global(:root:is(.reduce-motion,.scene-calme) .lvd i) { opacity: 0; }
   /* Chasse : même chose (sans animation, chaque planche montre sa première pose ; poisson, gerbe, ronds et gouttes sont invisibles). */
-  :global(:root.reduce-motion .chs *) { animation: none !important; }
-  :global(:root.reduce-motion .chs .chs-v1) { opacity: 0; }
+  :global(:root:is(.reduce-motion,.scene-calme) .chs *) { animation: none !important; }
+  :global(:root:is(.reduce-motion,.scene-calme) .chs .chs-v1) { opacity: 0; }
   @media (prefers-reduced-motion: reduce) { .poke :global(.q-pk), .poke :global(.bz), .poke :global(.lvd-pk), .poke :global(.chs-pk), .poke :global(.ecl-pk) { animation: none !important; } }
   @keyframes feu-poke { 0% { transform: translateY(0); } 25% { transform: translateY(-4%); } 50% { transform: translateY(0); } 70% { transform: translateY(-1.5%); } 100% { transform: translateY(0); } }
   /* Phrase de Barza : une simple ligne sous la scène (audit UX, option A). Les bulles de la boutique gardent une forme de bulle. */
@@ -296,6 +312,6 @@
   .pin.gold { border-color: #d9a03f; background: color-mix(in srgb, #d9a03f 20%, var(--bg)); }
   .pin.gold svg, .pin.gold .core { fill: #d9a03f; }
   @keyframes gsheen { 0%, 40% { left: -50px; } 80%, 100% { left: 110%; } }
-  :global(:root.reduce-motion) .gf::after { display: none; }
+  :global(:root:is(.reduce-motion,.scene-calme)) .gf::after { display: none; }
   @media (prefers-reduced-motion: reduce) { .gf { transition: none; } .gf::after { animation: none; display: none; } }
 </style>

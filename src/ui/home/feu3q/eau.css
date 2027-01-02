@@ -20,5 +20,5 @@
   .eau *, .poke .eau-pk { animation: none !important; }
   .eau-fx { display: none; }
 }
-:root.reduce-motion .eau *, :root.reduce-motion .poke .eau-pk { animation: none !important; }
-:root.reduce-motion .eau-fx { display: none; }
+:root:is(.reduce-motion,.scene-calme) .eau *, :root:is(.reduce-motion,.scene-calme) .poke .eau-pk { animation: none !important; }
+:root:is(.reduce-motion,.scene-calme) .eau-fx { display: none; }
