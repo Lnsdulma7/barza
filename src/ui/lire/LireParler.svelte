@@ -77,50 +77,46 @@
   {:else if cur}
     <div class="visite">
       <div class="vh">
+        <img src={allySprite(cur.story.ally, cur.next === 1 && cur.steps[1]?.kind === 'parler' ? 'parle' : 'content')} alt="" width="64" height="70" />
         <div class="grow">
           <span class="kick muted">{cur.next < 0 ? t('lireParler.visite.kickerFin') : t('lireParler.visite.kicker', { lieu: tx(cur.story.where) })}</span>
-          <h2>{t('lireParler.visite.avec', { nom: nom(cur) })}</h2>
+          <h2 lang={lang}><Cible text={cur.story.title} part="texte" /></h2>
         </div>
-        <img src={allySprite(cur.story.ally, cur.next === 1 && cur.steps[1]?.kind === 'parler' ? 'parle' : 'content')} alt="" width="96" height="104" />
       </div>
       {#if cur.next < 0}<p class="muted fin">{t('lireParler.visite.finie', { nom: nom(cur) })}</p>{/if}
       <ol>
         {#each cur.steps as s, i (s.kind)}
           <li class:ok={s.done} class:cur={i === cur.next}>
             <a class="step" href={href(cur, s.kind)}>
-              <span class="tn" aria-hidden="true">{#if s.done}✓{:else}{i + 1}{/if}</span>
-              <span class="grow">
-                <span class="k">{t(stepLabel[s.kind])}</span>
-                <span class="t" lang={s.kind === 'lire' ? lang : undefined}>{#if s.kind === 'lire'}<Cible text={cur.story.title} part="texte" />{:else}{title(cur, s.kind)}{/if}</span>
-                <span class="s">{sub(cur, s.kind)}</span>
-              </span>
+              <span class="k">{s.done ? '✓' : i + 1} · {t(stepLabel[s.kind])}</span>
+              <span class="s">{sub(cur, s.kind)}</span>
             </a>
-            {#if i === cur.next}<a class="btn block go" href={href(cur, s.kind)}>{cta(cur)}</a>{/if}
           </li>
         {/each}
       </ol>
+      {#if cur.next >= 0}<a class="btn block go" href={href(cur, cur.steps[cur.next].kind)}>{cta(cur)}</a>{/if}
     </div>
 
     {#if upcoming.length}
       <h3>{t('lireParler.visite.suivantes')}</h3>
-      <div class="hs">
+      <div class="card list">
         {#each upcoming as v (v.story.id)}
-          <button class="vis" onclick={() => (chosen = v.story.id)}>
-            <img src={allySprite(v.story.ally)} alt="" width="62" height="67" />
-            <span class="t" lang={lang}><Cible text={v.story.title} part="texte" /></span>
-            <span class="s">{nom(v)} · {tx(v.story.where)}</span>
+          <button class="vis" onclick={() => { chosen = v.story.id; window.scrollTo({ top: 0, behavior: 'smooth' }) }}>
+            <img src={allySprite(v.story.ally)} alt="" width="44" height="48" />
+            <span class="grow"><span class="t" lang={lang}><Cible text={v.story.title} part="texte" /></span><span class="s">{nom(v)} · {tx(v.story.where)}</span></span>
+            <span class="dots" aria-label={v.steps.map((x) => `${t(stepLabel[x.kind])} ${x.done ? '✓' : ''}`).join(', ')}>{#each v.steps as x (x.kind)}<i class:on={x.done}></i>{/each}</span>
           </button>
         {/each}
       </div>
     {/if}
     {#if finished.length}
       <h3>{t('lireParler.visite.faites')}</h3>
-      <div class="hs">
+      <div class="card list">
         {#each finished as v (v.story.id)}
-          <button class="vis" onclick={() => (chosen = v.story.id)}>
-            <img src={allySprite(v.story.ally)} alt="" width="62" height="67" />
-            <span class="t" lang={lang}><Cible text={v.story.title} part="texte" /></span>
-            <span class="s">✓ {v.steps.map((x) => t(stepLabel[x.kind])).join(', ')}</span>
+          <button class="vis" onclick={() => { chosen = v.story.id; window.scrollTo({ top: 0, behavior: 'smooth' }) }}>
+            <img src={allySprite(v.story.ally)} alt="" width="44" height="48" />
+            <span class="grow"><span class="t" lang={lang}><Cible text={v.story.title} part="texte" /></span><span class="s">{nom(v)} · {tx(v.story.where)}</span></span>
+            <span class="dots">{#each v.steps as x (x.kind)}<i class:on={x.done}></i>{/each}</span>
           </button>
         {/each}
       </div>
@@ -142,27 +138,27 @@
   .sub { margin: 2px 0 4px; font-size: 15px; line-height: 1.4; }
   h3 { margin: 8px 0 -4px; font-size: 18px; font-weight: 800; }
   .visite { background: var(--surface); border: 1px solid var(--card-line, var(--line)); border-radius: 18px; padding: 16px; display: grid; gap: 12px; }
-  .vh { display: flex; align-items: flex-start; gap: 12px; }
+  .vh { display: flex; align-items: center; gap: 12px; }
   .grow { flex: 1; min-width: 0; display: flex; flex-direction: column; }
   .kick { font-size: 14px; }
   .visite h2 { margin: 2px 0 0; font-size: 24px; font-weight: 800; line-height: 1.2; }
-  .vh img { flex: none; margin: -6px 0 -10px; }
+  .vh img { flex: none; }
   .fin { margin: 0; font-size: 15px; }
-  ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-  li { display: grid; gap: 10px; }
-  li + li { border-top: 1px solid var(--line); padding-top: 10px; }
-  .step { display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 10px 12px; border-radius: 14px; background: none; color: var(--text); text-decoration: none; }
-  .tn { flex: none; width: 32px; height: 32px; border-radius: 999px; display: grid; place-items: center; font-weight: 800; font-size: 15px; background: var(--surface-2); color: var(--text); }
-  li.ok .tn { background: var(--juste, #2f7a28); color: #fff; }
-  li.cur .tn { background: var(--accent-btn); color: #fff; }
-  .k { font-size: 14px; font-weight: 700; color: var(--accent-soft, var(--text-2)); }
-  .t { font-size: 17px; font-weight: 700; line-height: 1.3; }
-  .s { font-size: 14px; line-height: 1.4; color: var(--text-2); }
+  ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .step { display: flex; flex-direction: column; gap: 2px; min-height: 76px; padding: 10px 8px; border-radius: 12px; background: var(--surface-2); color: var(--text); text-decoration: none; text-align: center; }
+  li.ok .step { background: #d9f3cb; color: #245c18; }
+  li.cur .step { background: var(--accent-btn); color: #fff; }
+  li.cur .s { color: #fff; }
+  .k { font-size: 15px; font-weight: 800; }
+  .t { font-size: 16px; font-weight: 700; line-height: 1.3; }
+  .s { font-size: 12.5px; line-height: 1.3; color: var(--text-2); }
   .go, .go:hover, .go:visited { min-height: 56px; text-decoration: none; }
-  .hs { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
-  .vis { flex: none; width: 150px; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 12px; border: 0; border-radius: 18px; background: var(--surface); color: var(--text); font: inherit; text-align: left; cursor: pointer; }
-  .vis .t { font-size: 16px; }
-  .vis .s { font-size: 13px; }
+  .vis { width: 100%; display: flex; align-items: center; gap: 12px; padding: 10px 14px; border: 0; background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer; min-height: 64px; }
+  .vis + .vis { border-top: 1px solid var(--line); }
+  .vis .grow { display: flex; flex-direction: column; }
+  .dots { display: flex; gap: 5px; margin-left: auto; }
+  .dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--surface-2); border: 1px solid var(--line); }
+  .dots i.on { background: var(--accent-btn); border-color: var(--accent-btn); }
   .list { padding: 0; overflow: hidden; }
   .list :global(.ligne + .ligne), .list :global(a.ligne + a.ligne) { border-top: 1px solid var(--line); }
 </style>
