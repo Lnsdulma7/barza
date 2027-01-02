@@ -32,6 +32,7 @@ import { db } from './db/db'
 import { surveillerChargements } from './ui/chargement-echec'
 import { showUpgradeFailure } from './ui/upgrade-failure'
 import { loadUiLang } from './i18n/ui-lang'
+import { prechaufferPlusTard } from './ui/prechauffage'
 import { marquerLancement, suivreLancement } from './lancement'
 
 // La base est ouverte (et mise à niveau si besoin) avant l'app : si la mise à niveau échoue,
@@ -45,6 +46,8 @@ db.open().then(
   () => loadUiLang().then(() => { mount(App, { target }); marquerLancement('montage') }),
   (err) => showUpgradeFailure(target, err),
 )
+
+prechaufferPlusTard()
 
 // Rappels discrets : noter l'ouverture du jour (aucun rappel ce jour-là) et effacer un rappel affiché.
 markOpenedToday().catch(() => undefined)

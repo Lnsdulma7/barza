@@ -10,6 +10,7 @@ import Dexie from 'dexie'
 import { BarzaDB } from './db/db'
 import { isLangCode, setTargetLang } from './engine/langs'
 import { indexItems, packsOfLang } from './engine/packs'
+import { estADemande } from '../scripts/precache-rules'
 import { countDue, decideReminder, localDay, REMINDER_TAG } from './engine/reminders'
 
 declare const self: ServiceWorkerGlobalScope & { __WB_MANIFEST: (string | { url: string; revision: string | null })[] }
@@ -56,6 +57,44 @@ registerRoute(
     return reponse
   },
 )
+
+// Contenu hors précache (autres langues, dessins de boss) : gardé dès la première vue (ou par le préchargement de la langue apprise).
+// Les noms de fichier portent une empreinte : un fichier changé a un nouveau nom. Les anciens sont retirés au fil des mises à jour.
+const A_DEMANDE = 'a-la-demande'
+registerRoute(
+  ({ url }) => estADemande(url.pathname),
+  async ({ request }) => {
+    const cache = await caches.open(A_DEMANDE)
+    const garde = await cache.match(request)
+    if (garde) return garde
+    const reponse = await fetch(request)
+    if (reponse.ok) {
+      try {
+        await cache.put(request, reponse.clone())
+      } catch {
+        // Stockage plein : le fichier passe quand même, il sera rechargé la prochaine fois.
+      }
+    }
+    return reponse
+  },
+)
+// À l'activation d'une nouvelle version : retirer du cache à la demande les fichiers qui n'existent plus (nom à empreinte périmé).
+self.addEventListener('activate', (event) => {
+  event.waitUntil(
+    (async () => {
+      try {
+        const res = await fetch(`${import.meta.env.BASE_URL}a-la-demande.json`, { cache: 'no-store' })
+        if (!res.ok) return
+        const d = (await res.json()) as { langues: Record<string, string[]>; boss: string[] }
+        const valides = new Set([...Object.values(d.langues).flat(), ...d.boss].map((n) => new URL(`${import.meta.env.BASE_URL}${n}`, self.location.href).pathname))
+        const cache = await caches.open(A_DEMANDE)
+        for (const r of await cache.keys()) if (!valides.has(new URL(r.url).pathname)) await cache.delete(r)
+      } catch {
+        // Hors connexion : le ménage se fera à la prochaine activation.
+      }
+    })(),
+  )
+})
 
 self.addEventListener('message', (event) => {
   if (event.data?.type === 'SKIP_WAITING') self.skipWaiting()

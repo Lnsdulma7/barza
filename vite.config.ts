@@ -4,6 +4,7 @@ import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import pkg from './package.json' with { type: 'json' }
 import { packsManifest } from './scripts/packs-manifest.ts'
+import { estADemande, estDessinDeBoss, langueDuFichier } from './scripts/precache-rules.ts'
 
 // Web : l'app est servie par GitHub Pages sous /barza/.
 // Android (Capacitor, BARZA_NATIVE=1) : les fichiers sont dans l'app, à la racine, et le service worker
@@ -22,6 +23,20 @@ export default defineConfig({
       name: 'barza-version-json',
       generateBundle() {
         if (!native) this.emitFile({ type: 'asset', fileName: 'version.json', source: JSON.stringify({ version: pkg.version }) })
+      },
+    },
+    // a-la-demande.json : fichiers hors précache (contenu des autres langues, dessins de boss), pour les précharger en tâche de fond (src/ui/prechauffage.ts).
+    {
+      name: 'barza-a-la-demande',
+      generateBundle(_opts, bundle) {
+        if (native) return
+        const langues: Record<string, string[]> = {}
+        for (const nom of Object.keys(bundle)) {
+          const l = langueDuFichier(nom)
+          if (l) (langues[l] ??= []).push(nom)
+        }
+        const boss = Object.keys(bundle).filter(estDessinDeBoss)
+        this.emitFile({ type: 'asset', fileName: 'a-la-demande.json', source: JSON.stringify({ langues, boss }) })
       },
     },
     // Empreinte de chaque pack de contenu : l'app ne recharge au démarrage que les packs dont l'empreinte a changé (src/db/packs-sync.ts).
@@ -61,7 +76,9 @@ export default defineConfig({
         // Le paquet principal dépasse 2 Mio (v0.36), puis 4 Mio (v0.222 : le contenu des packs y est embarqué) :
         // il doit rester dans le cache hors-ligne. À terme, sortir les packs dans des morceaux chargés à la demande.
         // version.json doit toujours venir du réseau : il ne va pas dans le cache hors-ligne.
-        globIgnores: ['**/version.json'],
+        globIgnores: ['**/version.json', '**/a-la-demande.json'],
+        // Hors précache : contenu des langues autres que ro/fr/en et dessins de boss (scripts/precache-rules.ts), gardés à la demande par sw.ts.
+        manifestTransforms: [(entries) => ({ manifest: entries.filter((e) => !estADemande(e.url)), warnings: [] })],
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
       },
     }),
