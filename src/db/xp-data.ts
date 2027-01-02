@@ -1,6 +1,6 @@
 // XP côté base locale : événements tirés de l'historique, jours figés dans `xpLog`, objectif et série.
 // Voir engine/xp.ts pour le barème. Ne modifie jamais les cartes, les compétences ni l'historique.
-import { langOfItemId, packsGeneration, readCards, readPacks } from './packs-cache'
+import { langOfItemId, packLangOfId, packsGeneration, readCards, readPacks } from './packs-cache'
 import { getTargetLang, type LangCode } from '../engine/langs'
 import type { Pack } from '../engine/content-types'
 import { startOfDay } from '../engine/queue'
@@ -30,7 +30,17 @@ async function cachedLevels(base: BarzaDB, langs: readonly LangCode[]): Promise<
   const sig = `${wanted.join(',')}#${packsGeneration(base)}`
   const hit = levelCache.get(base)
   if (hit && hit.sig === sig) return hit.levels
-  const levels = levelIndex((await readPacks(base, wanted)).map((p) => p.data))
+  const installes = await readPacks(base, wanted)
+  const packs = installes.map((p) => p.data)
+  // Seule la langue apprise est installée sur le téléphone : une langue de l'historique sans pack installé (sauvegarde
+  // importée sur un appareil neuf) prend ses niveaux dans les packs embarqués, sinon ses mots seraient comptés au niveau par défaut.
+  const presentes = new Set(installes.map((p) => packLangOfId(p.id) ?? getTargetLang()))
+  const absentes = wanted.filter((l) => !presentes.has(l))
+  if (absentes.length) {
+    const { loadEmbeddedPacksOfLang } = await import('../content/embedded')
+    for (const l of absentes) packs.push(...(await loadEmbeddedPacksOfLang(l)))
+  }
+  const levels = levelIndex(packs)
   levelCache.set(base, { sig, levels })
   return levels
 }

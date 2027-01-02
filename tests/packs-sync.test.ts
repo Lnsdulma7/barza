@@ -7,6 +7,7 @@ import { GLOSS_SLIM_VERSION } from '../src/content/gloss-slim'
 import { BarzaDB } from '../src/db/db'
 import { ecrireEmpreintes, empreinteInstallee, lireEmpreintes, oublierEmpreintes } from '../src/db/packs-sync'
 import { installEmbeddedPacks, packsARecopier } from '../src/db/reviews'
+import { collectEvents } from '../src/db/xp-data'
 import type { Pack } from '../src/engine/content-types'
 
 const FICHIERS = readdirSync('content/packs').filter((n) => n.endsWith('.json'))
@@ -119,5 +120,22 @@ describe('empreintes notées sur le téléphone', () => {
     expect(lireEmpreintes()).toEqual({})
     mem.set('barza.packs-hashes', 'pas du json')
     expect(lireEmpreintes()).toEqual({})
+  })
+})
+
+describe('XP d’une langue dont les packs ne sont pas installés (sauvegarde importée sur un appareil neuf)', () => {
+  it('garde le niveau des mots d’après les packs embarqués', async () => {
+    const c1 = JSON.parse(readFileSync('content/packs/fr.core.c1.adjectifs-soutenus.json', 'utf8')) as Pack
+    const itemId = (c1.items[0] as { id: string }).id
+    const rempli = async (avecPacks: boolean) => {
+      const base = nouvelleBase()
+      if (avecPacks) await installEmbeddedPacks([c1], base, new Date(), 'fr', true)
+      await base.attempts.add({ itemId, exercise: 'taper', correct: true, verdict: 'juste', at: new Date(2026, 11, 9, 10) })
+      return collectEvents(base)
+    }
+    const sans = await rempli(false)
+    const avec = await rempli(true)
+    expect(avec).toHaveLength(1)
+    expect(sans).toEqual(avec)
   })
 })
