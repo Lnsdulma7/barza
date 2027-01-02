@@ -94,6 +94,8 @@ export const placementResult = {
   titre: 'Ton niveau de départ',
   estimais: 'Tu estimais {niveau}',
   mesure: 'Mesuré',
+  rienEncore: 'rien encore',
+  aucune: { titre: 'Ton point de départ', niveau: 'On commence par le début', desc: 'Aucune réponse juste : c’est normal, tu n’as pas encore vu cette langue. Les premières leçons partent de zéro, avec les tout premiers mots.' },
   jaugesAria: 'Niveau mesuré par compétence',
   niveaux: { A1: 'Tu comprends et tu dis quelques mots et phrases très simples.', A2: 'Tu te débrouilles dans les situations simples du quotidien.', B1: 'Tu te débrouilles dans la plupart des situations du quotidien.', B2: 'Tu t’exprimes avec aisance sur des sujets variés.', C1: 'Tu t’exprimes spontanément, avec nuance, sur des sujets complexes.' },
   blocs: { expressions: 'Expressions', vocab: 'Vocabulaire', grammaire: 'Grammaire', verbes: 'Conjugaison', ecoute: 'Écoute' },

@@ -147,7 +147,7 @@
     <div class="prompt">
       <span class="muted instr">{tx(question.instruction)}</span>
       {#if block.audio}
-        <div class="listen">
+        <div class="ecoute-test">
           <button class="spk" aria-label={t('placementTest.reecouterAria')} onclick={() => speakTarget(question.ro, { lang })}>
             <SonIcone size={36} />
           </button>
@@ -185,7 +185,7 @@
   .instr, .fr { font-size: 14px; }
   .ro { font-family: var(--font-title); font-size: 26px; font-weight: 700; line-height: 1.3; }
   .ro strong { color: var(--ocre); }
-  .listen { display: flex; flex-direction: column; align-items: center; gap: 4px; padding-top: 16px; }
+  .ecoute-test { display: flex; flex-direction: column; align-items: center; gap: 4px; padding-top: 16px; }
   .spk { width: 84px; height: 84px; border-radius: 999px; border: 0; background: var(--accent-btn); color: #fff; display: grid; place-items: center; cursor: pointer; }
   .choices { display: flex; flex-wrap: wrap; gap: 10px; }
   .choices button { flex: 1 1 40%; min-height: 56px; padding: 8px 12px; background: var(--surface); color: var(--text); border: 2px solid transparent; border-radius: var(--radius-s); font-size: 17px; font-weight: 600; cursor: pointer; }

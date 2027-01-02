@@ -1,10 +1,19 @@
 # Changelog
 
-## 0.338.1 — 2027-01-02 — Apprendre : pages blanches, retours et boutons
+## 0.339.1 — 2027-01-02 — Apprendre : pages blanches, retours et boutons
 
 - Pages de conjugaison signalées blanches (boss des irréguliers, fiches de temps, tous les verbes) : leur style est désormais chargé avec l'app ; si une page ne se charge pas, l'app recharge une fois puis l'explique au lieu de rester blanche. Cause exacte non reproduite hors du téléphone.
 - Retour : leçon ouverte depuis le Mémo → Mémo ; Mémo ouvert depuis une leçon → la leçon ; Mémo ouvert depuis Conjugaison → Conjugaison ; flèche d'une leçon → liste des leçons.
+- Grammaire : les leçons de « Ton programme » sont des cartes à toucher numérotées ; celle en cours est bordée de rouge.
 - Apprendre : les trois raccourcis du bas sont retirés ; « Voir les leçons » et « Voir les temps et les verbes » deviennent des boutons.
+
+## 0.339.0 — 2027-01-02 — Niveau « Jamais pratiqué », bilan honnête, bouton d'écoute centré
+
+- Nouveau premier choix au niveau ressenti : « Je n'ai jamais pratiqué {langue} ». Il saute le test de niveau et le bilan, enregistre A1 palier 1 comme point de départ (marqué sans test), puis mène aux priorités et à l'accueil. Les niveaux ressentis 1 à 5 enregistrés gardent leur sens.
+- Le pur débutant n'a pas de test : il fait à la place 6 étapes de premiers mots (3 mots du pack « Salutations » à découvrir avec écoute et lecture, puis 3 questions à trois choix), sans cœur ni XP perdus. Puis une page « Tes premiers pas en {langue} ! », la série du jour validée, et les priorités.
+- Bilan : zéro bonne réponse n'affiche plus « Tu comprends quelques mots » ; le bilan dit « On commence par le début » et laisse les jauges vides. Un bloc sans aucune bonne réponse reste vide (« — »). Valable pour toutes les langues apprises, roumain compris : zéro bonne réponse donne A1 palier 1.
+- Test d'écoute : le bouton et « Plus lentement » sont de nouveau centrés (une règle des exercices écrasait le conteneur du test).
+- Textes en 8 langues d'interface ; « Je débute » reformulé en espagnol, polonais, roumain et russe pour ne plus ressembler à « jamais pratiqué ».
 
 ## 0.338.0 — 2027-01-02 — Première visite d'une langue : corrections
 

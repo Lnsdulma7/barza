@@ -93,6 +93,8 @@ export const placementResult = {
   titre: 'Your starting level',
   estimais: 'You estimated {niveau}',
   mesure: 'Measured',
+  rienEncore: 'nothing yet',
+  aucune: { titre: 'Your starting point', niveau: 'We start at the beginning', desc: 'No correct answers: that’s fine, you haven’t met this language yet. The first lessons start from zero, with the very first words.' },
   jaugesAria: 'Level measured by skill',
   niveaux: { A1: 'You understand and use a few very simple words and phrases.', A2: 'You can handle simple everyday situations.', B1: 'You can handle most everyday situations.', B2: 'You express yourself with ease on a range of topics.', C1: 'You express yourself spontaneously and with nuance on complex topics.' },
   blocs: { expressions: 'Expressions', vocab: 'Vocabulary', grammaire: 'Grammar', verbes: 'Verbs', ecoute: 'Listening' },

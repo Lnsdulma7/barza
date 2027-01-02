@@ -67,10 +67,11 @@ describe('niveau estimé', () => {
     expect(r.correct).toBe(28)
     expect(r.weaknesses).toEqual([])
   })
-  it('« Je ne sais pas » partout = B1 palier 1, plancher', () => {
+  it('« Je ne sais pas » partout = aucune bonne réponse : A1 palier 1, bilan « aucune »', () => {
     const a = Object.fromEntries(all.map((q) => [q.id, 'ne-sait-pas' as Outcome]))
     const r = scorePlacement(test_, a)
-    expect(r.label).toBe('B1 · palier 1')
+    expect(r.label).toBe('A1 · palier 1')
+    expect(r.aucune).toBe(true)
     expect(r.correct).toBe(0)
     expect(r.total).toBe(28)
   })
@@ -177,7 +178,7 @@ describe('salve unique de 10 questions', () => {
     const tout = derouler(() => true)
     expect(scorePlacement(test_, tout.answers).level).toBe('C1')
     const rien = derouler(() => false)
-    expect(scorePlacement(test_, rien.answers).label).toBe('B1 · palier 1')
+    expect(scorePlacement(test_, rien.answers).label).toBe('A1 · palier 1')
     expect(rien.posees.every((q) => q.level === 'B1' || q === rien.posees[0])).toBe(true)
   })
   it('distingue B1 et B2 selon ce qui est réussi', () => {
