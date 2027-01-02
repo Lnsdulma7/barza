@@ -6,7 +6,7 @@
 - Le mécanisme d'annotation (furigana, pinyin) est commun au japonais et au chinois.
 - Traductions en anglais, espagnol, allemand, italien, russe et polonais de tout le contenu chinois (≈ 10 800 textes par langue). Rétro-traduction à l'aveugle de 800 textes par langue : 28 vrais écarts corrigés (0,6 %). Aucune relecture par un locuteur natif.
 - Jeu du jour (Marché : nombres en hanzi et pinyin, 块), phrases de Barza et de Vulpița, défis des alliés.
-- Le chinois apparaît dans les langues à apprendre ; C1 et C2 restent retenus jusqu'à l'accord de Léo.
+- Le chinois apparaît dans les langues à apprendre, ouvert de A1 à C2 (C1 et C2 ouverts à la demande de Léo).
 - Démarrage ramené à 2 958 Ko : les packs japonais et chinois se chargent à la demande, les petites images des skins et du mini-jeu ne sont plus incluses dans le code.
 
 ## 0.334.0 — 2027-01-02 — Japonais : C1 et C2 ouverts, traductions vérifiées par rétro-traduction
