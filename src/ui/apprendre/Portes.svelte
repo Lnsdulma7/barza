@@ -93,7 +93,7 @@
       <div class="mini" role="img" aria-label={t('apprendre.portes.avancement', { pct: pct(cj.solid, cj.count) })}><i style:width="{pct(cj.solid, cj.count)}%"></i></div>
       {#if cj.vdj}
         <div class="pk"><span class="muted">{t('apprendre.portes.verbeDuJour')}</span><b><span lang="ro">{cj.vdj.inf}</span>, {tx(cj.vdj.fr)}</b></div>
-        <button class="btn secondary block" onclick={train}>{t('apprendre.portes.entrainer')}</button>
+        <button class="btn block" onclick={train}>{t('apprendre.portes.entrainer')}</button>
       {/if}
       <a class="btn voir block" href="#/apprendre/conjugaisons">{t('apprendre.portes.voirTemps')}</a>
     </div>
