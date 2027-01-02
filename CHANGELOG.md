@@ -1,10 +1,18 @@
 # Changelog
 
-## 0.338.1 — 2027-01-02 — Accueil moins gourmand : la scène se met au repos quand tu touches
+## 0.339.1 — 2027-01-02 — Accueil moins gourmand : la scène se met au repos quand tu touches
 
 - Mesure (téléphone simulé 4× plus lent, accueil au repos) : la scène animée occupait environ deux tiers du processeur, même sans rien toucher, et retardait les touchers.
 - La scène de l'accueil se met en pause dès que le doigt se pose (changement de page, boutons) et reprend 1,2 s après le dernier toucher.
 - Si le téléphone peine (beaucoup d'images en retard pendant les premières secondes, ou deux touchers qui mettent plus de 150 ms à réagir), la scène reste en pose calme pendant 3 jours (mêmes règles que « réduire les animations », sans modifier ce réglage). Mesure : 3 856 ms → 438 ms de travail en 6 s.
+
+## 0.339.0 — 2027-01-02 — Niveau « Jamais pratiqué », bilan honnête, bouton d'écoute centré
+
+- Nouveau premier choix au niveau ressenti : « Je n'ai jamais pratiqué {langue} ». Il saute le test de niveau et le bilan, enregistre A1 palier 1 comme point de départ (marqué sans test), puis mène aux priorités et à l'accueil. Les niveaux ressentis 1 à 5 enregistrés gardent leur sens.
+- Le pur débutant n'a pas de test : il fait à la place 6 étapes de premiers mots (3 mots du pack « Salutations » à découvrir avec écoute et lecture, puis 3 questions à trois choix), sans cœur ni XP perdus. Puis une page « Tes premiers pas en {langue} ! », la série du jour validée, et les priorités.
+- Bilan : zéro bonne réponse n'affiche plus « Tu comprends quelques mots » ; le bilan dit « On commence par le début » et laisse les jauges vides. Un bloc sans aucune bonne réponse reste vide (« — »). Valable pour toutes les langues apprises, roumain compris : zéro bonne réponse donne A1 palier 1.
+- Test d'écoute : le bouton et « Plus lentement » sont de nouveau centrés (une règle des exercices écrasait le conteneur du test).
+- Textes en 8 langues d'interface ; « Je débute » reformulé en espagnol, polonais, roumain et russe pour ne plus ressembler à « jamais pratiqué ».
 
 ## 0.338.0 — 2027-01-02 — Première visite d'une langue : corrections
 

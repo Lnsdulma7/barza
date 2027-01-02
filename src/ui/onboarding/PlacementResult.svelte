@@ -15,14 +15,20 @@
 
 <div class="ob">
   <div class="ob-top"><span></span></div>
-  <h1 class="titre">{t('placementResult.titre')}</h1>
-  <p class="niveau">{result.label}</p>
-  <p class="desc">{msg(`placementResult.niveaux.${result.level}`)}</p>
+  {#if result.aucune}
+    <h1 class="titre">{t('placementResult.aucune.titre')}</h1>
+    <p class="niveau petit">{t('placementResult.aucune.niveau')}</p>
+    <p class="desc">{t('placementResult.aucune.desc')}</p>
+  {:else}
+    <h1 class="titre">{t('placementResult.titre')}</h1>
+    <p class="niveau">{result.label}</p>
+    <p class="desc">{msg(`placementResult.niveaux.${result.level}`)}</p>
+  {/if}
 
-  {#if ressenti}
+  {#if ressenti !== undefined}
     <div class="duo">
       <span>{t('placementResult.estimais', { niveau: ressentiCecr(ressenti, lang) })}</span>
-      <span>{t('placementResult.mesure')} <b>{result.level}</b></span>
+      <span>{t('placementResult.mesure')} <b>{result.aucune ? t('placementResult.rienEncore') : result.level}</b></span>
     </div>
   {/if}
 
@@ -31,8 +37,8 @@
       {#each result.blocs as b}
         <li>
           <span class="nom">{msg(`placementResult.blocs.${b.id}`)}</span>
-          <span class="piste" role="img" aria-label={b.level}><i style:width={part(b.level)}></i></span>
-          <span class="niv">{b.level}</span>
+          <span class="piste" role="img" aria-label={b.zero ? t('placementResult.rienEncore') : b.level}>{#if !b.zero}<i style:width={part(b.level)}></i>{/if}</span>
+          <span class="niv">{b.zero ? '—' : b.level}</span>
         </li>
       {/each}
     </ul>
@@ -48,6 +54,7 @@
 <style>
   .titre { margin: 20px 0 0; font-size: 22px; font-weight: 800; }
   .niveau { margin: 6px 0 0; font-family: var(--font-title); font-size: 44px; font-weight: 800; line-height: 1.1; }
+  .niveau.petit { font-size: 32px; }
   .desc { margin: 6px 0 0; font-size: 15px; color: var(--text-2); line-height: 1.45; }
   .small { font-size: 13px; }
   .duo { display: flex; justify-content: space-between; gap: 12px; margin-top: 16px; padding: 10px 14px; background: var(--surface); border: 1.5px solid var(--line); border-radius: 14px; font-size: 13px; color: var(--text-2); }
