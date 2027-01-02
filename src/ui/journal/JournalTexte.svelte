@@ -68,9 +68,11 @@
     entryId = e.id
     saved = body
   }
+  /** Retour : à Lire & parler si l'on vient d'une visite, sinon à la liste du Journal. */
+  const back = () => (sujetVisite ? go('lire') : go('lire', 'journal'))
   async function leave() {
     try { if (phase !== 'resultat') await keep() } catch { /* quitter ne doit pas être bloqué par l'enregistrement */ }
-    go('lire', 'journal')
+    back()
   }
 
   async function ask() {
@@ -172,7 +174,7 @@
         {#if added > 0}<p class="ok" role="status"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>{t('journal.resultat.ajoute', { n: added })}</p>
         {:else}<button class="btn block" onclick={addAll}>{t('journal.resultat.ajouter')}</button>{/if}
       {/if}
-      <button class="btn secondary block" onclick={() => go('lire', 'journal')}>{t('journal.resultat.terminer')}</button>
+      <button class="btn secondary block" onclick={back}>{t('journal.resultat.terminer')}</button>
     </div>
   </section>
 {:else if phase === 'ecrire'}
@@ -181,13 +183,14 @@
       {@render quit()}
       <span class="tt">{t(`journal.sujets.${topicKey(prompt)}.titre` as MessageKey)}</span>
     </div>
+    <p class="consigne">{t(`journal.sujets.${topicKey(prompt)}.consigne` as MessageKey)}</p>
     <textarea bind:value={text} lang={getTargetLang()} maxlength={JOURNAL_MAX_CHARS} placeholder={t('journal.placeholder')} aria-label={t('journal.zoneAria')} autocapitalize="sentences" autocorrect="off" spellcheck="false"></textarea>
     <p class="meta"><span>{t('journal.phrases', { n: sentences })}</span>{#if aiOn && left <= 1}<span>{t('journal.restantes', { n: left })}</span>{/if}</p>
     {#if error}<p class="err" role="alert">{error}</p>{/if}
     {#if !aiOn}<p class="soft">{t('journal.desactive')}</p>{/if}
     <div class="foot">
       {#if aiOn}<button class="btn block" disabled={!text.trim()} onclick={ask}>{t('journal.corriger')}</button>{/if}
-      <button class="btn secondary block" disabled={!text.trim()} onclick={async () => { await keep().catch(() => {}); go('lire', 'journal') }}>{t('journal.brouillonBtn')}</button>
+      <button class="btn secondary block" disabled={!text.trim()} onclick={async () => { await keep().catch(() => {}); back() }}>{t('journal.brouillonBtn')}</button>
     </div>
   </section>
 {/if}
@@ -199,6 +202,7 @@
   .x { width: 44px; height: 44px; margin-left: -9px; flex: none; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
   textarea { min-height: 260px; resize: none; background: var(--surface); border: 1px solid var(--card-line, var(--surface-2)); border-radius: 18px; padding: 18px; font: inherit; font-size: 20px; line-height: 1.6; font-weight: 500; color: var(--text); }
   textarea:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+  .consigne { margin: 0; font-size: 17px; line-height: 1.45; font-weight: 600; }
   .meta { display: flex; justify-content: space-between; gap: 10px; margin: 0; font-size: 14px; color: var(--text-2); }
   .soft { margin: 0; font-size: 15px; line-height: 1.5; color: var(--text-2); }
   .err { margin: 0; font-size: 14px; color: var(--accent); }
