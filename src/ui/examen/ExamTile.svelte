@@ -11,7 +11,7 @@
   <p>{t('examen.accroche')}</p>
   <button class="braise" style="--braise: #8a55d6" disabled={bientot} onclick={() => go('accueil', 'examen')}>
     <span>{bientot ? t('accueil.bientotDisponible') : t('examen.commencer')}</span>
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    {#if !bientot}<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>{/if}
   </button>
 </div>
 
