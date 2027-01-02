@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.335.0 — 2027-01-02 — Chinois : langue, vocabulaire, grammaire et monde (langue masquée)
+
+- Le chinois (`zh`, caractères simplifiés, pinyin à tons colorés) est ajouté sur la base du japonais fusionné, sans rien ouvrir : 4 030 mots A1-C2, 57 leçons de grammaire, test de niveau, page des tons, monde complet (8 étapes, 6 alliés, 16 boss, 47 scènes, 14 histoires avec pinyin, objets, 12 fêtes). Détail de la construction : entrées 0.330.0 à 0.334.0 ci-dessous.
+- Le mécanisme d'annotation (furigana, pinyin) est commun au japonais et au chinois.
+- Traductions en anglais, espagnol, allemand, italien, russe et polonais de tout le contenu chinois (≈ 10 800 textes par langue). Rétro-traduction à l'aveugle de 800 textes par langue : 28 vrais écarts corrigés (0,6 %). Aucune relecture par un locuteur natif.
+- Jeu du jour (Marché : nombres en hanzi et pinyin, 块), phrases de Barza et de Vulpița, défis des alliés.
+- Le chinois apparaît dans les langues à apprendre, ouvert de A1 à C2 (C1 et C2 ouverts à la demande de Léo).
+- Démarrage ramené à 2 958 Ko : les packs japonais et chinois se chargent à la demande, les petites images des skins et du mini-jeu ne sont plus incluses dans le code.
+
 ## 0.334.0 — 2027-01-02 — Japonais : C1 et C2 ouverts, traductions vérifiées par rétro-traduction
 
 - Le japonais est ouvert de A1 à C2 (C1 et C2 ouverts à la demande de Léo).
@@ -35,6 +44,35 @@
 - 47 scènes et 14 histoires en japonais (kanji avec lectures) et traduction française, 96 dessins origami validés par Léo (boss, alliés, icônes de culture).
 - Relecture indépendante par 3 relecteurs (agents non natifs) : grammaire, traductions, faits culturels (cigognes de Toyooka, pont d'Iya) corrigés. Aucune validation par un locuteur natif.
 - Pas encore : furigana dans les scènes et histoires, objets, fêtes, Jeu du jour. Le japonais reste masqué.
+## 0.334.0 — 2027-01-01 — Chinois : objets et fêtes (langue masquée)
+
+- 3 coffres, huile de piment (辣椒油) à la place du piment, 6 accessoires de Barza, 16 médailles, 12 fêtes du calendrier chinois (dates 2027-2029 en table, Petit Nouvel An le 30 janvier) et l'anniversaire de Barza ; pinyin affiché dans les histoires et les scènes.
+- Budget de démarrage : 3 006 Ko pour 3 000 Ko permis (voir la PR).
+
+## 0.333.0 — 2027-01-01 — Chinois : scènes et histoires (langue masquée)
+
+- 47 scènes d'alliés (A1 16, A2 14, B1 9, B2 8) et 14 histoires graduées sur la route du monde chinois, en français seul, avec pinyin stocké (`ruby`) ; l'affichage du pinyin dans les scènes et histoires reste à brancher.
+- Lexique français : nettoyage de lignes d'avertissement collées par erreur.
+
+## 0.332.0 — 2027-01-01 — Chinois : voyage, quête, boss et alliés (langue masquée)
+
+- Monde chinois câblé (modèle grec) : voyage de 8 étapes (Pékin, Xī'ān, Chéngdū, Guìlín, Hángzhōu, Huángshān, Dūnhuáng, lac Póyáng), 6 alliés, quête avec 16 boss (8 de ville, 8 d'Apprendre rattachés aux thèmes de grammaire), 96 dessins en 4 humeurs.
+- Textes en français et en anglais seulement ; pas encore de scènes, histoires, objets ni fêtes.
+
+## 0.331.0 — 2027-01-01 — Chinois : grammaire et test de niveau A1-B2 (langue masquée)
+
+- 57 leçons de grammaire chinoise (A1 15, A2 15, B1 15, B2 12 ; 467 exercices) en 4 thèmes, relues par un relecteur indépendant non natif (68 corrections), caractères simplifiés avec espaces entre les mots.
+- Test de niveau chinois (48 questions, écoute comprise), textes des thèmes en 8 langues.
+- Contrôle de fréquence du chinois (`check:frequence`) ; rétro-traduction à l'aveugle du vocabulaire : 2 écarts corrigés sur 4 030 entrées.
+
+## 0.330.0 — 2027-01-01 — Chinois : moteur d'écritures, pinyin et tons (rien de visible)
+
+- Le chinois (`zh`) est ajouté comme langue à apprendre, masquée : code de langue, drapeau, voix zh-CN, schéma des packs. Choix de Léo : caractères simplifiés, pinyin à accents avec une couleur par ton (masquable).
+- Moteur (`src/engine/ecritures-zh.ts`) : pinyin annoté `你[nǐ]好[hǎo]` dans le champ `ruby`, tons, chiffres de ton (ni3 hao3) ↔ accents, correction d'une réponse tapée en caractères, en pinyin à accents ou à chiffres (« presque » si les tons manquent).
+- Page Écritures du chinois (Apprendre) : les quatre tons, sons de départ et d'arrivée du pinyin (toucher = écouter), entraînement « quel pinyin ? ». Cartes du quiz et de la session en caractères colorés selon le ton, pinyin dessous.
+- Vocabulaire chinois A1-C2 : 4 030 entrées en 120 packs (liste HSK 3.0 pour les niveaux et le pinyin ; A1 637, A2 671, B1 687, B2 677, C1 691, C2 667), traduction française, une phrase d'exemple annotée en pinyin par entrée. Relecture par 12 relecteurs indépendants (non natifs), vérification des caractères à plusieurs lectures. Aucune validation par un locuteur natif.
+- Natures de mot « classificateur » et « particule » ajoutées (schéma, 7 langues d'interface).
+- Contrôle du contenu : pinyin obligatoire sur chaque caractère, syllabes valides, ponctuation chinoise.
 
 ## 0.329.0 — 2027-01-01 — Japonais : grammaire et test de niveau A1-B2 (langue masquée)
 

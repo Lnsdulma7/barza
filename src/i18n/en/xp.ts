@@ -101,6 +101,7 @@ export const xpFin = {
   ail: 'Pickled garlic bonus',
   achari: 'Achari ya embe bonus',
   yuzukosho: 'Yuzu koshō bonus',
+  lajiaoyou: 'Chili oil bonus',
   tyrokafteri: 'Tyrokafteri bonus',
   huile: 'Chili oil bonus',
   pimenton: 'Pimentón bonus',

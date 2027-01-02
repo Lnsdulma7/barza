@@ -270,5 +270,22 @@ export const DEFI_JA = Object.fromEntries(
   ]),
 ) as typeof DEFI_RO
 
-/** Défis du monde actif (roumain, anglais, espagnol, allemand, italien, russe, polonais, ukrainien, swahili, grec ou japonais). */
-export const DEFI = BOOT_TARGET_LANG === 'en' ? DEFI_EN : BOOT_TARGET_LANG === 'es' ? DEFI_ES : BOOT_TARGET_LANG === 'de' ? DEFI_DE : BOOT_TARGET_LANG === 'it' ? DEFI_IT : BOOT_TARGET_LANG === 'ru' ? DEFI_RU : BOOT_TARGET_LANG === 'pl' ? DEFI_PL : BOOT_TARGET_LANG === 'uk' ? DEFI_UK : BOOT_TARGET_LANG === 'sw' ? DEFI_SW : BOOT_TARGET_LANG === 'el' ? DEFI_EL : BOOT_TARGET_LANG === 'ja' ? DEFI_JA : DEFI_RO
+/** Défis du monde chinois : les alliés du voyage chinois (noms en pinyin). */
+const ZH_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string; fr: string }> = {
+  gram: { ally: 'zhou', name: 'Lǎo Zhōu', ro: '猜个谜：用“了”还是“过”？', fr: 'Une devinette : 了 ou 过 ?' },
+  conj: { ally: 'wang', name: 'Wáng āyí', ro: '你今天下午做什么？', fr: 'Que fais-tu cet après-midi ?' },
+  quiz: { ally: 'chen', name: 'Xiǎo Chén', ro: '十个问题，快点儿！', fr: 'Dix questions. Vite, vite !' },
+  oral: { ally: 'mei', name: 'Méi', ro: '仔细听，然后大声说出来！', fr: 'Écoute bien et dis-le à voix haute !' },
+}
+export const DEFI_ZH = Object.fromEntries(
+  (Object.keys(ZH_LINES) as SugCat[]).map((k) => [
+    k,
+    lazyFields(
+      { ally: ZH_LINES[k].ally, name: ZH_LINES[k].name, ro: ZH_LINES[k].ro, fr: ZH_LINES[k].fr, couleur: COULEURS[k] },
+      { cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
+    ),
+  ]),
+) as typeof DEFI_RO
+
+/** Défis du monde actif (roumain, anglais, espagnol, allemand, italien, russe, polonais, ukrainien, swahili, grec, japonais ou chinois). */
+export const DEFI = BOOT_TARGET_LANG === 'en' ? DEFI_EN : BOOT_TARGET_LANG === 'es' ? DEFI_ES : BOOT_TARGET_LANG === 'de' ? DEFI_DE : BOOT_TARGET_LANG === 'it' ? DEFI_IT : BOOT_TARGET_LANG === 'ru' ? DEFI_RU : BOOT_TARGET_LANG === 'pl' ? DEFI_PL : BOOT_TARGET_LANG === 'uk' ? DEFI_UK : BOOT_TARGET_LANG === 'sw' ? DEFI_SW : BOOT_TARGET_LANG === 'el' ? DEFI_EL : BOOT_TARGET_LANG === 'ja' ? DEFI_JA : BOOT_TARGET_LANG === 'zh' ? DEFI_ZH : DEFI_RO

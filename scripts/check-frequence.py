@@ -32,6 +32,16 @@ MIN_ZIPF = {'A1': 3.6, 'A2': 3.3, 'B1': 3.0, 'B2': 2.6}
 EXAMPLE_MIN = {'A1': 2.8, 'A2': 2.6}
 # Japonais : la table de wordfreq vient du web et des journaux, où les mois, les nombres et le vocabulaire du quotidien sortent plus bas qu'en Europe.
 MIN_ZIPF_JA = {'A1': 2.9, 'A2': 2.5, 'B1': 2.0, 'B2': 1.6}
+# Chinois : pas de jieba ici ; on cherche le mot entier dans la table de wordfreq, à défaut le plus rare de ses caractères.
+MIN_ZIPF_ZH = {'A1': 3.0, 'A2': 2.6, 'B1': 2.2, 'B2': 1.8}
+_ZH = {}
+def zipf_zh(text: str) -> float:
+    if not _ZH:
+        _ZH['d'] = get_frequency_dict('zh', 'large')
+    d = _ZH['d']
+    z = lambda w: math.log10(d[w]) + 9 if w in d else 0.0
+    return z(text) or min((z(c) for c in text), default=9.0)
+
 WORD = re.compile(r"[^\W\d_]+(?:['’-][^\W\d_]+)*", re.U)
 
 def known_names(path: Path) -> set[str]:
@@ -54,6 +64,14 @@ for f in sorted(Path('content/packs').glob('*.json')):
                 continue
             zf = zipf_ja(core)
             if zf < MIN_ZIPF_JA[item['level']]:
+                warnings.append(f"[{pack['pack']['id']}] {item['id']} : « {item['text']} » est rare ({zf:.1f}) pour le niveau {item['level']}")
+        continue
+    if lang == 'zh':
+        for item in pack['items']:
+            if item['type'] != 'vocab' or item.get('level') not in MIN_ZIPF_ZH:
+                continue
+            zf = zipf_zh(item['text'])
+            if zf < MIN_ZIPF_ZH[item['level']]:
                 warnings.append(f"[{pack['pack']['id']}] {item['id']} : « {item['text']} » est rare ({zf:.1f}) pour le niveau {item['level']}")
         continue
     names = known_names(Path(f'content/lexique/{lang}.txt'))

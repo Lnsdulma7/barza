@@ -1,6 +1,6 @@
 // Vulpita en papier plié (rendus de la maquette 3D, 2026-12-23) et icônes du jeu du jour (lot 14).
 const URLS = Object.fromEntries(
-  Object.entries(import.meta.glob('../../assets/minijeu/*.{svg,webp}', { eager: true, query: '?url', import: 'default' }) as Record<string, string>)
+  Object.entries(import.meta.glob('../../assets/minijeu/*.{svg,webp}', { eager: true, query: '?no-inline', import: 'default' }) as Record<string, string>)
     .map(([k, v]) => [k.replace(/^.*\/|\.(?:svg|webp)$/g, ''), v]),
 )
 export type Humeur = 'contente' | 'decue' | 'fiere' | 'surprise'

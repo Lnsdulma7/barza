@@ -126,7 +126,7 @@ export async function readPacks(base: BarzaDB, langs: PacksLangs = [getTargetLan
     fresh.catch(() => { if (entry.generation === generation && entry.byLangs.get(key) === fresh) entry.byLangs.delete(key) })
   }
   const packs = await pending
-  if (langs.includes('ja')) registerRuby(packs)
+  if (langs.includes('ja') || langs.includes('zh')) registerRuby(packs)
   return [...packs]
 }
 

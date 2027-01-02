@@ -1,0 +1,374 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "zh",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "zh.fete.chunjie",
+    "version": "1.0.0",
+    "title": {
+      "fr": "Fête : Le Nouvel An lunaire",
+      "en": "Festival: Lunar New Year",
+      "es": "Fiesta: El Año Nuevo lunar",
+      "de": "Fest: Das Mondneujahr",
+      "it": "Festa: Il Capodanno lunare",
+      "ru": "Праздник: Лунный Новый год",
+      "pl": "Święto: Księżycowy Nowy Rok"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-chunjie"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2027-01-01",
+        "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.zh.fete-chunjie",
+      "level": "A2",
+      "tags": [
+        "theme:fete-chunjie"
+      ],
+      "fr": "Le Nouvel An lunaire",
+      "en": "Lunar New Year",
+      "title": {
+        "fr": "Le Nouvel An lunaire",
+        "en": "Lunar New Year",
+        "es": "El Año Nuevo lunar",
+        "de": "Das Mondneujahr",
+        "it": "Il Capodanno lunare",
+        "ru": "Лунный Новый год",
+        "pl": "Księżycowy Nowy Rok"
+      },
+      "body": {
+        "fr": "Le **春节** (Chūnjié) est le Nouvel An lunaire, la plus grande fête de Chine ; sa date change chaque année. On **回家** (huí jiā) retrouver les **家人** (jiārén) pour la **团圆** (tuányuán), le repas des retrouvailles. Les enfants reçoivent un **红包** (hóngbāo), une enveloppe rouge. On va aussi **拜年** (bàinián) : souhaiter la bonne année à ses proches.",
+        "en": "**春节** (Chūnjié) is the Lunar New Year, the biggest holiday in China; its date changes every year. People **回家** (huí jiā) go home to their **家人** (jiārén) for the **团圆** (tuányuán), the reunion dinner. Children get a **红包** (hóngbāo), a red envelope. People also **拜年** (bàinián): they pay New Year visits and wish their relatives a happy year.",
+        "es": "El **春节** (Chūnjié) es el Año Nuevo lunar, la mayor fiesta de China; su fecha cambia cada año. Se **回家** (huí jiā) para reunirse con los **家人** (jiārén) en la **团圆** (tuányuán), la cena de reencuentro. Los niños reciben un **红包** (hóngbāo), un sobre rojo. También se va a **拜年** (bàinián): desear feliz año nuevo a los allegados.",
+        "de": "Das **春节** (Chūnjié) ist das Mondneujahr, das größte Fest Chinas; sein Datum ändert sich jedes Jahr. Man **回家** (huí jiā) zu den **家人** (jiārén) für das **团圆** (tuányuán), das Familientreffen-Essen. Die Kinder bekommen einen **红包** (hóngbāo), einen roten Umschlag. Man geht auch **拜年** (bàinián): seinen Lieben ein gutes neues Jahr wünschen.",
+        "it": "Il **春节** (Chūnjié) è il Capodanno lunare, la più grande festa della Cina; la sua data cambia ogni anno. Si **回家** (huí jiā) per ritrovare i **家人** (jiārén) per la **团圆** (tuányuán), il pasto della riunione familiare. I bambini ricevono un **红包** (hóngbāo), una busta rossa. Si va anche a **拜年** (bàinián): fare gli auguri di buon anno ai propri cari.",
+        "ru": "**春节** (Chūnjié) — это лунный Новый год, самый большой праздник в Китае; его дата каждый год меняется. Люди **回家** (huí jiā) — возвращаются домой, чтобы встретиться с **家人** (jiārén), семьёй, на **团圆** (tuányuán), ужин воссоединения. Дети получают **红包** (hóngbāo), красный конверт. Ещё ходят **拜年** (bàinián): поздравлять близких с Новым годом.",
+        "pl": "**春节** (Chūnjié) to Księżycowy Nowy Rok, największe święto w Chinach; jego data zmienia się co roku. **回家** (huí jiā), wraca się do domu, żeby spotkać **家人** (jiārén), rodzinę, na **团圆** (tuányuán), rodzinną kolację. Dzieci dostają **红包** (hóngbāo), czerwoną kopertę. Chodzi się też **拜年** (bàinián): składać bliskim noworoczne życzenia."
+      },
+      "es": "El Año Nuevo lunar",
+      "de": "Das Mondneujahr",
+      "it": "Il Capodanno lunare",
+      "ru": "Лунный Новый год",
+      "pl": "Księżycowy Nowy Rok"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-chunjie.chunjie",
+      "level": "A2",
+      "tags": [
+        "theme:fete-chunjie"
+      ],
+      "text": "春节",
+      "ruby": "春[chūn]节[jié]",
+      "fr": "Nouvel An lunaire, fête du Printemps",
+      "en": "Lunar New Year, Spring Festival",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "春节是中国最大的节日。",
+          "ruby": "春[chūn]节[jié]是[shì]中[zhōng]国[guó]最[zuì]大[dà]的[de]节[jié]日[rì]。",
+          "fr": "Le Nouvel An lunaire est la plus grande fête de Chine.",
+          "en": "The Spring Festival is the biggest holiday in China.",
+          "es": "El Año Nuevo lunar es la mayor fiesta de China.",
+          "de": "Das Mondneujahr ist das größte Fest Chinas.",
+          "it": "Il Capodanno lunare è la più grande festa della Cina.",
+          "ru": "Лунный Новый год — самый большой праздник в Китае.",
+          "pl": "Księżycowy Nowy Rok to największe święto w Chinach."
+        }
+      ],
+      "es": "Año Nuevo lunar, Fiesta de la Primavera",
+      "de": "Mondneujahr, Frühlingsfest",
+      "it": "Capodanno lunare, Festa di Primavera",
+      "ru": "лунный Новый год, Праздник весны",
+      "pl": "Księżycowy Nowy Rok, Święto Wiosny"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-chunjie.huijia",
+      "level": "A2",
+      "tags": [
+        "theme:fete-chunjie"
+      ],
+      "text": "回家",
+      "ruby": "回[huí]家[jiā]",
+      "fr": "rentrer à la maison",
+      "en": "to go home",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "春节我们都回家。",
+          "ruby": "春[chūn]节[jié]我[wǒ]们[men]都[dōu]回[huí]家[jiā]。",
+          "fr": "Au Nouvel An, nous rentrons tous à la maison.",
+          "en": "At the Spring Festival, we all go home.",
+          "es": "En Año Nuevo, todos volvemos a casa.",
+          "de": "Zum Neujahrsfest kehren wir alle nach Hause zurück.",
+          "it": "A Capodanno torniamo tutti a casa.",
+          "ru": "На Новый год мы все возвращаемся домой.",
+          "pl": "W Nowy Rok wszyscy wracamy do domu."
+        }
+      ],
+      "es": "volver a casa",
+      "de": "nach Hause zurückkehren",
+      "it": "tornare a casa",
+      "ru": "возвращаться домой",
+      "pl": "wracać do domu"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-chunjie.jiaren",
+      "level": "A2",
+      "tags": [
+        "theme:fete-chunjie"
+      ],
+      "text": "家人",
+      "ruby": "家[jiā]人[rén]",
+      "fr": "famille, proches",
+      "en": "family members",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "我和家人一起吃饭。",
+          "ruby": "我[wǒ]和[hé]家[jiā]人[rén]一[yì]起[qǐ]吃[chī]饭[fàn]。",
+          "fr": "Je mange avec ma famille.",
+          "en": "I eat together with my family.",
+          "es": "Como con mi familia.",
+          "de": "Ich esse mit meiner Familie.",
+          "it": "Mangio con la mia famiglia.",
+          "ru": "Я ем вместе с семьёй.",
+          "pl": "Jem z rodziną."
+        }
+      ],
+      "es": "familia, familiares",
+      "de": "Familie, Angehörige",
+      "it": "famiglia, familiari",
+      "ru": "семья, близкие",
+      "pl": "rodzina, bliscy"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-chunjie.tuanyuan",
+      "level": "A2",
+      "tags": [
+        "theme:fete-chunjie"
+      ],
+      "text": "团圆",
+      "ruby": "团[tuán]圆[yuán]",
+      "fr": "se réunir en famille",
+      "en": "to have a family reunion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "春节是团圆的日子。",
+          "ruby": "春[chūn]节[jié]是[shì]团[tuán]圆[yuán]的[de]日[rì]子[zi]。",
+          "fr": "Le Nouvel An est un jour de retrouvailles.",
+          "en": "The Spring Festival is a day for family reunions.",
+          "es": "El Año Nuevo es un día de reencuentro.",
+          "de": "Das Neujahrsfest ist ein Tag des Wiedersehens.",
+          "it": "Il Capodanno è un giorno di riunione familiare.",
+          "ru": "Новый год — день воссоединения.",
+          "pl": "Nowy Rok to dzień rodzinnych spotkań."
+        }
+      ],
+      "es": "reunirse en familia",
+      "de": "sich als Familie versammeln",
+      "it": "riunirsi in famiglia",
+      "ru": "собраться всей семьёй",
+      "pl": "spotkać się w gronie rodziny"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-chunjie.hongbao",
+      "level": "A2",
+      "tags": [
+        "theme:fete-chunjie"
+      ],
+      "text": "红包",
+      "ruby": "红[hóng]包[bāo]",
+      "fr": "enveloppe rouge (d’argent)",
+      "en": "red envelope (with money)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "奶奶给我一个红包。",
+          "ruby": "奶[nǎi]奶[nai]给[gěi]我[wǒ]一[yí]个[gè]红[hóng]包[bāo]。",
+          "fr": "Grand-mère me donne une enveloppe rouge.",
+          "en": "Grandma gives me a red envelope.",
+          "es": "La abuela me da un sobre rojo.",
+          "de": "Oma gibt mir einen roten Umschlag.",
+          "it": "La nonna mi dà una busta rossa.",
+          "ru": "Бабушка дарит мне красный конверт.",
+          "pl": "Babcia daje mi czerwoną kopertę."
+        }
+      ],
+      "es": "sobre rojo (con dinero)",
+      "de": "roter Umschlag (mit Geld)",
+      "it": "busta rossa (con i soldi)",
+      "ru": "красный конверт (с деньгами)",
+      "pl": "czerwona koperta (z pieniędzmi)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-chunjie.bainian",
+      "level": "A2",
+      "tags": [
+        "theme:fete-chunjie"
+      ],
+      "text": "拜年",
+      "ruby": "拜[bài]年[nián]",
+      "fr": "souhaiter la bonne année (en visite)",
+      "en": "to pay a New Year visit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "初一早上，我们去拜年。",
+          "ruby": "初[chū]一[yī]早[zǎo]上[shang]，我[wǒ]们[men]去[qù]拜[bài]年[nián]。",
+          "fr": "Le matin du premier jour, nous allons souhaiter la bonne année.",
+          "en": "On the morning of the first day, we go and pay New Year visits.",
+          "es": "La mañana del primer día, vamos a felicitar el año nuevo.",
+          "de": "Am Morgen des ersten Tages gehen wir Neujahrsgrüße überbringen.",
+          "it": "La mattina del primo giorno andiamo a fare gli auguri di buon anno.",
+          "ru": "Утром первого дня мы идём поздравлять с Новым годом.",
+          "pl": "Rano pierwszego dnia idziemy składać noworoczne życzenia."
+        }
+      ],
+      "es": "felicitar el año nuevo (de visita)",
+      "de": "ein gutes neues Jahr wünschen (beim Besuch)",
+      "it": "fare gli auguri di buon anno (in visita)",
+      "ru": "поздравлять с Новым годом (с визитом)",
+      "pl": "składać noworoczne życzenia (z wizytą)"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.zh.fete-chunjie.chunjiekuaile",
+      "level": "A2",
+      "tags": [
+        "theme:fete-chunjie"
+      ],
+      "text": "春节快乐！",
+      "ruby": "春[chūn]节[jié]快[kuài]乐[lè]！",
+      "fr": "Joyeux Nouvel An lunaire !",
+      "en": "Happy Spring Festival!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "祝你春节快乐，身体健康！",
+          "ruby": "祝[zhù]你[nǐ]春[chūn]节[jié]快[kuài]乐[lè]，身[shēn]体[tǐ]健[jiàn]康[kāng]！",
+          "fr": "Joyeux Nouvel An, et bonne santé !",
+          "en": "Happy Spring Festival, and good health!",
+          "es": "¡Feliz Año Nuevo y buena salud!",
+          "de": "Frohes Neujahr und gute Gesundheit!",
+          "it": "Felice Capodanno e buona salute!",
+          "ru": "С Новым годом и крепкого тебе здоровья!",
+          "pl": "Wesołego Nowego Roku i dużo zdrowia!"
+        }
+      ],
+      "es": "¡Feliz Año Nuevo lunar!",
+      "de": "Frohes Mondneujahr!",
+      "it": "Felice Capodanno lunare!",
+      "ru": "С лунным Новым годом!",
+      "pl": "Wesołego Księżycowego Nowego Roku!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.zh.fete-chunjie.xinnianhao",
+      "level": "A2",
+      "tags": [
+        "theme:fete-chunjie"
+      ],
+      "text": "新年好！",
+      "ruby": "新[xīn]年[nián]好[hǎo]！",
+      "fr": "Bonne année !",
+      "en": "Happy New Year!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "大家新年好！",
+          "ruby": "大[dà]家[jiā]新[xīn]年[nián]好[hǎo]！",
+          "fr": "Bonne année à tous !",
+          "en": "Happy New Year, everyone!",
+          "es": "¡Feliz año nuevo a todos!",
+          "de": "Frohes neues Jahr euch allen!",
+          "it": "Buon anno a tutti!",
+          "ru": "Всех с Новым годом!",
+          "pl": "Szczęśliwego Nowego Roku wszystkim!"
+        }
+      ],
+      "es": "¡Feliz año nuevo!",
+      "de": "Frohes neues Jahr!",
+      "it": "Buon anno!",
+      "ru": "С Новым годом!",
+      "pl": "Szczęśliwego Nowego Roku!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.zh.fete-chunjie.gongxifacai",
+      "level": "A2",
+      "tags": [
+        "theme:fete-chunjie"
+      ],
+      "text": "恭喜发财！",
+      "ruby": "恭[gōng]喜[xǐ]发[fā]财[cái]！",
+      "fr": "Bonne année et prospérité !",
+      "en": "Wishing you a prosperous New Year!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "恭喜发财，红包拿来！",
+          "ruby": "恭[gōng]喜[xǐ]发[fā]财[cái]，红[hóng]包[bāo]拿[ná]来[lái]！",
+          "fr": "Bonne année et prospérité, et mon enveloppe rouge !",
+          "en": "Prosperity to you, and hand over the red envelope!",
+          "es": "¡Feliz año nuevo y prosperidad, y dame mi sobre rojo!",
+          "de": "Frohes neues Jahr und viel Wohlstand, und her mit meinem roten Umschlag!",
+          "it": "Buon anno e prosperità, e la mia busta rossa!",
+          "ru": "С Новым годом, богатства и процветания, а мне — красный конверт!",
+          "pl": "Szczęśliwego Nowego Roku i dobrobytu, a gdzie moja czerwona koperta!"
+        }
+      ],
+      "es": "¡Feliz año nuevo y prosperidad!",
+      "de": "Frohes neues Jahr und viel Wohlstand!",
+      "it": "Buon anno e prosperità!",
+      "ru": "С Новым годом, богатства и процветания!",
+      "pl": "Szczęśliwego Nowego Roku i dobrobytu!"
+    }
+  ]
+}

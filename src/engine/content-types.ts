@@ -34,7 +34,7 @@ export interface VocabItem extends ItemBase {
   type: 'vocab'
   /** Texte dans la langue apprise du pack. */
   text: string
-  pos: 'nom' | 'verbe' | 'adjectif' | 'adverbe' | 'pronom' | 'préposition' | 'conjonction' | 'numéral' | 'interjection' | 'autre'
+  pos: 'nom' | 'verbe' | 'adjectif' | 'adverbe' | 'pronom' | 'préposition' | 'conjonction' | 'numéral' | 'classificateur' | 'particule' | 'interjection' | 'autre'
   gender?: 'm' | 'f' | 'n'
   forms?: Record<string, string>
   /** Variantes acceptées et affichées (ex. diminutifs courants : verișor pour văr). */

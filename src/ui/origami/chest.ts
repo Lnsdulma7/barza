@@ -70,11 +70,22 @@ import bossCorps from '../../assets/objets/coffre/boss-corps.svg?url'
 import bossCouvercle from '../../assets/objets/coffre/boss-couvercle.svg?url'
 import feteCorps from '../../assets/objets/coffre/fete-corps.svg?url'
 import feteCouvercle from '../../assets/objets/coffre/fete-couvercle.svg?url'
+import zhCorps from '../../assets/objets/coffre/zh-corps.svg?url'
+import zhCouvercle from '../../assets/objets/coffre/zh-couvercle.svg?url'
+import zhBossCorps from '../../assets/objets/coffre/zh-boss-corps.svg?url'
+import zhBossCouvercle from '../../assets/objets/coffre/zh-boss-couvercle.svg?no-inline'
+import zhFeteCorps from '../../assets/objets/coffre/zh-fete-corps.svg?url'
+import zhFeteCouvercle from '../../assets/objets/coffre/zh-fete-couvercle.svg?url'
 
 export interface ChestImages { corps: string; couvercle: string; pieces: string; lueur: string }
 
 /** Les calques d'un coffre, du plus bas au plus haut : lueur, corps, pièces (visibles à l'ouverture), couvercle. */
 export function chestImages(look: ChestLook): ChestImages {
+  if (BOOT_TARGET_LANG === 'zh') {
+    if (look === 'boss') return { corps: zhBossCorps, couvercle: zhBossCouvercle, pieces, lueur }
+    if (look === 'fete') return { corps: zhFeteCorps, couvercle: zhFeteCouvercle, pieces, lueur }
+    return { corps: zhCorps, couvercle: zhCouvercle, pieces, lueur }
+  }
   if (BOOT_TARGET_LANG === 'sw') {
     if (look === 'boss') return { corps: swBossCorps, couvercle: swBossCouvercle, pieces, lueur }
     if (look === 'fete') return { corps: swFeteCorps, couvercle: swFeteCouvercle, pieces, lueur }

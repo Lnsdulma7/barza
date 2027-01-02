@@ -81,7 +81,8 @@ export function shuffle<T>(list: readonly T[], rng: Rng): T[] {
 }
 
 import { acceptedJa, gradeJa, isJapanese } from './ecritures-ja'
-import { rubyFor } from './ruby-lookup'
+import { acceptedZh, gradeZh, isChineseAnswer } from './ecritures-zh'
+import { pinyinFor, rubyFor } from './ruby-lookup'
 
 // ————— Normalisation et correction —————
 
@@ -109,6 +110,9 @@ export function stripDiacritics(s: string): string {
 /** Réponses acceptées pour un élément roumain : « a merge » accepte aussi « merge ». */
 export function acceptedForms(ro: string): string[] {
   // Japonais : l'écriture normale et la lecture en kana (les furigana du pack) sont toutes deux justes.
+  // Chinois : un texte qui a du pinyin annoté est du chinois (le japonais a ses furigana, table à part).
+  const pin = pinyinFor(ro)
+  if (pin) return acceptedZh(ro, pin)
   if (isJapanese(ro)) return acceptedJa(ro, rubyFor(ro))
   const n = normalize(ro)
   const out = [n]
@@ -118,6 +122,7 @@ export function acceptedForms(ro: string): string[] {
 
 /** Correction d'une réponse tapée. */
 export function gradeText(input: string, accepted: string[]): Verdict {
+  if (isChineseAnswer(accepted)) return gradeZh(input, accepted)
   if (accepted.some(isJapanese)) return gradeJa(input, accepted)
   const n = normalize(input)
   if (!n) return 'faux'

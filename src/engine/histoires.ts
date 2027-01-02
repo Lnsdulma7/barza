@@ -4,7 +4,6 @@ import type { AllyId } from './journey'
 import type { CefrLevel } from './content-types'
 import { getUiLang, tx, type Localized } from './langs'
 import { shuffle } from './quiz'
-import { isJapanese } from './ecritures-ja'
 import { msg } from '../i18n/lazy'
 
 export type StoryMood = 'content' | 'parle' | 'surpris' | 'pensif'
@@ -13,16 +12,18 @@ export type StoryMood = 'content' | 'parle' | 'surpris' | 'pensif'
  * Un bloc : paragraphe de récit (sans `who`) ou réplique. `who` = un allié, `leo`, ou un autre
  * personnage nommé par `name` (sans sprite). Les mots touchables sont entre [crochets].
  */
-export interface StoryBlock { ro: string; fr: string; who?: AllyId | 'leo' | string; mood?: StoryMood; name?: string; title?: Localized }
+export interface StoryBlock { ro: string; fr: string; /** Chinois : même texte sans crochets, annoté en pinyin (`你[nǐ]好[hǎo]`). */ ruby?: string; who?: AllyId | 'leo' | string; mood?: StoryMood; name?: string; title?: Localized }
 /** Mot touchable : traduction dans ce contexte, et l'élément de pack à ajouter aux révisions s'il y en a un. */
-export interface StoryWord { fr: string; ref?: string; /** Japonais : le mot avec ses lectures. */ ruby?: string }
+export interface StoryWord { fr: string; ref?: string; /** Japonais (furigana) ou chinois (pinyin) : le mot annoté. */ ruby?: string }
 /** Question de compréhension : la première option est la bonne (mélangée à l'affichage). */
-export interface StoryQuestion { q: string; fr: string; options: string[]; proof: string }
+export interface StoryQuestion { q: string; fr: string; options: string[]; proof: string; /** Chinois : question et options annotées en pinyin. */ qRuby?: string; optionsRuby?: string[] }
 
 export interface Story {
   id: string
   level: CefrLevel
   title: string
+  /** Chinois : titre annoté en pinyin. */
+  titleRuby?: string
   titleFr: string
   where: Localized
   ally: AllyId
@@ -58,7 +59,7 @@ export const STORY_XP = 10
 /** Lei à la première fin : 2 par bonne réponse. */
 export const STORY_LEI_PER_GOOD = 2
 
-const ALLIES: string[] = ['bunica', 'nanas', 'cumatra', 'andrei', 'nicu', 'lilia', 'peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish', 'carmen', 'paco', 'lola', 'jordi', 'nerea', 'xoan', 'greta', 'emre', 'ingrid', 'milena', 'jochen', 'vroni', 'tommaso', 'elda', 'samira', 'gennaro', 'efisio', 'rosalia', 'timofei', 'zoia', 'arina', 'rinat', 'olga', 'aial', 'halina', 'linh', 'bogdan', 'hania', 'marek', 'staszek', 'oksana', 'taras', 'iryna', 'dmytro', 'sofiia', 'ibrahim', 'neema', 'juma', 'saidi', 'zawadi', 'ally', 'amina', 'eleni', 'stavros', 'yannis', 'despina', 'manolis', 'katerina', 'tanaka', 'kenji', 'yuki', 'ota', 'taka', 'mio']
+const ALLIES: string[] = ['bunica', 'nanas', 'cumatra', 'andrei', 'nicu', 'lilia', 'peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish', 'carmen', 'paco', 'lola', 'jordi', 'nerea', 'xoan', 'greta', 'emre', 'ingrid', 'milena', 'jochen', 'vroni', 'tommaso', 'elda', 'samira', 'gennaro', 'efisio', 'rosalia', 'timofei', 'zoia', 'arina', 'rinat', 'olga', 'aial', 'halina', 'linh', 'bogdan', 'hania', 'marek', 'staszek', 'oksana', 'taras', 'iryna', 'dmytro', 'sofiia', 'ibrahim', 'neema', 'juma', 'saidi', 'zawadi', 'ally', 'amina', 'eleni', 'stavros', 'yannis', 'despina', 'manolis', 'katerina', 'tanaka', 'kenji', 'yuki', 'ota', 'taka', 'mio', 'wang', 'li', 'lin', 'zhou', 'chen', 'mei']
 
 export const wordKey = (t: string) => t.toLowerCase()
 
@@ -94,14 +95,22 @@ export function plain(ro: string): string {
 /** Phrases d'un bloc, pour l'écoute phrase par phrase. En japonais, 。！？ finissent la phrase, sauf juste avant 」 (citation). */
 export function sentences(ro: string): string[] {
   const t = plain(ro)
-  return (t.match(/(?:[^.!?…。！？]|[…。！？]+(?=」))+(?:[.!?…。！？]+[”»"]?[.!?…。！？]*|$)/gu) ?? [t]).map((s) => s.trim()).filter(Boolean)
+  return (t.match(/(?:[^.!?…。！？]|[…。！？]+(?=」))+(?:[.!?…。！？]+[”»"」’]?[.!?…。！？]*|$)/gu) ?? [t]).map((s) => s.trim()).filter(Boolean)
 }
 
-/** Nombre de mots. Le japonais s'écrit sans espaces : on y compte environ deux signes par mot. */
+/** Mots d'un texte : séparés par des espaces ; en chinois (pas d'espaces), les mots du segmenteur, sinon un mot pour 1,7 caractère. */
+function wordsIn(text: string): number {
+  if (!/\p{Script=Han}/u.test(text)) return text.split(/\s+/).filter((w) => /\p{L}/u.test(w)).length
+  const Seg = (Intl as { Segmenter?: new (l: string, o: { granularity: 'word' }) => { segment(t: string): Iterable<{ isWordLike?: boolean }> } }).Segmenter
+  if (Seg) return [...new Seg('zh', { granularity: 'word' }).segment(text)].filter((x) => x.isWordLike).length
+  return Math.round((text.match(/\p{Script=Han}/gu) ?? []).length / 1.7)
+}
+
+/** Nombre de mots. Le japonais s'écrit sans espaces : on y compte environ deux signes par mot ; le chinois est segmenté (voir wordsIn). */
 export function wordCount(story: Story): number {
   return story.blocks.reduce((n, b) => {
     const t = plain(b.ro)
-    return n + (isJapanese(t) ? Math.round((t.match(/\p{L}/gu) ?? []).length / 2) : t.split(/\s+/).filter((w) => /\p{L}/u.test(w)).length)
+    return n + (/[\u3040-\u30ff]/.test(t) ? Math.round((t.match(/\p{L}/gu) ?? []).length / 2) : wordsIn(t))
   }, 0)
 }
 

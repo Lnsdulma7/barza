@@ -114,6 +114,9 @@
         "ja": {
           "$ref": "#/definitions/text"
         },
+        "zh": {
+          "$ref": "#/definitions/text"
+        },
         "ruby": {
           "type": "string",
           "minLength": 1
@@ -391,6 +394,8 @@
             "préposition",
             "conjonction",
             "numéral",
+            "classificateur",
+            "particule",
             "interjection",
             "autre"
           ]
@@ -563,6 +568,9 @@
                     "$ref": "#/definitions/text"
                   },
                   "ja": {
+                    "$ref": "#/definitions/text"
+                  },
+                  "zh": {
                     "$ref": "#/definitions/text"
                   }
                 },
@@ -773,7 +781,8 @@
         "el",
         "uk",
         "sw",
-        "ja"
+        "ja",
+        "zh"
       ]
     },
     "localized": {

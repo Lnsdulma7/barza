@@ -40,7 +40,7 @@ const fichiersDe = (lang: LangCode) =>
 
 export async function scenesOfLang(lang: LangCode): Promise<ScenesFile['scenes']> {
   const files = await Promise.all(fichiersDe(lang).map(({ charge }) => charge()))
-  if (lang === 'ja') annoterTout(files)
+  if (lang === 'ja' || lang === 'zh') annoterTout(files)
   const scenes = scenesOf(files)
   return lang === 'ro' ? scenes.map((s) => ({ ...s, bande: 0 })) : scenes // roumain : tout est B1, un seul palier
 }

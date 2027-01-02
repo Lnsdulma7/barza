@@ -72,6 +72,13 @@ export const NOUVEAUX_ACCESSOIRES = {
   lyra: lazyFields({}, { nom: () => msg('accessoires.lyra.nom'), avec: () => msg('accessoires.lyra.avec') }),
   tagari: lazyFields({}, { nom: () => msg('accessoires.tagari.nom'), avec: () => msg('accessoires.tagari.avec') }),
   glitsa: lazyFields({}, { nom: () => msg('accessoires.glitsa.nom'), avec: () => msg('accessoires.glitsa.avec') }),
+  hutoumao: lazyFields({}, { nom: () => msg('accessoires.hutoumao.nom'), avec: () => msg('accessoires.hutoumao.avec') }),
+  bob: lazyFields({}, { nom: () => msg('accessoires.bob.nom'), avec: () => msg('accessoires.bob.avec') }),
+  bonnetnuages: lazyFields({}, { nom: () => msg('accessoires.bonnetnuages.nom'), avec: () => msg('accessoires.bonnetnuages.avec') }),
+  lanterne: lazyFields({}, { nom: () => msg('accessoires.lanterne.nom'), avec: () => msg('accessoires.lanterne.avec') }),
+  eventailpliant: lazyFields({}, { nom: () => msg('accessoires.eventailpliant.nom'), avec: () => msg('accessoires.eventailpliant.avec') }),
+  parapluie: lazyFields({}, { nom: () => msg('accessoires.parapluie.nom'), avec: () => msg('accessoires.parapluie.avec') }),
+  // Monde chinois : bonnet de tigre, bob de pêcheur, bonnet aux nuages, lanterne de papier, éventail pliant, parapluie de papier huilé.
   // Monde grec : couronne d'olivier, casque d'escalade, casquette de pêcheur, lyra, besace tissée, bâton de berger.
   // Monde ukrainien : couronne de fleurs, chapeau de paille, chapeau houtsoule, jumelles, collier gerdan, livre.
   // Monde polonais : bonnet du Petit Nain, casque à lampe, couronne de nénuphars, guirlande d'obwarzanki, étoile au néon, navet des montagnes.
