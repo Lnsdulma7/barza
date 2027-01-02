@@ -19,6 +19,10 @@
   import Rythme from './etapes/Rythme.svelte'
   import Represente from './etapes/Represente.svelte'
   import Promesse from './etapes/Promesse.svelte'
+  import Decouverte from './Decouverte.svelte'
+  import Felicitations from './Felicitations.svelte'
+  import { decouverteOf } from './decouverte-data'
+  import type { Decouverte as ExerciceDecouverte } from '../../engine/decouverte'
   import type { NavCompte, PageCompte } from '../compte/nav'
   import Intro from '../intro/Intro.svelte'
   import { introDejaVue, marquerIntroVue } from '../intro/vue'
@@ -29,7 +33,7 @@
   import { db, DEFAULT_PROFILE, requestPersistence } from '../../db/db'
   import { finishOnboarding, hasProgress, patchProfile, saveDailyMinutes, savePlacement, crediterTestEntree } from '../../db/onboarding'
   import { feterTest } from '../celebration/host.svelte'
-  import { startLevelFromRessenti, startsAtA1, type PlacementResult as Result, type Ressenti as RessentiNiveau } from '../../engine/placement'
+  import { placementDepart, sansTest, startLevelFromRessenti, startsAtA1, type PlacementResult as Result, type Ressenti as RessentiNiveau } from '../../engine/placement'
   import { raisonsDuTest, type RaisonChoix } from '../../engine/parcours'
   import { DEFAULT_MINUTES, minutesFor, type Minutes } from '../../engine/minutes'
   import { dayKey } from '../../engine/xp'
@@ -37,7 +41,7 @@
   import { getTargetLang, getUiLang, isLangCode, LANG_NAMES, LEARN_LANGS, UI_LANGS, type LangCode } from '../../engine/langs'
   import { changeTargetLang, changeUiLang } from '../../i18n/ui-lang'
 
-  type Etape = 'langue' | 'ressenti' | 'raisons' | 'encour' | 'rythme' | 'represente' | 'promesse' | 'test' | 'bravo' | 'resultat' | 'priorites' | 'pseudo'
+  type Etape = 'langue' | 'ressenti' | 'raisons' | 'encour' | 'rythme' | 'represente' | 'promesse' | 'test' | 'decouverte' | 'felicit' | 'bravo' | 'resultat' | 'priorites' | 'pseudo'
   const testOnly = onboarding.mode === 'test'
 
   // Langue apprise choisie à la première étape (appliquée à la fin : changer de langue recharge l'appli).
@@ -77,7 +81,7 @@
     const [profile, progress] = await Promise.all([db.profile.get('me'), hasProgress()])
     dejaProgresse = progress
     if (progress && profile) minutes = minutesFor({ ...DEFAULT_PROFILE, ...profile }, dayKey(new Date()))
-    if (profile?.ressenti) ressenti = profile.ressenti
+    if (profile?.ressenti !== undefined) ressenti = profile.ressenti
     if (profile?.raisons) raisons = profile.raisons
     if (profile?.priorites) priorites = profile.priorites
     if (profile?.prenom) pseudo = profile.prenom
@@ -91,9 +95,25 @@
   function suite() {
     window.scrollTo(0, 0)
     const apres = ORDER[index + 1]
+    // « Jamais pratiqué » : pas de test de niveau, on enregistre le point de départ et on passe aux priorités.
+    if (!apres && !testOnly && sansTest(ressenti)) return void premiersMots()
     etape = apres ?? 'test'
     // Sans réseau, la page a son image de secours : rien à signaler ici.
     AVANT_SCENE[etape]?.().catch(() => undefined)
+  }
+  /** Les premiers mots (3 à découvrir, 3 questions), puis la page de félicitations ; sans pack pour cette langue, on passe directement aux priorités. */
+  let premiers = $state<ExerciceDecouverte | null>(null)
+  /** Les premiers mots sont allés jusqu'au bout : seulement alors la série du jour est validée (quitter en route ne crédite rien). */
+  let premiersFaits = false
+  async function premiersMots() {
+    premiers = await decouverteOf(chosenTarget).catch(() => null)
+    if (premiers) etape = 'decouverte'
+    else await sansTestFin()
+  }
+  async function sansTestFin() {
+    await savePlacement(placementDepart(), chosenTarget)
+    await patchProfile({ testEnPause: undefined })
+    etape = 'priorites'
   }
   function retour() {
     window.scrollTo(0, 0)
@@ -172,7 +192,7 @@
   }
   /** Premier test terminé : la série du jour est validée (une seule fois), on montre la page de série juste après. */
   async function crediterSiTestFini() {
-    if (result && (await crediterTestEntree())) feterTest()
+    if ((result || (!testOnly && sansTest(ressenti) && premiersFaits)) && (await crediterTestEntree())) feterTest()
   }
   function close() {
     onboarding.open = false
@@ -188,7 +208,11 @@
 {:else if !pret || intro}
   <div class="ob"></div>
 {:else if etape === 'test'}
-  {#await placementOf(chosenTarget) then test}<PlacementTest {test} onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti ? startLevelFromRessenti(ressenti, chosenTarget) : startsAtA1(chosenTarget) ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />{/await}
+  {#await placementOf(chosenTarget) then test}<PlacementTest {test} onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti !== undefined ? startLevelFromRessenti(ressenti, chosenTarget) : startsAtA1(chosenTarget) ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />{/await}
+{:else if etape === 'decouverte' && premiers}
+  <Decouverte exercice={premiers} lang={chosenTarget} onfin={() => { window.scrollTo(0, 0); premiersFaits = true; etape = 'felicit' }} onquitter={() => void sansTestFin()} />
+{:else if etape === 'felicit' && premiers}
+  <Felicitations mots={premiers.mots} lang={chosenTarget} {langue} onsuite={() => void sansTestFin()} />
 {:else if etape === 'bravo'}
   <Bravo onfin={montrerResultat} />
 {:else if etape === 'resultat' && result}

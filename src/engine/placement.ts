@@ -36,8 +36,11 @@ export interface PlacementQuestion extends Glossed {
   theme?: Raison[]
 }
 
-/** Niveau ressenti déclaré par l'apprenant (écran « niveau ressenti » du fil Maquetter les tests de niveau, 2026-12-22). */
-export type Ressenti = 1 | 2 | 3 | 4 | 5
+/**
+ * Niveau ressenti déclaré par l'apprenant (écran « niveau ressenti » du fil Maquetter les tests de niveau, 2026-12-22).
+ * 0 = « jamais pratiqué » (2027-01-02) : pas de test de niveau, départ à A1. 1 à 5 : comme avant (valeurs déjà enregistrées).
+ */
+export type Ressenti = 0 | 1 | 2 | 3 | 4 | 5
 /** Raison d'apprendre (même écran) ; sert seulement à préférer un item du même thème, à difficulté égale. */
 export type Raison = 'famille' | 'voyage' | 'travail' | 'etudes' | 'installer' | 'culture' | 'plaisir'
 export const RAISONS: Raison[] = ['famille', 'voyage', 'travail', 'etudes', 'installer', 'culture', 'plaisir']
@@ -49,8 +52,16 @@ export function startsAtA1(lang: string): boolean {
 
 /** Mapping décidé avec ce fil : 1-3 → B1, 4 → B2, 5 → C1 (roumain) ; en anglais 1 → A1, 2 → A2, 3 → B1, 4-5 → B2. Le ressenti ne fait que choisir par où commencer. */
 export function startLevelFromRessenti(r: Ressenti, lang: string = 'ro'): Level {
-  if (startsAtA1(lang)) return (['A1', 'A2', 'B1', 'B2', 'B2'] as Level[])[r - 1]
+  if (startsAtA1(lang)) return (['A1', 'A1', 'A2', 'B1', 'B2', 'B2'] as Level[])[r]
   return r <= 3 ? 'B1' : r === 4 ? 'B2' : 'C1'
+}
+
+/** « Jamais pratiqué » : on ne pose aucune question de niveau. */
+export const sansTest = (r: Ressenti | undefined): boolean => r === 0
+
+/** Point de départ enregistré quand le test est sauté : A1 palier 1, marqué `sansTest` (rien n'a été mesuré). */
+export function placementDepart(now = new Date()): PlacementResult {
+  return { testVersion: 'sans-test', level: 'A1', tier: 1, label: t('voyageMoteur.palierRang', { niveau: 'A1', n: 1 }), correct: 0, total: 0, strengths: [], weaknesses: [], skippedBlocks: [], sansTest: true, at: now }
 }
 
 /** Test d'une autre langue : le texte appris est sous `text` (comme les packs), le moteur le lit sous `ro`. */
@@ -151,7 +162,12 @@ export type Outcome = 'juste' | 'faux' | 'ne-sait-pas'
 
 /** Niveau mesuré dans un bloc du test ; sous le plancher du test : le niveau juste en dessous (« A2 » pour le roumain), « A1 » au plus bas. */
 export type NiveauBloc = Level
-export interface NiveauDeBloc { id: string; level: NiveauBloc }
+export interface NiveauDeBloc {
+  id: string
+  level: NiveauBloc
+  /** Aucune bonne réponse dans ce bloc : rien n'est mesuré, la jauge reste vide. */
+  zero?: boolean
+}
 
 export interface PlacementResult {
   testVersion: string
@@ -166,6 +182,10 @@ export interface PlacementResult {
   skippedBlocks: string[]
   /** Niveau mesuré dans chaque bloc répondu (vocabulaire, grammaire, conjugaison, écoute). Absent sur un ancien résultat. */
   blocs?: NiveauDeBloc[]
+  /** Aucune bonne réponse sur tout le test : le bilan ne prétend pas que l'apprenant comprend quoi que ce soit. */
+  aucune?: boolean
+  /** Test sauté (« jamais pratiqué ») : le niveau est un point de départ, pas une mesure. */
+  sansTest?: boolean
   at: Date
 }
 
@@ -188,7 +208,9 @@ export function scorePlacement(
   const ok = (q: PlacementQuestion) => answers[q.id] === 'juste'
 
   const levels = levelsOfTest(test)
-  const { level, tier } = decideLevel(levels, reponsesDe(levels, questions, answers))
+  // Zéro bonne réponse : pas de niveau « mesuré », départ à A1 palier 1 dans toutes les langues (le bilan le dit avec `aucune`).
+  const aucune = answered.length > 0 && !answered.some(ok)
+  const { level, tier } = aucune ? { level: 'A1' as Level, tier: 1 as const } : decideLevel(levels, reponsesDe(levels, questions, answers))
 
   // Points forts et points à travailler, par compétence.
   const skills = new Map<string, { ok: number; n: number; minLevel: Level }>()
@@ -229,6 +251,7 @@ export function scorePlacement(
     weaknesses,
     skippedBlocks,
     blocs: niveauxParBloc(test, answers),
+    ...(aucune ? { aucune } : {}),
     at: now,
   }
 }
@@ -248,7 +271,7 @@ export function niveauxParBloc(test: PlacementTest, answers: Record<string, Outc
     if (!reponses.length) continue
     const reussies = reponses.filter(([, juste]) => juste).map(([d]) => d)
     if (!reussies.length) {
-      out.push({ id: b.id, level: sousPlancher })
+      out.push({ id: b.id, level: sousPlancher, zero: true })
       continue
     }
     const grille = posterior(levels.length, reponses, (theta) => Math.exp(-((theta - global) ** 2) / 2))
@@ -260,8 +283,8 @@ export function niveauxParBloc(test: PlacementTest, answers: Record<string, Outc
 
 /** Ce que l'apprenant disait savoir (niveau ressenti 1 à 5), en niveaux du CECR : « Tu estimais … ». */
 export function ressentiCecr(r: Ressenti, lang: string = 'ro'): string {
-  const bandes = startsAtA1(lang) ? ['A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2'] : ['A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2–C1']
-  return bandes[r - 1]
+  const bandes = startsAtA1(lang) ? ['A1', 'A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2'] : ['A1', 'A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2–C1']
+  return bandes[r]
 }
 
 /** Problèmes de structure ou d'orthographe du test (vérifiés par les tests automatisés). */
