@@ -13,7 +13,6 @@
   import DefiDialogue from '../boss/DefiDialogue.svelte'
 
   let defi = $state(false)
-  import './conj.css'
 
   const ctx = liveQuery(() => loadConjContext())
   const won = liveQuery(() => db.achievements.get(BOSS_ACHIEVEMENT))

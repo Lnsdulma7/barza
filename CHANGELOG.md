@@ -1,10 +1,17 @@
 # Changelog
 
-## 0.339.1 — 2027-01-02 — Accueil moins gourmand : la scène se met au repos quand tu touches
+## 0.339.2 — 2027-01-02 — Accueil moins gourmand : la scène se met au repos quand tu touches
 
 - Mesure (téléphone simulé 4× plus lent, accueil au repos) : la scène animée occupait environ deux tiers du processeur, même sans rien toucher, et retardait les touchers.
 - La scène de l'accueil se met en pause dès que le doigt se pose (changement de page, boutons) et reprend 1,2 s après le dernier toucher.
 - Si le téléphone peine (beaucoup d'images en retard pendant les premières secondes, ou deux touchers qui mettent plus de 150 ms à réagir), la scène reste en pose calme pendant 3 jours (mêmes règles que « réduire les animations », sans modifier ce réglage). Mesure : 3 856 ms → 438 ms de travail en 6 s.
+
+## 0.339.1 — 2027-01-02 — Apprendre : pages blanches, retours et boutons
+
+- Pages de conjugaison signalées blanches (boss des irréguliers, fiches de temps, tous les verbes) : leur style est désormais chargé avec l'app ; si une page ne se charge pas, l'app recharge une fois puis l'explique au lieu de rester blanche. Cause exacte non reproduite hors du téléphone.
+- Retour : leçon ouverte depuis le Mémo → Mémo ; Mémo ouvert depuis une leçon → la leçon ; Mémo ouvert depuis Conjugaison → Conjugaison ; flèche d'une leçon → liste des leçons.
+- Grammaire : les leçons de « Ton programme » sont des cartes à toucher numérotées ; celle en cours est bordée de rouge.
+- Apprendre : les trois raccourcis du bas sont retirés ; « Voir les leçons » et « Voir les temps et les verbes » deviennent des boutons.
 
 ## 0.339.0 — 2027-01-02 — Niveau « Jamais pratiqué », bilan honnête, bouton d'écoute centré
 

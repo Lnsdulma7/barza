@@ -41,7 +41,7 @@
       if (!list.length || closed) { finArrivee(); return }
       rm = reducedMotion()
       pages = list
-      history.pushState({ arrivee: 1 }, '', location.href)
+      history.pushState({ ...history.state, arrivee: 1 }, '', location.href)
       pushed = true
       addEventListener('popstate', onPop)
       document.addEventListener('visibilitychange', onHidden)
