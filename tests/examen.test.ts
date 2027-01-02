@@ -102,6 +102,26 @@ describe('roumain', () => {
   })
 })
 
+describe('toutes les langues apprises', () => {
+  it('chaque langue a des sujets d’examen jouables, tirés de sa grammaire', async () => {
+    const { loadEmbeddedPacks } = await import('../src/content/embedded')
+    const { LANGS } = await import('../src/engine/langs')
+    const all = await loadEmbeddedPacks()
+    const vides: string[] = []
+    for (const lang of LANGS) {
+      if (lang === 'en') continue
+      const g = indexGrammar(all.filter((p) => (p.lang ?? 'ro') === lang))
+      const subjects = subjectsFromGrammar(g, 'Grammaire')
+      if (!subjects.length) { vides.push(lang); continue }
+      for (const s of subjects) {
+        expect(planDay({ ...state, subjects: [s.id], level: 1 }, [s], g, new Map(), '2026-12-28', seededRng(1))?.exercises.length, s.id).toBeGreaterThan(0)
+      }
+    }
+    // Les langues sans leçon de grammaire publiée gardent la tuile « bientôt ».
+    console.info('langues sans sujet :', vides.join(', ') || 'aucune')
+  })
+})
+
 describe('sauvegarde', () => {
   it('la préparation suit l’export et l’import, sans toucher au reste du profil', async () => {
     const a = new BarzaDB('examen-a')

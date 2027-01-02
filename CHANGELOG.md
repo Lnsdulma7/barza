@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.340.0 — 2027-01-02 — Préparer mon examen s'ouvre à toutes les langues
+
+- « Préparer mon examen » n'était proposé qu'en roumain et en anglais. Il l'est maintenant dans chaque langue apprise qui a des leçons de grammaire : les sujets sont les thèmes de grammaire de la langue, avec leurs leçons et leurs exercices existants (l'anglais garde ses leçons d'examen à part).
+- Seul le français appris n'a pas encore de leçon : il garde la tuile « bientôt disponible ».
+- Test : chaque langue apprise donne un plan du jour jouable pour chaque sujet.
+
 ## 0.339.2 — 2027-01-02 — Accueil moins gourmand : la scène se met au repos quand tu touches
 
 - Mesure (téléphone simulé 4× plus lent, accueil au repos) : la scène animée occupait environ deux tiers du processeur, même sans rien toucher, et retardait les touchers.

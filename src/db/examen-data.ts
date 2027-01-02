@@ -21,7 +21,7 @@ export async function loadExam(base: BarzaDB = db): Promise<ExamContext> {
   try {
     if (lang === 'en') return { state, subjects: EN_SUBJECTS.map(subjectFromConfig), idx: indexGrammar(packsOfLang(await Dexie.waitFor(loadExamPacks()), 'en')) }
     const idx = indexGrammar(packsOfLang((await readPacks(base)).map((p) => p.data)))
-    return { state, subjects: lang === 'ro' ? subjectsFromGrammar(idx, t('examen.grammaire')) : [], idx }
+    return { state, subjects: subjectsFromGrammar(idx, t('examen.grammaire')), idx }
   } catch (e) {
     // Contenu illisible (fichier manquant après une mise à jour…) : l'accueil garde sa session normale.
     // La préparation reste enregistrée et reviendra au prochain chargement réussi.
