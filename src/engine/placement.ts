@@ -208,10 +208,9 @@ export function scorePlacement(
   const ok = (q: PlacementQuestion) => answers[q.id] === 'juste'
 
   const levels = levelsOfTest(test)
-  // Zéro bonne réponse : pas de niveau « mesuré ». Le test qui descend jusqu'à A1 part de A1 palier 1 (le bilan le dit avec `aucune`) ;
-  // le test roumain (B1 à C1) garde son comportement, son niveau reste celui du plancher du test.
+  // Zéro bonne réponse : pas de niveau « mesuré », départ à A1 palier 1 dans toutes les langues (le bilan le dit avec `aucune`).
   const aucune = answered.length > 0 && !answered.some(ok)
-  const { level, tier } = aucune && levels[0] === 'A1' ? { level: 'A1' as Level, tier: 1 as const } : decideLevel(levels, reponsesDe(levels, questions, answers))
+  const { level, tier } = aucune ? { level: 'A1' as Level, tier: 1 as const } : decideLevel(levels, reponsesDe(levels, questions, answers))
 
   // Points forts et points à travailler, par compétence.
   const skills = new Map<string, { ok: number; n: number; minLevel: Level }>()

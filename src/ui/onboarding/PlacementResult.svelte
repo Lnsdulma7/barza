@@ -25,7 +25,7 @@
     <p class="desc">{msg(`placementResult.niveaux.${result.level}`)}</p>
   {/if}
 
-  {#if ressenti}
+  {#if ressenti !== undefined}
     <div class="duo">
       <span>{t('placementResult.estimais', { niveau: ressentiCecr(ressenti, lang) })}</span>
       <span>{t('placementResult.mesure')} <b>{result.aucune ? t('placementResult.rienEncore') : result.level}</b></span>

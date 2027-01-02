@@ -75,7 +75,7 @@
     const [profile, progress] = await Promise.all([db.profile.get('me'), hasProgress()])
     dejaProgresse = progress
     if (progress && profile) minutes = minutesFor({ ...DEFAULT_PROFILE, ...profile }, dayKey(new Date()))
-    if (profile?.ressenti) ressenti = profile.ressenti
+    if (profile?.ressenti !== undefined) ressenti = profile.ressenti
     if (profile?.raisons) raisons = profile.raisons
     if (profile?.priorites) priorites = profile.priorites
     if (profile?.testEnPause) reprise = await pauseOf(chosenTarget, profile.testEnPause)
@@ -185,7 +185,7 @@
 {:else if !pret || intro}
   <div class="ob"></div>
 {:else if etape === 'test'}
-  {#await placementOf(chosenTarget) then test}<PlacementTest {test} onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti ? startLevelFromRessenti(ressenti, chosenTarget) : startsAtA1(chosenTarget) ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />{/await}
+  {#await placementOf(chosenTarget) then test}<PlacementTest {test} onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti !== undefined ? startLevelFromRessenti(ressenti, chosenTarget) : startsAtA1(chosenTarget) ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />{/await}
 {:else if etape === 'bravo'}
   <Bravo onfin={montrerResultat} />
 {:else if etape === 'resultat' && result}
