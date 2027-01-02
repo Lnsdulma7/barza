@@ -15,13 +15,13 @@
   import { lockLesson } from '../escalier/jour.svelte'
   import { leconDuJour } from './leconDuJour'
   import Ligne from './Ligne.svelte'
+  import { programme } from './programme.svelte'
 
   const ctx = liveQuery(() => loadGrammarContext())
   const bossWins = liveQuery(async () => {
     const got = await db.achievements.bulkGet(GRAM_BOSSES.map((b) => bossAchievement(b.id)))
     return new Set(GRAM_BOSSES.filter((_, i) => !!got[i]).map((b) => b.id))
   })
-  let picked = $state<string | null>(null)
 
   let view = $derived.by(() => {
     const c = $ctx
@@ -32,7 +32,7 @@
     return { themes, acquired: themes.reduce((n, th) => n + th.done, 0), total: c.idx.lessons.length, lesson, p: progress, progressOf: (id: string) => c.progress.get(id) }
   })
   let current = $derived(view?.lesson ? themeOfLesson(view.lesson.id) : null)
-  let open = $derived(picked ?? current)
+  let open = $derived(programme.theme ?? current)
 
   const L = $derived(view?.lesson)
   function go1() {
@@ -82,7 +82,7 @@
         {#each view.themes as th (th.id)}
           {@const full = th.done === th.lessons.length}
           <div class="chap" class:open={open === th.id}>
-            <button class="ch" aria-expanded={open === th.id} onclick={() => (picked = open === th.id ? '' : th.id)}>
+            <button class="ch" aria-expanded={open === th.id} onclick={() => (programme.theme = open === th.id ? '' : th.id)}>
               <span class="grow"><span class="t">{th.title}</span><span class="s">{full ? t('apprendre.gramPage.acquis') : t('apprendre.gramPage.sur', { done: th.done, total: th.lessons.length })}</span></span>
               <span class="dots" aria-hidden="true">{#each th.lessons as l (l.id)}{@const s = view.progressOf(l.id)?.state}<i class:on={s === 'acquise' || s === 'arevoir'} class:half={s === 'encours' || l.id === L?.id}></i>{/each}</span>
               <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>

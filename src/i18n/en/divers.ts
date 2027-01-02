@@ -94,3 +94,10 @@ export const modesConj = {
   roulette: { label: 'Roulette', sub: 'at random' },
   choix: { label: 'Tense choice', sub: 'in context' },
 }
+
+// Page qui n'a pas pu se charger (chargement-echec.ts).
+export const chargement = {
+  titre: 'This page could not load.',
+  recharger: 'Reload',
+  reparer: 'Repair the app (your progress is kept)',
+} as const

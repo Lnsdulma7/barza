@@ -8,6 +8,11 @@
   import { markdownTables, themesWithLessons } from '../../engine/grammar'
   import { renderMarkdown } from '../../engine/markdown'
   import SubHead from '../progress/SubHead.svelte'
+  import { previousScreen } from '../router.svelte'
+  import { retourVers } from '../retour-apprendre'
+
+  // Ouvert depuis la conjugaison : le fil d'Ariane et le repli du retour le disent.
+  const venuDeConj = previousScreen().startsWith('apprendre/conjugaisons')
 
   const ctx = liveQuery(() => loadGrammarContext())
 
@@ -23,7 +28,8 @@
 </script>
 
 <section>
-  <SubHead title={t('memo.titre')} subtitle={t('memo.sous')} back="#/apprendre" />
+  <SubHead title={t('memo.titre')} subtitle={venuDeConj ? `${t('apprendre.titre')} · ${t('apprendre.portes.conjugaison')}` : t('memo.sous')}
+    back={venuDeConj ? '#/apprendre/conjugaisons' : '#/apprendre/grammaire'} onback={retourVers(/^apprendre(\/|$)/)} />
   {#if themes.length}
     <div class="chips" role="tablist" aria-label={t('memo.themes')}>
       {#each themes as th (th.id)}

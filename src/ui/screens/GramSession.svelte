@@ -22,7 +22,7 @@
   import { duckBossMusic, startBossMusic, stopBossMusic } from '../bossMusic'
   import { loadGrammarContext, loadLesson, recordGramAnswer, recordLessonResult } from '../../db/grammar-data'
   import {
-    answerGram, givenText, gradeGram, isGramRetry, skipGram, lessonQuestions, MASTERY_RATIO, recallQuestions, startGramSession, themeOfLesson,
+    answerGram, givenText, gradeGram, isGramRetry, skipGram, lessonQuestions, MASTERY_RATIO, recallQuestions, startGramSession,
     type GramQuestion, type GramSession,
   } from '../../engine/grammar'
   import type { ExamRun } from '../examen/run'
@@ -393,7 +393,7 @@
     {:else}
       <button class="btn secondary block" onclick={setup}>{t('gramSession.boutons.refaire')}</button>
       {#if flow}<button class="btn block big" onclick={startConj}>{t('gramSession.boutons.continuerConj')}</button>
-      {:else}<button class="btn block big" onclick={() => go('apprendre', lesson ? `grammaire/theme/${themeOfLesson(lesson.id)}` : '')}>{t('commun.continuer')}</button>{/if}
+      {:else}<button class="btn block big" onclick={() => go('apprendre', 'grammaire')}>{t('commun.continuer')}</button>{/if}
     {/if}
     <button class="btn secondary block" onclick={() => { if (flow) endFlow(); go('accueil') }}>{t('gramSession.boutons.accueil')}</button>
   </section>

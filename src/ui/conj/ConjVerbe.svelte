@@ -10,7 +10,6 @@
   import { go } from '../router.svelte'
   import { canSpeak, speakTarget } from '../speech'
   import { conjSession } from './state.svelte'
-  import './conj.css'
 
   let { verbId }: { verbId: string } = $props()
   const ctx = liveQuery(() => loadConjContext())

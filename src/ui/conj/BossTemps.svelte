@@ -13,7 +13,6 @@
   import { bossSprite } from '../voyage/assets'
   import { go } from '../router.svelte'
   import { conjSession } from './state.svelte'
-  import './conj.css'
 
   let { bossId }: { bossId: string } = $props()
   const boss = $derived(CONJ_BOSS_TEMPS_BY_ID.get(bossId))

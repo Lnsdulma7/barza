@@ -2,7 +2,7 @@
   // En-tête des sous-écrans du Profil : retour, titre, sous-titre, frise brodée.
   import { backOrigin } from '../router.svelte'
   import { t } from '../../i18n'
-  let { title, subtitle = '', over = '', back = '' }: { title: string; subtitle?: string; over?: string; back?: string } = $props()
+  let { title, subtitle = '', over = '', back = '', onback }: { title: string; subtitle?: string; over?: string; back?: string; onback?: (e: MouseEvent) => void } = $props()
   // Venu de l'accueil (cœur, boutique, vestiaire, fêtes) : le retour ramène là, pas au Profil.
   let origin = $derived(backOrigin())
   let href = $derived(back || origin || '#/profil')
@@ -10,7 +10,7 @@
 </script>
 
 <div class="head">
-  <a href={href} aria-label={t('commun.retour')} class="back">
+  <a href={href} onclick={onback} aria-label={t('commun.retour')} class="back">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
   </a>
   <div class="titles">

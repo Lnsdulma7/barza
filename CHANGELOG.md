@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.337.1 — 2027-01-02 — Apprendre : pages blanches, retours et boutons
+
+- Pages de conjugaison signalées blanches (boss des irréguliers, fiches de temps, tous les verbes) : leur style est désormais chargé avec l'app ; si une page ne se charge pas, l'app recharge une fois puis l'explique au lieu de rester blanche. Cause exacte non reproduite hors du téléphone.
+- Retour : leçon ouverte depuis le Mémo → Mémo ; Mémo ouvert depuis une leçon → la leçon ; Mémo ouvert depuis Conjugaison → Conjugaison ; flèche d'une leçon → liste des leçons.
+- Apprendre : les trois raccourcis du bas sont retirés ; « Voir les leçons » et « Voir les temps et les verbes » deviennent des boutons.
+
 ## 0.337.0 — 2027-01-02 — Mises à jour : la page « Je prépare tes mots… » presque jamais visible
 
 - Seuls les mots de la langue apprise sont installés sur le téléphone (avant : les 14 langues à chaque mise à jour). Changer de langue apprise installe celle-ci une fois.

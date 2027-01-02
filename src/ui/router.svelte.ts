@@ -27,9 +27,32 @@ export function backOrigin(): string {
   return route.tab === 'profil' ? route.origin : ''
 }
 
+/** Écrans traversés, rangés par position dans l'historique du navigateur : permet au retour d'une page
+ *  (mémo, leçon) de ramener là d'où l'on vient. Vide après un rechargement : le retour suit alors son repli. */
+const trail: string[] = []
+let index = (history.state as { i?: number } | null)?.i ?? 0
+history.replaceState({ ...history.state, i: index }, '')
+trail[index] = location.hash
+
+function record() {
+  const known = (history.state as { i?: number } | null)?.i
+  if (known === undefined) {
+    index += 1
+    trail.length = index
+    history.replaceState({ ...history.state, i: index }, '')
+  } else index = known
+  trail[index] = location.hash
+}
+
+/** Écran précédent de l'historique, sous la forme « apprendre/grammaire/memo » ('' s'il est inconnu). */
+export function previousScreen(): string {
+  return (trail[index - 1] ?? '').replace(/^#\/?/, '')
+}
+
 window.addEventListener('hashchange', (e) => {
   // Changer d'écran coupe la voix (2026-12-10).
   stopSpeech()
+  record()
   const prev = new URL(e.oldURL).hash.replace(/^#\/?/, '').split('/')
   const next = parse()
   if (next.tab === 'profil' && next.sub) {
@@ -46,6 +69,7 @@ export function go(tab: TabId, sub = '') {
 
 /** Remplace l'écran courant sans ajouter d'entrée à l'historique (fin de session…). */
 export function replace(tab: TabId, sub = '') {
-  history.replaceState(null, '', sub ? `#/${tab}/${sub}` : `#/${tab}`)
+  history.replaceState({ i: index }, '', sub ? `#/${tab}/${sub}` : `#/${tab}`)
+  trail[index] = location.hash
   Object.assign(route, parse())
 }
