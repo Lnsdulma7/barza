@@ -100,6 +100,8 @@
   }
   /** Les premiers mots (3 à découvrir, 3 questions), puis la page de félicitations ; sans pack pour cette langue, on passe directement aux priorités. */
   let premiers = $state<ExerciceDecouverte | null>(null)
+  /** Les premiers mots sont allés jusqu'au bout : seulement alors la série du jour est validée (quitter en route ne crédite rien). */
+  let premiersFaits = false
   async function premiersMots() {
     premiers = await decouverteOf(chosenTarget).catch(() => null)
     if (premiers) etape = 'decouverte'
@@ -180,7 +182,7 @@
   }
   /** Premier test terminé : la série du jour est validée (une seule fois), on montre la page de série juste après. */
   async function crediterSiTestFini() {
-    if ((result || (!testOnly && sansTest(ressenti))) && (await crediterTestEntree())) feterTest()
+    if ((result || (!testOnly && sansTest(ressenti) && premiersFaits)) && (await crediterTestEntree())) feterTest()
   }
   function close() {
     onboarding.open = false
@@ -198,7 +200,7 @@
 {:else if etape === 'test'}
   {#await placementOf(chosenTarget) then test}<PlacementTest {test} onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti !== undefined ? startLevelFromRessenti(ressenti, chosenTarget) : startsAtA1(chosenTarget) ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />{/await}
 {:else if etape === 'decouverte' && premiers}
-  <Decouverte exercice={premiers} lang={chosenTarget} onfin={() => { window.scrollTo(0, 0); etape = 'felicit' }} onquitter={() => void sansTestFin()} />
+  <Decouverte exercice={premiers} lang={chosenTarget} onfin={() => { window.scrollTo(0, 0); premiersFaits = true; etape = 'felicit' }} onquitter={() => void sansTestFin()} />
 {:else if etape === 'felicit' && premiers}
   <Felicitations mots={premiers.mots} lang={chosenTarget} {langue} onsuite={() => void sansTestFin()} />
 {:else if etape === 'bravo'}

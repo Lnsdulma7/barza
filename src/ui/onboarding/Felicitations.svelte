@@ -13,6 +13,7 @@
   <div class="ob-fill"></div>
   <img src={hourra} alt="" width="160" height="160" />
   <h1>{t('parcours.decouverte.felicitations', { langue })}</h1>
+  <!-- Les textes polonais et russe (« 3 słowa », « 3 слова ») supposent NB_MOTS = 3 (engine/decouverte.ts). -->
   <p class="muted texte">{t('parcours.decouverte.felicitationsTexte', { n: mots.length })}</p>
   <ul class="mots">{#each mots as m}<li><span {lang}>{m.text}</span> · {m.sens}</li>{/each}</ul>
   <div class="ob-fill"></div>
