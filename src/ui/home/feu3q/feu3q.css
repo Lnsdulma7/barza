@@ -116,6 +116,6 @@
   .q-f0 { opacity: 1; }
   .q-pt, .q-sp { display: none; }
 }
-:root.reduce-motion .q-sc * { animation: none !important; }
-:root.reduce-motion .q-f0 { opacity: 1; }
-:root.reduce-motion :is(.q-pt, .q-sp) { display: none; }
+:root:is(.reduce-motion,.scene-calme) .q-sc * { animation: none !important; }
+:root:is(.reduce-motion,.scene-calme) .q-f0 { opacity: 1; }
+:root:is(.reduce-motion,.scene-calme) :is(.q-pt, .q-sp) { display: none; }
