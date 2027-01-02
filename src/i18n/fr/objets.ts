@@ -66,6 +66,7 @@ export const pimenter = {
   nomAchari: 'achari ya embe',
   nomYuzukosho: 'pot de yuzu koshō',
   nomLajiaoyou: 'huile de piment',
+  nomGochujang: 'pot de gochujang',
   nomTyrokafteri: 'pot de tyrokafteri',
   nomHuile: 'huile pimentée',
   nomClochette: 'clochette',

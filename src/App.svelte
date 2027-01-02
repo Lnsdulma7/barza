@@ -1,7 +1,7 @@
 <script lang="ts">
+  import { getTargetLang } from './engine/langs'
   import { autoTheme } from './engine/theme-auto'
   import { DEFAULT_LOOK } from './engine/boutique'
-  import { getTargetLang } from './engine/langs'
   import { liveQuery } from 'dexie'
   import { fixerPrenomProfil } from './ui/compte/etat.svelte'
   import { setTimbre } from './ui/sfx'
@@ -210,7 +210,7 @@
     {:else if route.sub.startsWith('grammaire/boss/')}
       {#key route.sub}{#await import('./ui/boss/BossIntro.svelte') then m}<m.default bossId={route.sub.slice(15)} />{/await}{/key}
     {:else if route.sub === 'ecritures'}
-      {#if getTargetLang() === 'zh'}{#await import('./ui/ecritures/Tons.svelte') then m}<m.default />{/await}{:else}{#await import('./ui/ecritures/Kana.svelte') then m}<m.default />{/await}{/if}
+      {#if getTargetLang() === 'zh'}{#await import('./ui/ecritures/Tons.svelte') then m}<m.default />{/await}{:else if getTargetLang() === 'ko'}{#await import('./ui/ecritures/Hangeul.svelte') then m}<m.default />{/await}{:else}{#await import('./ui/ecritures/Kana.svelte') then m}<m.default />{/await}{/if}
     {:else if route.sub === 'grammaire/memo'}
       {#await import('./ui/screens/Memo.svelte') then m}<m.default  />{/await}
     {:else if route.sub === 'conjugaisons/verbes'}

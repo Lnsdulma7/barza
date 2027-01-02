@@ -33,7 +33,7 @@ export interface Objet {
   nuancier?: string[]
   lang?: 'ro'
   /** Objet d'un seul monde (absent = tous les mondes). */
-  monde?: 'en' | 'es' | 'de' | 'it' | 'ru' | 'pl' | 'uk' | 'el' | 'sw' | 'ja' | 'zh'
+  monde?: 'en' | 'es' | 'de' | 'it' | 'ru' | 'pl' | 'uk' | 'el' | 'sw' | 'ja' | 'zh' | 'ko'
 }
 
 /** Objet de la boutique dont le nom et la description sont lus dans le catalogue (`catalogue.<clé>.nom`). */
@@ -143,6 +143,13 @@ const CATALOGUE_TOUS: Objet[] = [
   std({ id: 'acc:lanterne', rayon: 'cigogne', slot: 'accessoire', value: 'lanterne', prix: 350, icone: 'lanterne', monde: 'zh' }, 'accLanterne'),
   std({ id: 'acc:eventailpliant', rayon: 'cigogne', slot: 'accessoire', value: 'eventailpliant', prix: 350, icone: 'eventailpliant', monde: 'zh' }, 'accEventailpliant'),
   std({ id: 'acc:parapluie', rayon: 'cigogne', slot: 'accessoire', value: 'parapluie', prix: 350, icone: 'parapluie', monde: 'zh' }, 'accParapluie'),
+  // Monde coréen : chapeau de crin, bonnet mandarine, bonnet de tigre, éventail de papier, pendentif noué, tambour sablier.
+  std({ id: 'acc:gat', rayon: 'cigogne', slot: 'accessoire', value: 'gat', prix: 350, icone: 'gat', monde: 'ko' }, 'accGat'),
+  std({ id: 'acc:gyulmoja', rayon: 'cigogne', slot: 'accessoire', value: 'gyulmoja', prix: 350, icone: 'gyulmoja', monde: 'ko' }, 'accGyulmoja'),
+  std({ id: 'acc:hogeon', rayon: 'cigogne', slot: 'accessoire', value: 'hogeon', prix: 350, icone: 'hogeon', monde: 'ko' }, 'accHogeon'),
+  std({ id: 'acc:buchae', rayon: 'cigogne', slot: 'accessoire', value: 'buchae', prix: 350, icone: 'buchae', monde: 'ko' }, 'accBuchae'),
+  std({ id: 'acc:norigae', rayon: 'cigogne', slot: 'accessoire', value: 'norigae', prix: 350, icone: 'norigae', monde: 'ko' }, 'accNorigae'),
+  std({ id: 'acc:janggu', rayon: 'cigogne', slot: 'accessoire', value: 'janggu', prix: 350, icone: 'janggu', monde: 'ko' }, 'accJanggu'),
   std({ id: 'acc:olivier', rayon: 'cigogne', slot: 'accessoire', value: 'olivier', prix: 350, icone: 'olivier', monde: 'el' }, 'accOlivier'),
   std({ id: 'acc:casquegrimpe', rayon: 'cigogne', slot: 'accessoire', value: 'casquegrimpe', prix: 350, icone: 'casquegrimpe', monde: 'el' }, 'accCasquegrimpe'),
   std({ id: 'acc:kasketo', rayon: 'cigogne', slot: 'accessoire', value: 'kasketo', prix: 350, icone: 'kasketo', monde: 'el' }, 'accKasketo'),

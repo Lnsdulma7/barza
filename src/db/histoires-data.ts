@@ -29,6 +29,7 @@ const FILES: Partial<Record<LangCode, () => Promise<unknown[]>>> = {
   zh: () => Promise.all([1, 2, 3, 4].map((n) => import(`../../content/histoires/histoires-zh-${n}.json`))),
   sw: () => Promise.all([1, 2, 3, 4].map((n) => import(`../../content/histoires/histoires-sw-${n}.json`))),
   ja: () => Promise.all([1, 2, 3, 4].map((n) => import(`../../content/histoires/histoires-ja-${n}.json`))),
+  ko: () => Promise.all([1, 2, 3, 4].map((n) => import(`../../content/histoires/histoires-ko-${n}.json`))),
 }
 export async function storiesOfLang(lang: LangCode): Promise<Story[]> {
   const load = FILES[lang]

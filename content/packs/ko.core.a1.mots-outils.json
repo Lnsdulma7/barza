@@ -1,0 +1,1481 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a1.mots-outils",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Mots-outils : particules, terminaisons, pronoms",
+      "en": "Function words: particles, endings, pronouns",
+      "es": "Palabras auxiliares: partículas, terminaciones, pronombres",
+      "de": "Hilfswörter: Partikeln, Endungen, Pronomen",
+      "it": "Parole funzionali: particelle, desinenze, pronomi",
+      "ru": "Служебные слова: частицы, окончания, местоимения",
+      "pl": "Słówka funkcyjne: partykuły, końcówki, zaimki"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:mots-outils"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 45 entrées A1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.na",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "나",
+      "fr": "je, moi (familier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "나는 학생이에요.",
+          "fr": "Je suis étudiant.",
+          "en": "I'm a student.",
+          "es": "Yo soy estudiante.",
+          "de": "Ich bin Student.",
+          "it": "Sono studente.",
+          "ru": "Я студент.",
+          "pl": "Jestem studentem."
+        }
+      ],
+      "en": "I, me (casual)",
+      "es": "yo (informal)",
+      "de": "ich, mir/mich (vertraut)",
+      "it": "io (informale)",
+      "ru": "я, мне (неформально)",
+      "pl": "ja (nieformalnie)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.jeo",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "저",
+      "fr": "je, moi (poli)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "저는 프랑스 사람이에요.",
+          "fr": "Je suis français.",
+          "en": "I'm French.",
+          "es": "Yo soy francés.",
+          "de": "Ich bin Franzose.",
+          "it": "Sono francese.",
+          "ru": "Я француз.",
+          "pl": "Jestem Francuzem."
+        }
+      ],
+      "en": "I, me (polite)",
+      "es": "yo (formal)",
+      "de": "ich, mir/mich (höflich)",
+      "it": "io (formale)",
+      "ru": "я, мне (вежливо)",
+      "pl": "ja (grzecznie)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.neo",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "너",
+      "fr": "tu, toi (familier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "너는 어디에 가요?",
+          "fr": "Où vas-tu ?",
+          "en": "Where are you going?",
+          "es": "¿Adónde vas?",
+          "de": "Wohin gehst du?",
+          "it": "Dove vai?",
+          "ru": "Куда ты идёшь?",
+          "pl": "Dokąd idziesz?"
+        }
+      ],
+      "en": "you (casual)",
+      "es": "tú (informal)",
+      "de": "du, dir/dich (vertraut)",
+      "it": "tu (informale)",
+      "ru": "ты, тебя (неформально)",
+      "pl": "ty (nieformalnie)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.uri",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "우리",
+      "fr": "nous, notre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "우리는 친구예요.",
+          "fr": "Nous sommes amis.",
+          "en": "We are friends.",
+          "es": "Somos amigos.",
+          "de": "Wir sind Freunde.",
+          "it": "Siamo amici.",
+          "ru": "Мы друзья.",
+          "pl": "Jesteśmy przyjaciółmi."
+        }
+      ],
+      "en": "we, our",
+      "es": "nosotros, nuestro",
+      "de": "wir, unser",
+      "it": "noi, nostro",
+      "ru": "мы, наш",
+      "pl": "my, nasz"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.jeohui",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "저희",
+      "fr": "nous (humble), notre (poli)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "저희 집에 오세요.",
+          "fr": "Venez chez nous.",
+          "en": "Please come to our house.",
+          "es": "Vengan a nuestra casa.",
+          "de": "Kommen Sie zu uns.",
+          "it": "Venga da noi.",
+          "ru": "Приходите к нам домой.",
+          "pl": "Proszę do nas przyjść."
+        }
+      ],
+      "en": "we (humble), our (polite)",
+      "es": "nosotros (humilde), nuestro (formal)",
+      "de": "wir (bescheiden), unser (höflich)",
+      "it": "noi (umile), nostro (formale)",
+      "ru": "мы (скромно), наш (вежливо)",
+      "pl": "my (pokornie), nasz (grzecznie)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.geu",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "그",
+      "fr": "il (à l'écrit), lui",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "그는 의사예요.",
+          "fr": "Il est médecin.",
+          "en": "He is a doctor.",
+          "es": "Él es médico.",
+          "de": "Er ist Arzt.",
+          "it": "È medico.",
+          "ru": "Он врач.",
+          "pl": "On jest lekarzem."
+        }
+      ],
+      "en": "he (in writing), him",
+      "es": "él (en lo escrito)",
+      "de": "er (schriftlich), ihm/ihn",
+      "it": "lui (nello scritto)",
+      "ru": "он (в письменной речи), его",
+      "pl": "on (w piśmie)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.geunyeo",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "그녀",
+      "fr": "elle (à l'écrit)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "그녀는 선생님이에요.",
+          "fr": "Elle est professeure.",
+          "en": "She is a teacher.",
+          "es": "Ella es profesora.",
+          "de": "Sie ist Lehrerin.",
+          "it": "È professoressa.",
+          "ru": "Она учительница.",
+          "pl": "Ona jest nauczycielką."
+        }
+      ],
+      "en": "she (in writing)",
+      "es": "ella (en lo escrito)",
+      "de": "sie (schriftlich)",
+      "it": "lei (nello scritto)",
+      "ru": "она (в письменной речи)",
+      "pl": "ona (w piśmie)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.igeot",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "이것",
+      "fr": "ceci, cette chose (proche de moi)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "이것은 책이에요.",
+          "fr": "Ceci est un livre.",
+          "en": "This is a book.",
+          "es": "Esto es un libro.",
+          "de": "Das hier ist ein Buch.",
+          "it": "Questo è un libro.",
+          "ru": "Это книга.",
+          "pl": "To jest książka."
+        }
+      ],
+      "en": "this, this thing (close to me)",
+      "es": "esto, esta cosa (cerca de mí)",
+      "de": "dies, diese Sache (nahe bei mir)",
+      "it": "questo, questa cosa (vicino a me)",
+      "ru": "это, эта вещь (рядом со мной)",
+      "pl": "to, ta rzecz (blisko mnie)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.geugeot",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "그것",
+      "fr": "cela (près de l'interlocuteur)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "그것은 뭐예요?",
+          "fr": "Qu'est-ce que c'est ?",
+          "en": "What is that?",
+          "es": "¿Qué es eso?",
+          "de": "Was ist das?",
+          "it": "Che cos'è?",
+          "ru": "Что это?",
+          "pl": "Co to jest?"
+        }
+      ],
+      "en": "that (close to the listener)",
+      "es": "eso (cerca del interlocutor)",
+      "de": "das (nahe beim Gesprächspartner)",
+      "it": "quello (vicino all'interlocutore)",
+      "ru": "то (рядом с собеседником)",
+      "pl": "to (blisko rozmówcy)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.jeogeot",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "저것",
+      "fr": "cela (là-bas, loin des deux)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "저것은 제 가방이에요.",
+          "fr": "Cela, là-bas, c'est mon sac.",
+          "en": "That over there is my bag.",
+          "es": "Aquello de allá es mi bolsa.",
+          "de": "Das dort drüben ist meine Tasche.",
+          "it": "Quella laggiù è la mia borsa.",
+          "ru": "Вон то — моя сумка.",
+          "pl": "Tamto to moja torba."
+        }
+      ],
+      "en": "that (over there, far from both)",
+      "es": "aquello (allá, lejos de ambos)",
+      "de": "das dort (dort drüben, weit von beiden)",
+      "it": "quello (laggiù, lontano da entrambi)",
+      "ru": "то, вон то (далеко от обоих)",
+      "pl": "tamto (tam, daleko od obu)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.yeogi",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "여기",
+      "fr": "ici",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "여기에 앉으세요.",
+          "fr": "Asseyez-vous ici.",
+          "en": "Please sit here.",
+          "es": "Siéntese aquí.",
+          "de": "Setzen Sie sich bitte hierher.",
+          "it": "Si sieda qui.",
+          "ru": "Садитесь здесь.",
+          "pl": "Proszę tu usiąść."
+        }
+      ],
+      "en": "here",
+      "es": "aquí",
+      "de": "hier",
+      "it": "qui",
+      "ru": "здесь",
+      "pl": "tutaj"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.geogi",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "거기",
+      "fr": "là (près de l'interlocuteur)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "거기에 뭐가 있어요?",
+          "fr": "Qu'y a-t-il là ?",
+          "en": "What is there?",
+          "es": "¿Qué hay ahí?",
+          "de": "Was ist dort?",
+          "it": "Che cosa c'è lì?",
+          "ru": "Что там?",
+          "pl": "Co tam jest?"
+        }
+      ],
+      "en": "there (close to the listener)",
+      "es": "ahí (cerca del interlocutor)",
+      "de": "dort (nahe beim Gesprächspartner)",
+      "it": "lì (vicino all'interlocutore)",
+      "ru": "там (рядом с собеседником)",
+      "pl": "tam (blisko rozmówcy)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.jeogi",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "저기",
+      "fr": "là-bas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "저기가 화장실이에요.",
+          "fr": "Les toilettes sont là-bas.",
+          "en": "The restroom is over there.",
+          "es": "El baño está allá.",
+          "de": "Die Toilette ist dort drüben.",
+          "it": "Il bagno è laggiù.",
+          "ru": "Туалет вон там.",
+          "pl": "Toaleta jest tam."
+        }
+      ],
+      "en": "over there",
+      "es": "allá",
+      "de": "dort drüben",
+      "it": "laggiù",
+      "ru": "вон там",
+      "pl": "tam (daleko)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.nugu",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "누구",
+      "fr": "qui",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "이 사람은 누구예요?",
+          "fr": "Qui est cette personne ?",
+          "en": "Who is this person?",
+          "es": "¿Quién es esta persona?",
+          "de": "Wer ist diese Person?",
+          "it": "Chi è quella persona?",
+          "ru": "Кто этот человек?",
+          "pl": "Kim jest ta osoba?"
+        }
+      ],
+      "en": "who",
+      "es": "quién",
+      "de": "wer",
+      "it": "chi",
+      "ru": "кто",
+      "pl": "kto"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.mwo",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "뭐",
+      "fr": "quoi, qu'est-ce que (familier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "지금 뭐 해요?",
+          "fr": "Que faites-vous maintenant ?",
+          "en": "What are you doing now?",
+          "es": "¿Qué hace ahora?",
+          "de": "Was machen Sie jetzt?",
+          "it": "Che cosa fa adesso?",
+          "ru": "Что вы сейчас делаете?",
+          "pl": "Co Pan/Pani teraz robi?"
+        }
+      ],
+      "en": "what (casual)",
+      "es": "qué (informal)",
+      "de": "was (vertraut)",
+      "it": "che cosa, che (informale)",
+      "ru": "что (неформально)",
+      "pl": "co (nieformalnie)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.mueot",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "무엇",
+      "fr": "quoi, quelle chose",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "이것은 무엇이에요?",
+          "fr": "Qu'est-ce que c'est ?",
+          "en": "What is this?",
+          "es": "¿Qué es esto?",
+          "de": "Was ist das?",
+          "it": "Che cos'è?",
+          "ru": "Что это?",
+          "pl": "Co to jest?"
+        }
+      ],
+      "en": "what, which thing",
+      "es": "qué, qué cosa",
+      "de": "was, welche Sache",
+      "it": "che cosa, quale cosa",
+      "ru": "что, какая вещь",
+      "pl": "co, jaka rzecz"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eodi",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "어디",
+      "fr": "où",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "화장실이 어디예요?",
+          "fr": "Où sont les toilettes ?",
+          "en": "Where is the restroom?",
+          "es": "¿Dónde está el baño?",
+          "de": "Wo ist die Toilette?",
+          "it": "Dov'è il bagno?",
+          "ru": "Где туалет?",
+          "pl": "Gdzie jest toaleta?"
+        }
+      ],
+      "en": "where",
+      "es": "dónde",
+      "de": "wo",
+      "it": "dove",
+      "ru": "где",
+      "pl": "gdzie"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eonje",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "언제",
+      "fr": "quand",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "언제 와요?",
+          "fr": "Quand venez-vous ?",
+          "en": "When are you coming?",
+          "es": "¿Cuándo viene?",
+          "de": "Wann kommen Sie?",
+          "it": "Quando viene?",
+          "ru": "Когда вы придёте?",
+          "pl": "Kiedy Pan/Pani przychodzi?"
+        }
+      ],
+      "en": "when",
+      "es": "cuándo",
+      "de": "wann",
+      "it": "quando",
+      "ru": "когда",
+      "pl": "kiedy"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.wae",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "왜",
+      "fr": "pourquoi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "왜 안 가요?",
+          "fr": "Pourquoi n'y allez-vous pas ?",
+          "en": "Why aren't you going?",
+          "es": "¿Por qué no va?",
+          "de": "Warum gehen Sie nicht hin?",
+          "it": "Perché non ci va?",
+          "ru": "Почему вы не идёте?",
+          "pl": "Dlaczego Pan/Pani nie idzie?"
+        }
+      ],
+      "en": "why",
+      "es": "por qué",
+      "de": "warum",
+      "it": "perché",
+      "ru": "почему",
+      "pl": "dlaczego"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eotteoke",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "어떻게",
+      "fr": "comment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "어떻게 가요?",
+          "fr": "Comment y va-t-on ?",
+          "en": "How do you get there?",
+          "es": "¿Cómo se va?",
+          "de": "Wie kommt man dorthin?",
+          "it": "Come ci si va?",
+          "ru": "Как туда добраться?",
+          "pl": "Jak się tam dojeżdża?"
+        }
+      ],
+      "en": "how",
+      "es": "cómo",
+      "de": "wie",
+      "it": "come",
+      "ru": "как",
+      "pl": "jak"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eolmana",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "얼마나",
+      "fr": "combien (de temps, de distance…)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "얼마나 걸려요?",
+          "fr": "Combien de temps cela prend-il ?",
+          "en": "How long does it take?",
+          "es": "¿Cuánto tarda?",
+          "de": "Wie lange dauert es?",
+          "it": "Quanto tempo ci vuole?",
+          "ru": "Сколько времени это занимает?",
+          "pl": "Ile to trwa?"
+        }
+      ],
+      "en": "how much (time, distance, etc.)",
+      "es": "cuánto (tiempo, distancia…)",
+      "de": "wie viel (Zeit, Entfernung …)",
+      "it": "quanto (tempo, distanza…)",
+      "ru": "сколько (времени, расстояния и т. д.)",
+      "pl": "jak długo, jak bardzo (czas, odległość…)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.neun",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "는",
+      "fr": "particule de thème (après voyelle)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "저는 학생이에요.",
+          "fr": "Moi, je suis étudiant.",
+          "en": "I'm a student.",
+          "es": "Yo soy estudiante.",
+          "de": "Ich bin Student.",
+          "it": "Io sono studente.",
+          "ru": "Я студент.",
+          "pl": "Ja jestem studentem."
+        }
+      ],
+      "en": "topic particle (after a vowel)",
+      "es": "partícula de tema (después de vocal)",
+      "de": "Themapartikel (nach Vokal)",
+      "it": "particella del tema (dopo vocale)",
+      "ru": "частица темы (после гласной)",
+      "pl": "partykuła tematu (po samogłosce)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eun",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "은",
+      "fr": "particule de thème (après consonne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "책은 비싸요.",
+          "fr": "Le livre est cher.",
+          "en": "The book is expensive.",
+          "es": "El libro es caro.",
+          "de": "Das Buch ist teuer.",
+          "it": "Il libro è caro.",
+          "ru": "Книга дорогая.",
+          "pl": "Książka jest droga."
+        }
+      ],
+      "en": "topic particle (after a consonant)",
+      "es": "partícula de tema (después de consonante)",
+      "de": "Themapartikel (nach Konsonant)",
+      "it": "particella del tema (dopo consonante)",
+      "ru": "частица темы (после согласной)",
+      "pl": "partykuła tematu (po spółgłosce)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.ga",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "가",
+      "fr": "particule de sujet (après voyelle)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "비가 와요.",
+          "fr": "Il pleut.",
+          "en": "It's raining.",
+          "es": "Llueve.",
+          "de": "Es regnet.",
+          "it": "Piove.",
+          "ru": "Идёт дождь.",
+          "pl": "Pada deszcz."
+        }
+      ],
+      "en": "subject particle (after a vowel)",
+      "es": "partícula de sujeto (después de vocal)",
+      "de": "Subjektpartikel (nach Vokal)",
+      "it": "particella del soggetto (dopo vocale)",
+      "ru": "частица подлежащего (после гласной)",
+      "pl": "partykuła podmiotu (po samogłosce)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.i",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "이",
+      "fr": "particule de sujet (après consonne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "책이 많아요.",
+          "fr": "Il y a beaucoup de livres.",
+          "en": "There are a lot of books.",
+          "es": "Hay muchos libros.",
+          "de": "Es gibt viele Bücher.",
+          "it": "Ci sono molti libri.",
+          "ru": "Книг много.",
+          "pl": "Jest dużo książek."
+        }
+      ],
+      "en": "subject particle (after a consonant)",
+      "es": "partícula de sujeto (después de consonante)",
+      "de": "Subjektpartikel (nach Konsonant)",
+      "it": "particella del soggetto (dopo consonante)",
+      "ru": "частица подлежащего (после согласной)",
+      "pl": "partykuła podmiotu (po spółgłosce)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.reul",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "를",
+      "fr": "particule d'objet direct (après voyelle)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "커피를 마셔요.",
+          "fr": "Je bois du café.",
+          "en": "I drink coffee.",
+          "es": "Tomo café.",
+          "de": "Ich trinke Kaffee.",
+          "it": "Bevo il caffè.",
+          "ru": "Я пью кофе.",
+          "pl": "Piję kawę."
+        }
+      ],
+      "en": "direct object particle (after a vowel)",
+      "es": "partícula de objeto directo (después de vocal)",
+      "de": "Objektpartikel (nach Vokal)",
+      "it": "particella dell'oggetto diretto (dopo vocale)",
+      "ru": "частица прямого дополнения (после гласной)",
+      "pl": "partykuła dopełnienia bliższego (po samogłosce)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eul",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "을",
+      "fr": "particule d'objet direct (après consonne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "밥을 먹어요.",
+          "fr": "Je mange du riz.",
+          "en": "I eat rice.",
+          "es": "Como arroz.",
+          "de": "Ich esse Reis.",
+          "it": "Mangio il riso.",
+          "ru": "Я ем рис.",
+          "pl": "Jem ryż."
+        }
+      ],
+      "en": "direct object particle (after a consonant)",
+      "es": "partícula de objeto directo (después de consonante)",
+      "de": "Objektpartikel (nach Konsonant)",
+      "it": "particella dell'oggetto diretto (dopo consonante)",
+      "ru": "частица прямого дополнения (после согласной)",
+      "pl": "partykuła dopełnienia bliższego (po spółgłosce)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.e",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "에",
+      "fr": "à, dans, en (lieu, temps, destination)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "학교에 가요.",
+          "fr": "Je vais à l'école.",
+          "en": "I go to school.",
+          "es": "Voy a la escuela.",
+          "de": "Ich gehe zur Schule.",
+          "it": "Vado a scuola.",
+          "ru": "Я иду в школу.",
+          "pl": "Idę do szkoły."
+        }
+      ],
+      "en": "to, at, in (place, time, destination)",
+      "es": "a, en (lugar, tiempo, destino)",
+      "de": "nach, in, an, um (Ort, Zeit, Ziel)",
+      "it": "a, in (luogo, tempo, destinazione)",
+      "ru": "в, на, к (место, время, направление)",
+      "pl": "do, w, na (miejsce, czas, cel podróży)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eseo",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "에서",
+      "fr": "à, dans (lieu d'une action), depuis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "집에서 공부해요.",
+          "fr": "J'étudie à la maison.",
+          "en": "I study at home.",
+          "es": "Estudio en casa.",
+          "de": "Ich lerne zu Hause.",
+          "it": "Studio a casa.",
+          "ru": "Я занимаюсь дома.",
+          "pl": "Uczę się w domu."
+        }
+      ],
+      "en": "at, in (place of an action), from",
+      "es": "en (lugar de una acción), desde",
+      "de": "in, an (Ort einer Handlung), von",
+      "it": "a, in (luogo di un'azione), da",
+      "ru": "в, на (место действия), из",
+      "pl": "w, na (miejsce czynności), z"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.do",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "도",
+      "fr": "aussi, également",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "저도 학생이에요.",
+          "fr": "Moi aussi, je suis étudiant.",
+          "en": "I'm a student too.",
+          "es": "Yo también soy estudiante.",
+          "de": "Ich bin auch Student.",
+          "it": "Anche io sono studente.",
+          "ru": "Я тоже студент.",
+          "pl": "Ja też jestem studentem."
+        }
+      ],
+      "en": "also, too",
+      "es": "también, igualmente",
+      "de": "auch, ebenfalls",
+      "it": "anche, pure",
+      "ru": "тоже, также",
+      "pl": "też, również"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.hago",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "하고",
+      "fr": "et, avec (courant à l'oral)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "빵하고 과일을 먹어요.",
+          "fr": "Je mange du pain et des fruits.",
+          "en": "I eat bread and fruit.",
+          "es": "Como pan y fruta.",
+          "de": "Ich esse Brot und Obst.",
+          "it": "Mangio pane e frutta.",
+          "ru": "Я ем хлеб и фрукты.",
+          "pl": "Jem chleb i owoce."
+        }
+      ],
+      "en": "and, with (common in speech)",
+      "es": "y, con (habitual en lo oral)",
+      "de": "und, mit (mündlich gebräuchlich)",
+      "it": "e, con (comune nel parlato)",
+      "ru": "и, с (употребительно в разговорной речи)",
+      "pl": "i, z (częste w mowie)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.ui",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "의",
+      "fr": "de (possession)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "이것은 친구의 책이에요.",
+          "fr": "C'est le livre de mon ami.",
+          "en": "This is my friend's book.",
+          "es": "Este es el libro de mi amigo.",
+          "de": "Das ist das Buch meines Freundes.",
+          "it": "È il libro del mio amico.",
+          "ru": "Это книга моего друга.",
+          "pl": "To jest książka mojego przyjaciela."
+        }
+      ],
+      "en": "of (possession)",
+      "es": "de (posesión)",
+      "de": "von (Besitz)",
+      "it": "di (possesso)",
+      "ru": "принадлежность (родительный падеж)",
+      "pl": "partykuła dzierżawcza (własność)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.ege",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "에게",
+      "fr": "à (quelqu'un)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "친구에게 선물을 줘요.",
+          "fr": "Je donne un cadeau à un ami.",
+          "en": "I give a gift to a friend.",
+          "es": "Le doy un regalo a un amigo.",
+          "de": "Ich gebe einem Freund ein Geschenk.",
+          "it": "Faccio un regalo a un amico.",
+          "ru": "Я дарю другу подарок.",
+          "pl": "Daję prezent przyjacielowi."
+        }
+      ],
+      "en": "to (someone)",
+      "es": "a (alguien)",
+      "de": "an, zu (jemandem)",
+      "it": "a (qualcuno)",
+      "ru": "кому (адресат)",
+      "pl": "komuś (do kogoś)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.buteo",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "부터",
+      "fr": "à partir de, depuis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "아침부터 비가 와요.",
+          "fr": "Il pleut depuis le matin.",
+          "en": "It has been raining since morning.",
+          "es": "Llueve desde la mañana.",
+          "de": "Es regnet seit dem Morgen.",
+          "it": "Piove dalla mattina.",
+          "ru": "Дождь идёт с самого утра.",
+          "pl": "Pada deszcz od rana."
+        }
+      ],
+      "en": "from, starting from",
+      "es": "a partir de, desde",
+      "de": "ab, seit, von … an",
+      "it": "a partire da, da",
+      "ru": "начиная с, с",
+      "pl": "od, począwszy od"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.kkaji",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "까지",
+      "fr": "jusqu'à",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "저녁까지 일해요.",
+          "fr": "Je travaille jusqu'au soir.",
+          "en": "I work until evening.",
+          "es": "Trabajo hasta la noche.",
+          "de": "Ich arbeite bis zum Abend.",
+          "it": "Lavoro fino a sera.",
+          "ru": "Я работаю до вечера.",
+          "pl": "Pracuję do wieczora."
+        }
+      ],
+      "en": "until, up to",
+      "es": "hasta",
+      "de": "bis",
+      "it": "fino a",
+      "ru": "до",
+      "pl": "do (granica)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.geurigo",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "그리고",
+      "fr": "et, puis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "저는 빵을 먹어요. 그리고 우유를 마셔요.",
+          "fr": "Je mange du pain. Et puis je bois du lait.",
+          "en": "I eat bread. And then I drink milk.",
+          "es": "Como pan. Y luego tomo leche.",
+          "de": "Ich esse Brot. Und dann trinke ich Milch.",
+          "it": "Mangio del pane. E poi bevo del latte.",
+          "ru": "Я ем хлеб. А потом пью молоко.",
+          "pl": "Jem chleb. A potem piję mleko."
+        }
+      ],
+      "en": "and, then",
+      "es": "y, luego",
+      "de": "und, dann",
+      "it": "e, poi",
+      "ru": "и, а потом",
+      "pl": "i, potem"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.geureonde",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "그런데",
+      "fr": "mais, au fait",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "그런데 어디에 가요?",
+          "fr": "Au fait, où allez-vous ?",
+          "en": "By the way, where are you going?",
+          "es": "Por cierto, ¿adónde va?",
+          "de": "Übrigens, wohin gehen Sie?",
+          "it": "A proposito, dove va?",
+          "ru": "Кстати, куда вы идёте?",
+          "pl": "A tak przy okazji, dokąd Pan/Pani idzie?"
+        }
+      ],
+      "en": "but, by the way",
+      "es": "pero, por cierto",
+      "de": "aber, übrigens",
+      "it": "ma, a proposito",
+      "ru": "но, кстати",
+      "pl": "ale, a tak przy okazji"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.hajiman",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "하지만",
+      "fr": "mais, cependant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "비싸요. 하지만 맛있어요.",
+          "fr": "C'est cher, mais c'est délicieux.",
+          "en": "It's expensive. But it's delicious.",
+          "es": "Es caro, pero es delicioso.",
+          "de": "Es ist teuer, aber lecker.",
+          "it": "È caro, ma è delizioso.",
+          "ru": "Дорого, но вкусно.",
+          "pl": "Jest drogo. Ale jest pyszne."
+        }
+      ],
+      "en": "but, however",
+      "es": "pero, sin embargo",
+      "de": "aber, jedoch",
+      "it": "ma, tuttavia",
+      "ru": "но, однако",
+      "pl": "ale, jednak"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.an",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "안",
+      "fr": "ne… pas (négation devant un verbe)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "저는 고기를 안 먹어요.",
+          "fr": "Je ne mange pas de viande.",
+          "en": "I don't eat meat.",
+          "es": "No como carne.",
+          "de": "Ich esse kein Fleisch.",
+          "it": "Non mangio carne.",
+          "ru": "Я не ем мясо.",
+          "pl": "Nie jem mięsa."
+        }
+      ],
+      "en": "not (negation before a verb)",
+      "es": "no (negación delante de un verbo)",
+      "de": "nicht (Verneinung vor einem Verb)",
+      "it": "non (negazione davanti a un verbo)",
+      "ru": "не (отрицание перед глаголом)",
+      "pl": "nie (przeczenie przed czasownikiem)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.mot",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "못",
+      "fr": "ne pas pouvoir (devant un verbe)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "저는 수영을 못 해요.",
+          "fr": "Je ne sais pas nager.",
+          "en": "I can't swim.",
+          "es": "No sé nadar.",
+          "de": "Ich kann nicht schwimmen.",
+          "it": "Non so nuotare.",
+          "ru": "Я не умею плавать.",
+          "pl": "Nie umiem pływać."
+        }
+      ],
+      "en": "cannot (before a verb)",
+      "es": "no poder (delante de un verbo)",
+      "de": "nicht können (vor einem Verb)",
+      "it": "non potere (davanti a un verbo)",
+      "ru": "не мочь (перед глаголом)",
+      "pl": "nie móc (przed czasownikiem)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.aju",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "아주",
+      "fr": "très, tout à fait",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "날씨가 아주 좋아요.",
+          "fr": "Il fait très beau.",
+          "en": "The weather is very nice.",
+          "es": "Hace muy buen tiempo.",
+          "de": "Das Wetter ist sehr schön.",
+          "it": "Il tempo è molto bello.",
+          "ru": "Погода очень хорошая.",
+          "pl": "Pogoda jest bardzo ładna."
+        }
+      ],
+      "en": "very, quite",
+      "es": "muy, del todo",
+      "de": "sehr, ganz",
+      "it": "molto, del tutto",
+      "ru": "очень, совершенно",
+      "pl": "bardzo, całkiem"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.neomu",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "너무",
+      "fr": "trop, très",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "이 옷은 너무 비싸요.",
+          "fr": "Ce vêtement est trop cher.",
+          "en": "This piece of clothing is too expensive.",
+          "es": "Esta ropa es demasiado cara.",
+          "de": "Dieses Kleidungsstück ist zu teuer.",
+          "it": "Questo vestito è troppo caro.",
+          "ru": "Эта одежда слишком дорогая.",
+          "pl": "To ubranie jest za drogie."
+        }
+      ],
+      "en": "too, very",
+      "es": "demasiado, muy",
+      "de": "zu, sehr",
+      "it": "troppo, molto",
+      "ru": "слишком, очень",
+      "pl": "za bardzo, bardzo"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.anida",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "아니다",
+      "fr": "ne pas être (négation de 이다)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "저는 학생이 아니에요.",
+          "fr": "Je ne suis pas étudiant.",
+          "en": "I'm not a student.",
+          "es": "No soy estudiante.",
+          "de": "Ich bin kein Student.",
+          "it": "Non sono studente.",
+          "ru": "Я не студент.",
+          "pl": "Nie jestem studentem."
+        }
+      ],
+      "forms": {
+        "exemple": "아니에요"
+      },
+      "en": "to not be (negation of 이다)",
+      "es": "no ser (negación de 이다)",
+      "de": "nicht sein (Verneinung von 이다)",
+      "it": "non essere (negazione di 이다)",
+      "ru": "не быть (отрицание 이다)",
+      "pl": "nie być (przeczenie od 이다)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.ida",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "이다",
+      "fr": "être (copule)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "이것은 책이에요.",
+          "fr": "Ceci est un livre.",
+          "en": "This is a book.",
+          "es": "Esto es un libro.",
+          "de": "Das ist ein Buch.",
+          "it": "Questo è un libro.",
+          "ru": "Это книга.",
+          "pl": "To jest książka."
+        }
+      ],
+      "forms": {
+        "exemple": "이에요"
+      },
+      "en": "to be (copula)",
+      "es": "ser (cópula)",
+      "de": "sein (Kopula)",
+      "it": "essere (copula)",
+      "ru": "быть (связка)",
+      "pl": "być (łącznik)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.itda",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "있다",
+      "fr": "il y a, avoir, exister",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "집에 고양이가 있어요.",
+          "fr": "Il y a un chat à la maison.",
+          "en": "There is a cat in the house.",
+          "es": "Hay un gato en la casa.",
+          "de": "Zu Hause gibt es eine Katze.",
+          "it": "In casa c'è un gatto.",
+          "ru": "Дома есть кошка.",
+          "pl": "W domu jest kot."
+        }
+      ],
+      "en": "to be (there), to have, to exist",
+      "es": "haber, tener, existir",
+      "de": "es gibt, haben, existieren",
+      "it": "esserci, avere, esistere",
+      "ru": "есть, иметься, существовать",
+      "pl": "być, mieć, istnieć"
+    }
+  ]
+}

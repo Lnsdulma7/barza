@@ -128,6 +128,16 @@ function chinoisRuby(n: number): string {
   const d = dizaine(n)
   return (d > 1 ? ZH_UNITES[d] : '') + (d ? '十[shí]' : '') + ZH_UNITES[unite(n)]
 }
+const KO_UNITES = ['', '일', '이', '삼', '사', '오', '육', '칠', '팔', '구']
+/** Nombres sino-coréens, ceux des prix : « 삼십칠 » (10 = 십, 20 = 이십 ; 1 ne se dit pas devant 십). */
+function coreen(n: number): string {
+  if (n === 0) return '영'
+  if (n === 100) return '백'
+  const d = dizaine(n)
+  return (d > 1 ? KO_UNITES[d] : '') + (d ? '십' : '') + KO_UNITES[unite(n)]
+}
+/** 는 ou 은 selon que le mot finit par une voyelle ou une consonne (batchim). */
+const finitParConsonne = (s: string) => { const c = s.charCodeAt(s.length - 1) - 0xac00; return c >= 0 && c <= 11171 && c % 28 !== 0 }
 const annote = (texte: string) => rubyFor(texte) ?? texte
 const russe = slave(RU_PETITS, RU_DIZAINES, 'сто')
 const polonais = slave(PL_PETITS, PL_DIZAINES, 'sto')
@@ -239,6 +249,16 @@ const LANGUES: Partial<Record<LangCode, LangueDuMarche>> = {
     feminin: {},
     // « 十三 » et « 三十 » : les mêmes sons dans l'autre ordre ; 四 (sì) et 十 (shí) se confondent aussi.
     pieges: [[4, 10], ...FIN_DU_MOT],
+  },
+  // Le won s'écrit après le nombre, avec une espace : « 삼십칠 원 ». Les nombres sont sino-coréens.
+  ko: {
+    nombre: coreen,
+    monnaie: () => '원',
+    prix: (n) => `${coreen(n)} 원`,
+    clients: ['아주머니', '아저씨', '할머니', '할아버지', '여자아이', '남자아이', '이웃 사람', '기사님'],
+    replique: (prix, client, billet) => `${prix}입니다. ${client}${finitParConsonne(client) ? '은' : '는'} ${billet} 원을 내요.`,
+    feminin: {},
+    pieges: [[12, 20], ...FIN_DU_MOT],
   },
   el: langue({
     nombre: grec,

@@ -103,6 +103,7 @@ export const xpFin = {
   achari: 'Bonus achari ya embe',
   yuzukosho: 'Bonus yuzu koshō',
   lajiaoyou: 'Bonus huile de piment',
+  gochujang: 'Bonus gochujang',
   tyrokafteri: 'Bonus tyrokafteri',
   huile: 'Bonus huile pimentée',
   pimenton: 'Bonus pimentón',

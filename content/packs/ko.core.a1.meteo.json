@@ -1,0 +1,1414 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a1.meteo",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Météo et nature",
+      "en": "Weather and nature",
+      "es": "Clima y naturaleza",
+      "de": "Wetter und Natur",
+      "it": "Meteo e natura",
+      "ru": "Погода и природа",
+      "pl": "Pogoda i przyroda"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:meteo"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 43 entrées A1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.nalssi",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "날씨",
+      "fr": "temps (météo)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오늘 날씨가 좋아요.",
+          "fr": "Il fait beau aujourd'hui.",
+          "en": "The weather is nice today.",
+          "es": "Hoy hace buen tiempo.",
+          "de": "Heute ist das Wetter schön.",
+          "it": "Oggi il tempo è bello.",
+          "ru": "Сегодня хорошая погода.",
+          "pl": "Dzisiaj jest ładna pogoda."
+        }
+      ],
+      "en": "weather",
+      "es": "el tiempo (clima)",
+      "de": "das Wetter",
+      "it": "il tempo (meteo)",
+      "ru": "погода",
+      "pl": "pogoda"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.bi",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "비",
+      "fr": "pluie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "어제는 비가 많이 왔어요.",
+          "fr": "Hier, il a beaucoup plu.",
+          "en": "It rained a lot yesterday.",
+          "es": "Ayer llovió mucho.",
+          "de": "Gestern hat es viel geregnet.",
+          "it": "Ieri è piovuto molto.",
+          "ru": "Вчера шёл сильный дождь.",
+          "pl": "Wczoraj mocno padało."
+        }
+      ],
+      "en": "rain",
+      "es": "la lluvia",
+      "de": "der Regen",
+      "it": "la pioggia",
+      "ru": "дождь",
+      "pl": "deszcz"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.baram",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "바람",
+      "fr": "vent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오늘은 바람이 세게 불어요.",
+          "fr": "Aujourd'hui, le vent souffle fort.",
+          "en": "The wind is blowing hard today.",
+          "es": "Hoy sopla fuerte el viento.",
+          "de": "Heute weht ein starker Wind.",
+          "it": "Oggi soffia un forte vento.",
+          "ru": "Сегодня дует сильный ветер.",
+          "pl": "Dzisiaj mocno wieje wiatr."
+        }
+      ],
+      "en": "wind",
+      "es": "el viento",
+      "de": "der Wind",
+      "it": "il vento",
+      "ru": "ветер",
+      "pl": "wiatr"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.gureum",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "구름",
+      "fr": "nuage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "하늘에 구름이 많아요.",
+          "fr": "Il y a beaucoup de nuages dans le ciel.",
+          "en": "There are a lot of clouds in the sky.",
+          "es": "Hay muchas nubes en el cielo.",
+          "de": "Am Himmel sind viele Wolken.",
+          "it": "Ci sono molte nuvole nel cielo.",
+          "ru": "На небе много облаков.",
+          "pl": "Na niebie jest dużo chmur."
+        }
+      ],
+      "en": "cloud",
+      "es": "la nube",
+      "de": "die Wolke",
+      "it": "la nuvola",
+      "ru": "облако",
+      "pl": "chmura"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.haneul",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "하늘",
+      "fr": "ciel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "하늘이 정말 파래요.",
+          "fr": "Le ciel est vraiment bleu.",
+          "en": "The sky is really blue.",
+          "es": "El cielo es realmente azul.",
+          "de": "Der Himmel ist wirklich blau.",
+          "it": "Il cielo è proprio azzurro.",
+          "ru": "Небо очень синее.",
+          "pl": "Niebo jest naprawdę niebieskie."
+        }
+      ],
+      "en": "sky",
+      "es": "el cielo",
+      "de": "der Himmel",
+      "it": "il cielo",
+      "ru": "небо",
+      "pl": "niebo"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.hae",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "해",
+      "fr": "soleil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "해가 떠요.",
+          "fr": "Le soleil se lève.",
+          "en": "The sun is rising.",
+          "es": "El sol sale.",
+          "de": "Die Sonne geht auf.",
+          "it": "Il sole sorge.",
+          "ru": "Солнце встаёт.",
+          "pl": "Słońce wschodzi."
+        }
+      ],
+      "en": "sun",
+      "es": "el sol",
+      "de": "die Sonne",
+      "it": "il sole",
+      "ru": "солнце",
+      "pl": "słońce"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.byeol",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "별",
+      "fr": "étoile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "밤하늘에 별이 많아요.",
+          "fr": "Il y a beaucoup d'étoiles dans le ciel nocturne.",
+          "en": "There are a lot of stars in the night sky.",
+          "es": "Hay muchas estrellas en el cielo nocturno.",
+          "de": "Am Nachthimmel sind viele Sterne.",
+          "it": "Nel cielo notturno ci sono molte stelle.",
+          "ru": "На ночном небе много звёзд.",
+          "pl": "Na nocnym niebie jest dużo gwiazd."
+        }
+      ],
+      "en": "star",
+      "es": "la estrella",
+      "de": "der Stern",
+      "it": "la stella",
+      "ru": "звезда",
+      "pl": "gwiazda"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.gyejeol",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "계절",
+      "fr": "saison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "한국에는 사계절이 있어요.",
+          "fr": "En Corée, il y a quatre saisons.",
+          "en": "Korea has four seasons.",
+          "es": "En Corea hay cuatro estaciones.",
+          "de": "In Korea gibt es vier Jahreszeiten.",
+          "it": "In Corea ci sono quattro stagioni.",
+          "ru": "В Корее четыре времени года.",
+          "pl": "W Korei są cztery pory roku."
+        }
+      ],
+      "en": "season",
+      "es": "la estación (del año)",
+      "de": "die Jahreszeit",
+      "it": "la stagione",
+      "ru": "время года",
+      "pl": "pora roku"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.ondo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "온도",
+      "fr": "température",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오늘은 온도가 높아요.",
+          "fr": "Aujourd'hui, la température est élevée.",
+          "en": "The temperature is high today.",
+          "es": "Hoy la temperatura es alta.",
+          "de": "Heute ist die Temperatur hoch.",
+          "it": "Oggi la temperatura è alta.",
+          "ru": "Сегодня высокая температура.",
+          "pl": "Dzisiaj temperatura jest wysoka."
+        }
+      ],
+      "en": "temperature",
+      "es": "la temperatura",
+      "de": "die Temperatur",
+      "it": "la temperatura",
+      "ru": "температура",
+      "pl": "temperatura"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.malda",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "맑다",
+      "fr": "clair, dégagé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "오늘은 하늘이 맑아요.",
+          "fr": "Aujourd'hui, le ciel est dégagé.",
+          "en": "Today the sky is clear.",
+          "es": "Hoy el cielo está despejado.",
+          "de": "Heute ist der Himmel klar.",
+          "it": "Oggi il cielo è sereno.",
+          "ru": "Сегодня небо ясное.",
+          "pl": "Dzisiaj niebo jest bezchmurne."
+        }
+      ],
+      "en": "clear, fair",
+      "es": "despejado",
+      "de": "klar, wolkenlos",
+      "it": "sereno, limpido",
+      "ru": "ясный, безоблачный",
+      "pl": "bezchmurny, pogodny"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.heurida",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "흐리다",
+      "fr": "nuageux, couvert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "오늘은 하늘이 흐려요.",
+          "fr": "Aujourd'hui, le ciel est couvert.",
+          "en": "Today the sky is overcast.",
+          "es": "Hoy el cielo está nublado.",
+          "de": "Heute ist der Himmel bedeckt.",
+          "it": "Oggi il cielo è coperto.",
+          "ru": "Сегодня небо пасмурное.",
+          "pl": "Dzisiaj niebo jest zachmurzone."
+        }
+      ],
+      "forms": {
+        "exemple": "흐려요"
+      },
+      "en": "cloudy, overcast",
+      "es": "nublado, cubierto",
+      "de": "bewölkt, bedeckt",
+      "it": "nuvoloso, coperto",
+      "ru": "пасмурный, облачный",
+      "pl": "pochmurny, zachmurzony"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.seupada",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "습하다",
+      "fr": "humide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "여름에는 너무 습해요.",
+          "fr": "En été, il fait trop humide.",
+          "en": "In summer, it's too humid.",
+          "es": "En verano hace demasiada humedad.",
+          "de": "Im Sommer ist es zu feucht.",
+          "it": "In estate fa troppo umido.",
+          "ru": "Летом слишком влажно.",
+          "pl": "Latem jest zbyt wilgotno."
+        }
+      ],
+      "en": "humid",
+      "es": "húmedo",
+      "de": "feucht",
+      "it": "umido",
+      "ru": "влажный",
+      "pl": "wilgotny"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.san",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "산",
+      "fr": "montagne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "주말에 산에 가요.",
+          "fr": "Le week-end, je vais à la montagne.",
+          "en": "I go to the mountains on weekends.",
+          "es": "Los fines de semana voy a la montaña.",
+          "de": "Am Wochenende fahre ich in die Berge.",
+          "it": "Nel fine settimana vado in montagna.",
+          "ru": "На выходных я езжу в горы.",
+          "pl": "W weekend jeżdżę w góry."
+        }
+      ],
+      "en": "mountain",
+      "es": "la montaña",
+      "de": "der Berg",
+      "it": "la montagna",
+      "ru": "гора",
+      "pl": "góra"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.bada",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "바다",
+      "fr": "mer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "여름에 바다에 가요.",
+          "fr": "L'été, je vais à la mer.",
+          "en": "In summer, I go to the sea.",
+          "es": "En verano voy al mar.",
+          "de": "Im Sommer fahre ich ans Meer.",
+          "it": "D'estate vado al mare.",
+          "ru": "Летом я езжу на море.",
+          "pl": "Latem jeżdżę nad morze."
+        }
+      ],
+      "en": "sea, ocean",
+      "es": "el mar",
+      "de": "das Meer",
+      "it": "il mare",
+      "ru": "море",
+      "pl": "morze"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.gang",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "강",
+      "fr": "fleuve, rivière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "서울에는 큰 강이 있어요.",
+          "fr": "À Séoul, il y a un grand fleuve.",
+          "en": "There is a big river in Seoul.",
+          "es": "En Seúl hay un río grande.",
+          "de": "In Seoul gibt es einen großen Fluss.",
+          "it": "A Seul c'è un grande fiume.",
+          "ru": "В Сеуле есть большая река.",
+          "pl": "W Seulu jest duża rzeka."
+        }
+      ],
+      "en": "river",
+      "es": "el río",
+      "de": "der Fluss",
+      "it": "il fiume",
+      "ru": "река",
+      "pl": "rzeka"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.seom",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "섬",
+      "fr": "île",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "제주도는 아주 큰 섬이에요.",
+          "fr": "Jeju est une très grande île.",
+          "en": "Jeju is a very big island.",
+          "es": "Jeju es una isla muy grande.",
+          "de": "Jeju ist eine sehr große Insel.",
+          "it": "Jeju è un'isola molto grande.",
+          "ru": "Чеджу — очень большой остров.",
+          "pl": "Jeju to bardzo duża wyspa."
+        }
+      ],
+      "en": "island",
+      "es": "la isla",
+      "de": "die Insel",
+      "it": "l'isola",
+      "ru": "остров",
+      "pl": "wyspa"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.namu",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "나무",
+      "fr": "arbre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "공원에 나무가 많아요.",
+          "fr": "Il y a beaucoup d'arbres dans le parc.",
+          "en": "There are a lot of trees in the park.",
+          "es": "Hay muchos árboles en el parque.",
+          "de": "Im Park gibt es viele Bäume.",
+          "it": "Nel parco ci sono molti alberi.",
+          "ru": "В парке много деревьев.",
+          "pl": "W parku jest dużo drzew."
+        }
+      ],
+      "en": "tree",
+      "es": "el árbol",
+      "de": "der Baum",
+      "it": "l'albero",
+      "ru": "дерево",
+      "pl": "drzewo"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.kkot",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "꽃",
+      "fr": "fleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "꽃이 정말 예뻐요.",
+          "fr": "Les fleurs sont vraiment belles.",
+          "en": "The flowers are really beautiful.",
+          "es": "Las flores son realmente hermosas.",
+          "de": "Die Blumen sind wirklich schön.",
+          "it": "I fiori sono davvero belli.",
+          "ru": "Цветы очень красивые.",
+          "pl": "Kwiaty są naprawdę piękne."
+        }
+      ],
+      "en": "flower",
+      "es": "la flor",
+      "de": "die Blume",
+      "it": "il fiore",
+      "ru": "цветок",
+      "pl": "kwiat"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.gonggi",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "공기",
+      "fr": "air",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이 동네는 공기가 좋아요.",
+          "fr": "L'air est bon dans ce quartier.",
+          "en": "The air is good in this neighborhood.",
+          "es": "El aire de este barrio es bueno.",
+          "de": "Die Luft in dieser Gegend ist gut.",
+          "it": "In questo quartiere l'aria è buona.",
+          "ru": "В этом районе хороший воздух.",
+          "pl": "W tej okolicy jest dobre powietrze."
+        }
+      ],
+      "en": "air",
+      "es": "el aire",
+      "de": "die Luft",
+      "it": "l'aria",
+      "ru": "воздух",
+      "pl": "powietrze"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.meteo.oneul-nalssiga-eottaeyo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "오늘 날씨가 어때요?",
+      "fr": "Quel temps fait-il aujourd'hui ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "오늘 날씨가 어때요?",
+          "fr": "Quel temps fait-il aujourd'hui ?",
+          "en": "How's the weather today?",
+          "es": "¿Cómo está el clima hoy?",
+          "de": "Wie ist das Wetter heute?",
+          "it": "Che tempo fa oggi?",
+          "ru": "Какая сегодня погода?",
+          "pl": "Jaka jest dzisiaj pogoda?"
+        }
+      ],
+      "en": "How's the weather today?",
+      "es": "¿Cómo está el clima hoy?",
+      "de": "Wie ist das Wetter heute?",
+      "it": "Che tempo fa oggi?",
+      "ru": "Какая сегодня погода?",
+      "pl": "Jaka jest dzisiaj pogoda?"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.meteo.biga-wayo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "비가 와요",
+      "fr": "Il pleut",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "지금 밖에 비가 와요.",
+          "fr": "Il pleut dehors en ce moment.",
+          "en": "It's raining outside right now.",
+          "es": "Ahora está lloviendo afuera.",
+          "de": "Draußen regnet es gerade.",
+          "it": "In questo momento fuori piove.",
+          "ru": "Сейчас на улице идёт дождь.",
+          "pl": "Teraz na dworze pada deszcz."
+        }
+      ],
+      "en": "It's raining",
+      "es": "Está lloviendo",
+      "de": "Es regnet",
+      "it": "Piove",
+      "ru": "Идёт дождь",
+      "pl": "Pada deszcz"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.meteo.biga-geuchyeosseoyo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "비가 그쳤어요",
+      "fr": "La pluie s'est arrêtée",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "비가 그쳤어요. 이제 나가요.",
+          "fr": "La pluie s'est arrêtée. Sortons maintenant.",
+          "en": "The rain has stopped. Let's go out now.",
+          "es": "Dejó de llover. Salgamos ahora.",
+          "de": "Der Regen hat aufgehört. Lassen Sie uns jetzt hinausgehen.",
+          "it": "La pioggia è cessata. Usciamo adesso.",
+          "ru": "Дождь закончился. Теперь пойдёмте на улицу.",
+          "pl": "Deszcz przestał padać. Wyjdźmy teraz."
+        }
+      ],
+      "en": "The rain has stopped",
+      "es": "Dejó de llover",
+      "de": "Der Regen hat aufgehört",
+      "it": "La pioggia è cessata",
+      "ru": "Дождь закончился",
+      "pl": "Deszcz przestał padać"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.sonagi",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "소나기",
+      "fr": "averse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "갑자기 소나기가 왔어요.",
+          "fr": "Il y a eu soudain une averse.",
+          "en": "There was a sudden shower.",
+          "es": "De repente cayó un aguacero.",
+          "de": "Plötzlich gab es einen Regenschauer.",
+          "it": "All'improvviso c'è stato un acquazzone.",
+          "ru": "Внезапно пошёл ливень.",
+          "pl": "Nagle spadł przelotny deszcz."
+        }
+      ],
+      "en": "shower, sudden rain",
+      "es": "el chubasco, el aguacero",
+      "de": "der Schauer, der Platzregen",
+      "it": "l'acquazzone",
+      "ru": "ливень",
+      "pl": "przelotny deszcz, ulewa"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.beongae",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "번개",
+      "fr": "éclair",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "밤에 번개가 쳐요.",
+          "fr": "Il y a des éclairs la nuit.",
+          "en": "There is lightning at night.",
+          "es": "Hay relámpagos de noche.",
+          "de": "Nachts gibt es Blitze.",
+          "it": "Di notte ci sono dei lampi.",
+          "ru": "Ночью сверкают молнии.",
+          "pl": "W nocy błyska się."
+        }
+      ],
+      "en": "lightning",
+      "es": "el relámpago",
+      "de": "der Blitz",
+      "it": "il lampo",
+      "ru": "молния",
+      "pl": "błyskawica"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.cheondung",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "천둥",
+      "fr": "tonnerre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "천둥 소리가 커요.",
+          "fr": "Le bruit du tonnerre est fort.",
+          "en": "The sound of thunder is loud.",
+          "es": "El ruido del trueno es fuerte.",
+          "de": "Der Donner ist laut.",
+          "it": "Il rumore del tuono è forte.",
+          "ru": "Раскаты грома громкие.",
+          "pl": "Grzmot jest głośny."
+        }
+      ],
+      "en": "thunder",
+      "es": "el trueno",
+      "de": "der Donner",
+      "it": "il tuono",
+      "ru": "гром",
+      "pl": "grzmot"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.deowi",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "더위",
+      "fr": "chaleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "올여름 더위가 대단해요.",
+          "fr": "La chaleur de cet été est incroyable.",
+          "en": "The heat this summer is incredible.",
+          "es": "El calor de este verano es increíble.",
+          "de": "Die Hitze dieses Sommers ist unglaublich.",
+          "it": "Il caldo di quest'estate è incredibile.",
+          "ru": "Жара этим летом невероятная.",
+          "pl": "Upał tego lata jest niesamowity."
+        }
+      ],
+      "en": "heat",
+      "es": "el calor",
+      "de": "die Hitze",
+      "it": "il caldo",
+      "ru": "жара",
+      "pl": "upał"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.chuwi",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "추위",
+      "fr": "froid (le froid)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "저는 추위를 많이 타요.",
+          "fr": "Je suis très sensible au froid.",
+          "en": "I'm very sensitive to the cold.",
+          "es": "Soy muy sensible al frío.",
+          "de": "Ich bin sehr kälteempfindlich.",
+          "it": "Soffro molto il freddo.",
+          "ru": "Я очень чувствителен к холоду.",
+          "pl": "Jestem bardzo wrażliwy na zimno."
+        }
+      ],
+      "en": "cold (the cold)",
+      "es": "el frío",
+      "de": "die Kälte",
+      "it": "il freddo (il freddo)",
+      "ru": "холод",
+      "pl": "zimno (chłód)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.ilgiyebo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "일기예보",
+      "fr": "prévisions météo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "일기예보를 봤어요?",
+          "fr": "Avez-vous vu la météo ?",
+          "en": "Did you see the weather forecast?",
+          "es": "¿Viste el pronóstico del tiempo?",
+          "de": "Haben Sie die Wettervorhersage gesehen?",
+          "it": "Ha visto le previsioni del tempo?",
+          "ru": "Вы смотрели прогноз погоды?",
+          "pl": "Widział Pan/Pani prognozę pogody?"
+        }
+      ],
+      "en": "weather forecast",
+      "es": "el pronóstico del tiempo",
+      "de": "die Wettervorhersage",
+      "it": "le previsioni del tempo",
+      "ru": "прогноз погоды",
+      "pl": "prognoza pogody"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.sup",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "숲",
+      "fr": "forêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "숲에서 산책해요.",
+          "fr": "Je me promène dans la forêt.",
+          "en": "I take a walk in the forest.",
+          "es": "Paseo por el bosque.",
+          "de": "Ich gehe im Wald spazieren.",
+          "it": "Passeggio nella foresta.",
+          "ru": "Я гуляю по лесу.",
+          "pl": "Spaceruję po lesie."
+        }
+      ],
+      "en": "forest",
+      "es": "el bosque",
+      "de": "der Wald",
+      "it": "la foresta",
+      "ru": "лес",
+      "pl": "las"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.ttang",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "땅",
+      "fr": "terre, sol",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "비가 와서 땅이 젖었어요.",
+          "fr": "Comme il a plu, le sol est mouillé.",
+          "en": "Since it rained, the ground is wet.",
+          "es": "Como llovió, el suelo está mojado.",
+          "de": "Weil es geregnet hat, ist der Boden nass.",
+          "it": "Dato che ha piovuto, il terreno è bagnato.",
+          "ru": "Из-за дождя земля мокрая.",
+          "pl": "Ponieważ padało, ziemia jest mokra."
+        }
+      ],
+      "en": "ground, soil",
+      "es": "la tierra, el suelo",
+      "de": "die Erde, der Boden",
+      "it": "la terra, il suolo",
+      "ru": "земля, почва",
+      "pl": "ziemia, grunt"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.pul",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "풀",
+      "fr": "herbe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "풀 위에 앉아요.",
+          "fr": "Je m'assois sur l'herbe.",
+          "en": "I sit on the grass.",
+          "es": "Me siento sobre el pasto.",
+          "de": "Ich setze mich ins Gras.",
+          "it": "Mi siedo sull'erba.",
+          "ru": "Я сажусь на траву.",
+          "pl": "Siadam na trawie."
+        }
+      ],
+      "en": "grass",
+      "es": "el pasto, la hierba",
+      "de": "das Gras",
+      "it": "l'erba",
+      "ru": "трава",
+      "pl": "trawa"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.dol",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "돌",
+      "fr": "pierre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "길에 돌이 많아요.",
+          "fr": "Il y a beaucoup de pierres sur le chemin.",
+          "en": "There are a lot of stones on the road.",
+          "es": "Hay muchas piedras en el camino.",
+          "de": "Auf dem Weg liegen viele Steine.",
+          "it": "Sulla strada ci sono molte pietre.",
+          "ru": "На дороге много камней.",
+          "pl": "Na drodze jest dużo kamieni."
+        }
+      ],
+      "en": "stone, rock",
+      "es": "la piedra",
+      "de": "der Stein",
+      "it": "la pietra",
+      "ru": "камень",
+      "pl": "kamień"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.haebyeon",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "해변",
+      "fr": "plage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "해변에서 수영해요.",
+          "fr": "Je nage à la plage.",
+          "en": "I swim at the beach.",
+          "es": "Nado en la playa.",
+          "de": "Ich schwimme am Strand.",
+          "it": "Nuoto in spiaggia.",
+          "ru": "Я плаваю на пляже.",
+          "pl": "Pływam na plaży."
+        }
+      ],
+      "en": "beach",
+      "es": "la playa",
+      "de": "der Strand",
+      "it": "la spiaggia",
+      "ru": "пляж",
+      "pl": "plaża"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.ssalssalhada",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "쌀쌀하다",
+      "fr": "frisquet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "가을 아침은 쌀쌀해요.",
+          "fr": "Les matins d'automne sont frisquets.",
+          "en": "Fall mornings are chilly.",
+          "es": "Las mañanas de otoño son fresquitas.",
+          "de": "Die Herbstmorgen sind frisch.",
+          "it": "Le mattine d'autunno sono frizzanti.",
+          "ru": "Осенние утра прохладные.",
+          "pl": "Jesienne poranki są rześkie."
+        }
+      ],
+      "en": "chilly",
+      "es": "fresquito",
+      "de": "frisch (kühl)",
+      "it": "fresco (pungente)",
+      "ru": "прохладный, зябкий",
+      "pl": "chłodny, rześki"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.seonseonhada",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "선선하다",
+      "fr": "frais (agréablement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "저녁에는 선선해요.",
+          "fr": "Le soir, il fait frais.",
+          "en": "It's cool in the evening.",
+          "es": "Por la noche hace fresco.",
+          "de": "Abends ist es kühl.",
+          "it": "La sera fa fresco.",
+          "ru": "Вечером приятная прохлада.",
+          "pl": "Wieczorem jest przyjemnie chłodno."
+        }
+      ],
+      "en": "pleasantly cool",
+      "es": "fresco (agradablemente)",
+      "de": "kühl (angenehm)",
+      "it": "fresco (piacevolmente)",
+      "ru": "приятно прохладный",
+      "pl": "przyjemnie chłodny"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.mudeopda",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "무덥다",
+      "fr": "lourd, étouffant (chaleur humide)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "여름 날씨는 무더워요.",
+          "fr": "Le temps d'été est étouffant.",
+          "en": "The summer weather is muggy.",
+          "es": "El clima de verano es bochornoso.",
+          "de": "Das Sommerwetter ist schwül.",
+          "it": "Il tempo estivo è afoso.",
+          "ru": "Летом стоит душная погода.",
+          "pl": "Letnia pogoda jest parna."
+        }
+      ],
+      "forms": {
+        "exemple": "무더워요"
+      },
+      "en": "sultry, muggy (humid heat)",
+      "es": "bochornoso, sofocante (calor húmedo)",
+      "de": "schwül, drückend (feuchte Hitze)",
+      "it": "afoso (caldo umido)",
+      "ru": "душный, знойный (влажная жара)",
+      "pl": "parny, duszny (wilgotny upał)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.bulda",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "불다",
+      "fr": "souffler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "바람이 세게 불어요.",
+          "fr": "Le vent souffle fort.",
+          "en": "The wind is blowing hard.",
+          "es": "El viento sopla fuerte.",
+          "de": "Der Wind weht stark.",
+          "it": "Il vento soffia forte.",
+          "ru": "Ветер сильно дует.",
+          "pl": "Mocno wieje wiatr."
+        }
+      ],
+      "en": "to blow",
+      "es": "soplar",
+      "de": "wehen",
+      "it": "soffiare",
+      "ru": "дуть",
+      "pl": "wiać"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.geuchida",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "그치다",
+      "fr": "cesser (pluie, neige)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "비가 곧 그쳐요.",
+          "fr": "La pluie s'arrête bientôt.",
+          "en": "The rain will stop soon.",
+          "es": "La lluvia para pronto.",
+          "de": "Der Regen hört bald auf.",
+          "it": "La pioggia smette presto.",
+          "ru": "Дождь скоро прекратится.",
+          "pl": "Deszcz wkrótce przestanie padać."
+        }
+      ],
+      "forms": {
+        "exemple": "그쳐요"
+      },
+      "en": "to stop (rain, snow)",
+      "es": "cesar, parar (lluvia, nieve)",
+      "de": "aufhören (Regen, Schnee)",
+      "it": "cessare (pioggia, neve)",
+      "ru": "прекращаться (о дожде, снеге)",
+      "pl": "przestawać (o deszczu, śniegu)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.nokda",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "녹다",
+      "fr": "fondre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "봄에는 눈이 녹아요.",
+          "fr": "Au printemps, la neige fond.",
+          "en": "In spring, the snow melts.",
+          "es": "En primavera se derrite la nieve.",
+          "de": "Im Frühling schmilzt der Schnee.",
+          "it": "In primavera la neve si scioglie.",
+          "ru": "Весной снег тает.",
+          "pl": "Wiosną topnieje śnieg."
+        }
+      ],
+      "en": "to melt",
+      "es": "derretirse",
+      "de": "schmelzen",
+      "it": "sciogliersi",
+      "ru": "таять",
+      "pl": "topnieć"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.jeotda",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "젖다",
+      "fr": "se mouiller, être trempé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "비에 옷이 젖었어요.",
+          "fr": "Mes vêtements sont trempés par la pluie.",
+          "en": "My clothes got soaked in the rain.",
+          "es": "Mi ropa se mojó con la lluvia.",
+          "de": "Meine Kleidung ist vom Regen durchnässt.",
+          "it": "I miei vestiti sono inzuppati di pioggia.",
+          "ru": "Моя одежда промокла под дождём.",
+          "pl": "Moje ubranie przemokło od deszczu."
+        }
+      ],
+      "en": "to get wet, to be soaked",
+      "es": "mojarse, estar empapado",
+      "de": "nass werden, durchnässt sein",
+      "it": "bagnarsi, essere inzuppato",
+      "ru": "промокать, намокать",
+      "pl": "moknąć, być przemoczonym"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.meteo.barami-bureoyo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "바람이 불어요",
+      "fr": "Il y a du vent",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "오늘은 바람이 불어요.",
+          "fr": "Aujourd'hui, il y a du vent.",
+          "en": "It's windy today.",
+          "es": "Hoy hay viento.",
+          "de": "Heute ist es windig.",
+          "it": "Oggi c'è vento.",
+          "ru": "Сегодня ветрено.",
+          "pl": "Dzisiaj wieje wiatr."
+        }
+      ],
+      "en": "It's windy",
+      "es": "Hay viento",
+      "de": "Es ist windig",
+      "it": "C'è vento",
+      "ru": "Дует ветер",
+      "pl": "Wieje wiatr"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.meteo.nuni-wayo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "눈이 와요",
+      "fr": "Il neige",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "서울에 눈이 와요.",
+          "fr": "Il neige à Séoul.",
+          "en": "It's snowing in Seoul.",
+          "es": "Está nevando en Seúl.",
+          "de": "In Seoul schneit es.",
+          "it": "A Seul nevica.",
+          "ru": "В Сеуле идёт снег.",
+          "pl": "W Seulu pada śnieg."
+        }
+      ],
+      "en": "It's snowing",
+      "es": "Está nevando",
+      "de": "Es schneit",
+      "it": "Nevica",
+      "ru": "Идёт снег",
+      "pl": "Pada śnieg"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.meteo.nalssiga-jonneyo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "날씨가 좋네요",
+      "fr": "Il fait beau (constat)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "오늘 날씨가 좋네요.",
+          "fr": "Il fait beau aujourd'hui.",
+          "en": "The weather is nice today.",
+          "es": "Hoy hace buen tiempo.",
+          "de": "Heute ist das Wetter schön.",
+          "it": "Oggi il tempo è bello.",
+          "ru": "Сегодня хорошая погода.",
+          "pl": "Dzisiaj jest ładna pogoda."
+        }
+      ],
+      "en": "It's nice out (observation)",
+      "es": "Hace buen tiempo (constatación)",
+      "de": "Das Wetter ist schön (Feststellung)",
+      "it": "Il tempo è bello (constatazione)",
+      "ru": "Хорошая погода (констатация)",
+      "pl": "Ładna pogoda (stwierdzenie)"
+    }
+  ]
+}

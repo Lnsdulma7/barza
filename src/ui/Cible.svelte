@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Un texte de la langue apprise. En japonais, les kanji portent leur lecture (furigana) et, si l'apprenant le veut, le romaji ;
+  // Un texte de la langue apprise. En coréen, la romanisation s'affiche sous le hangeul. En japonais, les kanji portent leur lecture (furigana) et, si l'apprenant le veut, le romaji ;
   // en chinois, chaque caractère est coloré selon son ton et le pinyin s'affiche dessous (réglable) ou au-dessus de chaque caractère (`inline`) ;
   // dans toutes les autres langues, c'est le texte tel quel.
   // `ruby` : texte annoté quand il n'est pas dans la table (morceau de phrase). `part` : le texte ou le romaji seul, pour une phrase
@@ -9,13 +9,15 @@
   import { isJapanese, parseRuby, romajiPhrase } from '../engine/ecritures-ja'
   import { parsePinyin, toneClass } from '../engine/ecritures-zh'
   import { rubyFor } from '../engine/ruby-lookup'
+  import { romanize } from '../engine/ecritures-ko'
   import { affichageJa } from './affichage-ja.svelte'
   import { affichageZh } from './affichage-zh.svelte'
+  import { affichageKo } from './affichage-ko.svelte'
 
   let { text, ruby, part, cadre = (s) => s, inline = false }: { text: string; ruby?: string; part?: 'texte' | 'romaji'; cadre?: (s: string) => string; inline?: boolean } = $props()
   let annote = $derived(getTargetLang() === 'ja' && isJapanese(text) ? (ruby ?? rubyFor(text) ?? text) : '')
   let segs = $derived(annote && affichageJa.furigana ? parseRuby(cadre(annote)) : null)
-  let romaji = $derived(annote && affichageJa.romaji && part !== 'texte' ? romajiPhrase(annote) : '')
+  let romaji = $derived(annote && affichageJa.romaji && part !== 'texte' ? romajiPhrase(annote) : getTargetLang() === 'ko' && affichageKo.romanisation && part !== 'texte' ? romanize(text) : '')
   // Chinois : le texte annoté déjà connu (champ des scènes et histoires), sinon on le cherche par le texte.
   let annoteZh = $derived(getTargetLang() === 'zh' ? (ruby ?? rubyFor(text)) : undefined)
   let zsegs = $derived(annoteZh ? parsePinyin(cadre(annoteZh)) : null)

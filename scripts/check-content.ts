@@ -1,7 +1,7 @@
 // npm run check:content — valide tous les packs de content/packs/ et content/fetes/ (bloquant en CI).
 import { readdirSync, readFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
-import { checkMondeJa, checkPacks, checkRubyJa } from './content-check.ts'
+import { checkMondeJa, checkMondeKo, checkPacks, checkRubyJa } from './content-check.ts'
 
 const dir = 'content/packs'
 // Packs des fêtes (v0.13) : même format, validés avec les autres (IDs uniques sur l'ensemble).
@@ -412,6 +412,22 @@ if (calZhErrs.length) {
   process.exit(1)
 }
 console.log(`✓ calendrier des fêtes chinois valide : ${calendrierZh.fetes.length} fête(s), ${skinDefsZh.length} skin(s).`)
+// Monde coréen : même contrôle ; pas de lecture annotée (hangeul seul, voir checkMondeKo).
+const calendrierKo: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.ko.json'), 'utf8'))
+const calKoErrs = validateCalendrier(calendrierKo, new Set(packs.map((p) => p.pack.id)))
+for (const f of calendrierKo.fetes) {
+  if (!existsSync(`src/assets/fetes/${f.icone}.svg`)) calKoErrs.push(`icône de fête manquante : ${f.id}`)
+  if (f.salut.ruby) calKoErrs.push(`${f.id} : pas de ruby en coréen`)
+}
+calKoErrs.push(...checkMondeKo(calendrierKo.fetes.map((f) => ({ text: f.ro })).concat(calendrierKo.fetes.map((f) => ({ text: f.salut.ro }))), 'calendrier des fêtes coréen'))
+const skinDefsKo: SkinDef[] = JSON.parse(readFileSync(join(FETES, 'skins.ko.json'), 'utf8')).skins
+calKoErrs.push(...validateSkins(skinDefsKo, fetesAvecSkins, OBJET_IDS))
+for (const d of skinDefsKo) if (!existsSync(`src/assets/skins/${d.fete}--${d.objet}.svg`)) calKoErrs.push(`icône manquante : ${d.id}`)
+if (calKoErrs.length) {
+  for (const e of calKoErrs) console.error(`✗ [fêtes ko] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ calendrier des fêtes coréen valide : ${calendrierKo.fetes.length} fête(s), ${skinDefsKo.length} skin(s).`)
 
 // Monde grec : même contrôle que le polonais (skins seulement pour les deux fêtes partagées).
 const calendrierEl: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.el.json'), 'utf8'))
@@ -463,3 +479,29 @@ if (quality.errors.length) {
   process.exit(1)
 }
 console.log(`✓ qualité du contenu : ${packs.length} pack(s), ${quality.warnings.length} avertissement(s).`)
+
+// Voyage et quête coréens : mêmes contrôles (6 alliés propres au monde coréen), puis règles du coréen dans tout le monde coréen.
+const voyageKoBrut = JSON.parse(readFileSync('content/voyage/voyage.ko.json', 'utf8'))
+const voyageKo = normalizeLearned(voyageKoBrut) as VoyageFile
+const voyageKoErrs = validateVoyage(voyageKo)
+if (voyageKoErrs.length) {
+  for (const e of voyageKoErrs) console.error(`✗ [voyage ko] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ voyage coréen valide : ${voyageKo.stages.length} étapes, ${voyageKo.allies.length} alliés.`)
+const queteKoBrut = JSON.parse(readFileSync('content/quete/quete.ko.json', 'utf8'))
+const queteKo = normalizeQuete(queteKoBrut)
+const queteKoErrs = validateQuete(queteKo, voyageKo.stages.map((s) => s.id))
+if (queteKoErrs.length) {
+  for (const e of queteKoErrs) console.error(`✗ [quête ko] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ quête coréenne valide : ${queteKo.cities.length} villes, ${queteKo.cities.length * 2} boss.`)
+const mondeKo: [string, unknown][] = [['voyage', voyageKoBrut], ['quête', queteKoBrut]]
+for (const genre of ['scenes', 'histoires']) for (const n of [1, 2, 3, 4]) mondeKo.push([`${genre}-${n}`, JSON.parse(readFileSync(`content/${genre}/${genre}-ko-${n}.json`, 'utf8'))])
+const mondeKoErrs = mondeKo.flatMap(([nom, contenu]) => checkMondeKo(contenu, nom))
+if (mondeKoErrs.length) {
+  for (const e of mondeKoErrs) console.error(`✗ [monde ko] ${e}`)
+  process.exit(1)
+}
+console.log('✓ monde coréen : hangeul seul, sans ruby (voyage, quête, scènes, histoires).')

@@ -1,0 +1,1409 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a1.ville",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Ville et lieux",
+      "en": "Town and places",
+      "es": "Ciudad y lugares",
+      "de": "Stadt und Orte",
+      "it": "Città e luoghi",
+      "ru": "Город и места",
+      "pl": "Miasto i miejsca"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:ville"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 43 entrées A1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.dosi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "도시",
+      "fr": "ville",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "서울은 큰 도시예요.",
+          "fr": "Séoul est une grande ville.",
+          "en": "Seoul is a big city.",
+          "es": "Seúl es una ciudad grande.",
+          "de": "Seoul ist eine große Stadt.",
+          "it": "Seul è una grande città.",
+          "ru": "Сеул — большой город.",
+          "pl": "Seul to duże miasto."
+        }
+      ],
+      "en": "city",
+      "es": "la ciudad",
+      "de": "die Stadt",
+      "it": "la città",
+      "ru": "город",
+      "pl": "miasto"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.sinae",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "시내",
+      "fr": "centre-ville",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "시내에서 친구를 만나요.",
+          "fr": "Je retrouve mon ami au centre-ville.",
+          "en": "I meet my friend downtown.",
+          "es": "Me encuentro con mi amigo en el centro.",
+          "de": "Ich treffe meinen Freund in der Innenstadt.",
+          "it": "Incontro il mio amico in centro.",
+          "ru": "Я встречаюсь с другом в центре города.",
+          "pl": "Spotykam się z przyjacielem w centrum."
+        }
+      ],
+      "en": "downtown",
+      "es": "el centro de la ciudad",
+      "de": "die Innenstadt",
+      "it": "il centro città",
+      "ru": "центр города",
+      "pl": "centrum miasta"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.geori",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "거리",
+      "fr": "rue, avenue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "거리에 사람이 많아요.",
+          "fr": "Il y a beaucoup de monde dans la rue.",
+          "en": "There are a lot of people on the street.",
+          "es": "Hay mucha gente en la calle.",
+          "de": "Auf der Straße sind viele Leute.",
+          "it": "C'è molta gente per strada.",
+          "ru": "На улице много людей.",
+          "pl": "Na ulicy jest dużo ludzi."
+        }
+      ],
+      "en": "street, avenue",
+      "es": "la calle, la avenida",
+      "de": "die Straße, die Allee",
+      "it": "la strada, il viale",
+      "ru": "улица, проспект",
+      "pl": "ulica, aleja"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.geonmul",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "건물",
+      "fr": "bâtiment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "저 건물은 아주 높아요.",
+          "fr": "Ce bâtiment est très haut.",
+          "en": "That building is very tall.",
+          "es": "Ese edificio es muy alto.",
+          "de": "Dieses Gebäude ist sehr hoch.",
+          "it": "Questo edificio è molto alto.",
+          "ru": "Это здание очень высокое.",
+          "pl": "Tamten budynek jest bardzo wysoki."
+        }
+      ],
+      "en": "building",
+      "es": "el edificio",
+      "de": "das Gebäude",
+      "it": "l'edificio",
+      "ru": "здание",
+      "pl": "budynek"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.byeongwon",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "병원",
+      "fr": "hôpital",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "병원에 가요.",
+          "fr": "Je vais à l'hôpital.",
+          "en": "I'm going to the hospital.",
+          "es": "Voy al hospital.",
+          "de": "Ich gehe ins Krankenhaus.",
+          "it": "Vado all'ospedale.",
+          "ru": "Я иду в больницу.",
+          "pl": "Idę do szpitala."
+        }
+      ],
+      "en": "hospital",
+      "es": "el hospital",
+      "de": "das Krankenhaus",
+      "it": "l'ospedale",
+      "ru": "больница",
+      "pl": "szpital"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.yakguk",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "약국",
+      "fr": "pharmacie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "약국에서 약을 사요.",
+          "fr": "J'achète des médicaments à la pharmacie.",
+          "en": "I buy medicine at the pharmacy.",
+          "es": "Compro medicinas en la farmacia.",
+          "de": "Ich kaufe Medikamente in der Apotheke.",
+          "it": "Compro le medicine in farmacia.",
+          "ru": "Я покупаю лекарства в аптеке.",
+          "pl": "Kupuję leki w aptece."
+        }
+      ],
+      "en": "pharmacy",
+      "es": "la farmacia",
+      "de": "die Apotheke",
+      "it": "la farmacia",
+      "ru": "аптека",
+      "pl": "apteka"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.hakgyo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "학교",
+      "fr": "école",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "학교가 가까워요.",
+          "fr": "L'école est proche.",
+          "en": "The school is close.",
+          "es": "La escuela está cerca.",
+          "de": "Die Schule ist nah.",
+          "it": "La scuola è vicina.",
+          "ru": "Школа близко.",
+          "pl": "Szkoła jest blisko."
+        }
+      ],
+      "en": "school",
+      "es": "la escuela",
+      "de": "die Schule",
+      "it": "la scuola",
+      "ru": "школа",
+      "pl": "szkoła"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.syupeomaket",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "슈퍼마켓",
+      "fr": "supermarché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "슈퍼마켓에서 우유를 사요.",
+          "fr": "J'achète du lait au supermarché.",
+          "en": "I buy milk at the supermarket.",
+          "es": "Compro leche en el supermercado.",
+          "de": "Ich kaufe Milch im Supermarkt.",
+          "it": "Compro il latte al supermercato.",
+          "ru": "Я покупаю молоко в супермаркете.",
+          "pl": "Kupuję mleko w supermarkecie."
+        }
+      ],
+      "en": "supermarket",
+      "es": "el supermercado",
+      "de": "der Supermarkt",
+      "it": "il supermercato",
+      "ru": "супермаркет",
+      "pl": "supermarket"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.hotel",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "호텔",
+      "fr": "hôtel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "호텔이 아주 깨끗해요.",
+          "fr": "L'hôtel est très propre.",
+          "en": "The hotel is very clean.",
+          "es": "El hotel está muy limpio.",
+          "de": "Das Hotel ist sehr sauber.",
+          "it": "L'albergo è molto pulito.",
+          "ru": "Отель очень чистый.",
+          "pl": "Hotel jest bardzo czysty."
+        }
+      ],
+      "en": "hotel",
+      "es": "el hotel",
+      "de": "das Hotel",
+      "it": "l'albergo",
+      "ru": "отель",
+      "pl": "hotel"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.sicheong",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "시청",
+      "fr": "mairie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "시청 앞에서 만나요.",
+          "fr": "Retrouvons-nous devant la mairie.",
+          "en": "Let's meet in front of City Hall.",
+          "es": "Encontrémonos frente a la municipalidad.",
+          "de": "Treffen wir uns vor dem Rathaus.",
+          "it": "Vediamoci davanti al municipio.",
+          "ru": "Давайте встретимся перед мэрией.",
+          "pl": "Spotkajmy się przed ratuszem."
+        }
+      ],
+      "en": "city hall",
+      "es": "la municipalidad",
+      "de": "das Rathaus",
+      "it": "il municipio",
+      "ru": "мэрия",
+      "pl": "ratusz"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.seojeom",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "서점",
+      "fr": "librairie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "서점에서 책을 사요.",
+          "fr": "J'achète des livres à la librairie.",
+          "en": "I buy books at the bookstore.",
+          "es": "Compro libros en la librería.",
+          "de": "Ich kaufe Bücher in der Buchhandlung.",
+          "it": "Compro i libri in libreria.",
+          "ru": "Я покупаю книги в книжном магазине.",
+          "pl": "Kupuję książki w księgarni."
+        }
+      ],
+      "en": "bookstore",
+      "es": "la librería",
+      "de": "die Buchhandlung",
+      "it": "la libreria",
+      "ru": "книжный магазин",
+      "pl": "księgarnia"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.gwangjang",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "광장",
+      "fr": "place (publique)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "광장에 사람이 많아요.",
+          "fr": "Il y a beaucoup de monde sur la place.",
+          "en": "There are a lot of people in the square.",
+          "es": "Hay mucha gente en la plaza.",
+          "de": "Auf dem Platz sind viele Leute.",
+          "it": "C'è molta gente in piazza.",
+          "ru": "На площади много людей.",
+          "pl": "Na placu jest dużo ludzi."
+        }
+      ],
+      "en": "square (public)",
+      "es": "la plaza (pública)",
+      "de": "der Platz (öffentlich)",
+      "it": "la piazza",
+      "ru": "площадь",
+      "pl": "plac"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.golmok",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "골목",
+      "fr": "ruelle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "골목에 작은 식당이 있어요.",
+          "fr": "Il y a un petit restaurant dans la ruelle.",
+          "en": "There's a small restaurant in the alley.",
+          "es": "Hay un restaurante pequeño en el callejón.",
+          "de": "In der Gasse gibt es ein kleines Restaurant.",
+          "it": "Nel vicolo c'è un piccolo ristorante.",
+          "ru": "В переулке есть небольшой ресторан.",
+          "pl": "W uliczce jest mała restauracja."
+        }
+      ],
+      "en": "alley",
+      "es": "el callejón",
+      "de": "die Gasse",
+      "it": "il vicolo",
+      "ru": "переулок",
+      "pl": "uliczka"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.dongne",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "동네",
+      "fr": "quartier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "우리 동네는 조용해요.",
+          "fr": "Notre quartier est calme.",
+          "en": "Our neighborhood is quiet.",
+          "es": "Nuestro barrio es tranquilo.",
+          "de": "Unser Viertel ist ruhig.",
+          "it": "Il nostro quartiere è tranquillo.",
+          "ru": "Наш район тихий.",
+          "pl": "Nasza okolica jest spokojna."
+        }
+      ],
+      "en": "neighborhood",
+      "es": "el barrio",
+      "de": "das Viertel, die Wohngegend",
+      "it": "il quartiere",
+      "ru": "район, квартал",
+      "pl": "dzielnica, okolica"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.geuncheo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "근처",
+      "fr": "environs, à proximité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "집 근처에 공원이 있어요.",
+          "fr": "Il y a un parc près de chez moi.",
+          "en": "There's a park near my house.",
+          "es": "Hay un parque cerca de mi casa.",
+          "de": "Bei mir in der Nähe gibt es einen Park.",
+          "it": "Vicino a casa mia c'è un parco.",
+          "ru": "Рядом с моим домом есть парк.",
+          "pl": "W pobliżu mojego domu jest park."
+        }
+      ],
+      "en": "nearby, vicinity",
+      "es": "alrededores, cerca",
+      "de": "die Umgebung, in der Nähe",
+      "it": "dintorni, vicino",
+      "ru": "окрестности, поблизости",
+      "pl": "okolica, pobliże"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.yeop",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "옆",
+      "fr": "côté, à côté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "은행 옆에 우체국이 있어요.",
+          "fr": "La poste est à côté de la banque.",
+          "en": "The post office is next to the bank.",
+          "es": "El correo está al lado del banco.",
+          "de": "Die Post ist neben der Bank.",
+          "it": "L'ufficio postale è accanto alla banca.",
+          "ru": "Почта находится рядом с банком.",
+          "pl": "Poczta jest obok banku."
+        }
+      ],
+      "en": "side, next to",
+      "es": "lado, al lado",
+      "de": "die Seite, neben",
+      "it": "lato, accanto",
+      "ru": "сторона, рядом",
+      "pl": "bok, obok"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.ap",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "앞",
+      "fr": "devant, avant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "학교 앞에서 만나요.",
+          "fr": "Retrouvons-nous devant l'école.",
+          "en": "Let's meet in front of the school.",
+          "es": "Encontrémonos frente a la escuela.",
+          "de": "Treffen wir uns vor der Schule.",
+          "it": "Vediamoci davanti alla scuola.",
+          "ru": "Давайте встретимся перед школой.",
+          "pl": "Spotkajmy się przed szkołą."
+        }
+      ],
+      "en": "front, before",
+      "es": "delante, antes",
+      "de": "vorn, vor",
+      "it": "davanti, prima",
+      "ru": "перед, впереди",
+      "pl": "przód, przed"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.dwi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "뒤",
+      "fr": "derrière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "건물 뒤에 주차장이 있어요.",
+          "fr": "Il y a un parking derrière le bâtiment.",
+          "en": "There's a parking lot behind the building.",
+          "es": "Hay un estacionamiento detrás del edificio.",
+          "de": "Hinter dem Gebäude gibt es einen Parkplatz.",
+          "it": "Dietro l'edificio c'è un parcheggio.",
+          "ru": "За зданием есть парковка.",
+          "pl": "Za budynkiem jest parking."
+        }
+      ],
+      "en": "behind, back",
+      "es": "detrás",
+      "de": "hinten, hinter",
+      "it": "dietro",
+      "ru": "за, позади",
+      "pl": "tył, za"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.wi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "위",
+      "fr": "dessus, haut",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "책이 책상 위에 있어요.",
+          "fr": "Le livre est sur le bureau.",
+          "en": "The book is on the desk.",
+          "es": "El libro está sobre el escritorio.",
+          "de": "Das Buch liegt auf dem Schreibtisch.",
+          "it": "Il libro è sulla scrivania.",
+          "ru": "Книга лежит на столе.",
+          "pl": "Książka leży na biurku."
+        }
+      ],
+      "en": "top, above",
+      "es": "encima, arriba",
+      "de": "oben, auf",
+      "it": "sopra, alto",
+      "ru": "верх, над",
+      "pl": "góra, na"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.arae",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "아래",
+      "fr": "dessous, bas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "의자 아래에 가방이 있어요.",
+          "fr": "Le sac est sous la chaise.",
+          "en": "The bag is under the chair.",
+          "es": "La bolsa está debajo de la silla.",
+          "de": "Die Tasche ist unter dem Stuhl.",
+          "it": "La borsa è sotto la sedia.",
+          "ru": "Сумка лежит под стулом.",
+          "pl": "Torba leży pod krzesłem."
+        }
+      ],
+      "en": "bottom, below",
+      "es": "debajo, abajo",
+      "de": "unten, unter",
+      "it": "sotto, basso",
+      "ru": "низ, под",
+      "pl": "dół, pod"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.bak",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "밖",
+      "fr": "extérieur, dehors",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "밖에 비가 와요.",
+          "fr": "Il pleut dehors.",
+          "en": "It's raining outside.",
+          "es": "Afuera está lloviendo.",
+          "de": "Draußen regnet es.",
+          "it": "Fuori piove.",
+          "ru": "На улице идёт дождь.",
+          "pl": "Na dworze pada deszcz."
+        }
+      ],
+      "en": "outside",
+      "es": "exterior, afuera",
+      "de": "draußen, außen",
+      "it": "fuori, esterno",
+      "ru": "снаружи, на улице",
+      "pl": "zewnątrz, na dworze"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.sai",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "사이",
+      "fr": "entre, intervalle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "은행과 약국 사이에 있어요.",
+          "fr": "C'est entre la banque et la pharmacie.",
+          "en": "It's between the bank and the pharmacy.",
+          "es": "Está entre el banco y la farmacia.",
+          "de": "Es liegt zwischen der Bank und der Apotheke.",
+          "it": "Si trova tra la banca e la farmacia.",
+          "ru": "Это между банком и аптекой.",
+          "pl": "To jest między bankiem a apteką."
+        }
+      ],
+      "en": "between, gap",
+      "es": "entre, intervalo",
+      "de": "zwischen, der Zwischenraum",
+      "it": "tra, intervallo",
+      "ru": "между, промежуток",
+      "pl": "pomiędzy, przestrzeń"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.ville.eodie-isseoyo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "어디에 있어요?",
+      "fr": "Où est-ce ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "화장실이 어디에 있어요?",
+          "fr": "Où sont les toilettes ?",
+          "en": "Where is the restroom?",
+          "es": "¿Dónde está el baño?",
+          "de": "Wo ist die Toilette?",
+          "it": "Dov'è il bagno?",
+          "ru": "Где туалет?",
+          "pl": "Gdzie jest toaleta?"
+        }
+      ],
+      "en": "Where is it?",
+      "es": "¿Dónde está?",
+      "de": "Wo ist das?",
+      "it": "Dov'è?",
+      "ru": "Где это находится?",
+      "pl": "Gdzie to jest?"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.ville.gil-jom-allyeo-juseyo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "길 좀 알려 주세요",
+      "fr": "Pouvez-vous m'indiquer le chemin ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "길 좀 알려 주세요.",
+          "fr": "Pouvez-vous m'indiquer le chemin, s'il vous plaît ?",
+          "en": "Could you tell me the way, please?",
+          "es": "¿Puede indicarme el camino, por favor?",
+          "de": "Können Sie mir bitte den Weg zeigen?",
+          "it": "Può indicarmi la strada, per favore?",
+          "ru": "Не подскажете дорогу, пожалуйста?",
+          "pl": "Czy może mi Pan/Pani wskazać drogę?"
+        }
+      ],
+      "en": "Could you tell me the way?",
+      "es": "¿Puede indicarme el camino?",
+      "de": "Können Sie mir bitte den Weg zeigen?",
+      "it": "Può indicarmi la strada?",
+      "ru": "Не подскажете дорогу?",
+      "pl": "Czy może mi Pan/Pani wskazać drogę?"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.kkotjip",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "꽃집",
+      "fr": "fleuriste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "꽃집에서 꽃을 사요.",
+          "fr": "J'achète des fleurs chez le fleuriste.",
+          "en": "I buy flowers at the flower shop.",
+          "es": "Compro flores en la florería.",
+          "de": "Ich kaufe Blumen im Blumenladen.",
+          "it": "Compro i fiori dal fioraio.",
+          "ru": "Я покупаю цветы в цветочном магазине.",
+          "pl": "Kupuję kwiaty w kwiaciarni."
+        }
+      ],
+      "en": "flower shop",
+      "es": "la florería",
+      "de": "der Blumenladen",
+      "it": "il fioraio",
+      "ru": "цветочный магазин",
+      "pl": "kwiaciarnia"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.setakso",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "세탁소",
+      "fr": "pressing, teinturerie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "세탁소에 옷을 맡겨요.",
+          "fr": "Je confie mes vêtements au pressing.",
+          "en": "I drop off my clothes at the dry cleaner's.",
+          "es": "Dejo mi ropa en la tintorería.",
+          "de": "Ich gebe meine Kleidung in die Reinigung.",
+          "it": "Porto i vestiti in lavanderia.",
+          "ru": "Я отдаю одежду в химчистку.",
+          "pl": "Oddaję ubrania do pralni."
+        }
+      ],
+      "en": "dry cleaner's, laundry",
+      "es": "la tintorería",
+      "de": "die Reinigung",
+      "it": "la lavanderia",
+      "ru": "химчистка",
+      "pl": "pralnia chemiczna"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.geukjang",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "극장",
+      "fr": "théâtre, cinéma",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "극장에서 영화를 봐요.",
+          "fr": "Je regarde un film au cinéma.",
+          "en": "I watch a movie at the movie theater.",
+          "es": "Veo una película en el cine.",
+          "de": "Ich sehe mir im Kino einen Film an.",
+          "it": "Guardo un film al cinema.",
+          "ru": "Я смотрю фильм в кинотеатре.",
+          "pl": "Oglądam film w kinie."
+        }
+      ],
+      "en": "movie theater",
+      "es": "el teatro, el cine",
+      "de": "das Theater, das Kino",
+      "it": "il teatro, il cinema",
+      "ru": "театр, кинотеатр",
+      "pl": "teatr, kino"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.dongmurwon",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "동물원",
+      "fr": "zoo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "동물원에 가요.",
+          "fr": "Je vais au zoo.",
+          "en": "I'm going to the zoo.",
+          "es": "Voy al zoológico.",
+          "de": "Ich gehe in den Zoo.",
+          "it": "Vado allo zoo.",
+          "ru": "Я иду в зоопарк.",
+          "pl": "Idę do zoo."
+        }
+      ],
+      "en": "zoo",
+      "es": "el zoológico",
+      "de": "der Zoo",
+      "it": "lo zoo",
+      "ru": "зоопарк",
+      "pl": "zoo"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.suyeongjang",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "수영장",
+      "fr": "piscine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "수영장에서 수영해요.",
+          "fr": "Je nage à la piscine.",
+          "en": "I swim at the swimming pool.",
+          "es": "Nado en la piscina.",
+          "de": "Ich schwimme im Schwimmbad.",
+          "it": "Nuoto in piscina.",
+          "ru": "Я плаваю в бассейне.",
+          "pl": "Pływam na basenie."
+        }
+      ],
+      "en": "swimming pool",
+      "es": "la piscina",
+      "de": "das Schwimmbad",
+      "it": "la piscina",
+      "ru": "бассейн",
+      "pl": "basen"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.ipgu",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "입구",
+      "fr": "entrée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "입구가 어디예요?",
+          "fr": "Où est l'entrée ?",
+          "en": "Where is the entrance?",
+          "es": "¿Dónde está la entrada?",
+          "de": "Wo ist der Eingang?",
+          "it": "Dov'è l'entrata?",
+          "ru": "Где вход?",
+          "pl": "Gdzie jest wejście?"
+        }
+      ],
+      "en": "entrance",
+      "es": "la entrada",
+      "de": "der Eingang",
+      "it": "l'entrata",
+      "ru": "вход",
+      "pl": "wejście"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.jeongmun",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "정문",
+      "fr": "porte principale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "정문에서 만나요.",
+          "fr": "Retrouvons-nous à la porte principale.",
+          "en": "Let's meet at the main gate.",
+          "es": "Encontrémonos en la puerta principal.",
+          "de": "Treffen wir uns am Haupttor.",
+          "it": "Vediamoci al portone principale.",
+          "ru": "Давайте встретимся у главных ворот.",
+          "pl": "Spotkajmy się przy bramie głównej."
+        }
+      ],
+      "en": "main gate",
+      "es": "la puerta principal",
+      "de": "das Haupttor",
+      "it": "il portone principale",
+      "ru": "главные ворота",
+      "pl": "brama główna"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.maeul",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "마을",
+      "fr": "village",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "작은 마을에 살아요.",
+          "fr": "J'habite dans un petit village.",
+          "en": "I live in a small village.",
+          "es": "Vivo en un pueblo pequeño.",
+          "de": "Ich wohne in einem kleinen Dorf.",
+          "it": "Abito in un piccolo villaggio.",
+          "ru": "Я живу в маленькой деревне.",
+          "pl": "Mieszkam w małej wsi."
+        }
+      ],
+      "en": "village",
+      "es": "el pueblo",
+      "de": "das Dorf",
+      "it": "il villaggio",
+      "ru": "деревня",
+      "pl": "wieś"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.nara",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "나라",
+      "fr": "pays",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "어느 나라 사람이에요?",
+          "fr": "De quel pays êtes-vous ?",
+          "en": "What country are you from?",
+          "es": "¿De qué país es usted?",
+          "de": "Aus welchem Land kommen Sie?",
+          "it": "Di che paese è?",
+          "ru": "Вы из какой страны?",
+          "pl": "Z jakiego Pan/Pani jest kraju?"
+        }
+      ],
+      "en": "country",
+      "es": "el país",
+      "de": "das Land",
+      "it": "il paese",
+      "ru": "страна",
+      "pl": "kraj"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.sudo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "수도",
+      "fr": "capitale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "서울은 한국의 수도예요.",
+          "fr": "Séoul est la capitale de la Corée.",
+          "en": "Seoul is the capital of Korea.",
+          "es": "Seúl es la capital de Corea.",
+          "de": "Seoul ist die Hauptstadt von Korea.",
+          "it": "Seul è la capitale della Corea.",
+          "ru": "Сеул — столица Кореи.",
+          "pl": "Seul jest stolicą Korei."
+        }
+      ],
+      "en": "capital",
+      "es": "la capital",
+      "de": "die Hauptstadt",
+      "it": "la capitale",
+      "ru": "столица",
+      "pl": "stolica"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.sigol",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "시골",
+      "fr": "campagne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "할머니는 시골에 사세요.",
+          "fr": "Grand-mère habite à la campagne.",
+          "en": "Grandma lives in the countryside.",
+          "es": "La abuela vive en el campo.",
+          "de": "Oma wohnt auf dem Land.",
+          "it": "La nonna abita in campagna.",
+          "ru": "Бабушка живёт в деревне.",
+          "pl": "Babcia mieszka na wsi."
+        }
+      ],
+      "en": "countryside",
+      "es": "el campo",
+      "de": "das Land (ländliche Gegend)",
+      "it": "la campagna",
+      "ru": "сельская местность, деревня",
+      "pl": "wieś, prowincja"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.sageori",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "사거리",
+      "fr": "carrefour (croisement de quatre rues)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "사거리에서 왼쪽으로 가세요.",
+          "fr": "Au carrefour, allez à gauche.",
+          "en": "At the intersection, go left.",
+          "es": "En el cruce, vaya a la izquierda.",
+          "de": "Gehen Sie an der Kreuzung nach links.",
+          "it": "All'incrocio vada a sinistra.",
+          "ru": "На перекрёстке идите налево.",
+          "pl": "Na skrzyżowaniu proszę iść w lewo."
+        }
+      ],
+      "en": "intersection (where four roads meet)",
+      "es": "el cruce (de cuatro calles)",
+      "de": "die Kreuzung (von vier Straßen)",
+      "it": "l'incrocio (di quattro strade)",
+      "ru": "перекрёсток (пересечение четырёх улиц)",
+      "pl": "skrzyżowanie (czterech ulic)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.geonneopyeon",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "건너편",
+      "fr": "en face (de l'autre côté)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "길 건너편에 은행이 있어요.",
+          "fr": "Il y a une banque de l'autre côté de la rue.",
+          "en": "There's a bank across the street.",
+          "es": "Hay un banco al otro lado de la calle.",
+          "de": "Auf der anderen Straßenseite gibt es eine Bank.",
+          "it": "Dall'altro lato della strada c'è una banca.",
+          "ru": "На другой стороне улицы есть банк.",
+          "pl": "Po drugiej stronie ulicy jest bank."
+        }
+      ],
+      "en": "across, opposite side",
+      "es": "enfrente (del otro lado)",
+      "de": "gegenüber (auf der anderen Seite)",
+      "it": "di fronte (dall'altro lato)",
+      "ru": "напротив (на другой стороне)",
+      "pl": "naprzeciwko (po drugiej stronie)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.majeunpyeon",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "맞은편",
+      "fr": "en face, vis-à-vis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "우체국은 은행 맞은편에 있어요.",
+          "fr": "La poste est en face de la banque.",
+          "en": "The post office is opposite the bank.",
+          "es": "El correo está frente al banco.",
+          "de": "Die Post ist gegenüber der Bank.",
+          "it": "L'ufficio postale è di fronte alla banca.",
+          "ru": "Почта находится напротив банка.",
+          "pl": "Poczta jest naprzeciwko banku."
+        }
+      ],
+      "en": "opposite, facing",
+      "es": "frente a, justo enfrente",
+      "de": "gegenüber, vis-à-vis",
+      "it": "di fronte, dirimpetto",
+      "ru": "напротив, друг против друга",
+      "pl": "naprzeciw, vis-à-vis"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.motungi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "모퉁이",
+      "fr": "coin, angle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "모퉁이에 카페가 있어요.",
+          "fr": "Il y a un café au coin.",
+          "en": "There's a cafe on the corner.",
+          "es": "Hay un café en la esquina.",
+          "de": "An der Ecke gibt es ein Café.",
+          "it": "All'angolo c'è un caffè.",
+          "ru": "На углу есть кафе.",
+          "pl": "Na rogu jest kawiarnia."
+        }
+      ],
+      "en": "corner",
+      "es": "la esquina, el rincón",
+      "de": "die Ecke",
+      "it": "l'angolo",
+      "ru": "угол",
+      "pl": "róg"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.dongjjok",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "동쪽",
+      "fr": "est",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "해는 동쪽에서 떠요.",
+          "fr": "Le soleil se lève à l'est.",
+          "en": "The sun rises in the east.",
+          "es": "El sol sale por el este.",
+          "de": "Die Sonne geht im Osten auf.",
+          "it": "Il sole sorge a est.",
+          "ru": "Солнце встаёт на востоке.",
+          "pl": "Słońce wschodzi na wschodzie."
+        }
+      ],
+      "en": "east",
+      "es": "el este",
+      "de": "der Osten",
+      "it": "l'est",
+      "ru": "восток",
+      "pl": "wschód"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.seojjok",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "서쪽",
+      "fr": "ouest",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "서쪽으로 가세요.",
+          "fr": "Allez vers l'ouest.",
+          "en": "Go west.",
+          "es": "Vaya hacia el oeste.",
+          "de": "Gehen Sie nach Westen.",
+          "it": "Vada verso ovest.",
+          "ru": "Идите на запад.",
+          "pl": "Proszę iść na zachód."
+        }
+      ],
+      "en": "west",
+      "es": "el oeste",
+      "de": "der Westen",
+      "it": "l'ovest",
+      "ru": "запад",
+      "pl": "zachód"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.namjjok",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "남쪽",
+      "fr": "sud",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "부산은 남쪽에 있어요.",
+          "fr": "Busan est dans le sud.",
+          "en": "Busan is in the south.",
+          "es": "Busan está en el sur.",
+          "de": "Busan liegt im Süden.",
+          "it": "Busan si trova a sud.",
+          "ru": "Пусан находится на юге.",
+          "pl": "Busan leży na południu."
+        }
+      ],
+      "en": "south",
+      "es": "el sur",
+      "de": "der Süden",
+      "it": "il sud",
+      "ru": "юг",
+      "pl": "południe"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.bukjjok",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "북쪽",
+      "fr": "nord",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "북쪽에는 산이 많아요.",
+          "fr": "Il y a beaucoup de montagnes au nord.",
+          "en": "There are a lot of mountains in the north.",
+          "es": "En el norte hay muchas montañas.",
+          "de": "Im Norden gibt es viele Berge.",
+          "it": "A nord ci sono molte montagne.",
+          "ru": "На севере много гор.",
+          "pl": "Na północy jest dużo gór."
+        }
+      ],
+      "en": "north",
+      "es": "el norte",
+      "de": "der Norden",
+      "it": "il nord",
+      "ru": "север",
+      "pl": "północ"
+    }
+  ]
+}

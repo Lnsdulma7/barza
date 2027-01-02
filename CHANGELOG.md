@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.336.0 — 2027-01-02 — Coréen : langue, monde, traductions, ouvert de A1 à C2
+
+- Le coréen (`ko`) est ajouté et ouvert de A1 à C2 : 5 004 mots, 57 leçons de grammaire, test de niveau, monde, objets, 12 fêtes et Jeu du jour.
+- Traductions en anglais, espagnol, allemand, italien, russe et polonais de tout le contenu coréen.
+- Aucune relecture par un locuteur natif : le coréen des exemples et les traductions n'ont pas été relus par un natif.
+
 ## 0.335.0 — 2027-01-02 — Chinois : langue, vocabulaire, grammaire et monde (langue masquée)
 
 - Le chinois (`zh`, caractères simplifiés, pinyin à tons colorés) est ajouté sur la base du japonais fusionné, sans rien ouvrir : 4 030 mots A1-C2, 57 leçons de grammaire, test de niveau, page des tons, monde complet (8 étapes, 6 alliés, 16 boss, 47 scènes, 14 histoires avec pinyin, objets, 12 fêtes). Détail de la construction : entrées 0.330.0 à 0.334.0 ci-dessous.

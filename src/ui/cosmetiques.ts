@@ -66,6 +66,13 @@ export const NOUVEAUX_ACCESSOIRES = {
   clocheours: lazyFields({}, { nom: () => msg('accessoires.clocheours.nom'), avec: () => msg('accessoires.clocheours.avec') }),
   matcha: lazyFields({}, { nom: () => msg('accessoires.matcha.nom'), avec: () => msg('accessoires.matcha.avec') }),
   kamishibai: lazyFields({}, { nom: () => msg('accessoires.kamishibai.nom'), avec: () => msg('accessoires.kamishibai.avec') }),
+  // Monde coréen.
+  gat: lazyFields({}, { nom: () => msg('accessoires.gat.nom'), avec: () => msg('accessoires.gat.avec') }),
+  gyulmoja: lazyFields({}, { nom: () => msg('accessoires.gyulmoja.nom'), avec: () => msg('accessoires.gyulmoja.avec') }),
+  hogeon: lazyFields({}, { nom: () => msg('accessoires.hogeon.nom'), avec: () => msg('accessoires.hogeon.avec') }),
+  buchae: lazyFields({}, { nom: () => msg('accessoires.buchae.nom'), avec: () => msg('accessoires.buchae.avec') }),
+  norigae: lazyFields({}, { nom: () => msg('accessoires.norigae.nom'), avec: () => msg('accessoires.norigae.avec') }),
+  janggu: lazyFields({}, { nom: () => msg('accessoires.janggu.nom'), avec: () => msg('accessoires.janggu.avec') }),
   olivier: lazyFields({}, { nom: () => msg('accessoires.olivier.nom'), avec: () => msg('accessoires.olivier.avec') }),
   casquegrimpe: lazyFields({}, { nom: () => msg('accessoires.casquegrimpe.nom'), avec: () => msg('accessoires.casquegrimpe.avec') }),
   kasketo: lazyFields({}, { nom: () => msg('accessoires.kasketo.nom'), avec: () => msg('accessoires.kasketo.avec') }),

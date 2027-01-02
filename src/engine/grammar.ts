@@ -10,7 +10,7 @@ import { Rating } from './skills'
 import { lazyFields, lazyObject, msg } from '../i18n/lazy'
 
 /** Thèmes de grammaire, dans l'ordre d'affichage. La clé est le 2e segment de l'ID (`gram.<thème>.<slug>`). */
-export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras', 'debase', 'detiempos', 'demodo', 'destructuren', 'itbase', 'ittempi', 'itmodo', 'itstrutture', 'rubase', 'rutemps', 'rumodo', 'rustructures', 'plbase', 'plcas', 'pltemps', 'plmode', 'plstructures', 'ukbase', 'ukcas', 'uktemps', 'ukmode', 'ukstructures', 'swbase', 'swclasses', 'swtemps', 'swmode', 'swstructures', 'elbase', 'elcas', 'eltemps', 'elmode', 'elstructures', 'jabase', 'jaformes', 'jaliens', 'jaregistres', 'zhbase', 'zhformes', 'zhliens', 'zhregistres', 'frbase', 'frtemps', 'frmode', 'frstructures'] as const).map((id) =>
+export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras', 'debase', 'detiempos', 'demodo', 'destructuren', 'itbase', 'ittempi', 'itmodo', 'itstrutture', 'rubase', 'rutemps', 'rumodo', 'rustructures', 'plbase', 'plcas', 'pltemps', 'plmode', 'plstructures', 'ukbase', 'ukcas', 'uktemps', 'ukmode', 'ukstructures', 'swbase', 'swclasses', 'swtemps', 'swmode', 'swstructures', 'elbase', 'elcas', 'eltemps', 'elmode', 'elstructures', 'jabase', 'jaformes', 'jaliens', 'jaregistres', 'zhbase', 'zhformes', 'zhliens', 'zhregistres', 'kobase', 'koformes', 'koliens', 'koregistres', 'frbase', 'frtemps', 'frmode', 'frstructures'] as const).map((id) =>
   lazyFields({ id }, { title: () => msg(`grammaireMoteur.themes.${id}.title`), summary: () => msg(`grammaireMoteur.themes.${id}.summary`), topics: () => msg(`grammaireMoteur.themes.${id}.topics`) }),
 )
 
@@ -105,6 +105,14 @@ const JA_THEMES: Record<string, string[]> = {
   jaregistres: ['sonkeigo', 'kenjougo', 'teineigo-keigo', 'shieki-ukemi', 'ni-yotte-ni-tsuite', 'wake-mono', 'bakari-dake', 'nagara-tsutsu-toki', 'gimu-ganbou', 'kako-reikei', 'bunshou-taii', 'ni-chigainai-hazu'],
 }
 
+/** Thèmes des leçons de coréen (`gram.ko.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
+const KO_THEMES: Record<string, string[]> = {
+  kobase: ['particules-theme-sujet', 'ida-yeyo', 'eul-reul', 'e-eseo', 'haeyoche-present', 'hapnida', 'an-ji-anta', 'itda-eopda', 'i-geu-jeo', 'chiffres-sino-natifs', 'compteurs', 'wa-gwa-hago-do', 'ui-possessif', 'juseyo-imperatif', 'heure-date'],
+  koformes: ['passe-eot', 'futur-eulgeoyeyo', 'go-sipda', 'su-itda', 'eoya-hada', 'eodo-doeda', 'ji-maseyo', 'go-enchainer', 'eoseo', 'eunikka', 'eulkkayo', 'irreguliers-b-d', 'irreguliers-eu-reu', 'eureo-gada', 'comparer-boda'],
+  koliens: ['adnominal', 'geot-gatda', 'ryeogo-hada', 'gi-ttaemune', 'neunde', 'myeon', 'geona', 'neun-dongan', 'jeon-hu', 'eo-boda', 'go-itda-eo-itda', 'passif', 'causatif', 'ge-doeda', 'discours-rapporte'],
+  koregistres: ['neun-barame', 'neurago', 'ppeonhada', 'eulsurok', 'deoni', 'jamaja', 'eulrende', 'geodeunyo-janayo', 'eulmanhada', 'neun-pyeonida', 'honorifique-si', 'niveaux-de-parole'],
+}
+
 /** Thèmes des leçons de français (`gram.fr.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
 const FR_THEMES: Record<string, string[]> = {
   frbase: [],
@@ -127,6 +135,7 @@ export function themeOfLesson(id: string): string {
   if (theme === 'uk') return Object.entries(UK_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'ukstructures'
   if (theme === 'zh') return Object.entries(ZH_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'zhregistres'
   if (theme === 'ja') return Object.entries(JA_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'jaregistres'
+  if (theme === 'ko') return Object.entries(KO_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'koregistres'
   if (theme === 'sw') return Object.entries(SW_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'swstructures'
   if (theme === 'el') return Object.entries(EL_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'elstructures'
   if (theme === 'de') return Object.entries(DE_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'destructuren'
@@ -152,6 +161,16 @@ const ORDRE_LECONS: Record<string, string[]> = {
     'ba-zi', 'bei-beidong', 'lian-dou', 'yue-yue', 'yi-jiu', 'suiran', 'zhiyou-cai', 'budan-erqie', 'keyi-buyu', 'shiyi-jianyu', 'cunxian-ju', 'zhuanyi-shi', 'fuci-cai-jiu', 'yijing-hai', 'dui-guanyu',
     // B2
     'bi-jiaowei', 'tuiduan', 'fanwen', 'yiwei-yijue', 'jixiang', 'xiang-zhi-yu', 'jiegou-shumian', 'fuju-dingyu', 'chengyu-yongfa', 'zhuyu-hua', 'zhuan-zhe', 'zhengshi-koyu',
+  ],
+  ko: [
+    // A1
+    'particules-theme-sujet', 'ida-yeyo', 'eul-reul', 'e-eseo', 'haeyoche-present', 'hapnida', 'an-ji-anta', 'itda-eopda', 'i-geu-jeo', 'chiffres-sino-natifs', 'compteurs', 'wa-gwa-hago-do', 'ui-possessif', 'juseyo-imperatif', 'heure-date',
+    // A2
+    'passe-eot', 'futur-eulgeoyeyo', 'go-sipda', 'su-itda', 'eoya-hada', 'eodo-doeda', 'ji-maseyo', 'go-enchainer', 'eoseo', 'eunikka', 'eulkkayo', 'irreguliers-b-d', 'irreguliers-eu-reu', 'eureo-gada', 'comparer-boda',
+    // B1
+    'adnominal', 'geot-gatda', 'ryeogo-hada', 'gi-ttaemune', 'neunde', 'myeon', 'geona', 'neun-dongan', 'jeon-hu', 'eo-boda', 'go-itda-eo-itda', 'passif', 'causatif', 'ge-doeda', 'discours-rapporte',
+    // B2
+    'neun-barame', 'neurago', 'ppeonhada', 'eulsurok', 'deoni', 'jamaja', 'eulrende', 'geodeunyo-janayo', 'eulmanhada', 'neun-pyeonida', 'honorifique-si', 'niveaux-de-parole',
   ],
   ja: [
     // A1

@@ -4,6 +4,7 @@
 // Les packs d'une autre langue que le roumain sont contrôlés strictement (erreurs bloquantes) ; la traduction
 // française des packs roumains, déjà relue à la main, ne produit que des avertissements.
 import { isJapanese } from '../src/engine/ecritures-ja.ts'
+import { isKorean } from '../src/engine/ecritures-ko.ts'
 import { readFileSync, existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { createRequire } from 'node:module'
@@ -16,6 +17,7 @@ import dictRu from 'dictionary-ru'
 import dictPl from 'dictionary-pl'
 import dictEl from 'dictionary-el'
 import dictUk from 'dictionary-uk'
+import dictKo from 'dictionary-ko'
 import type { Pack } from '../src/engine/content-types.ts'
 import { LANGS, type LangCode } from '../src/engine/langs.ts'
 
@@ -26,7 +28,7 @@ export interface QualityReport { errors: QualityProblem[]; warnings: QualityProb
 // le dictionnaire italien, que la version en JavaScript pur (nspell) ne savait pas traiter.
 const { Nodehun } = createRequire(import.meta.url)('nodehun') as typeof import('nodehun')
 type Dict = { aff: Uint8Array; dic: Uint8Array }
-const DICTIONARIES: Partial<Record<LangCode, Dict>> = { en: dictEn, fr: dictFr, es: dictEs, de: dictDe, it: dictIt, ru: dictRu, pl: dictPl, el: dictEl, uk: dictUk }
+const DICTIONARIES: Partial<Record<LangCode, Dict>> = { en: dictEn, fr: dictFr, es: dictEs, de: dictDe, it: dictIt, ru: dictRu, pl: dictPl, el: dictEl, uk: dictUk, ko: dictKo }
 
 type Speller = InstanceType<typeof Nodehun>
 const spellers = new Map<LangCode, Speller | null>()
@@ -47,7 +49,13 @@ function speller(lang: LangCode): Speller | null {
   if (spellers.has(lang)) return spellers.get(lang)!
   const dict = DICTIONARIES[lang]
   const s = dict ? new Nodehun(termine(dict.aff), termine(dict.dic)) : null
-  if (s) for (const w of lexicon(lang)) s.addSync(w)
+  if (s && lang === 'ko') {
+    // Le dictionnaire coréen (règles de composés) ignore les mots ajoutés par addSync : le lexique est consulté à part.
+    const extra = new Set(lexicon(lang))
+    const wrapped = { spellSync: (w: string) => extra.has(w) || s.spellSync(w) } as unknown as Speller
+    spellers.set(lang, wrapped)
+    return wrapped
+  } else if (s) for (const w of lexicon(lang)) s.addSync(w)
   spellers.set(lang, s)
   return s
 }
@@ -99,7 +107,7 @@ const COMMON: TypoRule[] = [
   { name: 'trois points', bad: /\.\.\./, why: 'utiliser le caractère … et non trois points' },
   { name: 'guillemets droits', bad: /"/, why: 'guillemets droits : utiliser « » (français) ou “ ” (anglais)' },
 ]
-const FRENCH_SPACING: TypoRule = { name: 'espace avant ? ! ; :', bad: /[\p{L}\p{N})»…][?!;:](?=\s|$)/u, why: 'en français, une espace (insécable de préférence) précède ? ! ; :' }
+const FRENCH_SPACING: TypoRule = { name: 'espace avant ? ! ; :', bad: /(?!\p{Script=Hangul})[\p{L}\p{N})»…][?!;:](?=\s|$)/u, why: 'en français, une espace (insécable de préférence) précède ? ! ; :' }
 const NO_SPACE_BEFORE: TypoRule = { name: 'espace avant ? ! ; :', bad: /\s[?!;:](?=\s|$)/, why: 'dans cette langue, aucune espace avant ? ! ; :' }
 const TYPO: Partial<Record<LangCode, TypoRule[]>> = {
   fr: [...COMMON.filter((r) => r.name !== 'guillemets droits'), FRENCH_SPACING, { name: 'guillemets droits', bad: /"/, why: 'guillemets droits : utiliser « »' }],
@@ -126,16 +134,19 @@ export function* texts(item: Record<string, unknown>, id: string, learned: LangC
     for (const [k, x] of Object.entries(v)) {
       const p = `${path}.${k}`
       if (typeof x === 'string') {
-        if (k === 'text' || k === 'teaser') yield { path: p, lang: learned, kind: 'learned', text: x, sentence: k === 'text' && /[.!?]$/.test(x) }
+        if (k === 'text' || k === 'teaser') yield { path: p, lang: learned, kind: 'learned', text: learned === 'ko' ? x.replace(/[\p{Script=Latin}][\p{Script=Latin}'’-]*/gu, ' ') : x, sentence: k === 'text' && /[.!?]$/.test(x) }
         else if (isLang(k) && k !== 'ro') yield { path: p, lang: k, kind: 'source', text: x, sentence: false }
       } else if (k === 'accept' || k === 'options') {
+        // Coréen : les options d'exercice sont des distracteurs volontairement faux (춥을, 크은…) : pas de contrôle orthographique.
+        if (learned === 'ko' && k === 'options') continue
         for (const s of Object.values(x as object).flat() as string[]) if (typeof s === 'string') yield { path: p, lang: learned, kind: 'learned', text: s, sentence: false }
       } else if (k === 'review' || k === 'forms' || k === 'tags') continue
       else yield* walk(x, p, inExercise)
     }
   }
   const t = item as { prompt?: string }
-  if (typeof t.prompt === 'string') yield { path: `${id}.prompt`, lang: learned, kind: 'learned', text: t.prompt, sentence: true }
+  // Coréen : l'énoncé mêle hangeul et indices en français (« (manger) », « plutôt ») ; on ne contrôle que le hangeul.
+  if (typeof t.prompt === 'string') yield { path: `${id}.prompt`, lang: learned, kind: 'learned', text: learned === 'ko' ? t.prompt.replace(/[\p{Script=Latin}][\p{Script=Latin}'’-]*/gu, ' ') : t.prompt, sentence: true }
   yield* walk(item, id, false)
 }
 
@@ -156,6 +167,16 @@ function exampleContainsWord(item: { text: string; forms?: Record<string, string
     // Verbes en する (勉強する → 勉強します) : le nom suffit.
     for (const w of [item.text]) if (w.length > 2 && w.endsWith('する')) cands.push(w.slice(0, -2))
     return cands.some((w) => example.includes(w))
+  }
+  // Coréen : les mots sont suivis de particules et de terminaisons collées ; on cherche le mot, son radical (먹다 → 먹),
+  // le nom des verbes en 하다 (공부하다 → 공부) ou une forme donnée (forms.exemple : 듣다 → 들어요) dans la phrase, espaces ignorés.
+  if (isKorean(item.text)) {
+    const phrase = example.normalize('NFC').replace(/\s/g, '')
+    const cands = [item.text, ...Object.values(item.forms ?? {}), ...(item.alt ?? []).map((a) => a.text)].flatMap((w) => {
+      const racine = w.endsWith('다') && w.length >= 2 ? [w.slice(0, -1)] : []
+      return [w, ...racine, ...(w.endsWith('하다') && w.length > 2 ? [w.slice(0, -2)] : [])]
+    })
+    return cands.some((w) => w.replace(/\s/g, '') && phrase.includes(w.replace(/\s/g, '')))
   }
   // Une élision (« l’eau », « j’aime ») colle le mot à son voisin : on compare aussi les morceaux de part et d'autre de l'apostrophe.
   const tokens = new Set((norm(example).match(WORD) ?? []).flatMap((t) => [t, ...t.split(/['’]/)]))

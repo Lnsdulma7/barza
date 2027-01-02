@@ -5,7 +5,7 @@ import type { Pack } from '../engine/content-types'
 import type { LangCode } from '../engine/langs'
 import { packLangOfId } from '../db/packs-cache'
 
-const real = import.meta.glob<Pack>(['/content/packs/*.json', '!/content/packs/ja.*.json', '!/content/packs/zh.*.json'], { import: 'default' })
+const real = import.meta.glob<Pack>(['/content/packs/*.json', '!/content/packs/ja.*.json', '!/content/packs/ko.*.json', '!/content/packs/zh.*.json'], { import: 'default' })
 // Les langues asiatiques (≈ 130 packs chacune) ont leur propre table, chargée à la demande : elle pèserait sur le démarrage.
 const asie = () => import('./embedded-asie')
 const demo = import.meta.env.DEV || import.meta.env.VITE_DEMO === '1'
@@ -37,7 +37,7 @@ export function loadEmbeddedPacks(): Promise<Pack[]> {
 export function loadEmbeddedPacksOfLang(lang: LangCode): Promise<Pack[]> {
   let hit = byLang.get(lang)
   if (!hit) {
-    hit = (lang === 'ja' || lang === 'zh' ? asieChargeurs() : Promise.resolve({} as Record<string, () => Promise<Pack>>)).then((a) => {
+    hit = (lang === 'ja' || lang === 'ko' || lang === 'zh' ? asieChargeurs() : Promise.resolve({} as Record<string, () => Promise<Pack>>)).then((a) => {
       const wanted = Object.entries({ ...real, ...a, ...demo }).filter(([path]) => {
         const owner = packLangOfId(path.split('/').pop()!)
         return owner === undefined || owner === lang

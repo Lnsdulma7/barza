@@ -1,0 +1,1057 @@
+{
+  "version": "0.1.0",
+  "lang": "ko",
+  "note": "Quête de Barza dans le monde coréen. Coréen standard poli (non natif), hangeul seul, sans `ruby`. Répliques de défi des boss d’Apprendre : celles de apprendre-coreen.md, relues ; les autres humeurs sont de nouvelles répliques.",
+  "review": {
+    "status": "doute",
+    "note": "Relecture par l’auteur seulement (non natif). Validation native indispensable."
+  },
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "story": {
+    "title": {
+      "fr": "Le nid vide",
+      "en": "The empty nest",
+      "es": "El nido vacío",
+      "de": "Das leere Nest",
+      "it": "Il nido vuoto",
+      "ru": "Пустое гнездо",
+      "pl": "Puste gniazdo"
+    },
+    "brother": "Cocor",
+    "defiBarza": {
+      "text": "형을 찾고 있어요. 여기를 지나가게 해 주실래요?",
+      "fr": "Je cherche mon frère. Tu me laisses passer ?",
+      "en": "I'm looking for my brother. Will you let me pass?",
+      "es": "Busco a mi hermano. ¿Me dejas pasar?",
+      "de": "Ich suche meinen Bruder. Lässt du mich durch?",
+      "it": "Cerco mio fratello. Mi lasci passare?",
+      "ru": "Я ищу брата. Пропустишь меня?",
+      "pl": "Szukam brata. Przepuścisz mnie?"
+    },
+    "defiBoss": {
+      "text": "그럼 아는 걸 보여 주세요!",
+      "fr": "Alors montre-moi ce que tu sais !",
+      "en": "Then show me what you know!",
+      "es": "¡Entonces muéstrame lo que sabes!",
+      "de": "Dann zeig mir, was du kannst!",
+      "it": "Allora mostrami quello che sai!",
+      "ru": "Тогда покажи, что ты умеешь!",
+      "pl": "To pokaż mi, co potrafisz!"
+    },
+    "finale": {
+      "text": "찾았다! 나도 이제 한국어를 할 수 있어!",
+      "fr": "Te voilà ! Moi aussi, je parle coréen maintenant.",
+      "en": "There you are! I speak Korean now too.",
+      "es": "¡Ahí estás! Yo también hablo coreano ahora.",
+      "de": "Da bist du ja! Ich spreche jetzt auch Koreanisch.",
+      "it": "Eccoti! Anch'io ora parlo coreano.",
+      "ru": "Вот ты где! Я теперь тоже говорю по-корейски.",
+      "pl": "Jesteś! Ja też już mówię po koreańsku."
+    }
+  },
+  "cities": [
+    {
+      "stage": "seoul",
+      "superBoss": {
+        "id": "dokkaebi",
+        "name": "Le Dokkaebi",
+        "lines": {
+          "defi": {
+            "text": "나는 도깨비예요! 내 방망이로 뭐든지 나와요. 이름이 뭐예요?",
+            "fr": "Je suis le Dokkaebi ! Avec mon gourdin, tout peut apparaître. Comment t’appelles-tu ?",
+            "en": "I'm the Dokkaebi! With my club, anything can appear. What's your name?",
+            "es": "¡Soy el Dokkaebi! Con mi garrote, todo puede aparecer. ¿Cómo te llamas?",
+            "de": "Ich bin der Dokkaebi! Mit meiner Keule kann alles erscheinen. Wie heißt du?",
+            "it": "Sono il Dokkaebi! Con il mio bastone può apparire qualsiasi cosa. Come ti chiami?",
+            "ru": "Я Dokkaebi! С моей дубинкой может появиться что угодно. Как тебя зовут?",
+            "pl": "Jestem Dokkaebi! Moją maczugą można wyczarować wszystko. Jak masz na imię?"
+          },
+          "moqueur": {
+            "text": "아니, 아니! ‘이름이 바르자’가 아니라 ‘이름이 바르자예요’라고 말해야죠. 하하!",
+            "fr": "Non, non ! On ne dit pas « 이름이 바르자 », mais « 이름이 바르자예요 ». Ha, ha !",
+            "en": "No, no! You don't say “이름이 바르자”, but “이름이 바르자예요”. Ha, ha!",
+            "es": "¡No, no! No se dice «이름이 바르자», sino «이름이 바르자예요». ¡Ja, ja!",
+            "de": "Nein, nein! Man sagt nicht „이름이 바르자“, sondern „이름이 바르자예요“. Ha, «ha»!",
+            "it": "No, no! Non si dice « 이름이 바르자 », ma « 이름이 바르자예요 ». Ah, ah!",
+            "ru": "Нет, нет! Говорят не « 이름이 바르자 », а « 이름이 바르자예요 ». Ха-ха!",
+            "pl": "Nie, nie! Nie mówi się „이름이 바르자”, tylko „이름이 바르자예요”. Ha, ha!"
+          },
+          "touche": {
+            "text": "어이쿠! 방망이를 놓쳤어요!",
+            "fr": "Aïe ! J’ai lâché mon gourdin !",
+            "en": "Ouch! I dropped my club!",
+            "es": "¡Ay! ¡Se me cayó el garrote!",
+            "de": "Autsch! Ich habe meine Keule fallen lassen!",
+            "it": "Ahi! Ho lasciato cadere il mio bastone!",
+            "ru": "Ай! Я выронил дубинку!",
+            "pl": "Au! Upuściłem maczugę!"
+          },
+          "vaincu": {
+            "text": "대단해요! 네 형은 경주의 옛 지붕 쪽으로 갔어요.",
+            "fr": "Bravo ! Ton frère est parti vers les vieux toits de Gyeongju.",
+            "en": "Bravo! Your brother went toward the old roofs of Gyeongju.",
+            "es": "¡Bravo! Tu hermano se fue hacia los viejos tejados de Gyeongju.",
+            "de": "Bravo! Dein Bruder ist zu den alten Dächern von Gyeongju aufgebrochen.",
+            "it": "Bravo! Tuo fratello è andato verso i vecchi tetti di Gyeongju.",
+            "ru": "Молодец! Твой брат ушёл в сторону старых крыш Gyeongju.",
+            "pl": "Brawo! Twój brat poszedł w stronę starych dachów Gyeongju."
+          }
+        },
+        "place": {
+          "fr": "le quartier de Bukchon",
+          "en": "the Bukchon neighborhood",
+          "es": "el barrio de Bukchon",
+          "de": "das Viertel Bukchon",
+          "it": "il quartiere di Bukchon",
+          "ru": "квартал Bukchon",
+          "pl": "dzielnica Bukchon"
+        }
+      },
+      "apprendreBoss": {
+        "id": "samjok",
+        "name": "Samjok-o",
+        "lines": {
+          "defi": {
+            "text": "저는 삼족오예요! 다리가 세 개예요. 그리고 해를 지켜요!",
+            "fr": "Je suis Samjok-o ! J’ai trois pattes, et je garde le soleil !",
+            "en": "I'm Samjok-o! I have three legs, and I guard the sun!",
+            "es": "¡Soy Samjok-o! ¡Tengo tres patas y guardo el sol!",
+            "de": "Ich bin Samjok-o! Ich habe drei Beine und hüte die Sonne!",
+            "it": "Sono Samjok-o! Ho tre zampe e proteggo il sole!",
+            "ru": "Я Samjok-o! У меня три лапы, и я охраняю солнце!",
+            "pl": "Jestem Samjok-o! Mam trzy nogi i strzegę słońca!"
+          },
+          "moqueur": {
+            "text": "아니에요! ‘해 지켜요’가 아니라 ‘해를 지켜요’예요. 다리마다 조사가 하나씩 있어요!",
+            "fr": "Non ! On ne dit pas « 해 지켜요 », mais « 해를 지켜요 ». Chaque patte a sa particule !",
+            "en": "No! You don't say “해 지켜요”, but “해를 지켜요”. Each leg has its own particle!",
+            "es": "¡No! No se dice «해 지켜요», sino «해를 지켜요». ¡Cada pata tiene su partícula!",
+            "de": "Nein! Man sagt nicht „해 지켜요“, sondern „해를 지켜요“. Jedes Bein hat seine Partikel!",
+            "it": "No! Non si dice « 해 지켜요 », ma « 해를 지켜요 ». Ogni zampa ha la sua particella!",
+            "ru": "Нет! Говорят не « 해 지켜요 », а « 해를 지켜요 ». У каждой лапы своя частица!",
+            "pl": "Nie! Nie mówi się „해 지켜요”, tylko „해를 지켜요”. Każda noga ma swoją partykułę!"
+          },
+          "touche": {
+            "text": "앗! 세 발 중 하나가 미끄러졌어요!",
+            "fr": "Oh ! Une de mes trois pattes a glissé !",
+            "en": "Oh! One of my three legs slipped!",
+            "es": "¡Oh! ¡Una de mis tres patas resbaló!",
+            "de": "Oh! Eines meiner drei Beine ist ausgerutscht!",
+            "it": "Oh! Una delle mie tre zampe è scivolata!",
+            "ru": "Ой! Одна из моих трёх лап поскользнулась!",
+            "pl": "Oj! Jedna z moich trzech nóg się poślizgnęła!"
+          },
+          "vaincu": {
+            "text": "잘했어요! 이제 조사를 알겠네요! 자, 이 길로 가요!",
+            "fr": "Bien joué ! Tu as compris les particules. Allez, passe par ce chemin !",
+            "en": "Well done! You understood the particles. Come on, take this path!",
+            "es": "¡Bien hecho! Has entendido las partículas. ¡Vamos, pasa por este camino!",
+            "de": "Gut gemacht! Du hast die Partikeln verstanden. Los, geh diesen Weg entlang!",
+            "it": "Ben fatto! Hai capito le particelle. Avanti, passa da questa strada!",
+            "ru": "Отлично! Ты понял частицы. Ну, иди этой дорогой!",
+            "pl": "Dobra robota! Zrozumiałeś partykuły. No, idź tą drogą!"
+          }
+        },
+        "topic": {
+          "fr": "Séoul · particules 은/는, 이/가, 을/를",
+          "en": "Seoul · particles 은/는, 이/가, 을/를",
+          "es": "Seúl · partículas 은/는, 이/가, 을/를",
+          "de": "Seoul · Partikeln 은/는, 이/가, 을/를",
+          "it": "Seul · particelle 은/는, 이/가, 을/를",
+          "ru": "Сеул · частицы 은/는, 이/가, 을/를",
+          "pl": "Seul · partykuły 은/는, 이/가, 을/를"
+        }
+      },
+      "souvenir": {
+        "id": "bojagi",
+        "title": {
+          "fr": "Un carré de bojagi noué",
+          "en": "A knotted square of bojagi",
+          "es": "Un cuadrado de bojagi anudado",
+          "de": "Ein geknotetes Bojagi-Tuch",
+          "it": "Un quadrato di bojagi annodato",
+          "ru": "Квадрат завязанного бодзаги",
+          "pl": "Zawiązany kwadrat bojagi"
+        }
+      }
+    },
+    {
+      "stage": "gyeongju",
+      "superBoss": {
+        "id": "haetae",
+        "name": "Le Haetae",
+        "lines": {
+          "defi": {
+            "text": "나는 해태예요. 이 지붕의 불꽃은 내가 다 먹어요. 지붕 위에서 뭘 봤어요?",
+            "fr": "Je suis le Haetae. Les flammes de ces toits, c’est moi qui les croque. Qu’as-tu vu sur les toits ?",
+            "en": "I'm the Haetae. I'm the one who devours the flames on these roofs. What did you see on the roofs?",
+            "es": "Soy el Haetae. Las llamas de estos tejados me las como yo. ¿Qué viste en los tejados?",
+            "de": "Ich bin der Haetae. Die Flammen auf diesen Dächern fresse ich. Was hast du auf den Dächern gesehen?",
+            "it": "Sono il Haetae. Le fiamme di questi tetti le mangio tutte io. Che cosa hai visto sui tetti?",
+            "ru": "Я Haetae. Пламя на этих крышах пожираю я. Что ты видел на крышах?",
+            "pl": "Jestem Haetae. Płomienie na tych dachach to ja pożeram. Co zobaczyłeś na dachach?"
+          },
+          "moqueur": {
+            "text": "아니에요! ‘지붕이 크어요’가 아니라 ‘지붕이 커요’예요!",
+            "fr": "Non ! On ne dit pas « 크어요 », mais « 커요 » !",
+            "en": "No! You don't say “크어요”, but “커요”!",
+            "es": "¡No! No se dice «크어요», sino «커요»!",
+            "de": "Nein! Man sagt nicht „크어요“, sondern „커요“!",
+            "it": "No! Non si dice « 크어요 », ma « 커요 »!",
+            "ru": "Нет! Говорят не « 크어요 », а « 커요 »!",
+            "pl": "Nie! Nie mówi się „크어요”, tylko „커요”!"
+          },
+          "touche": {
+            "text": "앗! 내 방울이 떨어졌어요!",
+            "fr": "Oh ! Ma clochette est tombée !",
+            "en": "Oh! My little bell fell off!",
+            "es": "¡Oh! ¡Se me cayó el cascabel!",
+            "de": "Oh! Mein Glöckchen ist heruntergefallen!",
+            "it": "Oh! Il mio campanellino è caduto!",
+            "ru": "Ой! Мой колокольчик упал!",
+            "pl": "Oj! Spadł mi dzwoneczek!"
+          },
+          "vaincu": {
+            "text": "훌륭해요. 네 형은 전주의 한옥 마을로 갔어요.",
+            "fr": "Magnifique. Ton frère est parti vers le village de hanok de Jeonju.",
+            "en": "Magnificent. Your brother went toward the hanok village of Jeonju.",
+            "es": "Magnífico. Tu hermano se fue hacia la aldea de hanok de Jeonju.",
+            "de": "Großartig. Dein Bruder ist zum Hanok-Dorf von Jeonju aufgebrochen.",
+            "it": "Magnifico. Tuo fratello è andato verso il villaggio di hanok di Jeonju.",
+            "ru": "Великолепно. Твой брат ушёл в деревню ханок в Jeonju.",
+            "pl": "Wspaniale. Twój brat poszedł w stronę wioski hanok w Jeonju."
+          }
+        },
+        "place": {
+          "fr": "les toits de Gyeongju",
+          "en": "the roofs of Gyeongju",
+          "es": "los tejados de Gyeongju",
+          "de": "die Dächer von Gyeongju",
+          "it": "i tetti di Gyeongju",
+          "ru": "крыши Gyeongju",
+          "pl": "dachy Gyeongju"
+        }
+      },
+      "apprendreBoss": {
+        "id": "dalgyal",
+        "name": "Dalgyal-gwisin",
+        "lines": {
+          "defi": {
+            "text": "안녕하세요, 달걀이에요! 아, 다시 인사드리겠습니다. 저는 달걀귀신입니다.",
+            "fr": "Bonjour, je suis un œuf ! Pardon, je recommence : je suis le fantôme-œuf.",
+            "en": "Hello, I'm an egg! Sorry, let me start over: I'm the egg ghost.",
+            "es": "Hola, ¡soy un huevo! Perdón, empiezo de nuevo: soy el fantasma-huevo.",
+            "de": "Guten Tag, ich bin ein Ei! Verzeihung, ich fange noch einmal an: Ich bin der Eier-Geist.",
+            "it": "Buongiorno, sono un uovo! Scusa, ricomincio: sono il fantasma-uovo.",
+            "ru": "Здравствуйте, я яйцо! Простите, начну заново: я призрак-яйцо.",
+            "pl": "Dzień dobry, jestem jajkiem! Przepraszam, zaczynam od nowa: jestem duchem-jajkiem."
+          },
+          "moqueur": {
+            "text": "아니에요! ‘달걀귀신입니다요’가 아니라 ‘달걀귀신입니다’예요. 합니다체에는 ‘요’를 붙이지 않아요!",
+            "fr": "Non ! On ne dit pas « 달걀귀신입니다요 », mais « 달걀귀신입니다 ». Avec le style 합니다, on n’ajoute pas « 요 » !",
+            "en": "No! You don't say “달걀귀신입니다요”, but “달걀귀신입니다”. With the 합니다 style, you don't add “요”!",
+            "es": "¡No! No se dice «달걀귀신입니다요», sino «달걀귀신입니다». ¡Con el estilo 합니다, no se añade «요»!",
+            "de": "Nein! Man sagt nicht „달걀귀신입니다요“, sondern „달걀귀신입니다“. Beim Stil 합니다 fügt man kein „요“ hinzu!",
+            "it": "No! Non si dice « 달걀귀신입니다요 », ma « 달걀귀신입니다 ». Con lo stile 합니다 non si aggiunge « 요 »!",
+            "ru": "Нет! Говорят не « 달걀귀신입니다요 », а « 달걀귀신입니다 ». В стиле 합니다 «요» не добавляют!",
+            "pl": "Nie! Nie mówi się „달걀귀신입니다요”, tylko „달걀귀신입니다”. W stylu 합니다 nie dodaje się „요”!"
+          },
+          "touche": {
+            "text": "어머! 달걀이 데구루루 굴러요!",
+            "fr": "Oh ! Mon œuf roule dans tous les sens !",
+            "en": "Oh! My egg is rolling all over the place!",
+            "es": "¡Ay! ¡Mi huevo rueda para todos lados!",
+            "de": "Oh! Mein Ei rollt in alle Richtungen!",
+            "it": "Oh! Il mio uovo rotola da tutte le parti!",
+            "ru": "Ой! Моё яйцо катится во все стороны!",
+            "pl": "Oj! Moje jajko toczy się we wszystkie strony!"
+          },
+          "vaincu": {
+            "text": "훌륭합니다! 두 가지 말투를 잘 구분하시는군요. 자, 지나가십시오.",
+            "fr": "Excellent ! Tu distingues bien les deux façons de parler. Allez, passe.",
+            "en": "Excellent! You distinguish the two ways of speaking well. Go on, pass.",
+            "es": "¡Excelente! Distingues bien las dos maneras de hablar. Vamos, pasa.",
+            "de": "Ausgezeichnet! Du unterscheidest die beiden Sprechweisen gut. Los, geh weiter.",
+            "it": "Eccellente! Distingui bene i due modi di parlare. Avanti, passa.",
+            "ru": "Превосходно! Ты хорошо различаешь два способа речи. Ну, проходи.",
+            "pl": "Świetnie! Dobrze odróżniasz te dwa sposoby mówienia. No, przechodź."
+          }
+        },
+        "topic": {
+          "fr": "Gyeongju · politesse 해요체 / 합니다체",
+          "en": "Gyeongju · politeness 해요체 / 합니다체",
+          "es": "Gyeongju · cortesía 해요체 / 합니다체",
+          "de": "Gyeongju · Höflichkeit 해요체 / 합니다체",
+          "it": "Gyeongju · cortesia 해요체 / 합니다체",
+          "ru": "Gyeongju · вежливость 해요체 / 합니다체",
+          "pl": "Gyeongju · grzeczność 해요체 / 합니다체"
+        }
+      },
+      "souvenir": {
+        "id": "gibwa",
+        "title": {
+          "fr": "Une tuile de toit ancien",
+          "en": "A tile from an old roof",
+          "es": "Una teja de techo antiguo",
+          "de": "Ein Ziegel eines alten Daches",
+          "it": "Una tegola di un antico tetto",
+          "ru": "Черепица старой крыши",
+          "pl": "Dachówka ze starego dachu"
+        }
+      }
+    },
+    {
+      "stage": "jeonju",
+      "superBoss": {
+        "id": "gumiho",
+        "name": "Le Gumiho",
+        "lines": {
+          "defi": {
+            "text": "나는 구미호예요. 꼬리는 아홉 개지만, 비밀은 더 많아요. 지금 뭐 하고 있어요?",
+            "fr": "Je suis le Gumiho. J’ai neuf queues, mais encore plus de secrets. Que fais-tu en ce moment ?",
+            "en": "I'm the Gumiho. I have nine tails, but even more secrets. What are you doing right now?",
+            "es": "Soy el Gumiho. Tengo nueve colas, pero aún más secretos. ¿Qué haces en este momento?",
+            "de": "Ich bin der Gumiho. Ich habe neun Schwänze, aber noch mehr Geheimnisse. Was machst du gerade?",
+            "it": "Sono il Gumiho. Ho nove code, ma ancora più segreti. Che cosa stai facendo in questo momento?",
+            "ru": "Я Gumiho. У меня девять хвостов, но ещё больше секретов. Что ты сейчас делаешь?",
+            "pl": "Jestem Gumiho. Mam dziewięć ogonów, a jeszcze więcej sekretów. Co teraz robisz?"
+          },
+          "moqueur": {
+            "text": "아니에요. 그 대답은 너무 짧아요. 조금 더 이야기해 봐요. 호호호.",
+            "fr": "Non. Cette réponse est trop courte. Dis-m’en un peu plus. Hi, hi, hi.",
+            "en": "No. That answer is too short. Tell me a little more. Hee, hee, hee.",
+            "es": "No. Esa respuesta es demasiado corta. Cuéntame un poco más. Ji, ji, ji.",
+            "de": "Nein. Diese Antwort ist zu kurz. Erzähl mir ein bisschen mehr. Hi, «hi hi».",
+            "it": "No. Questa risposta è troppo breve. Dimmene un po' di più. Hi, «hi hi».",
+            "ru": "Нет. Этот ответ слишком короткий. Расскажи мне чуть больше. Хи-хи-хи.",
+            "pl": "Nie. Ta odpowiedź jest za krótka. Powiedz mi trochę więcej. Hi, hi, hi."
+          },
+          "touche": {
+            "text": "어머! 구슬을 떨어뜨렸어요!",
+            "fr": "Oh ! J’ai laissé tomber ma perle !",
+            "en": "Oh! I dropped my bead!",
+            "es": "¡Ay! ¡Se me cayó la perla!",
+            "de": "Oh! Ich habe meine Perle fallen lassen!",
+            "it": "Oh! Ho lasciato cadere la mia perla!",
+            "ru": "Ой! Я уронила жемчужину!",
+            "pl": "Oj! Upuściłam perłę!"
+          },
+          "vaincu": {
+            "text": "멋져요. 네 형은 안동 마을로 갔어요. 입구에서 장승이 기다릴 거예요.",
+            "fr": "Superbe. Ton frère est parti vers le village d’Andong. À l’entrée, les Jangseung t’attendent.",
+            "en": "Superb. Your brother went toward the village of Andong. The Jangseung are waiting for you at the entrance.",
+            "es": "Estupendo. Tu hermano se fue hacia la aldea de Andong. A la entrada, los Jangseung te esperan.",
+            "de": "Hervorragend. Dein Bruder ist zum Dorf Andong aufgebrochen. Am Eingang warten die Jangseung auf dich.",
+            "it": "Splendido. Tuo fratello è andato verso il villaggio di Andong. All'ingresso ti aspettano i Jangseung.",
+            "ru": "Прекрасно. Твой брат ушёл в деревню Andong. У входа тебя ждут Jangseung.",
+            "pl": "Wspaniale. Twój brat poszedł do wioski Andong. Przy wejściu czekają na ciebie Jangseung."
+          }
+        },
+        "place": {
+          "fr": "les ruelles de Jeonju",
+          "en": "the alleys of Jeonju",
+          "es": "los callejones de Jeonju",
+          "de": "die Gassen von Jeonju",
+          "it": "i vicoli di Jeonju",
+          "ru": "переулки Jeonju",
+          "pl": "uliczki Jeonju"
+        }
+      },
+      "apprendreBoss": {
+        "id": "bulgae",
+        "name": "Bulgae",
+        "lines": {
+          "defi": {
+            "text": "하루, 이틀, 사흘… 해를 세 번 물었어요! 그런데 너무 뜨거워요!",
+            "fr": "Un jour, deux jours, trois jours… J’ai mordu le soleil trois fois ! Mais c’est trop chaud !",
+            "en": "One day, two days, three days… I bit the sun three times! But it's too hot!",
+            "es": "Un día, dos días, tres días… ¡Mordí el sol tres veces! ¡Pero está demasiado caliente!",
+            "de": "Ein Tag, zwei Tage, drei Tage … Ich habe dreimal in die Sonne gebissen! Aber sie ist zu heiß!",
+            "it": "Un giorno, due giorni, tre giorni… Ho morso il sole tre volte! Ma è troppo caldo!",
+            "ru": "Один день, два дня, три дня… Я трижды укусил солнце! Но оно слишком горячее!",
+            "pl": "Jeden dzień, dwa dni, trzy dni… Ugryzłem słońce trzy razy! Ale jest za gorące!"
+          },
+          "moqueur": {
+            "text": "아니에요! ‘삼 번’이 아니라 ‘세 번’이에요. 번 앞에는 고유어 수를 써요!",
+            "fr": "Non ! On ne dit pas « 삼 번 », mais « 세 번 ». Devant 번, on emploie les nombres coréens natifs !",
+            "en": "No! You don't say “삼 번”, but “세 번”. Before 번, you use native Korean numbers!",
+            "es": "¡No! No se dice «삼 번», sino «세 번». ¡Delante de 번 se usan los números coreanos nativos!",
+            "de": "Nein! Man sagt nicht „삼 번“, sondern „세 번“. Vor 번 verwendet man die einheimisch-koreanischen Zahlen!",
+            "it": "No! Non si dice « 삼 번 », ma « 세 번 ». Davanti a 번 si usano i numeri nativi coreani!",
+            "ru": "Нет! Говорят не « 삼 번 », а « 세 번 ». Перед 번 используют собственно корейские числительные!",
+            "pl": "Nie! Nie mówi się „삼 번”, tylko „세 번”. Przed 번 używa się liczebników rdzennie koreańskich!"
+          },
+          "touche": {
+            "text": "앗 뜨거워! 해가 손에서 미끄러졌어요!",
+            "fr": "Aïe, chaud ! Le soleil m’a glissé des mains !",
+            "en": "Ouch, hot! The sun slipped out of my hands!",
+            "es": "¡Ay, qué caliente! ¡El sol se me resbaló de las manos!",
+            "de": "Aua, heiß! Die Sonne ist mir aus den Händen gerutscht!",
+            "it": "Ahi, che caldo! Il sole mi è scivolato dalle mani!",
+            "ru": "Ай, горячо! Солнце выскользнуло у меня из рук!",
+            "pl": "Au, gorące! Słońce wyślizgnęło mi się z rąk!"
+          },
+          "vaincu": {
+            "text": "대단해요! 하루, 이틀, 사흘, 이제 다 셀 수 있어요. 해도 무사해요!",
+            "fr": "Bravo ! Un jour, deux jours, trois jours : tu sais tout compter. Et le soleil est sain et sauf !",
+            "en": "Bravo! One day, two days, three days: you can count everything. And the sun is safe and sound!",
+            "es": "¡Bravo! Un día, dos días, tres días: sabes contar todo. ¡Y el sol está sano y salvo!",
+            "de": "Bravo! Ein Tag, zwei Tage, drei Tage: Du kannst alles zählen. Und die Sonne ist unversehrt!",
+            "it": "Bravo! Un giorno, due giorni, tre giorni: sai contare tutto. E il sole è sano e salvo!",
+            "ru": "Молодец! Один день, два дня, три дня: теперь ты умеешь считать всё. И солнце цело!",
+            "pl": "Brawo! Jeden dzień, dwa dni, trzy dni: umiesz już wszystko policzyć. A słońce jest całe i zdrowe!"
+          }
+        },
+        "topic": {
+          "fr": "Jeonju · nombres et compteurs",
+          "en": "Jeonju · numbers and counters",
+          "es": "Jeonju · números y contadores",
+          "de": "Jeonju · Zahlen und Zählwörter",
+          "it": "Jeonju · numeri e contatori",
+          "ru": "Jeonju · числа и счётные слова",
+          "pl": "Jeonju · liczebniki i liczniki"
+        }
+      },
+      "souvenir": {
+        "id": "hanji",
+        "title": {
+          "fr": "Une feuille de papier hanji pliée",
+          "en": "A folded sheet of hanji paper",
+          "es": "Una hoja de papel hanji doblada",
+          "de": "Ein gefaltetes Blatt Hanji-Papier",
+          "it": "Un foglio di carta hanji piegato",
+          "ru": "Сложенный лист бумаги ханджи",
+          "pl": "Złożona kartka papieru hanji"
+        }
+      }
+    },
+    {
+      "stage": "andong",
+      "superBoss": {
+        "id": "jangseung",
+        "name": "Les Jangseung",
+        "lines": {
+          "defi": {
+            "text": "우리는 장승이에요. 이 마을 입구를 지켜요. 우리한테 인사해 봐요!",
+            "fr": "Nous sommes les Jangseung. Nous gardons l’entrée du village. Salue-nous !",
+            "en": "We are the Jangseung. We guard the entrance of the village. Greet us!",
+            "es": "Somos los Jangseung. Guardamos la entrada de la aldea. ¡Salúdanos!",
+            "de": "Wir sind die Jangseung. Wir bewachen den Eingang des Dorfes. Grüße uns!",
+            "it": "Siamo i Jangseung. Custodiamo l'ingresso del villaggio. Salutaci!",
+            "ru": "Мы Jangseung. Мы охраняем вход в деревню. Поздоровайся с нами!",
+            "pl": "Jesteśmy Jangseung. Strzeżemy wejścia do wsi. Przywitaj się z nami!"
+          },
+          "moqueur": {
+            "text": "아니, 아니! 어른한테는 ‘안녕’이 아니라 ‘안녕하세요’라고 해야 해요!",
+            "fr": "Non, non ! À un aîné, on ne dit pas « 안녕 », mais « 안녕하세요 » !",
+            "en": "No, no! To an elder, you don't say “안녕”, but “안녕하세요”!",
+            "es": "¡No, no! A un mayor no se le dice «안녕», sino «안녕하세요»!",
+            "de": "Nein, nein! Einem Älteren sagt man nicht „안녕“, sondern „안녕하세요“!",
+            "it": "No, no! A una persona anziana non si dice « 안녕 », ma « 안녕하세요 »!",
+            "ru": "Нет, нет! Старшему не говорят « 안녕 », а « 안녕하세요 »!",
+            "pl": "Nie, nie! Starszemu nie mówi się „안녕”, tylko „안녕하세요”!"
+          },
+          "touche": {
+            "text": "어이쿠! 새가 내 머리에서 날아갔어요!",
+            "fr": "Oh ! L’oiseau s’est envolé de ma tête !",
+            "en": "Oh! The bird flew off my head!",
+            "es": "¡Ay! ¡El pájaro voló de mi cabeza!",
+            "de": "Oh! Der Vogel ist von meinem Kopf weggeflogen!",
+            "it": "Oh! L'uccello è volato via dalla mia testa!",
+            "ru": "Ой! Птица слетела с моей головы!",
+            "pl": "Oj! Ptak zerwał się z mojej głowy!"
+          },
+          "vaincu": {
+            "text": "좋아요. 지나가요. 네 형은 바닷가 항구, 부산으로 갔어요.",
+            "fr": "Très bien, passe. Ton frère est parti vers le port de Busan, au bord de la mer.",
+            "en": "Very good, go on through. Your brother went toward the seaside port of Busan.",
+            "es": "Muy bien, pasa. Tu hermano se fue hacia el puerto de Busan, junto al mar.",
+            "de": "Sehr gut, geh weiter. Dein Bruder ist zum Hafen von Busan am Meer aufgebrochen.",
+            "it": "Molto bene, passa. Tuo fratello è andato verso il porto di Busan, in riva al mare.",
+            "ru": "Хорошо, проходи. Твой брат ушёл в порт Busan на берегу моря.",
+            "pl": "Bardzo dobrze, przechodź. Twój brat poszedł do portu w Busan, nad morzem."
+          }
+        },
+        "place": {
+          "fr": "l’entrée du village d’Andong",
+          "en": "the entrance of the village of Andong",
+          "es": "la entrada de la aldea de Andong",
+          "de": "der Eingang des Dorfes Andong",
+          "it": "l'ingresso del villaggio di Andong",
+          "ru": "вход в деревню Andong",
+          "pl": "wejście do wioski Andong"
+        }
+      },
+      "apprendreBoss": {
+        "id": "cheonma",
+        "name": "Cheonma",
+        "lines": {
+          "defi": {
+            "text": "어제 하늘까지 날았어요! 아무도 저를 못 잡았어요. 저는 안 떨어졌어요!",
+            "fr": "Hier, j’ai volé jusqu’au ciel ! Personne n’a pu m’attraper, et je ne suis pas tombé !",
+            "en": "Yesterday I flew all the way to the sky! Nobody could catch me, and I didn't fall!",
+            "es": "¡Ayer volé hasta el cielo! ¡Nadie pudo atraparme, y no me caí!",
+            "de": "Gestern bin ich bis zum Himmel geflogen! Niemand konnte mich fangen, und ich bin nicht gefallen!",
+            "it": "Ieri ho volato fino al cielo! Nessuno è riuscito a prendermi, e non sono caduto!",
+            "ru": "Вчера я долетел до самого неба! Никто не смог меня поймать, и я не упал!",
+            "pl": "Wczoraj wzleciałem aż do nieba! Nikt nie zdołał mnie złapać i nie spadłem!"
+          },
+          "moqueur": {
+            "text": "아니에요! ‘어제 날아요’가 아니라 ‘어제 날았어요’예요. 어제는 과거예요!",
+            "fr": "Non ! On ne dit pas « 어제 날아요 », mais « 어제 날았어요 ». Hier, c’est du passé !",
+            "en": "No! You don't say “어제 날아요”, but “어제 날았어요”. Yesterday is the past!",
+            "es": "¡No! No se dice «어제 날아요», sino «어제 날았어요». ¡Ayer es pasado!",
+            "de": "Nein! Man sagt nicht „어제 날아요“, sondern „어제 날았어요“. Gestern ist Vergangenheit!",
+            "it": "No! Non si dice « 어제 날아요 », ma « 어제 날았어요 ». Ieri è passato!",
+            "ru": "Нет! Говорят не « 어제 날아요 », а « 어제 날았어요 ». Вчера — это прошедшее время!",
+            "pl": "Nie! Nie mówi się „어제 날아요”, tylko „어제 날았어요”. Wczoraj to czas przeszły!"
+          },
+          "touche": {
+            "text": "히힝! 날개가 흔들려요!",
+            "fr": "Hiii ! Mes ailes tremblent !",
+            "en": "Eeek! My wings are trembling!",
+            "es": "¡Hiii! ¡Me tiemblan las alas!",
+            "de": "Hiii! Meine Flügel zittern!",
+            "it": "Iiih! Le mie ali tremano!",
+            "ru": "Иии! Мои крылья дрожат!",
+            "pl": "Iiii! Drżą mi skrzydła!"
+          },
+          "vaincu": {
+            "text": "훌륭해요! 지난 일도, 안 한 일도, 못 한 일도 잘 말하네요.",
+            "fr": "Bravo ! Le passé, ce qu’on n’a pas fait, ce qu’on n’a pas pu faire : tu t’en sors bien.",
+            "en": "Bravo! The past, what you didn't do, what you couldn't do: you're doing well.",
+            "es": "¡Bravo! El pasado, lo que no se hizo, lo que no se pudo hacer: te defiendes bien.",
+            "de": "Bravo! Die Vergangenheit, was man nicht getan hat, was man nicht tun konnte: Du kommst gut zurecht.",
+            "it": "Bravo! Il passato, ciò che non si è fatto, ciò che non si è potuto fare: te la cavi bene.",
+            "ru": "Молодец! О прошлом, о том, чего не делал, о том, чего не смог, — ты говоришь хорошо.",
+            "pl": "Brawo! Czas przeszły, to, czego się nie zrobiło, to, czego nie mogło się zrobić: dobrze sobie radzisz."
+          }
+        },
+        "topic": {
+          "fr": "Andong · passé -았/었-, négation 안/못",
+          "en": "Andong · past tense -았/었-, negation 안/못",
+          "es": "Andong · pasado -았/었-, negación 안/못",
+          "de": "Andong · Vergangenheit -았/었-, Verneinung 안/못",
+          "it": "Andong · passato -았/었-, negazione 안/못",
+          "ru": "Andong · прошедшее время -았/었-, отрицание 안/못",
+          "pl": "Andong · czas przeszły -았/었-, przeczenie 안/못"
+        }
+      },
+      "souvenir": {
+        "id": "tal",
+        "title": {
+          "fr": "Un petit masque de bois",
+          "en": "A small wooden mask",
+          "es": "Una pequeña máscara de madera",
+          "de": "Eine kleine Holzmaske",
+          "it": "Una piccola maschera di legno",
+          "ru": "Маленькая деревянная маска",
+          "pl": "Mała drewniana maska"
+        }
+      }
+    },
+    {
+      "stage": "busan",
+      "superBoss": {
+        "id": "bulgasari",
+        "name": "Le Bulgasari",
+        "lines": {
+          "defi": {
+            "text": "나는 불가사리예요. 쇠를 먹으면 자라요. 배고파요! 뭘 좋아해요?",
+            "fr": "Je suis le Bulgasari. Je grandis en mangeant du fer. J’ai faim ! Toi, qu’aimes-tu ?",
+            "en": "I'm the Bulgasari. I grow by eating iron. I'm hungry! What do you like?",
+            "es": "Soy el Bulgasari. Crezco comiendo hierro. ¡Tengo hambre! Y a ti, ¿qué te gusta?",
+            "de": "Ich bin der Bulgasari. Ich wachse, indem ich Eisen fresse. Ich habe Hunger! Und du, was magst du?",
+            "it": "Sono il Bulgasari. Cresco mangiando ferro. Ho fame! E a te, che cosa piace?",
+            "ru": "Я Bulgasari. Я расту, поедая железо. Я голоден! А ты что любишь?",
+            "pl": "Jestem Bulgasari. Rosnę, zjadając żelazo. Jestem głodny! A ty, co lubisz?"
+          },
+          "moqueur": {
+            "text": "아니에요! ‘저는 생선을 좋아요’가 아니라 ‘저는 생선을 좋아해요’예요!",
+            "fr": "Non ! On ne dit pas « 저는 생선을 좋아요 », mais « 저는 생선을 좋아해요 » !",
+            "en": "No! You don't say “저는 생선을 좋아요”, but “저는 생선을 좋아해요”!",
+            "es": "¡No! No se dice «저는 생선을 좋아요», sino «저는 생선을 좋아해요»!",
+            "de": "Nein! Man sagt nicht „저는 생선을 좋아요“, sondern „저는 생선을 좋아해요“!",
+            "it": "No! Non si dice « 저는 생선을 좋아요 », ma « 저는 생선을 좋아해요 »!",
+            "ru": "Нет! Говорят не « 저는 생선을 좋아요 », а « 저는 생선을 좋아해요 »!",
+            "pl": "Nie! Nie mówi się „저는 생선을 좋아요”, tylko „저는 생선을 좋아해요”!"
+          },
+          "touche": {
+            "text": "으악! 열쇠를 떨어뜨렸어요!",
+            "fr": "Aïe ! J’ai laissé tomber ma clé !",
+            "en": "Aah! I dropped my key!",
+            "es": "¡Ay! ¡Se me cayó la llave!",
+            "de": "Autsch! Ich habe meinen Schlüssel fallen lassen!",
+            "it": "Ahi! Ho lasciato cadere la mia chiave!",
+            "ru": "Ой! Я уронил ключ!",
+            "pl": "Au! Upuściłem klucz!"
+          },
+          "vaincu": {
+            "text": "배불러요! 네 형은 바다 건너 제주 섬으로 갔어요.",
+            "fr": "Me voilà rassasié ! Ton frère a traversé la mer vers l’île de Jeju.",
+            "en": "Now I'm full! Your brother crossed the sea to Jeju Island.",
+            "es": "¡Estoy satisfecho! Tu hermano cruzó el mar hacia la isla de Jeju.",
+            "de": "Jetzt bin ich satt! Dein Bruder ist übers Meer zur Insel Jeju gefahren.",
+            "it": "Eccomi sazio! Tuo fratello ha attraversato il mare verso l'isola di Jeju.",
+            "ru": "Я сыт! Твой брат пересёк море и ушёл на остров Jeju.",
+            "pl": "Jestem najedzony! Twój brat przeprawił się przez morze na wyspę Jeju."
+          }
+        },
+        "place": {
+          "fr": "le port de Busan",
+          "en": "the port of Busan",
+          "es": "el puerto de Busan",
+          "de": "der Hafen von Busan",
+          "it": "il porto di Busan",
+          "ru": "порт Busan",
+          "pl": "port w Busan"
+        }
+      },
+      "apprendreBoss": {
+        "id": "bonghwang",
+        "name": "Bonghwang",
+        "lines": {
+          "defi": {
+            "text": "저는 노래하고 춤춰요. 날개를 펴서 보여 드릴게요. 예쁘니까 잘 보세요!",
+            "fr": "Je chante et je danse. Je déploie mes ailes pour vous les montrer. Elles sont belles, alors regardez bien !",
+            "en": "I sing and dance. I'll spread my wings and show them to you. They're pretty, so look closely!",
+            "es": "Yo canto y bailo. Extiendo mis alas para mostrárselas. Son hermosas, ¡así que miren bien!",
+            "de": "Ich singe und tanze. Ich breite meine Flügel aus, um sie euch zu zeigen. Sie sind schön, also schaut gut hin!",
+            "it": "Io canto e ballo. Spiego le ali per mostrarvele. Sono belle, quindi guardatele bene!",
+            "ru": "Я пою и танцую. Я расправлю крылья и покажу их вам. Они красивые, так что смотрите внимательно!",
+            "pl": "Śpiewam i tańczę. Rozkładam skrzydła, żeby wam je pokazać. Są piękne, więc patrzcie uważnie!"
+          },
+          "moqueur": {
+            "text": "아니에요! ‘예뻐서 잘 보세요’가 아니라 ‘예쁘니까 잘 보세요’예요. 명령에는 -아/어서를 쓰지 않아요!",
+            "fr": "Non ! On ne dit pas « 예뻐서 잘 보세요 », mais « 예쁘니까 잘 보세요 ». Avec un ordre, on n’emploie pas -아/어서 !",
+            "en": "No! You don't say “예뻐서 잘 보세요”, but “예쁘니까 잘 보세요”. With a command, you don't use -아/어서!",
+            "es": "¡No! No se dice «예뻐서 잘 보세요», sino «예쁘니까 잘 보세요». ¡Con una orden no se usa -아/어서!",
+            "de": "Nein! Man sagt nicht „예뻐서 잘 보세요“, sondern „예쁘니까 잘 보세요“. Bei einem Befehl verwendet man nicht -아/어서!",
+            "it": "No! Non si dice « 예뻐서 잘 보세요 », ma « 예쁘니까 잘 보세요 ». Con un ordine non si usa -아/어서!",
+            "ru": "Нет! Говорят не « 예뻐서 잘 보세요 », а « 예쁘니까 잘 보세요 ». С приказом -아/어서 не используют!",
+            "pl": "Nie! Nie mówi się „예뻐서 잘 보세요”, tylko „예쁘니까 잘 보세요”. Przy poleceniu nie używa się -아/어서!"
+          },
+          "touche": {
+            "text": "어머! 깃털이 한 개 빠졌어요!",
+            "fr": "Oh ! Une de mes plumes est tombée !",
+            "en": "Oh! One of my feathers fell out!",
+            "es": "¡Ay! ¡Se me cayó una pluma!",
+            "de": "Oh! Eine meiner Federn ist heruntergefallen!",
+            "it": "Oh! Mi è caduta una piuma!",
+            "ru": "Ой! Одно моё перо выпало!",
+            "pl": "Oj! Wypadło mi jedno pióro!"
+          },
+          "vaincu": {
+            "text": "멋져요! 이제 문장을 예쁘게 이을 수 있어요. 자, 날개 아래로 지나가요!",
+            "fr": "Superbe ! Tu sais maintenant relier joliment les phrases. Allez, passe sous mes ailes !",
+            "en": "Superb! You can now link sentences nicely. Go on, pass under my wings!",
+            "es": "¡Estupendo! Ahora sabes unir las frases con gracia. ¡Vamos, pasa bajo mis alas!",
+            "de": "Großartig! Du kannst jetzt Sätze schön verbinden. Los, geh unter meinen Flügeln hindurch!",
+            "it": "Splendido! Ora sai collegare bene le frasi. Avanti, passa sotto le mie ali!",
+            "ru": "Прекрасно! Теперь ты умеешь красиво соединять предложения. Ну, проходи под моими крыльями!",
+            "pl": "Wspaniale! Umiesz już ładnie łączyć zdania. No, przejdź pod moimi skrzydłami!"
+          }
+        },
+        "topic": {
+          "fr": "Busan · connecteurs -고, -아/어서, -(으)니까",
+          "en": "Busan · connectors -고, -아/어서, -(으)니까",
+          "es": "Busan · conectores -고, -아/어서, -(으)니까",
+          "de": "Busan · Konnektoren -고, -아/어서, -(으)니까",
+          "it": "Busan · connettori -고, -아/어서, -(으)니까",
+          "ru": "Busan · соединители -고, -아/어서, -(으)니까",
+          "pl": "Busan · spójniki -고, -아/어서, -(으)니까"
+        }
+      },
+      "souvenir": {
+        "id": "maedeup",
+        "title": {
+          "fr": "Un nœud décoratif en cordon",
+          "en": "A decorative cord knot",
+          "es": "Un nudo decorativo de cordón",
+          "de": "Ein dekorativer Schnurknoten",
+          "it": "Un nodo decorativo a cordoncino",
+          "ru": "Декоративный узел из шнура",
+          "pl": "Ozdobny węzeł ze sznurka"
+        }
+      }
+    },
+    {
+      "stage": "jeju",
+      "superBoss": {
+        "id": "seolmundae",
+        "name": "La Seolmundae",
+        "lines": {
+          "defi": {
+            "text": "나는 설문대할망이에요. 이 섬은 내가 치마로 흙을 날라서 만들었어요. 여기에는 왜 왔어요?",
+            "fr": "Je suis Seolmundae Halmang. J’ai bâti cette île en portant la terre dans ma jupe. Pourquoi es-tu venu ici ?",
+            "en": "I'm Seolmundae Halmang. I built this island by carrying earth in my skirt. Why did you come here?",
+            "es": "Soy Seolmundae Halmang. Construí esta isla llevando tierra en mi falda. ¿Por qué viniste aquí?",
+            "de": "Ich bin Seolmundae Halmang. Ich habe diese Insel erbaut, indem ich Erde in meinem Rock getragen habe. Warum bist du hierhergekommen?",
+            "it": "Sono Seolmundae Halmang. Ho costruito quest'isola portando la terra nella mia gonna. Perché sei venuto qui?",
+            "ru": "Я Seolmundae Halmang. Я создала этот остров, перенося землю в своей юбке. Зачем ты сюда пришёл?",
+            "pl": "Jestem Seolmundae Halmang. Zbudowałam tę wyspę, nosząc ziemię w spódnicy. Dlaczego tu przyszedłeś?"
+          },
+          "moqueur": {
+            "text": "아니에요! ‘제주를 왔어요’가 아니라 ‘제주에 왔어요’예요!",
+            "fr": "Non ! On ne dit pas « 제주를 왔어요 », mais « 제주에 왔어요 » !",
+            "en": "No! You don't say “제주를 왔어요”, but “제주에 왔어요”!",
+            "es": "¡No! No se dice «제주를 왔어요», sino «제주에 왔어요»!",
+            "de": "Nein! Man sagt nicht „제주를 왔어요“, sondern „제주에 왔어요“!",
+            "it": "No! Non si dice « 제주를 왔어요 », ma « 제주에 왔어요 »!",
+            "ru": "Нет! Говорят не « 제주를 왔어요 », а « 제주에 왔어요 »!",
+            "pl": "Nie! Nie mówi się „제주를 왔어요”, tylko „제주에 왔어요”!"
+          },
+          "touche": {
+            "text": "어머나! 치마에서 흙이 쏟아졌어요!",
+            "fr": "Oh là là ! La terre se renverse de ma jupe !",
+            "en": "Oh my! Earth is spilling out of my skirt!",
+            "es": "¡Ay, caramba! ¡La tierra se derrama de mi falda!",
+            "de": "Oje! Die Erde kippt aus meinem Rock!",
+            "it": "Oh cielo! La terra si rovescia dalla mia gonna!",
+            "ru": "Ой-ой! Земля сыплется из моей юбки!",
+            "pl": "O rety! Ziemia wysypuje mi się ze spódnicy!"
+          },
+          "vaincu": {
+            "text": "잘했어요. 네 형은 높은 산, 설악산으로 갔어요.",
+            "fr": "Bien joué. Ton frère est parti vers la haute montagne, le Seoraksan.",
+            "en": "Well done. Your brother went toward the tall mountain, Seoraksan.",
+            "es": "Bien hecho. Tu hermano se fue hacia la alta montaña, el Seoraksan.",
+            "de": "Gut gemacht. Dein Bruder ist zum hohen Berg, dem Seoraksan, aufgebrochen.",
+            "it": "Ben fatto. Tuo fratello è andato verso l'alta montagna, il Seoraksan.",
+            "ru": "Молодец. Твой брат ушёл на высокую гору — Seoraksan.",
+            "pl": "Dobra robota. Twój brat poszedł w stronę wysokiej góry, Seoraksan."
+          }
+        },
+        "place": {
+          "fr": "les pentes du Hallasan",
+          "en": "the slopes of Hallasan",
+          "es": "las laderas del Hallasan",
+          "de": "die Hänge des Hallasan",
+          "it": "i pendii dell'Hallasan",
+          "ru": "склоны Hallasan",
+          "pl": "zbocza Hallasan"
+        }
+      },
+      "apprendreBoss": {
+        "id": "hyeonmu",
+        "name": "Hyeonmu",
+        "lines": {
+          "defi": {
+            "text": "천천히 오면 기다릴게요. 하지만 틀리면 뱀이 웃을 거예요!",
+            "fr": "Si tu viens doucement, je t’attendrai. Mais si tu te trompes, le serpent rira !",
+            "en": "If you come slowly, I'll wait for you. But if you get it wrong, the snake will laugh!",
+            "es": "Si vienes despacio, te esperaré. ¡Pero si te equivocas, la serpiente se reirá!",
+            "de": "Wenn du langsam kommst, warte ich auf dich. Aber wenn du dich irrst, lacht die Schlange!",
+            "it": "Se vieni piano, ti aspetterò. Ma se sbagli, il serpente riderà!",
+            "ru": "Если будешь идти не спеша, я тебя подожду. Но если ошибёшься, змея засмеётся!",
+            "pl": "Jeśli przyjdziesz powoli, będę na ciebie czekać. Ale jeśli się pomylisz, wąż się zaśmieje!"
+          },
+          "moqueur": {
+            "text": "아니에요! ‘먹어면’이 아니라 ‘먹으면’이에요. 받침이 있으면 ‘으’가 들어가요!",
+            "fr": "Non ! On ne dit pas « 먹어면 », mais « 먹으면 ». Après une consonne finale, on ajoute « 으 » !",
+            "en": "No! You don't say “먹어면”, but “먹으면”. After a final consonant, you add “으”!",
+            "es": "¡No! No se dice «먹어면», sino «먹으면». ¡Después de una consonante final se añade «으»!",
+            "de": "Nein! Man sagt nicht „먹어면“, sondern „먹으면“. Nach einem Endkonsonanten fügt man „으“ hinzu!",
+            "it": "No! Non si dice « 먹어면 », ma « 먹으면 ». Dopo una consonante finale si aggiunge « 으 »!",
+            "ru": "Нет! Говорят не « 먹어면 », а « 먹으면 ». После конечного согласного добавляют « 으 »!",
+            "pl": "Nie! Nie mówi się „먹어면”, tylko „먹으면”. Po spółgłosce końcowej dodaje się „으”!"
+          },
+          "touche": {
+            "text": "느릿느릿… 어, 뱀이 깜짝 놀랐어요!",
+            "fr": "Tout doucement… oh, le serpent a sursauté !",
+            "en": "Very slowly… oh, the snake was startled!",
+            "es": "Muy despacito… ¡oh, la serpiente se sobresaltó!",
+            "de": "Ganz langsam … oh, die Schlange ist zusammengezuckt!",
+            "it": "Piano piano… oh, il serpente ha fatto un salto!",
+            "ru": "Тихо-тихо… ой, змея вздрогнула!",
+            "pl": "Powolutku… oj, wąż drgnął!"
+          },
+          "vaincu": {
+            "text": "잘했어요! 이제 조건도 약속도 말할 수 있어요. 기다릴게요, 또 오세요!",
+            "fr": "Bien joué ! Tu sais dire une condition comme une promesse. Je t’attendrai, reviens me voir !",
+            "en": "Well done! You can say a condition like a promise. I'll wait for you, come see me again!",
+            "es": "¡Bien hecho! Sabes decir una condición como una promesa. ¡Te esperaré, vuelve a verme!",
+            "de": "Gut gemacht! Du kannst eine Bedingung wie ein Versprechen ausdrücken. Ich warte auf dich, komm wieder zu mir!",
+            "it": "Ben fatto! Sai dire una condizione come una promessa. Ti aspetterò, torna a trovarmi!",
+            "ru": "Молодец! Теперь ты умеешь говорить об условии как об обещании. Я тебя подожду, приходи ещё!",
+            "pl": "Dobra robota! Umiesz wyrazić warunek jak obietnicę. Będę na ciebie czekać, wróć do mnie!"
+          }
+        },
+        "topic": {
+          "fr": "Île de Jeju · conditions -(으)면, intentions -(으)ㄹ게요",
+          "en": "Jeju Island · conditionals -(으)면, intentions -(으)ㄹ게요",
+          "es": "Isla de Jeju · condiciones -(으)면, intenciones -(으)ㄹ게요",
+          "de": "Insel Jeju · Bedingungen -(으)면, Absichten -(으)ㄹ게요",
+          "it": "Isola di Jeju · condizioni -(으)면, intenzioni -(으)ㄹ게요",
+          "ru": "Остров Jeju · условия -(으)면, намерения -(으)ㄹ게요",
+          "pl": "Wyspa Jeju · warunki -(으)면, zamiary -(으)ㄹ게요"
+        }
+      },
+      "souvenir": {
+        "id": "baguni",
+        "title": {
+          "fr": "Un petit panier tressé",
+          "en": "A small woven basket",
+          "es": "Una pequeña cesta tejida",
+          "de": "Ein kleiner geflochtener Korb",
+          "it": "Un piccolo cesto intrecciato",
+          "ru": "Маленькая плетёная корзинка",
+          "pl": "Mały plecionkowy koszyk"
+        }
+      }
+    },
+    {
+      "stage": "seoraksan",
+      "superBoss": {
+        "id": "horangi",
+        "name": "Le Horangi",
+        "lines": {
+          "defi": {
+            "text": "어흥! 나는 호랑이예요. 목소리는 크지만 마음은 착해요. 어제 산에서 뭘 했어요?",
+            "fr": "Grrr ! Je suis le Tigre. Grosse voix, mais bon cœur. Qu’as-tu fait hier dans la montagne ?",
+            "en": "Grrr! I'm the Tiger. Big voice, but a kind heart. What did you do in the mountains yesterday?",
+            "es": "¡Grrr! Soy el Tigre. Voz fuerte, pero buen corazón. ¿Qué hiciste ayer en la montaña?",
+            "de": "Grrr! Ich bin der Tiger. Dröhnende Stimme, aber gutes Herz. Was hast du gestern im Gebirge gemacht?",
+            "it": "Grrr! Sono la Tigre. Voce grossa, ma cuore buono. Che cosa hai fatto ieri in montagna?",
+            "ru": "Р-р-р! Я Тигр. Голос громкий, но сердце доброе. Что ты вчера делал в горах?",
+            "pl": "Grrr! Jestem Tygrys. Głos gruby, ale serce dobre. Co robiłeś wczoraj w górach?"
+          },
+          "moqueur": {
+            "text": "아니에요! ‘어제 산에 가요’가 아니라 ‘어제 산에 갔어요’예요!",
+            "fr": "Non ! On ne dit pas « 어제 산에 가요 », mais « 어제 산에 갔어요 » !",
+            "en": "No! You don't say “어제 산에 가요”, but “어제 산에 갔어요”!",
+            "es": "¡No! No se dice «어제 산에 가요», sino «어제 산에 갔어요»!",
+            "de": "Nein! Man sagt nicht „어제 산에 가요“, sondern „어제 산에 갔어요“!",
+            "it": "No! Non si dice « 어제 산에 가요 », ma « 어제 산에 갔어요 »!",
+            "ru": "Нет! Говорят не « 어제 산에 가요 », а « 어제 산에 갔어요 »!",
+            "pl": "Nie! Nie mówi się „어제 산에 가요”, tylko „어제 산에 갔어요”!"
+          },
+          "touche": {
+            "text": "어흥! 까치가 놀라서 날아갔어요!",
+            "fr": "Grrr ! La pie s’est envolée de surprise !",
+            "en": "Grrr! The magpie flew off in surprise!",
+            "es": "¡Grrr! ¡La urraca salió volando del susto!",
+            "de": "Grrr! Die Elster ist vor Schreck davongeflogen!",
+            "it": "Grrr! La gazza è volata via per lo spavento!",
+            "ru": "Р-р-р! Сорока улетела от испуга!",
+            "pl": "Grrr! Sroka poderwała się ze zdziwienia!"
+          },
+          "vaincu": {
+            "text": "훌륭해요. 네 형은 호수가 있는 예산으로 갔어요. 황새가 기다리고 있어요.",
+            "fr": "Magnifique. Ton frère est parti vers Yesan et son lac. Les cigognes vous attendent.",
+            "en": "Magnificent. Your brother went toward Yesan and its lake. The storks are waiting for you.",
+            "es": "Magnífico. Tu hermano se fue hacia Yesan y su lago. Las cigüeñas los esperan.",
+            "de": "Großartig. Dein Bruder ist nach Yesan am See aufgebrochen. Die Störche erwarten euch.",
+            "it": "Magnifico. Tuo fratello è andato verso Yesan, con il suo lago. Le cicogne vi aspettano.",
+            "ru": "Великолепно. Твой брат ушёл в Yesan с озером. Вас ждут аисты.",
+            "pl": "Bociany czekają na ciebie."
+          }
+        },
+        "place": {
+          "fr": "la montagne de Seoraksan",
+          "en": "the mountain of Seoraksan",
+          "es": "la montaña de Seoraksan",
+          "de": "der Berg Seoraksan",
+          "it": "la montagna di Seoraksan",
+          "ru": "гора Seoraksan",
+          "pl": "góra Seoraksan"
+        }
+      },
+      "apprendreBoss": {
+        "id": "eoduksini",
+        "name": "Eoduksini",
+        "lines": {
+          "defi": {
+            "text": "제가 보여요? 그럼 저는 커져요! 울리지 않을게요. 웃겨 줄게요!",
+            "fr": "Tu me vois ? Alors je grandis ! Je ne te ferai pas pleurer, je te ferai rire !",
+            "en": "Do you see me? Then I grow! I won't make you cry, I'll make you laugh!",
+            "es": "¿Me ves? ¡Entonces crezco! ¡No te haré llorar, te haré reír!",
+            "de": "Siehst du mich? Dann werde ich größer! Ich bringe dich nicht zum Weinen, ich bringe dich zum Lachen!",
+            "it": "Mi vedi? Allora divento grande! Non ti farò piangere, ti farò ridere!",
+            "ru": "Ты меня видишь? Тогда я расту! Я не заставлю тебя плакать, я тебя рассмешу!",
+            "pl": "Widzisz mnie? To rosnę! Nie doprowadzę cię do płaczu, rozśmieszę cię!"
+          },
+          "moqueur": {
+            "text": "아니에요! ‘웃어 줄게요’가 아니라 ‘웃겨 줄게요’예요. ‘웃다’는 제가 웃는 거고, ‘웃기다’는 남을 웃게 하는 거예요!",
+            "fr": "Non ! On ne dit pas « 웃어 줄게요 », mais « 웃겨 줄게요 ». « 웃다 », c’est rire soi-même ; « 웃기다 », c’est faire rire quelqu’un !",
+            "en": "No! You don't say “웃어 줄게요”, but “웃겨 줄게요”. “웃다” is laughing yourself; “웃기다” is making someone laugh!",
+            "es": "¡No! No se dice «웃어 줄게요», sino «웃겨 줄게요». «웃다» es reír uno mismo; «웃기다» es hacer reír a alguien.",
+            "de": "Nein! Man sagt nicht „웃어 줄게요“, sondern „웃겨 줄게요“. „웃다“ heißt selbst lachen; „웃기다“ heißt jemanden zum Lachen bringen!",
+            "it": "No! Non si dice « 웃어 줄게요 », ma « 웃겨 줄게요 ». « 웃다 » è ridere da sé; « 웃기다 » è far ridere qualcuno!",
+            "ru": "Нет! Говорят не « 웃어 줄게요 », а « 웃겨 줄게요 ». « 웃다 » — это смеяться самому, « 웃기다 » — это смешить кого-то!",
+            "pl": "Nie! Nie mówi się „웃어 줄게요”, tylko „웃겨 줄게요”. „웃다” to śmiać się samemu; „웃기다” to rozśmieszać kogoś!"
+          },
+          "touche": {
+            "text": "어…? 제가 작아지고 있어요!",
+            "fr": "Hein… ? Je rapetisse !",
+            "en": "Huh…? I'm getting smaller!",
+            "es": "¿Eh…? ¡Me estoy encogiendo!",
+            "de": "Hä …? Ich werde kleiner!",
+            "it": "Eh…? Sto rimpicciolendo!",
+            "ru": "Что…? Я уменьшаюсь!",
+            "pl": "Co…? Maleję!"
+          },
+          "vaincu": {
+            "text": "잘했어요! 이제 수동과 사동을 알아요. 봐요, 저는 이만큼 작아졌어요!",
+            "fr": "Bien joué ! Tu connais maintenant le passif et le causatif. Regarde comme je suis devenu petit !",
+            "en": "Well done! You now know the passive and the causative. Look how small I've become!",
+            "es": "¡Bien hecho! Ahora conoces la pasiva y la causativa. ¡Mira lo pequeño que me he vuelto!",
+            "de": "Gut gemacht! Du kennst jetzt Passiv und Kausativ. Sieh nur, wie klein ich geworden bin!",
+            "it": "Ben fatto! Ora conosci il passivo e il causativo. Guarda quanto sono diventato piccolo!",
+            "ru": "Молодец! Теперь ты знаешь пассив и каузатив. Смотри, каким маленьким я стал!",
+            "pl": "Dobra robota! Znasz już stronę bierną i sprawczą. Zobacz, jaki zrobiłem się mały!"
+          }
+        },
+        "topic": {
+          "fr": "Seoraksan · passif et causatif (이/히/리/기)",
+          "en": "Seoraksan · passive and causative (이/히/리/기)",
+          "es": "Seoraksan · pasiva y causativa (이/히/리/기)",
+          "de": "Seoraksan · Passiv und Kausativ (이/히/리/기)",
+          "it": "Seoraksan · passivo e causativo (이/히/리/기)",
+          "ru": "Seoraksan · пассив и каузатив (이/히/리/기)",
+          "pl": "Seoraksan · strona bierna i sprawcza (이/히/리/기)"
+        }
+      },
+      "souvenir": {
+        "id": "buchae",
+        "title": {
+          "fr": "Un éventail de papier",
+          "en": "A paper fan",
+          "es": "Un abanico de papel",
+          "de": "Ein Papierfächer",
+          "it": "Un ventaglio di carta",
+          "ru": "Бумажный веер",
+          "pl": "Papierowy wachlarz"
+        }
+      }
+    },
+    {
+      "stage": "yesan",
+      "superBoss": {
+        "id": "imugi",
+        "name": "L’Imugi",
+        "lines": {
+          "defi": {
+            "text": "나는 이무기예요. 용이 되려고 천 년을 기다렸어요. 긴 여행을 한 친구여, 이 여행에서 무엇을 배웠는지 들려줘요.",
+            "fr": "Je suis l’Imugi. J’ai attendu mille ans pour devenir dragon. Toi qui as fait un long voyage, raconte-moi ce que tu y as appris.",
+            "en": "I'm the Imugi. I waited a thousand years to become a dragon. You who have made a long journey, tell me what you learned on it.",
+            "es": "Soy el Imugi. Esperé mil años para convertirme en dragón. Tú, que hiciste un largo viaje, cuéntame lo que aprendiste en él.",
+            "de": "Ich bin der Imugi. Ich habe tausend Jahre gewartet, um ein Drache zu werden. Du, der du eine lange Reise gemacht hast, erzähl mir, was du dabei gelernt hast.",
+            "it": "Sono l'Imugi. Ho aspettato mille anni per diventare drago. Tu che hai fatto un lungo viaggio, raccontami che cosa hai imparato in questo viaggio.",
+            "ru": "Я Imugi. Я тысячу лет ждал, чтобы стать драконом. Друг мой, совершивший долгий путь, расскажи мне, чему ты научился в этом путешествии.",
+            "pl": "Jestem Imugi. Czekałem tysiąc lat, by stać się smokiem. Ty, który odbyłeś daleką podróż, opowiedz mi, czego się w niej nauczyłeś."
+          },
+          "moqueur": {
+            "text": "아직 부족해요. 물결도 더 길게 이야기해요. 다시 한번 말해 봐요.",
+            "fr": "Ce n’est pas assez. Même les vagues en racontent davantage. Essaie encore.",
+            "en": "That's not enough. Even the waves tell more. Try again.",
+            "es": "No es suficiente. Hasta las olas cuentan más. Inténtalo de nuevo.",
+            "de": "Das ist nicht genug. Sogar die Wellen erzählen mehr. Versuch es noch einmal.",
+            "it": "Non basta. Anche le onde raccontano di più. Riprova.",
+            "ru": "Этого мало. Даже волны рассказывают больше. Попробуй ещё раз.",
+            "pl": "To za mało. Nawet fale opowiadają więcej. Spróbuj jeszcze raz."
+          },
+          "touche": {
+            "text": "이럴 수가! 내 물결이 멈췄어요!",
+            "fr": "Quoi ! Mes vagues, arrêtées !",
+            "en": "What! My waves, stopped!",
+            "es": "¡Qué! ¡Mis olas, detenidas!",
+            "de": "Was! Meine Wellen stehen still!",
+            "it": "Come! Le mie onde si sono fermate!",
+            "ru": "Что же это! Мои волны остановились!",
+            "pl": "Co! Moje fale stanęły!"
+          },
+          "vaincu": {
+            "text": "훌륭한 이야기였어요. 고개를 들어 봐요. 호수 너머에서 네 형이 기다리고 있어요.",
+            "fr": "Tes mots étaient splendides. Lève la tête : de l’autre côté du lac, ton frère t’attend.",
+            "en": "Your words were splendid. Lift your head: on the other side of the lake, your brother is waiting for you.",
+            "es": "Tus palabras fueron espléndidas. Levanta la cabeza: al otro lado del lago, tu hermano te espera.",
+            "de": "Deine Worte waren prächtig. Heb den Kopf: Auf der anderen Seite des Sees wartet dein Bruder auf dich.",
+            "it": "Le tue parole erano splendide. Alza la testa: dall'altra parte del lago ti aspetta tuo fratello.",
+            "ru": "Твои слова были великолепны. Подними голову: по ту сторону озера тебя ждёт брат.",
+            "pl": "Twoje słowa były wspaniałe. Podnieś głowę: po drugiej stronie jeziora czeka na ciebie twój brat."
+          }
+        },
+        "place": {
+          "fr": "le lac de Yesan",
+          "en": "the lake of Yesan",
+          "es": "el lago de Yesan",
+          "de": "der See von Yesan",
+          "it": "il lago di Yesan",
+          "ru": "озеро Yesan",
+          "pl": "jezioro Yesan"
+        }
+      },
+      "apprendreBoss": {
+        "id": "seongju",
+        "name": "Seongju-sin",
+        "lines": {
+          "defi": {
+            "text": "어서 오세요. 먼 길 오시느라 힘드셨지요? 진지는 드셨어요?",
+            "fr": "Soyez le bienvenu. Venir de si loin a dû vous fatiguer. Avez-vous mangé ?",
+            "en": "Welcome. Coming from so far must have tired you out. Have you eaten?",
+            "es": "Sea bienvenido. Venir de tan lejos debe de haberlo cansado. ¿Ha comido?",
+            "de": "Seien Sie willkommen. Die weite Anreise hat Sie bestimmt müde gemacht. Haben Sie schon gegessen?",
+            "it": "Sia il benvenuto. Venire da così lontano l'avrà stancata. Ha mangiato?",
+            "ru": "Добро пожаловать. Вы, должно быть, устали, проделав такой долгий путь. Вы уже обедали?",
+            "pl": "Witamy Pana. Tak daleka droga musiała Pana zmęczyć. Czy Pan już jadł?"
+          },
+          "moqueur": {
+            "text": "아이고, 자기 자신에게는 ‘드셨어요’가 아니라 ‘먹었어요’라고 해야 해요. 자신에게는 -시-를 쓰지 않아요!",
+            "fr": "Oh là là, pour parler de soi-même, on ne dit pas « 드셨어요 » mais « 먹었어요 ». On n’emploie pas -시- pour soi !",
+            "en": "Oh dear, when talking about yourself, you don't say “드셨어요” but “먹었어요”. You don't use -시- for yourself!",
+            "es": "¡Ay, caramba! Para hablar de uno mismo no se dice «드셨어요», sino «먹었어요». ¡No se usa -시- para uno mismo!",
+            "de": "Oje, wenn man von sich selbst spricht, sagt man nicht „드셨어요“, sondern „먹었어요“. Für sich selbst verwendet man nicht -시-!",
+            "it": "Oh cielo, parlando di sé non si dice « 드셨어요 » ma « 먹었어요 ». Per sé non si usa -시-!",
+            "ru": "Ой-ой, о себе не говорят « 드셨어요 », а говорят « 먹었어요 ». К себе -시- не применяют!",
+            "pl": "O rety, mówiąc o sobie, nie mówi się „드셨어요”, tylko „먹었어요”. Wobec siebie nie używa się -시-!"
+          },
+          "touche": {
+            "text": "어머! 항아리 뚜껑이 들썩했어요!",
+            "fr": "Oh ! Le couvercle de ma jarre a sursauté !",
+            "en": "Oh! The lid of my jar jumped!",
+            "es": "¡Ay! ¡La tapa de mi tinaja dio un brinco!",
+            "de": "Oh! Der Deckel meines Topfes ist zusammengezuckt!",
+            "it": "Oh! Il coperchio della mia giara ha sobbalzato!",
+            "ru": "Ой! Крышка моего горшка подпрыгнула!",
+            "pl": "Oj! Pokrywka mojego dzbana podskoczyła!"
+          },
+          "vaincu": {
+            "text": "훌륭하세요. 이 집에 복이 가득하기를 바랍니다. 또 오세요.",
+            "fr": "Vous êtes admirable. Que le bonheur remplisse cette maison. Revenez nous voir.",
+            "en": "You are admirable. May happiness fill this house. Come back and see us.",
+            "es": "Usted es admirable. Que la felicidad llene esta casa. Vuelva a visitarnos.",
+            "de": "Sie sind bewundernswert. Möge Glück dieses Haus erfüllen. Besuchen Sie uns wieder.",
+            "it": "È ammirevole. Che la felicità riempia questa casa. Torni a trovarci.",
+            "ru": "Вы достойны восхищения. Пусть счастье наполнит этот дом. Приходите ещё.",
+            "pl": "Jest Pan godny podziwu. Niech szczęście wypełni ten dom. Proszę nas jeszcze odwiedzić."
+          }
+        },
+        "topic": {
+          "fr": "Yesan · honorifiques -(으)시-",
+          "en": "Yesan · honorifics -(으)시-",
+          "es": "Yesan · honoríficos -(으)시-",
+          "de": "Yesan · Höflichkeitsform -(으)시-",
+          "it": "Yesan · onorifici -(으)시-",
+          "ru": "Yesan · почтительные формы -(으)시-",
+          "pl": "Yesan · formy grzecznościowe -(으)시-"
+        }
+      },
+      "souvenir": {
+        "id": "gitteol",
+        "title": {
+          "fr": "Une plume de cigogne",
+          "en": "A stork feather",
+          "es": "Una pluma de cigüeña",
+          "de": "Eine Storchenfeder",
+          "it": "Una piuma di cicogna",
+          "ru": "Перо аиста",
+          "pl": "Pióro bociana"
+        }
+      }
+    }
+  ]
+}

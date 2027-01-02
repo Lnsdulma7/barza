@@ -1,0 +1,1213 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a1.magasin",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Magasin et prix",
+      "en": "Shopping and prices",
+      "es": "Tienda y precios",
+      "de": "Geschäft und Preise",
+      "it": "Negozio e prezzi",
+      "ru": "Магазин и цены",
+      "pl": "Sklep i ceny"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:magasin"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 37 entrées A1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.gage",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "가게",
+      "fr": "boutique, petit magasin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "가게가 문을 열었어요.",
+          "fr": "La boutique a ouvert.",
+          "en": "The shop has opened.",
+          "es": "La tienda abrió.",
+          "de": "Der Laden hat geöffnet.",
+          "it": "Il negozio ha aperto.",
+          "ru": "Магазин открылся.",
+          "pl": "Sklep został otwarty."
+        }
+      ],
+      "en": "shop, small store",
+      "es": "la tienda, el negocio pequeño",
+      "de": "der Laden, das kleine Geschäft",
+      "it": "il negozio, il piccolo negozio",
+      "ru": "лавка, небольшой магазин",
+      "pl": "sklep, mały sklepik"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.sijang",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "시장",
+      "fr": "marché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "시장에서 과일을 사요.",
+          "fr": "J'achète des fruits au marché.",
+          "en": "I buy fruit at the market.",
+          "es": "Compro frutas en el mercado.",
+          "de": "Ich kaufe Obst auf dem Markt.",
+          "it": "Compro la frutta al mercato.",
+          "ru": "Я покупаю фрукты на рынке.",
+          "pl": "Kupuję owoce na targu."
+        }
+      ],
+      "en": "market",
+      "es": "el mercado",
+      "de": "der Markt",
+      "it": "il mercato",
+      "ru": "рынок",
+      "pl": "targ"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.mateu",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "마트",
+      "fr": "supermarché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "마트에 가요.",
+          "fr": "Je vais au supermarché.",
+          "en": "I'm going to the supermarket.",
+          "es": "Voy al supermercado.",
+          "de": "Ich gehe zum Supermarkt.",
+          "it": "Vado al supermercato.",
+          "ru": "Я иду в супермаркет.",
+          "pl": "Idę do supermarketu."
+        }
+      ],
+      "en": "supermarket",
+      "es": "el supermercado",
+      "de": "der Supermarkt",
+      "it": "il supermercato",
+      "ru": "супермаркет",
+      "pl": "supermarket"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.pyeonuijeom",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "편의점",
+      "fr": "supérette, magasin de proximité (ouvert tard)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "편의점은 24시간 해요.",
+          "fr": "La supérette est ouverte vingt-quatre heures sur vingt-quatre.",
+          "en": "The convenience store is open twenty-four hours a day.",
+          "es": "La tienda de conveniencia abre las veinticuatro horas.",
+          "de": "Der Convenience-Store hat rund um die Uhr geöffnet.",
+          "it": "Il minimarket è aperto ventiquattro ore su ventiquattro.",
+          "ru": "Круглосуточный магазин работает двадцать четыре часа в сутки.",
+          "pl": "Minimarket jest czynny całą dobę."
+        }
+      ],
+      "en": "convenience store (open late)",
+      "es": "la tienda de conveniencia (abierta hasta tarde)",
+      "de": "der Convenience-Store, der Kiosk (lange geöffnet)",
+      "it": "il minimarket, il negozio di prossimità (aperto fino a tardi)",
+      "ru": "круглосуточный магазин (открыт допоздна)",
+      "pl": "minimarket (otwarty do późna), sklep całodobowy"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.baekwajeom",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "백화점",
+      "fr": "grand magasin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "백화점에서 옷을 샀어요.",
+          "fr": "J'ai acheté des vêtements au grand magasin.",
+          "en": "I bought clothes at the department store.",
+          "es": "Compré ropa en la tienda departamental.",
+          "de": "Ich habe im Kaufhaus Kleidung gekauft.",
+          "it": "Ho comprato dei vestiti al grande magazzino.",
+          "ru": "Я купил одежду в универмаге.",
+          "pl": "Kupiłem ubrania w domu towarowym."
+        }
+      ],
+      "en": "department store",
+      "es": "la tienda departamental",
+      "de": "das Kaufhaus",
+      "it": "il grande magazzino",
+      "ru": "универмаг",
+      "pl": "dom towarowy"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.gagyeok",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "가격",
+      "fr": "prix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "가격이 싸요.",
+          "fr": "Le prix est bas.",
+          "en": "The price is low.",
+          "es": "El precio es bajo.",
+          "de": "Der Preis ist niedrig.",
+          "it": "Il prezzo è basso.",
+          "ru": "Цена низкая.",
+          "pl": "Cena jest niska."
+        }
+      ],
+      "en": "price",
+      "es": "el precio",
+      "de": "der Preis",
+      "it": "il prezzo",
+      "ru": "цена",
+      "pl": "cena"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.gap",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "값",
+      "fr": "prix, valeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "값이 너무 비싸요.",
+          "fr": "Le prix est trop élevé.",
+          "en": "The price is too high.",
+          "es": "El precio es demasiado alto.",
+          "de": "Der Preis ist zu hoch.",
+          "it": "Il prezzo è troppo alto.",
+          "ru": "Цена слишком высокая.",
+          "pl": "Cena jest zbyt wysoka."
+        }
+      ],
+      "en": "price, cost, value",
+      "es": "el precio, el valor",
+      "de": "der Preis, der Wert",
+      "it": "il prezzo, il valore",
+      "ru": "цена, стоимость",
+      "pl": "cena, wartość"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.don",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "돈",
+      "fr": "argent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "돈이 없어요.",
+          "fr": "Je n'ai pas d'argent.",
+          "en": "I don't have any money.",
+          "es": "No tengo dinero.",
+          "de": "Ich habe kein Geld.",
+          "it": "Non ho soldi.",
+          "ru": "У меня нет денег.",
+          "pl": "Nie mam pieniędzy."
+        }
+      ],
+      "en": "money",
+      "es": "el dinero",
+      "de": "das Geld",
+      "it": "il denaro",
+      "ru": "деньги",
+      "pl": "pieniądze"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.hyeongeum",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "현금",
+      "fr": "espèces, argent liquide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "현금으로 낼게요.",
+          "fr": "Je paierai en espèces.",
+          "en": "I'll pay in cash.",
+          "es": "Pagaré en efectivo.",
+          "de": "Ich zahle bar.",
+          "it": "Pagherò in contanti.",
+          "ru": "Я заплачу наличными.",
+          "pl": "Zapłacę gotówką."
+        }
+      ],
+      "en": "cash",
+      "es": "el efectivo, el dinero en efectivo",
+      "de": "das Bargeld",
+      "it": "i contanti, il denaro liquido",
+      "ru": "наличные",
+      "pl": "gotówka"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.kadeu",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "카드",
+      "fr": "carte (bancaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "카드로 계산해요.",
+          "fr": "Je paie par carte.",
+          "en": "I pay by card.",
+          "es": "Pago con tarjeta.",
+          "de": "Ich zahle mit Karte.",
+          "it": "Pago con la carta.",
+          "ru": "Я плачу картой.",
+          "pl": "Płacę kartą."
+        }
+      ],
+      "en": "card (bank card)",
+      "es": "la tarjeta (bancaria)",
+      "de": "die Karte (Bankkarte)",
+      "it": "la carta (bancaria)",
+      "ru": "карта (банковская)",
+      "pl": "karta (płatnicza)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.yeongsujeung",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "영수증",
+      "fr": "reçu, ticket de caisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "영수증 주세요.",
+          "fr": "Un reçu, s'il vous plaît.",
+          "en": "A receipt, please.",
+          "es": "Un recibo, por favor.",
+          "de": "Eine Quittung, bitte.",
+          "it": "Una ricevuta, per favore.",
+          "ru": "Чек, пожалуйста.",
+          "pl": "Poproszę paragon."
+        }
+      ],
+      "en": "receipt",
+      "es": "el recibo, la boleta",
+      "de": "die Quittung, der Kassenbon",
+      "it": "la ricevuta, lo scontrino",
+      "ru": "чек, квитанция",
+      "pl": "paragon, rachunek"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.geoseureumdon",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "거스름돈",
+      "fr": "monnaie (rendue)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "거스름돈을 받았어요.",
+          "fr": "J'ai reçu la monnaie.",
+          "en": "I got my change.",
+          "es": "Recibí el vuelto.",
+          "de": "Ich habe das Wechselgeld bekommen.",
+          "it": "Ho ricevuto il resto.",
+          "ru": "Я получил сдачу.",
+          "pl": "Dostałem resztę."
+        }
+      ],
+      "en": "change (money returned)",
+      "es": "el vuelto, el cambio (devuelto)",
+      "de": "das Wechselgeld",
+      "it": "il resto",
+      "ru": "сдача",
+      "pl": "reszta (wydawana)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.harin",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "할인",
+      "fr": "réduction, remise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오늘은 할인해요.",
+          "fr": "Il y a une réduction aujourd'hui.",
+          "en": "There's a discount today.",
+          "es": "Hoy hay descuento.",
+          "de": "Heute gibt es einen Rabatt.",
+          "it": "Oggi c'è uno sconto.",
+          "ru": "Сегодня скидка.",
+          "pl": "Są już wnioski z debaty."
+        }
+      ],
+      "en": "discount, markdown",
+      "es": "el descuento, la rebaja",
+      "de": "der Rabatt, die Ermäßigung",
+      "it": "lo sconto, il ribasso",
+      "ru": "скидка",
+      "pl": "zniżka, rabat"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.seil",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "세일",
+      "fr": "soldes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "지금 세일 중이에요.",
+          "fr": "Ce sont les soldes en ce moment.",
+          "en": "There's a sale right now.",
+          "es": "Ahora están en oferta.",
+          "de": "Gerade ist Ausverkauf.",
+          "it": "Adesso ci sono i saldi.",
+          "ru": "Сейчас идёт распродажа.",
+          "pl": "Teraz trwa wyprzedaż."
+        }
+      ],
+      "en": "sale",
+      "es": "las rebajas, la oferta",
+      "de": "der Ausverkauf, der Schlussverkauf",
+      "it": "i saldi",
+      "ru": "распродажа",
+      "pl": "wyprzedaż"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.gyesandae",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "계산대",
+      "fr": "caisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "계산대는 저기에 있어요.",
+          "fr": "La caisse est là-bas.",
+          "en": "The checkout is over there.",
+          "es": "La caja está allá.",
+          "de": "Die Kasse ist dort drüben.",
+          "it": "La cassa è laggiù.",
+          "ru": "Касса вон там.",
+          "pl": "Kasa jest tam."
+        }
+      ],
+      "en": "checkout, cash register",
+      "es": "la caja",
+      "de": "die Kasse",
+      "it": "la cassa",
+      "ru": "касса",
+      "pl": "kasa"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.bongji",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "봉지",
+      "fr": "sac (en plastique, en papier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "봉지에 담아 주세요.",
+          "fr": "Mettez-le dans un sac, s'il vous plaît.",
+          "en": "Please put it in a bag.",
+          "es": "Póngalo en una bolsa, por favor.",
+          "de": "Packen Sie es bitte in eine Tüte.",
+          "it": "Lo metta in una busta, per favore.",
+          "ru": "Положите, пожалуйста, в пакет.",
+          "pl": "Proszę zapakować do torebki."
+        }
+      ],
+      "en": "bag (plastic, paper)",
+      "es": "la bolsa (de plástico, de papel)",
+      "de": "die Tüte (aus Plastik, aus Papier)",
+      "it": "la busta (di plastica, di carta)",
+      "ru": "пакет (пластиковый, бумажный)",
+      "pl": "torba (plastikowa, papierowa), torebka"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.syoping",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "쇼핑",
+      "fr": "shopping, courses",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "주말에 쇼핑해요.",
+          "fr": "Le week-end, je fais du shopping.",
+          "en": "I go shopping on weekends.",
+          "es": "Los fines de semana voy de compras.",
+          "de": "Am Wochenende gehe ich shoppen.",
+          "it": "Nel fine settimana faccio shopping.",
+          "ru": "На выходных я хожу по магазинам.",
+          "pl": "W weekend robię zakupy."
+        }
+      ],
+      "en": "shopping",
+      "es": "las compras, el ir de compras",
+      "de": "das Shopping, der Einkauf",
+      "it": "lo shopping, la spesa",
+      "ru": "шопинг, покупки",
+      "pl": "zakupy"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.sonnim",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "손님",
+      "fr": "client, invité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "손님이 많아요.",
+          "fr": "Il y a beaucoup de clients.",
+          "en": "There are a lot of customers.",
+          "es": "Hay muchos clientes.",
+          "de": "Es sind viele Kunden da.",
+          "it": "Ci sono molti clienti.",
+          "ru": "Много клиентов.",
+          "pl": "Jest dużo klientów."
+        }
+      ],
+      "en": "customer, guest",
+      "es": "el cliente, el invitado",
+      "de": "der Kunde, der Gast",
+      "it": "il cliente, l'ospite",
+      "ru": "клиент, гость",
+      "pl": "klient, gość"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.jeomwon",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "점원",
+      "fr": "vendeur, vendeuse, employé de magasin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "점원이 친절해요.",
+          "fr": "Le vendeur est aimable.",
+          "en": "The salesperson is friendly.",
+          "es": "El vendedor es amable.",
+          "de": "Der Verkäufer ist freundlich.",
+          "it": "Il commesso è gentile.",
+          "ru": "Продавец любезный.",
+          "pl": "Sprzedawca jest uprzejmy."
+        }
+      ],
+      "en": "salesperson, store clerk",
+      "es": "el vendedor, la vendedora, el empleado de tienda",
+      "de": "der Verkäufer, die Verkäuferin, der Angestellte im Geschäft",
+      "it": "il commesso, la commessa, l'addetto del negozio",
+      "ru": "продавец, сотрудник магазина",
+      "pl": "sprzedawca, sprzedawczyni, pracownik sklepu"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.mulgeon",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "물건",
+      "fr": "objet, article, marchandise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이 가게는 물건이 많아요.",
+          "fr": "Ce magasin a beaucoup d'articles.",
+          "en": "This store has a lot of items.",
+          "es": "Esta tienda tiene muchos artículos.",
+          "de": "Dieses Geschäft hat viele Artikel.",
+          "it": "Questo negozio ha molti articoli.",
+          "ru": "В этом магазине много товаров.",
+          "pl": "W tym sklepie jest dużo towarów."
+        }
+      ],
+      "en": "item, thing, goods",
+      "es": "el objeto, el artículo, la mercancía",
+      "de": "der Gegenstand, der Artikel, die Ware",
+      "it": "l'oggetto, l'articolo, la merce",
+      "ru": "вещь, предмет, товар",
+      "pl": "przedmiot, artykuł, towar"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.seonmul",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "선물",
+      "fr": "cadeau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "친구에게 선물을 줘요.",
+          "fr": "Je fais un cadeau à un ami.",
+          "en": "I'm giving a gift to a friend.",
+          "es": "Le hago un regalo a un amigo.",
+          "de": "Ich schenke einem Freund etwas.",
+          "it": "Faccio un regalo a un amico.",
+          "ru": "Я дарю другу подарок.",
+          "pl": "Daję prezent przyjacielowi."
+        }
+      ],
+      "en": "gift, present",
+      "es": "el regalo",
+      "de": "das Geschenk",
+      "it": "il regalo",
+      "ru": "подарок",
+      "pl": "prezent"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.won",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "원",
+      "fr": "won (monnaie coréenne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이 빵은 삼천 원이에요.",
+          "fr": "Ce pain coûte trois mille wons.",
+          "en": "This bread is three thousand won.",
+          "es": "Este pan cuesta tres mil wones.",
+          "de": "Dieses Brot kostet dreitausend Won.",
+          "it": "Questo pane costa tremila won.",
+          "ru": "Этот хлеб стоит три тысячи вон.",
+          "pl": "Ten chleb kosztuje trzy tysiące wonów."
+        }
+      ],
+      "en": "won (Korean currency)",
+      "es": "el won (moneda coreana)",
+      "de": "der Won (koreanische Währung)",
+      "it": "il won (moneta coreana)",
+      "ru": "вона (корейская денежная единица)",
+      "pl": "won (waluta koreańska)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.saijeu",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "사이즈",
+      "fr": "taille, pointure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "사이즈가 커요.",
+          "fr": "La taille est grande.",
+          "en": "The size is big.",
+          "es": "La talla es grande.",
+          "de": "Die Größe ist groß.",
+          "it": "La taglia è grande.",
+          "ru": "Размер большой.",
+          "pl": "Rozmiar jest duży."
+        }
+      ],
+      "en": "size",
+      "es": "la talla, el tamaño",
+      "de": "die Größe, die Schuhgröße",
+      "it": "la taglia, la misura",
+      "ru": "размер",
+      "pl": "rozmiar"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.sada",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "사다",
+      "fr": "acheter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "우유를 사요.",
+          "fr": "J'achète du lait.",
+          "en": "I buy milk.",
+          "es": "Compro leche.",
+          "de": "Ich kaufe Milch.",
+          "it": "Compro del latte.",
+          "ru": "Я покупаю молоко.",
+          "pl": "Kupuję mleko."
+        }
+      ],
+      "en": "to buy",
+      "es": "comprar",
+      "de": "kaufen",
+      "it": "comprare",
+      "ru": "покупать",
+      "pl": "kupować"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.palda",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "팔다",
+      "fr": "vendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "이 가게는 옷을 팔아요.",
+          "fr": "Ce magasin vend des vêtements.",
+          "en": "This store sells clothes.",
+          "es": "Esta tienda vende ropa.",
+          "de": "Dieses Geschäft verkauft Kleidung.",
+          "it": "Questo negozio vende vestiti.",
+          "ru": "Этот магазин продаёт одежду.",
+          "pl": "Ten sklep sprzedaje ubrania."
+        }
+      ],
+      "en": "to sell",
+      "es": "vender",
+      "de": "verkaufen",
+      "it": "vendere",
+      "ru": "продавать",
+      "pl": "sprzedawać"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.gyesanhada",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "계산하다",
+      "fr": "payer, régler, calculer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "카드로 계산할게요.",
+          "fr": "Je vais payer par carte.",
+          "en": "I'll pay by card.",
+          "es": "Voy a pagar con tarjeta.",
+          "de": "Ich bezahle mit Karte.",
+          "it": "Pagherò con la carta.",
+          "ru": "Я заплачу картой.",
+          "pl": "Zapłacę kartą."
+        }
+      ],
+      "en": "to pay, to settle up, to calculate",
+      "es": "pagar, cobrar, calcular la cuenta",
+      "de": "bezahlen, begleichen, abrechnen",
+      "it": "pagare, saldare, calcolare",
+      "ru": "расплачиваться, оплачивать, считать",
+      "pl": "płacić, rozliczać się, liczyć"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.syopinghada",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "쇼핑하다",
+      "fr": "faire du shopping",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "백화점에서 쇼핑해요.",
+          "fr": "Je fais du shopping au grand magasin.",
+          "en": "I shop at the department store.",
+          "es": "Voy de compras a la tienda departamental.",
+          "de": "Ich gehe im Kaufhaus shoppen.",
+          "it": "Faccio shopping al grande magazzino.",
+          "ru": "Я делаю покупки в универмаге.",
+          "pl": "Robię zakupy w domu towarowym."
+        }
+      ],
+      "en": "to shop",
+      "es": "ir de compras",
+      "de": "shoppen gehen",
+      "it": "fare shopping",
+      "ru": "ходить по магазинам, делать покупки",
+      "pl": "robić zakupy"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.kkakda",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "깎다",
+      "fr": "marchander, réduire (un prix)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "조금 깎아 주세요.",
+          "fr": "Faites-moi un petit rabais, s'il vous plaît.",
+          "en": "Please give me a little discount.",
+          "es": "Hágame una pequeña rebaja, por favor.",
+          "de": "Geben Sie mir bitte einen kleinen Rabatt.",
+          "it": "Mi faccia un piccolo sconto, per favore.",
+          "ru": "Сделайте небольшую скидку, пожалуйста.",
+          "pl": "Proszę trochę obniżyć cenę."
+        }
+      ],
+      "en": "to bargain, to lower (a price)",
+      "es": "regatear, rebajar (un precio)",
+      "de": "handeln, im Preis senken",
+      "it": "contrattare, ridurre (un prezzo)",
+      "ru": "торговаться, сбавлять (цену)",
+      "pl": "targować się, obniżać (cenę)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.pojanghada",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "포장하다",
+      "fr": "emballer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "선물이라서 포장해 주세요.",
+          "fr": "C'est un cadeau, emballez-le, s'il vous plaît.",
+          "en": "It's a gift, so please wrap it.",
+          "es": "Es un regalo, envuélvalo, por favor.",
+          "de": "Das ist ein Geschenk, bitte packen Sie es ein.",
+          "it": "È un regalo, lo impacchetti, per favore.",
+          "ru": "Это подарок, упакуйте, пожалуйста.",
+          "pl": "To prezent, proszę go zapakować."
+        }
+      ],
+      "en": "to wrap",
+      "es": "envolver",
+      "de": "einpacken",
+      "it": "impacchettare",
+      "ru": "упаковывать",
+      "pl": "pakować"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.hwanbulhada",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "환불하다",
+      "fr": "rembourser, se faire rembourser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "이 옷을 환불하고 싶어요.",
+          "fr": "Je voudrais me faire rembourser ce vêtement.",
+          "en": "I'd like a refund for this clothing.",
+          "es": "Quisiera que me reembolsen esta ropa.",
+          "de": "Ich möchte dieses Kleidungsstück zurückgeben und mein Geld erstattet bekommen.",
+          "it": "Vorrei farmi rimborsare questo vestito.",
+          "ru": "Я хочу вернуть деньги за эту одежду.",
+          "pl": "Chciałbym zwrócić to ubranie."
+        }
+      ],
+      "en": "to refund, to get a refund",
+      "es": "reembolsar, pedir un reembolso",
+      "de": "zurückerstatten, sich erstatten lassen",
+      "it": "rimborsare, farsi rimborsare",
+      "ru": "возвращать деньги, получать возврат",
+      "pl": "zwracać (towar), dostać zwrot pieniędzy"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.gyohwanhada",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "교환하다",
+      "fr": "échanger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "다른 사이즈로 교환해요.",
+          "fr": "Je l'échange contre une autre taille.",
+          "en": "I'm exchanging it for a different size.",
+          "es": "Lo cambio por otra talla.",
+          "de": "Ich tausche es gegen eine andere Größe um.",
+          "it": "Lo cambio con un'altra taglia.",
+          "ru": "Я меняю на другой размер.",
+          "pl": "Wymieniam na inny rozmiar."
+        }
+      ],
+      "en": "to exchange",
+      "es": "cambiar",
+      "de": "umtauschen",
+      "it": "cambiare, scambiare",
+      "ru": "обменивать",
+      "pl": "wymieniać"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.magasin.eolmayeyo",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "얼마예요",
+      "fr": "Combien ça coûte ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "이거 얼마예요?",
+          "fr": "Combien coûte ceci ?",
+          "en": "How much is this?",
+          "es": "¿Cuánto cuesta esto?",
+          "de": "Wie viel kostet das hier?",
+          "it": "Quanto costa questo?",
+          "ru": "Сколько это стоит?",
+          "pl": "Ile to kosztuje?"
+        }
+      ],
+      "en": "How much is it?",
+      "es": "¿Cuánto cuesta?",
+      "de": "Wie viel kostet das?",
+      "it": "Quanto costa?",
+      "ru": "Сколько это стоит?",
+      "pl": "Ile to kosztuje?"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.magasin.igeo-juseyo",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "이거 주세요",
+      "fr": "Donnez-moi ceci, s'il vous plaît (je prends celui-ci)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "이거 주세요.",
+          "fr": "Je prends celui-ci, s'il vous plaît.",
+          "en": "I'll take this one, please.",
+          "es": "Me llevo este, por favor.",
+          "de": "Ich nehme dieses, bitte.",
+          "it": "Prendo questo, per favore.",
+          "ru": "Я беру это, пожалуйста.",
+          "pl": "Poproszę to."
+        }
+      ],
+      "en": "Give me this, please (I'll take this one)",
+      "es": "Deme esto, por favor (me llevo este)",
+      "de": "Geben Sie mir bitte dieses hier (ich nehme dieses).",
+      "it": "Mi dia questo, per favore (prendo questo)",
+      "ru": "Дайте мне это, пожалуйста (я беру это)",
+      "pl": "Poproszę to (biorę to)"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.magasin.kkakka-juseyo",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "깎아 주세요",
+      "fr": "Faites-moi un rabais, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "좀 깎아 주세요.",
+          "fr": "Faites-moi un rabais, s'il vous plaît.",
+          "en": "Please give me a discount.",
+          "es": "Hágame una rebajita, por favor.",
+          "de": "Geben Sie mir bitte einen Rabatt.",
+          "it": "Mi faccia uno sconto, per favore.",
+          "ru": "Сделайте небольшую скидку, пожалуйста.",
+          "pl": "Proszę trochę obniżyć cenę."
+        }
+      ],
+      "en": "Give me a discount, please.",
+      "es": "Hágame una rebaja, por favor.",
+      "de": "Geben Sie mir bitte einen Rabatt.",
+      "it": "Mi faccia uno sconto, per favore.",
+      "ru": "Сделайте скидку, пожалуйста",
+      "pl": "Proszę obniżyć cenę."
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.magasin.kadeu-dwaeyo",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "카드 돼요",
+      "fr": "Vous acceptez les cartes ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "여기 카드 돼요?",
+          "fr": "Vous acceptez les cartes ici ?",
+          "en": "Do you take cards here?",
+          "es": "¿Aquí aceptan tarjeta?",
+          "de": "Akzeptieren Sie hier Karten?",
+          "it": "Accettate le carte qui?",
+          "ru": "Здесь принимают карты?",
+          "pl": "Czy tutaj można płacić kartą?"
+        }
+      ],
+      "en": "Do you take cards?",
+      "es": "¿Aceptan tarjeta?",
+      "de": "Akzeptieren Sie Karten?",
+      "it": "Accettate le carte?",
+      "ru": "Вы принимаете карты?",
+      "pl": "Czy przyjmują Państwo karty?"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.magasin.dareun-geo-isseoyo",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "다른 거 있어요",
+      "fr": "Avez-vous autre chose ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "다른 거 있어요?",
+          "fr": "Avez-vous autre chose ?",
+          "en": "Do you have another one?",
+          "es": "¿Tiene otra cosa?",
+          "de": "Haben Sie noch etwas anderes?",
+          "it": "Avete qualcos'altro?",
+          "ru": "Есть что-нибудь другое?",
+          "pl": "Ma Pan/Pani coś innego?"
+        }
+      ],
+      "en": "Do you have another one?",
+      "es": "¿Tiene otra cosa?",
+      "de": "Haben Sie noch etwas anderes?",
+      "it": "Avete qualcos'altro?",
+      "ru": "Есть что-нибудь другое?",
+      "pl": "Ma Pan/Pani coś innego?"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.magasin.ibeo-bwado-dwaeyo",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "입어 봐도 돼요",
+      "fr": "Puis-je l'essayer (vêtement) ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "이 옷 입어 봐도 돼요?",
+          "fr": "Puis-je essayer ce vêtement ?",
+          "en": "Can I try on this piece of clothing?",
+          "es": "¿Puedo probarme esta ropa?",
+          "de": "Kann ich dieses Kleidungsstück anprobieren?",
+          "it": "Posso provare questo vestito?",
+          "ru": "Можно примерить эту одежду?",
+          "pl": "Czy mogę przymierzyć to ubranie?"
+        }
+      ],
+      "en": "Can I try it on (clothing)?",
+      "es": "¿Puedo probármelo (ropa)?",
+      "de": "Kann ich es anprobieren (Kleidung)?",
+      "it": "Posso provarlo (vestito)?",
+      "ru": "Можно это примерить (одежду)?",
+      "pl": "Czy mogę przymierzyć (ubranie)?"
+    }
+  ]
+}

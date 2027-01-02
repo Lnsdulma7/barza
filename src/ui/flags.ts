@@ -25,6 +25,8 @@ const JAPON =
 
 const CHINE =
   '<svg viewBox="0 0 60 40" preserveAspectRatio="none" aria-hidden="true"><rect width="60" height="40" fill="#DE2910"/><path fill="#FFDE00" d="M10 5l1.8 5.6h5.9l-4.8 3.5 1.8 5.6-4.7-3.4-4.8 3.4 1.8-5.6-4.7-3.5h5.8z"/></svg>'
+const COREE =
+  '<svg viewBox="0 0 60 40" preserveAspectRatio="none" aria-hidden="true"><rect width="60" height="40" fill="#FFFFFF"/><path d="M24 20a6 6 0 0 1 12 0z" fill="#CD2E3A"/><path d="M36 20a6 6 0 0 1-12 0z" fill="#0047A0"/><g stroke="#000" stroke-width="1.6"><path d="M8 8l5-3M9.5 10.5l5-3M11 13l5-3"/><path d="M44 30l5 3M45.5 27.5l5 3M47 25l5 3"/><path d="M44 10l5-3M45.5 12.5l5-3M47 15l5-3"/><path d="M8 32l5 3M9.5 29.5l5 3M11 27l5 3"/></g></svg>'
 
 export const FLAGS: Record<LangCode, string> = {
   ro: bars(['#002B7F', '#FCD116', '#CE1126'], true),
@@ -40,4 +42,5 @@ export const FLAGS: Record<LangCode, string> = {
   sw: TANZANIE,
   ja: JAPON,
   zh: CHINE,
+  ko: COREE,
 }

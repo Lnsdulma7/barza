@@ -83,6 +83,7 @@ export function shuffle<T>(list: readonly T[], rng: Rng): T[] {
 import { acceptedJa, gradeJa, isJapanese } from './ecritures-ja'
 import { acceptedZh, gradeZh, isChineseAnswer } from './ecritures-zh'
 import { pinyinFor, rubyFor } from './ruby-lookup'
+import { acceptedKo, gradeKo, isKorean } from './ecritures-ko'
 
 // ————— Normalisation et correction —————
 
@@ -114,6 +115,7 @@ export function acceptedForms(ro: string): string[] {
   const pin = pinyinFor(ro)
   if (pin) return acceptedZh(ro, pin)
   if (isJapanese(ro)) return acceptedJa(ro, rubyFor(ro))
+  if (isKorean(ro)) return acceptedKo(ro)
   const n = normalize(ro)
   const out = [n]
   if (n.startsWith('a ')) out.push(n.slice(2))
@@ -124,6 +126,7 @@ export function acceptedForms(ro: string): string[] {
 export function gradeText(input: string, accepted: string[]): Verdict {
   if (isChineseAnswer(accepted)) return gradeZh(input, accepted)
   if (accepted.some(isJapanese)) return gradeJa(input, accepted)
+  if (accepted.some(isKorean)) return gradeKo(input, accepted)
   const n = normalize(input)
   if (!n) return 'faux'
   const acc = accepted.map(normalize)

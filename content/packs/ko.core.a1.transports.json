@@ -1,0 +1,1380 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a1.transports",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Transports",
+      "en": "Transport",
+      "es": "Transporte",
+      "de": "Verkehrsmittel",
+      "it": "Trasporti",
+      "ru": "Транспорт",
+      "pl": "Transport"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:transports"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 42 entrées A1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.beoseu",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "버스",
+      "fr": "bus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "버스를 타고 학교에 가요.",
+          "fr": "Je vais à l'école en bus.",
+          "en": "I take the bus to school.",
+          "es": "Voy a la escuela en autobús.",
+          "de": "Ich fahre mit dem Bus zur Schule.",
+          "it": "Vado a scuola in autobus.",
+          "ru": "Я езжу в школу на автобусе.",
+          "pl": "Jadę do szkoły autobusem."
+        }
+      ],
+      "en": "bus",
+      "es": "el autobús",
+      "de": "der Bus",
+      "it": "l'autobus",
+      "ru": "автобус",
+      "pl": "autobus"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.jihacheol",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "지하철",
+      "fr": "métro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "지하철이 빨라요.",
+          "fr": "Le métro est rapide.",
+          "en": "The subway is fast.",
+          "es": "El metro es rápido.",
+          "de": "Die U-Bahn ist schnell.",
+          "it": "La metropolitana è veloce.",
+          "ru": "Метро быстрое.",
+          "pl": "Metro jest szybkie."
+        }
+      ],
+      "en": "subway",
+      "es": "el metro",
+      "de": "die U-Bahn",
+      "it": "la metropolitana",
+      "ru": "метро",
+      "pl": "metro"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.taeksi",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "택시",
+      "fr": "taxi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "택시를 불러 주세요.",
+          "fr": "Appelez-moi un taxi, s'il vous plaît.",
+          "en": "Please call me a taxi.",
+          "es": "Llámeme un taxi, por favor.",
+          "de": "Rufen Sie mir bitte ein Taxi.",
+          "it": "Mi chiami un taxi, per favore.",
+          "ru": "Вызовите мне такси, пожалуйста.",
+          "pl": "Proszę wezwać taksówkę."
+        }
+      ],
+      "en": "taxi",
+      "es": "el taxi",
+      "de": "das Taxi",
+      "it": "il taxi",
+      "ru": "такси",
+      "pl": "taksówka"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.jajeongeo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "자전거",
+      "fr": "vélo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "공원에서 자전거를 타요.",
+          "fr": "Je fais du vélo dans le parc.",
+          "en": "I ride a bicycle in the park.",
+          "es": "Ando en bicicleta en el parque.",
+          "de": "Ich fahre im Park Fahrrad.",
+          "it": "Vado in bicicletta nel parco.",
+          "ru": "Я катаюсь на велосипеде в парке.",
+          "pl": "Jeżdżę na rowerze w parku."
+        }
+      ],
+      "en": "bicycle",
+      "es": "la bicicleta",
+      "de": "das Fahrrad",
+      "it": "la bicicletta",
+      "ru": "велосипед",
+      "pl": "rower"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.yeok",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "역",
+      "fr": "gare, station",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "역이 가까워요.",
+          "fr": "La gare est proche.",
+          "en": "The station is close.",
+          "es": "La estación está cerca.",
+          "de": "Der Bahnhof ist nah.",
+          "it": "La stazione è vicina.",
+          "ru": "Станция близко.",
+          "pl": "Stacja jest blisko."
+        }
+      ],
+      "en": "station",
+      "es": "la estación",
+      "de": "der Bahnhof, die Station",
+      "it": "la stazione",
+      "ru": "станция",
+      "pl": "dworzec, stacja"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.pyo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "표",
+      "fr": "billet, ticket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "표를 샀어요.",
+          "fr": "J'ai acheté un billet.",
+          "en": "I bought a ticket.",
+          "es": "Compré un boleto.",
+          "de": "Ich habe eine Fahrkarte gekauft.",
+          "it": "Ho comprato un biglietto.",
+          "ru": "Я купил билет.",
+          "pl": "Kupiłem bilet."
+        }
+      ],
+      "en": "ticket",
+      "es": "el boleto",
+      "de": "die Fahrkarte, das Ticket",
+      "it": "il biglietto",
+      "ru": "билет",
+      "pl": "bilet"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.chulgu",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "출구",
+      "fr": "sortie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "삼 번 출구로 나가세요.",
+          "fr": "Sortez par la sortie numéro trois.",
+          "en": "Take exit number three.",
+          "es": "Salga por la salida número tres.",
+          "de": "Nehmen Sie den Ausgang Nummer drei.",
+          "it": "Esca dall'uscita numero tre.",
+          "ru": "Выходите через выход номер три.",
+          "pl": "Proszę wyjść wyjściem numer trzy."
+        }
+      ],
+      "en": "exit",
+      "es": "la salida",
+      "de": "der Ausgang",
+      "it": "l'uscita",
+      "ru": "выход",
+      "pl": "wyjście"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.oreunjjok",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "오른쪽",
+      "fr": "droite, côté droit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오른쪽으로 가세요.",
+          "fr": "Allez à droite.",
+          "en": "Go to the right.",
+          "es": "Vaya a la derecha.",
+          "de": "Gehen Sie nach rechts.",
+          "it": "Vada a destra.",
+          "ru": "Идите направо.",
+          "pl": "Proszę iść w prawo."
+        }
+      ],
+      "en": "right, right side",
+      "es": "la derecha, el lado derecho",
+      "de": "die rechte Seite, rechts",
+      "it": "la destra, il lato destro",
+      "ru": "правая сторона",
+      "pl": "prawa strona, prawo"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.oenjjok",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "왼쪽",
+      "fr": "gauche, côté gauche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "왼쪽에 은행이 있어요.",
+          "fr": "Il y a une banque à gauche.",
+          "en": "There's a bank on the left.",
+          "es": "Hay un banco a la izquierda.",
+          "de": "Links gibt es eine Bank.",
+          "it": "A sinistra c'è una banca.",
+          "ru": "Слева есть банк.",
+          "pl": "Po lewej jest bank."
+        }
+      ],
+      "en": "left, left side",
+      "es": "la izquierda, el lado izquierdo",
+      "de": "die linke Seite, links",
+      "it": "la sinistra, il lato sinistro",
+      "ru": "левая сторона",
+      "pl": "lewa strona, lewo"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.ttokbaro",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "똑바로",
+      "fr": "tout droit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "똑바로 가세요.",
+          "fr": "Allez tout droit.",
+          "en": "Go straight ahead.",
+          "es": "Vaya todo derecho.",
+          "de": "Gehen Sie geradeaus.",
+          "it": "Vada dritto.",
+          "ru": "Идите прямо.",
+          "pl": "Proszę iść prosto."
+        }
+      ],
+      "en": "straight ahead",
+      "es": "todo derecho",
+      "de": "geradeaus",
+      "it": "dritto",
+      "ru": "прямо",
+      "pl": "prosto"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.unjeonhada",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "운전하다",
+      "fr": "conduire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "아버지는 운전해요.",
+          "fr": "Mon père conduit.",
+          "en": "My father drives.",
+          "es": "Mi padre conduce.",
+          "de": "Mein Vater fährt Auto.",
+          "it": "Mio padre guida.",
+          "ru": "Мой отец водит машину.",
+          "pl": "Mój ojciec prowadzi samochód."
+        }
+      ],
+      "en": "to drive",
+      "es": "conducir",
+      "de": "fahren (ein Fahrzeug)",
+      "it": "guidare",
+      "ru": "водить, управлять",
+      "pl": "prowadzić (pojazd)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.geotda",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "걷다",
+      "fr": "marcher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "공원에서 걸어요.",
+          "fr": "Je marche dans le parc.",
+          "en": "I walk in the park.",
+          "es": "Camino por el parque.",
+          "de": "Ich gehe im Park spazieren.",
+          "it": "Cammino nel parco.",
+          "ru": "Я гуляю по парку.",
+          "pl": "Spaceruję po parku."
+        }
+      ],
+      "forms": {
+        "exemple": "걸어요"
+      },
+      "en": "to walk",
+      "es": "caminar",
+      "de": "gehen (zu Fuß)",
+      "it": "camminare",
+      "ru": "идти пешком, ходить",
+      "pl": "chodzić, iść pieszo"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.seuda",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "세우다",
+      "fr": "arrêter (un véhicule), garer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "여기에서 세워 주세요.",
+          "fr": "Arrêtez-vous ici, s'il vous plaît.",
+          "en": "Please stop here.",
+          "es": "Deténgase aquí, por favor.",
+          "de": "Halten Sie bitte hier an.",
+          "it": "Si fermi qui, per favore.",
+          "ru": "Остановитесь здесь, пожалуйста.",
+          "pl": "Proszę się tu zatrzymać."
+        }
+      ],
+      "forms": {
+        "exemple": "세워"
+      },
+      "en": "to stop (a vehicle), to park",
+      "es": "detener (un vehículo), estacionar",
+      "de": "anhalten (ein Fahrzeug), abstellen",
+      "it": "fermare (un veicolo), parcheggiare",
+      "ru": "останавливать (транспорт), парковать",
+      "pl": "zatrzymywać (pojazd), parkować"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.transports.eodieseo-naeryeoyo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "어디에서 내려요?",
+      "fr": "Où est-ce que je descends ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "이 버스는 어디에서 내려요?",
+          "fr": "Où faut-il descendre avec ce bus ?",
+          "en": "Where should I get off this bus?",
+          "es": "¿Dónde hay que bajarse en este autobús?",
+          "de": "Wo muss man bei diesem Bus aussteigen?",
+          "it": "Dove si scende con questo autobus?",
+          "ru": "Где нужно выходить из этого автобуса?",
+          "pl": "Gdzie należy wysiąść z tego autobusu?"
+        }
+      ],
+      "en": "Where do I get off?",
+      "es": "¿Dónde me bajo?",
+      "de": "Wo steige ich aus?",
+      "it": "Dove scendo?",
+      "ru": "Где мне выходить?",
+      "pl": "Gdzie mam wysiąść?"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.transports.taeksi-bulleo-juseyo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "택시 불러 주세요",
+      "fr": "Appelez un taxi, s'il vous plaît",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "택시 불러 주세요.",
+          "fr": "Appelez un taxi, s'il vous plaît.",
+          "en": "Please call a taxi.",
+          "es": "Llame un taxi, por favor.",
+          "de": "Rufen Sie bitte ein Taxi.",
+          "it": "Chiami un taxi, per favore.",
+          "ru": "Вызовите такси, пожалуйста.",
+          "pl": "Proszę wezwać taksówkę."
+        }
+      ],
+      "en": "Please call a taxi",
+      "es": "Llame un taxi, por favor",
+      "de": "Rufen Sie bitte ein Taxi",
+      "it": "Chiami un taxi, per favore",
+      "ru": "Вызовите такси, пожалуйста",
+      "pl": "Proszę wezwać taksówkę"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.transports.eolmana-geollyeoyo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "얼마나 걸려요?",
+      "fr": "Combien de temps ça prend ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "여기에서 얼마나 걸려요?",
+          "fr": "Combien de temps ça prend d'ici ?",
+          "en": "How long does it take from here?",
+          "es": "¿Cuánto tiempo toma desde aquí?",
+          "de": "Wie lange dauert es von hier aus?",
+          "it": "Quanto tempo ci vuole da qui?",
+          "ru": "Сколько времени это занимает отсюда?",
+          "pl": "Ile to trwa stąd?"
+        }
+      ],
+      "en": "How long does it take?",
+      "es": "¿Cuánto tiempo toma?",
+      "de": "Wie lange dauert das?",
+      "it": "Quanto tempo ci vuole?",
+      "ru": "Сколько это занимает времени?",
+      "pl": "Ile to trwa?"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.transports.pyo-han-jang-juseyo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "표 한 장 주세요",
+      "fr": "Un billet, s'il vous plaît",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "서울행 표 한 장 주세요.",
+          "fr": "Un billet pour Séoul, s'il vous plaît.",
+          "en": "One ticket to Seoul, please.",
+          "es": "Un boleto para Seúl, por favor.",
+          "de": "Eine Fahrkarte nach Seoul, bitte.",
+          "it": "Un biglietto per Seul, per favore.",
+          "ru": "Один билет до Сеула, пожалуйста.",
+          "pl": "Poproszę jeden bilet do Seulu."
+        }
+      ],
+      "en": "One ticket, please",
+      "es": "Un boleto, por favor",
+      "de": "Eine Fahrkarte, bitte",
+      "it": "Un biglietto, per favore",
+      "ru": "Один билет, пожалуйста",
+      "pl": "Poproszę jeden bilet"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.transports.gireul-ireosseoyo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "길을 잃었어요",
+      "fr": "Je suis perdu",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "길을 잃었어요. 도와주세요.",
+          "fr": "Je suis perdu. Aidez-moi, s'il vous plaît.",
+          "en": "I'm lost. Please help me.",
+          "es": "Estoy perdido. Ayúdeme, por favor.",
+          "de": "Ich habe mich verirrt. Helfen Sie mir bitte.",
+          "it": "Mi sono perso. Mi aiuti, per favore.",
+          "ru": "Я заблудился. Помогите мне, пожалуйста.",
+          "pl": "Zgubiłem się. Proszę mi pomóc."
+        }
+      ],
+      "en": "I'm lost",
+      "es": "Estoy perdido",
+      "de": "Ich habe mich verirrt",
+      "it": "Mi sono perso",
+      "ru": "Я заблудился",
+      "pl": "Zgubiłem się"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.seunggaek",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "승객",
+      "fr": "passager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "승객이 많아요.",
+          "fr": "Il y a beaucoup de passagers.",
+          "en": "There are a lot of passengers.",
+          "es": "Hay muchos pasajeros.",
+          "de": "Es gibt viele Fahrgäste.",
+          "it": "Ci sono molti passeggeri.",
+          "ru": "Пассажиров много.",
+          "pl": "Jest dużo pasażerów."
+        }
+      ],
+      "en": "passenger",
+      "es": "el pasajero",
+      "de": "der Fahrgast",
+      "it": "il passeggero",
+      "ru": "пассажир",
+      "pl": "pasażer"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.gyocharo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "교차로",
+      "fr": "carrefour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "교차로에서 오른쪽으로 가세요.",
+          "fr": "Au carrefour, allez à droite.",
+          "en": "At the intersection, go to the right.",
+          "es": "En el cruce, vaya a la derecha.",
+          "de": "Gehen Sie an der Kreuzung nach rechts.",
+          "it": "All'incrocio vada a destra.",
+          "ru": "На перекрёстке идите направо.",
+          "pl": "Na skrzyżowaniu proszę skręcić w prawo."
+        }
+      ],
+      "en": "intersection",
+      "es": "el cruce, la intersección",
+      "de": "die Kreuzung",
+      "it": "l'incrocio",
+      "ru": "перекрёсток",
+      "pl": "skrzyżowanie"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.seunggangjang",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "승강장",
+      "fr": "quai",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "승강장에서 기다려요.",
+          "fr": "J'attends sur le quai.",
+          "en": "I'm waiting on the platform.",
+          "es": "Espero en el andén.",
+          "de": "Ich warte auf dem Bahnsteig.",
+          "it": "Aspetto sulla banchina.",
+          "ru": "Я жду на платформе.",
+          "pl": "Czekam na peronie."
+        }
+      ],
+      "en": "platform",
+      "es": "el andén",
+      "de": "der Bahnsteig",
+      "it": "la banchina",
+      "ru": "платформа",
+      "pl": "peron"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.dolda",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "돌다",
+      "fr": "tourner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "다음 골목에서 왼쪽으로 돌아요.",
+          "fr": "On tourne à gauche à la prochaine ruelle.",
+          "en": "We turn left at the next alley.",
+          "es": "En el próximo callejón se dobla a la izquierda.",
+          "de": "An der nächsten Gasse biegt man links ab.",
+          "it": "Alla prossima stradina si gira a sinistra.",
+          "ru": "В следующем переулке мы поворачиваем налево.",
+          "pl": "W następnej uliczce skręcamy w lewo."
+        }
+      ],
+      "en": "to turn",
+      "es": "doblar, girar",
+      "de": "abbiegen",
+      "it": "girare",
+      "ru": "поворачивать",
+      "pl": "skręcać"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.meomchuda",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "멈추다",
+      "fr": "s'arrêter, arrêter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "버스가 멈췄어요.",
+          "fr": "Le bus s'est arrêté.",
+          "en": "The bus stopped.",
+          "es": "El autobús se detuvo.",
+          "de": "Der Bus hat angehalten.",
+          "it": "L'autobus si è fermato.",
+          "ru": "Автобус остановился.",
+          "pl": "Autobus się zatrzymał."
+        }
+      ],
+      "forms": {
+        "exemple": "멈췄어요"
+      },
+      "en": "to stop",
+      "es": "detenerse, parar",
+      "de": "anhalten, stehen bleiben",
+      "it": "fermarsi, fermare",
+      "ru": "останавливаться, остановить",
+      "pl": "zatrzymywać się, zatrzymać"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.tteonada",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "떠나다",
+      "fr": "partir, quitter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "기차가 벌써 떠났어요.",
+          "fr": "Le train est déjà parti.",
+          "en": "The train has already left.",
+          "es": "El tren ya partió.",
+          "de": "Der Zug ist schon abgefahren.",
+          "it": "Il treno è già partito.",
+          "ru": "Поезд уже ушёл.",
+          "pl": "Pociąg już odjechał."
+        }
+      ],
+      "forms": {
+        "exemple": "떠났어요"
+      },
+      "en": "to leave, to depart",
+      "es": "partir, irse",
+      "de": "abfahren, verlassen",
+      "it": "partire, lasciare",
+      "ru": "уезжать, покидать",
+      "pl": "odjeżdżać, opuszczać"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.transports.jihacheoryeogi-eodiyeyo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "지하철역이 어디예요?",
+      "fr": "Où est la station de métro ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "지하철역이 어디예요?",
+          "fr": "Où est la station de métro ?",
+          "en": "Where is the subway station?",
+          "es": "¿Dónde está la estación de metro?",
+          "de": "Wo ist die U-Bahn-Station?",
+          "it": "Dov'è la stazione della metropolitana?",
+          "ru": "Где станция метро?",
+          "pl": "Gdzie jest stacja metra?"
+        }
+      ],
+      "en": "Where is the subway station?",
+      "es": "¿Dónde está la estación de metro?",
+      "de": "Wo ist die U-Bahn-Station?",
+      "it": "Dov'è la stazione della metropolitana?",
+      "ru": "Где станция метро?",
+      "pl": "Gdzie jest stacja metra?"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.transports.i-beoseu-sicheonge-gayo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "이 버스 시청에 가요?",
+      "fr": "Ce bus va-t-il à la mairie ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "이 버스 시청에 가요?",
+          "fr": "Ce bus va-t-il à la mairie ?",
+          "en": "Does this bus go to City Hall?",
+          "es": "¿Este autobús va a la municipalidad?",
+          "de": "Fährt dieser Bus zum Rathaus?",
+          "it": "Questo autobus va al municipio?",
+          "ru": "Этот автобус идёт до мэрии?",
+          "pl": "Czy ten autobus jedzie do ratusza?"
+        }
+      ],
+      "en": "Does this bus go to City Hall?",
+      "es": "¿Este autobús va a la municipalidad?",
+      "de": "Fährt dieser Bus zum Rathaus?",
+      "it": "Questo autobus va al municipio?",
+      "ru": "Этот автобус идёт до мэрии?",
+      "pl": "Czy ten autobus jedzie do ratusza?"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.transports.daeum-yeogeun-eodiyeyo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "다음 역은 어디예요?",
+      "fr": "Quelle est la prochaine station ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "다음 역은 어디예요?",
+          "fr": "Quelle est la prochaine station ?",
+          "en": "What's the next station?",
+          "es": "¿Cuál es la próxima estación?",
+          "de": "Welche Station kommt als Nächstes?",
+          "it": "Qual è la prossima fermata?",
+          "ru": "Какая следующая станция?",
+          "pl": "Jaka jest następna stacja?"
+        }
+      ],
+      "en": "What's the next station?",
+      "es": "¿Cuál es la próxima estación?",
+      "de": "Welche Station kommt als Nächstes?",
+      "it": "Qual è la prossima fermata?",
+      "ru": "Какая следующая станция?",
+      "pl": "Jaka jest następna stacja?"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.teomineol",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "터미널",
+      "fr": "terminal, gare routière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "버스 터미널이 커요.",
+          "fr": "La gare routière est grande.",
+          "en": "The bus terminal is big.",
+          "es": "La terminal de autobuses es grande.",
+          "de": "Der Busbahnhof ist groß.",
+          "it": "La stazione degli autobus è grande.",
+          "ru": "Автовокзал большой.",
+          "pl": "Dworzec autobusowy jest duży."
+        }
+      ],
+      "en": "terminal, bus station",
+      "es": "la terminal, la terminal de autobuses",
+      "de": "das Terminal, der Busbahnhof",
+      "it": "il terminal, la stazione degli autobus",
+      "ru": "терминал, автовокзал",
+      "pl": "dworzec autobusowy, terminal"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.doro",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "도로",
+      "fr": "route, voie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "도로가 넓어요.",
+          "fr": "La route est large.",
+          "en": "The road is wide.",
+          "es": "La carretera es ancha.",
+          "de": "Die Straße ist breit.",
+          "it": "La strada è larga.",
+          "ru": "Дорога широкая.",
+          "pl": "Droga jest szeroka."
+        }
+      ],
+      "en": "road, route",
+      "es": "la carretera, la vía",
+      "de": "die Straße, der Weg",
+      "it": "la strada, la via",
+      "ru": "дорога, путь",
+      "pl": "droga, szosa"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.gosokdoro",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "고속도로",
+      "fr": "autoroute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "고속도로가 막혀요.",
+          "fr": "L'autoroute est bouchée.",
+          "en": "The highway is congested.",
+          "es": "La autopista está congestionada.",
+          "de": "Die Autobahn ist verstopft.",
+          "it": "L'autostrada è bloccata dal traffico.",
+          "ru": "На автомагистрали пробка.",
+          "pl": "Autostrada jest zakorkowana."
+        }
+      ],
+      "en": "highway",
+      "es": "la autopista",
+      "de": "die Autobahn",
+      "it": "l'autostrada",
+      "ru": "автомагистраль",
+      "pl": "autostrada"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.juyuso",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "주유소",
+      "fr": "station-service",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "주유소가 어디예요?",
+          "fr": "Où est la station-service ?",
+          "en": "Where is the gas station?",
+          "es": "¿Dónde está la estación de servicio?",
+          "de": "Wo ist die Tankstelle?",
+          "it": "Dov'è la stazione di servizio?",
+          "ru": "Где автозаправка?",
+          "pl": "Gdzie jest stacja benzynowa?"
+        }
+      ],
+      "en": "gas station",
+      "es": "la estación de servicio",
+      "de": "die Tankstelle",
+      "it": "la stazione di servizio",
+      "ru": "автозаправка",
+      "pl": "stacja benzynowa"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.otobai",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "오토바이",
+      "fr": "moto",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오토바이는 위험해요.",
+          "fr": "La moto est dangereuse.",
+          "en": "Motorcycles are dangerous.",
+          "es": "La moto es peligrosa.",
+          "de": "Das Motorrad ist gefährlich.",
+          "it": "La moto è pericolosa.",
+          "ru": "Мотоцикл опасен.",
+          "pl": "Motocykl jest niebezpieczny."
+        }
+      ],
+      "en": "motorcycle",
+      "es": "la moto",
+      "de": "das Motorrad",
+      "it": "la moto",
+      "ru": "мотоцикл",
+      "pl": "motocykl"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.jadongcha",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "자동차",
+      "fr": "voiture, automobile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "한국 자동차는 유명해요.",
+          "fr": "Les voitures coréennes sont célèbres.",
+          "en": "Korean cars are famous.",
+          "es": "Los autos coreanos son famosos.",
+          "de": "Die koreanischen Autos sind berühmt.",
+          "it": "Le auto coreane sono famose.",
+          "ru": "Корейские автомобили известны.",
+          "pl": "Koreańskie samochody są sławne."
+        }
+      ],
+      "en": "car, automobile",
+      "es": "el auto, el automóvil",
+      "de": "das Auto, das Automobil",
+      "it": "l'automobile, l'auto",
+      "ru": "машина, автомобиль",
+      "pl": "samochód, automobil"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.teureok",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "트럭",
+      "fr": "camion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "트럭이 지나가요.",
+          "fr": "Un camion passe.",
+          "en": "A truck is passing by.",
+          "es": "Pasa un camión.",
+          "de": "Ein Lastwagen fährt vorbei.",
+          "it": "Passa un camion.",
+          "ru": "Проезжает грузовик.",
+          "pl": "Przejeżdża ciężarówka."
+        }
+      ],
+      "en": "truck",
+      "es": "el camión",
+      "de": "der Lastwagen",
+      "it": "il camion",
+      "ru": "грузовик",
+      "pl": "ciężarówka"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.unjeonmyeonheo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "운전면허",
+      "fr": "permis de conduire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "운전면허가 있어요.",
+          "fr": "J'ai le permis de conduire.",
+          "en": "I have a driver's license.",
+          "es": "Tengo licencia de conducir.",
+          "de": "Ich habe einen Führerschein.",
+          "it": "Ho la patente di guida.",
+          "ru": "У меня есть водительские права.",
+          "pl": "Mam prawo jazdy."
+        }
+      ],
+      "en": "driver's license",
+      "es": "la licencia de conducir",
+      "de": "der Führerschein",
+      "it": "la patente di guida",
+      "ru": "водительские права",
+      "pl": "prawo jazdy"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.jwahoejeon",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "좌회전",
+      "fr": "virage à gauche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "다음 신호에서 좌회전하세요.",
+          "fr": "Tournez à gauche au prochain feu.",
+          "en": "Make a left turn at the next light.",
+          "es": "Gire a la izquierda en el próximo semáforo.",
+          "de": "Biegen Sie an der nächsten Ampel links ab.",
+          "it": "Al prossimo semaforo giri a sinistra.",
+          "ru": "На следующем светофоре поверните налево.",
+          "pl": "Na następnych światłach proszę skręcić w lewo."
+        }
+      ],
+      "en": "left turn",
+      "es": "el giro a la izquierda",
+      "de": "das Linksabbiegen",
+      "it": "la svolta a sinistra",
+      "ru": "поворот налево",
+      "pl": "skręt w lewo"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.uhoejeon",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "우회전",
+      "fr": "virage à droite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "저기에서 우회전하세요.",
+          "fr": "Tournez à droite là-bas.",
+          "en": "Make a right turn over there.",
+          "es": "Gire a la derecha allá.",
+          "de": "Biegen Sie dort drüben rechts ab.",
+          "it": "Giri a destra laggiù.",
+          "ru": "Поверните направо вон там.",
+          "pl": "Tam proszę skręcić w prawo."
+        }
+      ],
+      "en": "right turn",
+      "es": "el giro a la derecha",
+      "de": "das Rechtsabbiegen",
+      "it": "la svolta a destra",
+      "ru": "поворот направо",
+      "pl": "skręt w prawo"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.yemaehada",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "예매하다",
+      "fr": "réserver (un billet)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "기차표를 예매했어요.",
+          "fr": "J'ai réservé un billet de train.",
+          "en": "I booked a train ticket.",
+          "es": "Reservé un boleto de tren.",
+          "de": "Ich habe eine Zugfahrkarte reserviert.",
+          "it": "Ho prenotato un biglietto del treno.",
+          "ru": "Я забронировал билет на поезд.",
+          "pl": "Zarezerwowałem bilet na pociąg."
+        }
+      ],
+      "en": "to book (a ticket)",
+      "es": "reservar (un boleto)",
+      "de": "reservieren (eine Fahrkarte)",
+      "it": "prenotare (un biglietto)",
+      "ru": "бронировать (билет)",
+      "pl": "rezerwować (bilet)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.transports.juchahada",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "주차하다",
+      "fr": "garer, stationner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "여기에 주차해도 돼요?",
+          "fr": "Puis-je me garer ici ?",
+          "en": "Can I park here?",
+          "es": "¿Puedo estacionar aquí?",
+          "de": "Darf ich hier parken?",
+          "it": "Posso parcheggiare qui?",
+          "ru": "Можно здесь припарковаться?",
+          "pl": "Czy mogę tu zaparkować?"
+        }
+      ],
+      "en": "to park",
+      "es": "estacionar",
+      "de": "parken",
+      "it": "parcheggiare, sostare",
+      "ru": "парковать, парковаться",
+      "pl": "parkować"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.transports.gonghange-ga-juseyo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "공항에 가 주세요",
+      "fr": "Emmenez-moi à l'aéroport",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "기사님, 공항에 가 주세요.",
+          "fr": "Chauffeur, emmenez-moi à l'aéroport, s'il vous plaît.",
+          "en": "Driver, please take me to the airport.",
+          "es": "Conductor, lléveme al aeropuerto, por favor.",
+          "de": "Fahrer, bitte fahren Sie mich zum Flughafen.",
+          "it": "Autista, mi porti all'aeroporto, per favore.",
+          "ru": "Водитель, отвезите меня, пожалуйста, в аэропорт.",
+          "pl": "Proszę Pana, proszę jechać na lotnisko."
+        }
+      ],
+      "en": "Take me to the airport",
+      "es": "Lléveme al aeropuerto",
+      "de": "Fahren Sie mich zum Flughafen",
+      "it": "Mi porti all'aeroporto",
+      "ru": "Отвезите меня в аэропорт",
+      "pl": "Proszę jechać na lotnisko"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.transports.yeogieseo-naeryeo-juseyo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "여기에서 내려 주세요",
+      "fr": "Déposez-moi ici",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "여기에서 내려 주세요.",
+          "fr": "Déposez-moi ici, s'il vous plaît.",
+          "en": "Please drop me off here.",
+          "es": "Déjeme aquí, por favor.",
+          "de": "Lassen Sie mich bitte hier aussteigen.",
+          "it": "Mi lasci qui, per favore.",
+          "ru": "Высадите меня здесь, пожалуйста.",
+          "pl": "Proszę mnie tu wysadzić."
+        }
+      ],
+      "en": "Drop me off here",
+      "es": "Déjeme aquí",
+      "de": "Lassen Sie mich hier aussteigen",
+      "it": "Mi lasci qui",
+      "ru": "Высадите меня здесь",
+      "pl": "Proszę mnie tu wysadzić"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.transports.daeum-jeongnyujangeun-eodiyeyo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "다음 정류장은 어디예요?",
+      "fr": "Quel est le prochain arrêt ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "다음 정류장은 어디예요?",
+          "fr": "Quel est le prochain arrêt ?",
+          "en": "What's the next stop?",
+          "es": "¿Cuál es la próxima parada?",
+          "de": "Welche Haltestelle kommt als Nächstes?",
+          "it": "Qual è la prossima fermata?",
+          "ru": "Какая следующая остановка?",
+          "pl": "Jaki jest następny przystanek?"
+        }
+      ],
+      "en": "What's the next stop?",
+      "es": "¿Cuál es la próxima parada?",
+      "de": "Welche Haltestelle kommt als Nächstes?",
+      "it": "Qual è la prossima fermata?",
+      "ru": "Какая следующая остановка?",
+      "pl": "Jaki jest następny przystanek?"
+    }
+  ]
+}

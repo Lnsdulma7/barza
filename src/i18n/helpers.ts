@@ -12,7 +12,7 @@ export function sens(direction: 'rec' | 'prod'): string {
 }
 
 const LOCALES: Record<LangCode, string> = {
-  fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', ro: 'ro-RO', ru: 'ru-RU', pl: 'pl-PL', el: 'el-GR', uk: 'uk-UA', sw: 'sw-TZ', ja: 'ja-JP', zh: 'zh-CN',
+  fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', ro: 'ro-RO', ru: 'ru-RU', pl: 'pl-PL', el: 'el-GR', uk: 'uk-UA', sw: 'sw-TZ', ja: 'ja-JP', zh: 'zh-CN', ko: 'ko-KR',
 }
 
 /** Locale `Intl` de la langue d'interface (dates, nombres). */

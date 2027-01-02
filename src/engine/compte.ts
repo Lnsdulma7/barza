@@ -59,4 +59,4 @@ export function lireEtat(brut: string | null): EtatCompte {
 
 /** « Bravo, {nom} ! » avec le prénom, ou « Bravo ! » quand on ne le connaît pas. */
 export const avecNom = (texte: string, nom?: string): string =>
-  nom ? texte.replace('{nom}', () => nom) : texte.replace(/[\s,、]*\{nom\}(さん)?/, '')
+  nom ? texte.replace('{nom}', () => nom) : texte.replace(/[\s,、]*\{nom\}(さん| 씨)?/, '')

@@ -23,4 +23,5 @@ export const langues = {
   sw: 'Swahili',
   ja: 'Japanese',
   zh: 'Chinese',
+  ko: 'Korean',
 }

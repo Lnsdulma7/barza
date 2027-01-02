@@ -59,7 +59,7 @@ export const STORY_XP = 10
 /** Lei à la première fin : 2 par bonne réponse. */
 export const STORY_LEI_PER_GOOD = 2
 
-const ALLIES: string[] = ['bunica', 'nanas', 'cumatra', 'andrei', 'nicu', 'lilia', 'peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish', 'carmen', 'paco', 'lola', 'jordi', 'nerea', 'xoan', 'greta', 'emre', 'ingrid', 'milena', 'jochen', 'vroni', 'tommaso', 'elda', 'samira', 'gennaro', 'efisio', 'rosalia', 'timofei', 'zoia', 'arina', 'rinat', 'olga', 'aial', 'halina', 'linh', 'bogdan', 'hania', 'marek', 'staszek', 'oksana', 'taras', 'iryna', 'dmytro', 'sofiia', 'ibrahim', 'neema', 'juma', 'saidi', 'zawadi', 'ally', 'amina', 'eleni', 'stavros', 'yannis', 'despina', 'manolis', 'katerina', 'tanaka', 'kenji', 'yuki', 'ota', 'taka', 'mio', 'wang', 'li', 'lin', 'zhou', 'chen', 'mei']
+const ALLIES: string[] = ['bunica', 'nanas', 'cumatra', 'andrei', 'nicu', 'lilia', 'peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish', 'carmen', 'paco', 'lola', 'jordi', 'nerea', 'xoan', 'greta', 'emre', 'ingrid', 'milena', 'jochen', 'vroni', 'tommaso', 'elda', 'samira', 'gennaro', 'efisio', 'rosalia', 'timofei', 'zoia', 'arina', 'rinat', 'olga', 'aial', 'halina', 'linh', 'bogdan', 'hania', 'marek', 'staszek', 'oksana', 'taras', 'iryna', 'dmytro', 'sofiia', 'ibrahim', 'neema', 'juma', 'saidi', 'zawadi', 'ally', 'amina', 'eleni', 'stavros', 'yannis', 'despina', 'manolis', 'katerina', 'tanaka', 'kenji', 'yuki', 'ota', 'taka', 'mio', 'wang', 'li', 'lin', 'zhou', 'chen', 'mei', 'park', 'minjun', 'jiwon', 'kim', 'sungho', 'hyejin']
 
 export const wordKey = (t: string) => t.toLowerCase()
 

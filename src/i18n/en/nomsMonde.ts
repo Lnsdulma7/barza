@@ -96,6 +96,22 @@ export const nomsBoss = {
   nopperabo: 'Nopperabō',
   yamabiko: 'Yamabiko',
   zashiki: 'Zashiki-warashi',
+  dokkaebi: 'Dokkaebi',
+  haetae: 'Haetae',
+  gumiho: 'Gumiho',
+  jangseung: 'Jangseung',
+  bulgasari: 'Bulgasari',
+  seolmundae: 'Seolmundae',
+  horangi: 'Horangi',
+  imugi: 'Imugi',
+  samjok: 'Samjok-o',
+  dalgyal: 'Dalgyal-gwisin',
+  bulgae: 'Bulgae',
+  cheonma: 'Cheonma',
+  bonghwang: 'Bonghwang',
+  hyeonmu: 'Hyeonmu',
+  eoduksini: 'Eoduksini',
+  seongju: 'Seongju-sin',
 }
 
 export const nomsEtapes = {
@@ -150,6 +166,14 @@ export const nomsEtapes = {
   iya: 'Iya Valley',
   okinawa: 'Okinawa',
   toyooka: 'Toyooka',
+  seoul: 'Seoul',
+  gyeongju: 'Gyeongju',
+  jeonju: 'Jeonju',
+  andong: 'Andong',
+  busan: 'Busan',
+  jeju: 'Jeju Island',
+  seoraksan: 'Seoraksan',
+  yesan: 'Yesan',
 }
 
 export const nomsAllies = {

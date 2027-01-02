@@ -26,6 +26,7 @@ const LANG_RULES: Partial<Record<LangCode, LangRule[]>> = {
   uk: [{ name: 'lettre russe', bad: /[ыэъёЫЭЪЁ]/u, why: 'lettre russe (ы э ъ ё) dans un texte ukrainien : utiliser і ї є ґ' }, { name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte ukrainien (cyrillique seul)' }],
   ja: [{ name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte japonais (kana et kanji seuls ; le romaji se calcule)' }, { name: 'ruby', bad: /\[[^\]]*[A-Za-z\p{Script=Han}][^\]]*\]/u, why: 'annotation [lecture] qui n’est pas en kana' }, { name: 'ponctuation', bad: /[.,!?]/, why: 'ponctuation latine dans un texte japonais : utiliser 。、！？' }],
   zh: [{ name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte chinois (caractères seuls ; le pinyin se range dans « ruby »)' }, { name: 'ponctuation', bad: /[.,!?;:]/, why: 'ponctuation latine dans un texte chinois : utiliser ，。！？；：' }],
+  ko: [{ name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte coréen (hangeul seul ; la romanisation se calcule)' }, { name: 'jamo isolé', bad: /[\u3131-\u318e]/, why: 'jamo isolé (ㄱ, ㅏ…) dans un texte coréen : écrire des syllabes complètes' }, { name: 'ponctuation', bad: /[。、！？]/, why: 'ponctuation japonaise dans un texte coréen : utiliser . , ! ?' }],
   es: [], de: [], it: [], en: [], fr: [],
 }
 /** Règle commune à toutes les langues : jamais de cédille roumaine, où que ce soit (ancien contrôle conservé). */
@@ -295,4 +296,31 @@ export function checkPacks(packs: Pack[], previousIds: Iterable<string> = []): P
       problems.push({ pack: '(historique)', item: id, message: 'ID publié puis supprimé : le passer en "deprecated": true au lieu de le retirer' })
 
   return problems
+}
+
+/**
+ * Monde coréen (voyage, quête, scènes, histoires) : mêmes règles que les packs pour chaque texte appris (`text`, titre, mot touchable,
+ * question et ses options) ; pas de lecture annotée (`ruby`) en coréen. Les [crochets] des mots du jour sont retirés avant le contrôle.
+ */
+export function checkMondeKo(contenu: unknown, nom: string): string[] {
+  const out: string[] = []
+  const un = (chemin: string, brut: unknown) => {
+    const text = String(brut).replace(/\[([^\]]+)\]/g, '$1')
+    for (const r of LANG_RULES.ko ?? []) if (r.bad.test(text)) out.push(`${chemin} : ${r.why} (« ${text.slice(0, 40)} »)`)
+  }
+  const visite = (v: unknown, chemin: string) => {
+    if (!v || typeof v !== 'object') return
+    const o = v as Record<string, unknown>
+    if ('ruby' in o || 'titleRuby' in o) out.push(`${chemin} : pas de ruby en coréen`)
+    if (typeof o.text === 'string') un(chemin, o.text)
+    if ((Array.isArray(o.lines) || Array.isArray(o.blocks)) && typeof o.title === 'string') un(`${chemin}.title`, o.title)
+    if (typeof o.q === 'string') {
+      un(`${chemin}.q`, o.q)
+      for (const [i, x] of (o.options as string[]).entries()) un(`${chemin}.options[${i}]`, x)
+    }
+    if (o.words && !Array.isArray(o.words)) for (const mot of Object.keys(o.words)) un(`${chemin}.words`, mot)
+    for (const [k, x] of Object.entries(o)) visite(x, `${chemin}.${k}`)
+  }
+  visite(contenu, nom)
+  return out
 }

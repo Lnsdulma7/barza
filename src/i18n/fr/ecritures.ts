@@ -31,6 +31,16 @@ export const ecritures = {
   couleursAide: 'Colorer les tons',
   questionZh: 'Écoute, puis choisis le pinyin avec le bon ton.',
   ecouter: 'Écouter',
+  hangeulSous: 'Le hangeul : 24 lettres qui se combinent en syllabes. Touche une lettre pour l’entendre.',
+  lettres: 'Lettres',
+  syllabes: 'Syllabes',
+  lettresSous: 'Consonnes et voyelles de base.',
+  syllabesSous: 'Une consonne + une voyelle forment une syllabe : 가, 나, 다…',
+  consonnes: 'Consonnes',
+  consonnesDoubles: 'Consonnes doubles (plus tendues)',
+  voyellesSimples: 'Voyelles simples',
+  voyellesComposees: 'Voyelles composées',
+  romanisationAide: 'Montrer la romanisation sous le hangeul',
 } as const
 
 export type EcrituresTraduit = Record<keyof typeof ecritures, string>
