@@ -3,12 +3,17 @@
   // ces valeurs sont celles de la maquette, affichées à la demande de Léo (2026-12-24). À brancher avant toute publication sur les stores ou à d’autres apprenants.
   import { t } from '../../i18n'
   import { reveal } from '../reveal'
-  const COMPETENCES = [
+  /** Langue neuve (pas le roumain) : aucune mesure encore, on part de A1. */
+  let { debut = false }: { debut?: boolean } = $props()
+  const COMPETENCES_MAQUETTE = [
     { cle: 'ecouter', niveau: 'B1', pct: 62, fort: true },
     { cle: 'lire', niveau: 'B1+', pct: 78, fort: true },
     { cle: 'ecrire', niveau: 'A2+', pct: 40, fort: false },
     { cle: 'parlerComp', niveau: 'A2+', pct: 34, fort: false },
   ] as const
+  const COMPETENCES = $derived(debut
+    ? (['ecouter', 'lire', 'ecrire', 'parlerComp'] as const).map((cle) => ({ cle, niveau: 'A1', pct: 4, fort: false }))
+    : COMPETENCES_MAQUETTE)
 </script>
 
 <h2 class="lab" use:reveal>{t('accueil.tonNiveau')}</h2>
@@ -21,7 +26,7 @@
       </div>
     {/each}
   </div>
-  <span class="objectif">{t('accueil.objectifNiveau')}</span>
+  <span class="objectif">{t(debut ? 'accueil.objectifNiveauDebut' : 'accueil.objectifNiveau')}</span>
 </div>
 
 <style>

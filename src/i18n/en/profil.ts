@@ -21,7 +21,7 @@ export const profil = {
   motsVus: 'words seen',
   maitrises: { one: '{n} mastered', other: '{n} mastered' },
   motsVusAria: '{vus} words seen, {maitrises} of them mastered: see the list',
-  prenom: { titre: "Your first name", sous: "Shown on the home screen and kept in your backup." },
+  prenom: { titre: "Your nickname" },
   carnet: 'My notebook',
   stats: { titre: 'My progress', sous: "Mastered words, points to strengthen, practice time" },
   cecr: { titre: 'CEFR goals', sous: '{done} of {total} “I can” at {niveau}', sousVide: 'What I can do' },

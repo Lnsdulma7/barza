@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.338.0 — 2027-01-02 — Première visite d'une langue : corrections
+
+- Accueil : dans une langue autre que le roumain, la carte de conversation IA (voilée), la tuile « Ton niveau » (A1) et la tuile « Préparer mon examen » (« Bientôt disponible » quand la langue n'a pas de sujet) sont affichées. « Pour toi maintenant » devient « Pour aller plus loin ».
+- Réviser : à la première visite, plus de « Tout est revu » : « Rien à revoir pour l'instant ».
+- Parcours d'entrée : nouvelle dernière page « Comment veux-tu qu'on t'appelle ? » (pseudo, facultatif) avant l'animation de la série. Profil : « Ton pseudo », sans explication.
+
 ## 0.337.0 — 2027-01-02 — Mises à jour : la page « Je prépare tes mots… » presque jamais visible
 
 - Seuls les mots de la langue apprise sont installés sur le téléphone (avant : les 14 langues à chaque mise à jour). Changer de langue apprise installe celle-ci une fois.

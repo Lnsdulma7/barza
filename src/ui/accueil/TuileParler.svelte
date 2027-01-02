@@ -9,8 +9,11 @@
   import Plus from '../Plus.svelte'
   import { abonnement } from '../plus/actif.svelte'
   import { go } from '../router.svelte'
+  import { getTargetLang } from '../../engine/langs'
 
-  const ouverte = $derived(abonnement.actif)
+  // Lilia ne parle que roumain : dans les autres langues la carte reste voilée (« Bientôt »), même avec Plus.
+  const bientot = getTargetLang() !== 'ro'
+  const ouverte = $derived(abonnement.actif && !bientot)
   const parler = () => { if (ouverte) go('lire', 'conversation/conv.lilia.piata') }
 </script>
 
@@ -23,10 +26,10 @@
   </div>
   <img src={allySprite('lilia', 'content')} alt="" width="92" height="104" />
   {#if !ouverte}
-    <a class="cache" href="#/accueil/plus">
+    <a class="cache" href={bientot && abonnement.actif ? undefined : '#/accueil/plus'}>
       <span class="pastille">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
-        {t('accueil.parlerDecouvrir')} <Plus />
+        {#if bientot && abonnement.actif}{t('accueil.bientotDisponible')}{:else}{t('accueil.parlerDecouvrir')} <Plus />{/if}
       </span>
     </a>
   {/if}
