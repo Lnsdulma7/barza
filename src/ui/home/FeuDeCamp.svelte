@@ -108,8 +108,12 @@
     // Mesure une fois les mots prêts : l'installation des packs après une mise à jour ne doit pas faire passer un téléphone pour lent.
     let arreterMesure: (() => void) | undefined
     let demonte = false
-    const arreterToucher = calme ? undefined : surveillerToucherLents(CLE_LENTE, () => (calme = true))
-    if (!calme) void packsReady.then(() => { if (!demonte) arreterMesure = mesurerFluidite(CLE_LENTE, () => (calme = true)) })
+    let arreterToucher: (() => void) | undefined
+    if (!calme) void packsReady.then(() => {
+      if (demonte) return
+      arreterMesure = mesurerFluidite(CLE_LENTE, () => (calme = true))
+      arreterToucher = surveillerToucherLents(CLE_LENTE, () => (calme = true))
+    })
     // Le moment de la journée change (aube, jour, soir, nuit) : on ne remplace la scène que si elle n'est plus valable.
     const tick = setInterval(() => {
       const c = choisir()

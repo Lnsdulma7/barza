@@ -25,7 +25,10 @@ function maj(node: Element) {
   node.classList.toggle('endormi', horsEcran.has(node) || (defile && defileurs.has(node)) || (touche && toucheurs.has(node)))
 }
 
-function onToucher() {
+function onToucher(e: Event) {
+  // Un toucher sur la scène elle-même (Barza qui saute) doit rester animé : on ne la met pas en pause.
+  const cible = e.target as Node | null
+  for (const n of toucheurs) if (cible && n.contains(cible)) return
   if (!touche) {
     touche = true
     for (const n of toucheurs) maj(n)
