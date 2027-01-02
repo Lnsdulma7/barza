@@ -4,6 +4,7 @@ export const parcours = {
   continuer: 'Continuer',
   passer: 'Passer',
   retour: 'Retour',
+  pseudo: { titre: 'Comment veux-tu qu’on t’appelle ?', aide: 'Un pseudo suffit, jamais ton vrai nom. Tu pourras le changer dans Profil.', champ: 'Ton pseudo' },
   priorites: {
     titre: 'Que veux-tu travailler en priorité ?',
     aide: 'Coche une ou plusieurs cases.',

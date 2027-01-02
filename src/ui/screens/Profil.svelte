@@ -105,7 +105,7 @@
   {/if}
 
   <label class="card reg prenom">
-    <span class="grow"><b>{t('profil.prenom.titre')}</b><span>{t('profil.prenom.sous')}</span></span>
+    <span class="grow"><b>{t('profil.prenom.titre')}</b></span>
     <input type="text" maxlength="30" autocomplete="given-name" value={prenomJoueur() ?? ''} aria-label={t('profil.prenom.titre')}
       onchange={(e) => void db.profile.update('me', { prenom: e.currentTarget.value.trim() })} />
   </label>
