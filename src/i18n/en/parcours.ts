@@ -13,6 +13,11 @@ export const parcours = {
     bouton: 'My priorities',
     fermer: 'Close',
   },
+  decouverte: {
+    kicker: 'First words', nouveau: 'New word', retrouve: 'Find it again', question: 'What does this word mean?', compris: 'Got it',
+    bien: 'Well done!', cetait: 'It was: {sens}',
+    felicitations: 'Your first steps in {langue}!', felicitationsTexte: 'You just learned {n} words. This is the start of something.',
+  },
   ressenti: {
     titre: 'Do you already know some {langue}?',
     niveaux: { '0': 'I’ve never practised {langue}', '1': 'I’m a beginner in {langue}', '2': 'I know a few words', '3': 'I can hold a simple conversation', '4': 'I can talk about a range of topics', '5': 'I can talk about topics in depth' },

@@ -18,6 +18,10 @@
   import Rythme from './etapes/Rythme.svelte'
   import Represente from './etapes/Represente.svelte'
   import Promesse from './etapes/Promesse.svelte'
+  import Decouverte from './Decouverte.svelte'
+  import Felicitations from './Felicitations.svelte'
+  import { decouverteOf } from './decouverte-data'
+  import type { Decouverte as ExerciceDecouverte } from '../../engine/decouverte'
   import type { NavCompte, PageCompte } from '../compte/nav'
   import Intro from '../intro/Intro.svelte'
   import { introDejaVue, marquerIntroVue } from '../intro/vue'
@@ -36,7 +40,7 @@
   import { getTargetLang, getUiLang, isLangCode, LANG_NAMES, LEARN_LANGS, UI_LANGS, type LangCode } from '../../engine/langs'
   import { changeTargetLang, changeUiLang } from '../../i18n/ui-lang'
 
-  type Etape = 'langue' | 'ressenti' | 'raisons' | 'encour' | 'rythme' | 'represente' | 'promesse' | 'test' | 'bravo' | 'resultat' | 'priorites'
+  type Etape = 'langue' | 'ressenti' | 'raisons' | 'encour' | 'rythme' | 'represente' | 'promesse' | 'test' | 'decouverte' | 'felicit' | 'bravo' | 'resultat' | 'priorites'
   const testOnly = onboarding.mode === 'test'
 
   // Langue apprise choisie à la première étape (appliquée à la fin : changer de langue recharge l'appli).
@@ -89,10 +93,17 @@
     window.scrollTo(0, 0)
     const apres = ORDER[index + 1]
     // « Jamais pratiqué » : pas de test de niveau, on enregistre le point de départ et on passe aux priorités.
-    if (!apres && !testOnly && sansTest(ressenti)) return void sansTestFin()
+    if (!apres && !testOnly && sansTest(ressenti)) return void premiersMots()
     etape = apres ?? 'test'
     // Sans réseau, la page a son image de secours : rien à signaler ici.
     AVANT_SCENE[etape]?.().catch(() => undefined)
+  }
+  /** Les premiers mots (3 à découvrir, 3 questions), puis la page de félicitations ; sans pack pour cette langue, on passe directement aux priorités. */
+  let premiers = $state<ExerciceDecouverte | null>(null)
+  async function premiersMots() {
+    premiers = await decouverteOf(chosenTarget).catch(() => null)
+    if (premiers) etape = 'decouverte'
+    else await sansTestFin()
   }
   async function sansTestFin() {
     await savePlacement(placementDepart(), chosenTarget)
@@ -169,7 +180,7 @@
   }
   /** Premier test terminé : la série du jour est validée (une seule fois), on montre la page de série juste après. */
   async function crediterSiTestFini() {
-    if (result && (await crediterTestEntree())) feterTest()
+    if ((result || (!testOnly && sansTest(ressenti))) && (await crediterTestEntree())) feterTest()
   }
   function close() {
     onboarding.open = false
@@ -186,6 +197,10 @@
   <div class="ob"></div>
 {:else if etape === 'test'}
   {#await placementOf(chosenTarget) then test}<PlacementTest {test} onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti !== undefined ? startLevelFromRessenti(ressenti, chosenTarget) : startsAtA1(chosenTarget) ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />{/await}
+{:else if etape === 'decouverte' && premiers}
+  <Decouverte exercice={premiers} lang={chosenTarget} onfin={() => { window.scrollTo(0, 0); etape = 'felicit' }} onquitter={() => void sansTestFin()} />
+{:else if etape === 'felicit' && premiers}
+  <Felicitations mots={premiers.mots} lang={chosenTarget} {langue} onsuite={() => void sansTestFin()} />
 {:else if etape === 'bravo'}
   <Bravo onfin={montrerResultat} />
 {:else if etape === 'resultat' && result}
