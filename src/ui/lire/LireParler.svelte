@@ -38,6 +38,8 @@
     })
   })
   let cur = $derived(visits ? (visits.find((v) => v.story.id === chosen) ?? currentVisit(visits)) : undefined)
+  // Une visite mémorisée qui n'existe pas dans cette langue est oubliée.
+  $effect(() => { if (visits && chosen && !visits.some((v) => v.story.id === chosen)) chosen = null })
   let others = $derived((visits ?? []).filter((v) => v !== cur))
   let upcoming = $derived(others.filter((v) => v.next >= 0))
   let finished = $derived(others.filter((v) => v.next < 0))
@@ -62,8 +64,6 @@
     if (kind === 'parler') return s.done ? t('lireParler.visite.parlerFait', { n: $convs?.progress[CONV_OF_STORY[v.story.id]]?.best ?? 0 }) : t('lireParler.visite.parlerSous')
     return s.done ? t('lireParler.visite.ecrireFait') : t('lireParler.visite.ecrireSous')
   }
-  const title = (v: Visit, kind: string): string =>
-    kind === 'lire' ? v.story.title : kind === 'parler' ? t('lireParler.visite.parlerTitre', { nom: nom(v) }) : t(`journal.sujets.${topicKey(v.topic)}.titre` as never)
 </script>
 
 <section>
@@ -84,11 +84,11 @@
         </div>
       </div>
       {#if cur.next < 0}<p class="muted fin">{t('lireParler.visite.finie', { nom: nom(cur) })}</p>{/if}
-      <ol>
+      <ol style={`--n: ${cur.steps.length}`}>
         {#each cur.steps as s, i (s.kind)}
           <li class:ok={s.done} class:cur={i === cur.next}>
-            <a class="step" href={href(cur, s.kind)}>
-              <span class="k">{s.done ? '✓' : i + 1} · {t(stepLabel[s.kind])}</span>
+            <a class="step" href={href(cur, s.kind)} aria-current={i === cur.next ? 'step' : undefined}>
+              <span class="k"><span aria-hidden="true">{s.done ? '✓' : i + 1} · </span>{t(stepLabel[s.kind])}</span>
               <span class="s">{sub(cur, s.kind)}</span>
             </a>
           </li>
@@ -104,7 +104,7 @@
           <button class="vis" onclick={() => { chosen = v.story.id; window.scrollTo({ top: 0, behavior: 'smooth' }) }}>
             <img src={allySprite(v.story.ally)} alt="" width="44" height="48" />
             <span class="grow"><span class="t" lang={lang}><Cible text={v.story.title} part="texte" /></span><span class="s">{nom(v)} · {tx(v.story.where)}</span></span>
-            <span class="dots" aria-label={v.steps.map((x) => `${t(stepLabel[x.kind])} ${x.done ? '✓' : ''}`).join(', ')}>{#each v.steps as x (x.kind)}<i class:on={x.done}></i>{/each}</span>
+            <span class="dots" role="img" aria-label={v.steps.map((x) => `${t(stepLabel[x.kind])} ${x.done ? '✓' : '…'}`).join(', ')}>{#each v.steps as x (x.kind)}<i class:on={x.done}></i>{/each}</span>
           </button>
         {/each}
       </div>
@@ -116,7 +116,7 @@
           <button class="vis" onclick={() => { chosen = v.story.id; window.scrollTo({ top: 0, behavior: 'smooth' }) }}>
             <img src={allySprite(v.story.ally)} alt="" width="44" height="48" />
             <span class="grow"><span class="t" lang={lang}><Cible text={v.story.title} part="texte" /></span><span class="s">{nom(v)} · {tx(v.story.where)}</span></span>
-            <span class="dots">{#each v.steps as x (x.kind)}<i class:on={x.done}></i>{/each}</span>
+            <span class="dots" role="img" aria-label={v.steps.map((x) => `${t(stepLabel[x.kind])} ✓`).join(', ')}>{#each v.steps as x (x.kind)}<i class:on={x.done}></i>{/each}</span>
           </button>
         {/each}
       </div>
@@ -144,9 +144,10 @@
   .visite h2 { margin: 2px 0 0; font-size: 24px; font-weight: 800; line-height: 1.2; }
   .vh img { flex: none; }
   .fin { margin: 0; font-size: 15px; }
-  ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); gap: 6px; }
   .step { display: flex; flex-direction: column; gap: 2px; min-height: 76px; padding: 10px 8px; border-radius: 12px; background: var(--surface-2); color: var(--text); text-decoration: none; text-align: center; }
   li.ok .step { background: #d9f3cb; color: #245c18; }
+  li.ok .s { color: #245c18; }
   li.cur .step { background: var(--accent-btn); color: #fff; }
   li.cur .s { color: #fff; }
   .k { font-size: 15px; font-weight: 800; }
@@ -154,10 +155,10 @@
   .s { font-size: 12.5px; line-height: 1.3; color: var(--text-2); }
   .go, .go:hover, .go:visited { min-height: 56px; text-decoration: none; }
   .vis { width: 100%; display: flex; align-items: center; gap: 12px; padding: 10px 14px; border: 0; background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer; min-height: 64px; }
-  .vis + .vis { border-top: 1px solid var(--line); }
+  .vis + .vis { border-top: 0; box-shadow: inset 0 1px 0 var(--line); }
   .vis .grow { display: flex; flex-direction: column; }
   .dots { display: flex; gap: 5px; margin-left: auto; }
-  .dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--surface-2); border: 1px solid var(--line); }
+  .dots i { width: 10px; height: 10px; border-radius: 50%; background: #fff; border: 1.5px solid #b9a98f; }
   .dots i.on { background: var(--accent-btn); border-color: var(--accent-btn); }
   .list { padding: 0; overflow: hidden; }
   .list :global(.ligne + .ligne), .list :global(a.ligne + a.ligne) { border-top: 1px solid var(--line); }

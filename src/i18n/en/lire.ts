@@ -6,7 +6,7 @@ export const alliesNom = {
 }
 
 export const lireParler = {
-  titre: 'Read & speak',
+  titre: 'Speak',
   sous: 'Texts about life in Moldova, to read and listen to.',
   reprendre: 'Resume',
   avancement: {

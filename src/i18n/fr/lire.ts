@@ -7,7 +7,7 @@ export const alliesNom = {
 } as const
 
 export const lireParler = {
-  titre: 'Lire & parler',
+  titre: 'Parler',
   sous: 'Des textes de la vie en Moldavie, à lire et à écouter.',
   reprendre: 'Reprendre',
   avancement: {
