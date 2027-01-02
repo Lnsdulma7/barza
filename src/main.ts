@@ -20,12 +20,16 @@ import './ui/exercice/jour.css'
 import './ui/exercice/regles.css'
 import './ui/exercice/boss.css'
 import './ui/exercice/jeux.css'
+// Chargée avec l'app et non page par page : son chargement à la demande est le seul point commun
+// aux pages de conjugaison signalées blanches par Léo (2027-01-02).
+import './ui/conj/conj.css'
 import App from './App.svelte'
 // Tôt, pour ne pas rater l'événement « beforeinstallprompt » (bouton Installer en O6).
 import './ui/install.svelte'
 import { markOpenedToday } from './ui/reminders'
 
 import { db } from './db/db'
+import { surveillerChargements } from './ui/chargement-echec'
 import { showUpgradeFailure } from './ui/upgrade-failure'
 import { loadUiLang } from './i18n/ui-lang'
 import { marquerLancement, suivreLancement } from './lancement'
@@ -34,6 +38,7 @@ import { marquerLancement, suivreLancement } from './lancement'
 // un écran de secours permet d'exporter ses données au lieu d'une page blanche.
 const target = document.getElementById('app')!
 suivreLancement()
+surveillerChargements()
 // La langue de l'interface est lue avant le premier rendu : les textes ne changent plus en cours de route
 // (changer de langue dans les Réglages recharge l'appli, voir src/i18n/ui-lang.ts).
 db.open().then(

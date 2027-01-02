@@ -28,7 +28,9 @@ export const updatePrompt = {
   horsConnexion: "No connection: can’t check.",
   telechargement: 'Version {version} is downloading. Come back in a minute.',
   bloquee: "Version {version} is online, but your phone can’t install it.",
-  reparer: 'Repair and reload',
+  reparer: 'Repair the app',
+  gardee: 'Your progress is kept.',
+  fermer: 'Close',
   reparerNote: 'Your progress is kept.',
 }
 
@@ -94,3 +96,12 @@ export const modesConj = {
   roulette: { label: 'Roulette', sub: 'at random' },
   choix: { label: 'Tense choice', sub: 'in context' },
 }
+
+// Page qui n'a pas pu se charger (chargement-echec.ts).
+export const chargement = {
+  titre: 'This page could not load.',
+  recharger: 'Reload',
+  reparer: 'Repair the app',
+  gardee: 'Your progress is kept.',
+  fermer: 'Close',
+} as const

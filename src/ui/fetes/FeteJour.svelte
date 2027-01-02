@@ -58,7 +58,7 @@
     rm = reducedMotion()
     pages = list
     void markFeteVue(list.map((o) => o.key))
-    history.pushState({ feteJour: 1 }, '', location.href)
+    history.pushState({ ...history.state, feteJour: 1 }, '', location.href)
     pushed = true
     addEventListener('popstate', onPop)
     document.addEventListener('visibilitychange', onHidden)

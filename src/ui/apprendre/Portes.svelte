@@ -77,7 +77,7 @@
         <div class="pk"><span class="muted">{t('apprendre.portes.tuEnEsA')}</span><b>{tx(g.lesson.title)}</b></div>
         <button class="btn block" onclick={lesson}>{g.state === 'nouvelle' ? t('apprendre.portes.commencer') : g.state === 'arevoir' ? t('apprendre.portes.revoir') : t('apprendre.portes.reprendre')}</button>
       {/if}
-      <a class="voir" href="#/apprendre/grammaire">{t('apprendre.portes.voirLecons', { n: g.total })}<span aria-hidden="true">›</span></a>
+      <a class="btn voir block" href="#/apprendre/grammaire">{t('apprendre.portes.voirLecons', { n: g.total })}</a>
     </div>
   {/if}
 
@@ -93,25 +93,15 @@
       <div class="mini" role="img" aria-label={t('apprendre.portes.avancement', { pct: pct(cj.solid, cj.count) })}><i style:width="{pct(cj.solid, cj.count)}%"></i></div>
       {#if cj.vdj}
         <div class="pk"><span class="muted">{t('apprendre.portes.verbeDuJour')}</span><b><span lang="ro">{cj.vdj.inf}</span>, {tx(cj.vdj.fr)}</b></div>
-        <button class="btn secondary block" onclick={train}>{t('apprendre.portes.entrainer')}</button>
+        <button class="btn block" onclick={train}>{t('apprendre.portes.entrainer')}</button>
       {/if}
-      <a class="voir" href="#/apprendre/conjugaisons">{t('apprendre.portes.voirTemps')}<span aria-hidden="true">›</span></a>
+      <a class="btn voir block" href="#/apprendre/conjugaisons">{t('apprendre.portes.voirTemps')}</a>
     </div>
   {/if}
 
   {#if getTargetLang() === 'ja' || getTargetLang() === 'zh' || getTargetLang() === 'ko'}
     <div class="card list">
       <Ligne icone="tableau" titre={t('ecritures.titre')} sous={getTargetLang() === 'zh' ? t('ecritures.sousZh') : getTargetLang() === 'ko' ? t('ecritures.hangeulSous') : t('ecritures.sous')} href="#/apprendre/ecritures" />
-    </div>
-  {/if}
-
-  {#if g}
-    <div class="card list">
-      <Ligne icone="tableau" titre={t('apprendre.portes.memo')} sous={t('apprendre.portes.memoSous')} href="#/apprendre/grammaire/memo" />
-      {#if cj?.count}
-        <Ligne icone="jeu" titre={t('apprendre.portes.jeux')} sous={t('apprendre.portes.jeuxSous')} href="#/apprendre/conjugaisons" />
-        <Ligne icone="liste" titre={t('apprendre.portes.verbes')} sous={t('apprendre.portes.verbesSous', { n: cj.count })} href="#/apprendre/conjugaisons/verbes" />
-      {/if}
     </div>
   {/if}
 </section>
@@ -131,7 +121,8 @@
   .pk { display: grid; gap: 2px; font-size: 15px; }
   .pk b { font-size: 18px; line-height: 1.3; }
   .btn { min-height: 56px; }
-  .voir { display: flex; justify-content: space-between; align-items: center; min-height: 44px; margin: -4px 0 -6px; padding: 0 4px; font-size: 16px; font-weight: 700; color: var(--text); text-decoration: none; }
+  /* « Voir les leçons / les temps et verbes » : un vrai bouton, d'une autre couleur que l'action du jour. */
+  .btn.voir { display: flex; align-items: center; justify-content: center; background: var(--ocre); color: var(--bg); text-decoration: none; text-align: center; }
   .list { padding: 0; overflow: hidden; }
   .list :global(.ligne + .ligne), .list :global(a.ligne + a.ligne) { border-top: 1px solid var(--line); }
 </style>

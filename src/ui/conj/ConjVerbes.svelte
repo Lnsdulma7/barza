@@ -6,7 +6,6 @@
   import { groupLabel, masteredTenses, searchVerbs, tensesOf } from '../../engine/conj'
   import type { VerbItem } from '../../engine/content-types'
   import { go } from '../router.svelte'
-  import './conj.css'
 
   const ctx = liveQuery(() => loadConjContext())
   let q = $state('')

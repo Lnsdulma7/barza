@@ -58,7 +58,7 @@
 
   // Le bouton retour d'Android ferme la feuille au lieu de quitter l'exercice.
   onMount(() => {
-    history.pushState({ sheet: 'explication' }, '', location.href)
+    history.pushState({ ...history.state, sheet: 'explication' }, '', location.href)
     // Le lecteur d'écran et le clavier restaient sur l'encadré derrière (revue UX/UI).
     closeEl?.focus()
     const onPop = () => onclose()

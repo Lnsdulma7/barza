@@ -14,6 +14,8 @@
   import type { CardItem } from '../../engine/packs'
   import { normalize } from '../../engine/quiz'
   import { go } from '../router.svelte'
+  import { retourVers } from '../retour-apprendre'
+  import { programme } from '../apprendre/programme.svelte'
   import LeconBlocs from '../LeconBlocs.svelte'
   import { canSpeak, speakTarget } from '../speech'
 
@@ -38,6 +40,9 @@
     }
     return m
   })
+
+  // La liste des leçons se rouvrira sur le thème de la dernière leçon vue.
+  $effect(() => { if (lesson) programme.theme = themeOfLesson(lesson.id) })
 
   let word = $state<{ text: string; item?: CardItem } | null>(null)
   let added = $state(false)
@@ -73,7 +78,7 @@
 {:else if lesson}
   <section>
     <div class="head">
-      <a href="#/apprendre/grammaire/theme/{themeOfLesson(lesson.id)}" aria-label={t('lecon.retour')} class="icon">
+      <a href="#/apprendre/grammaire" onclick={retourVers(/^apprendre\/grammaire($|\/memo|\/lecon\/)/)} aria-label={t('lecon.retour')} class="icon">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
       </a>
       <div class="grow">

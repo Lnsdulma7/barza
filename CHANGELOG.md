@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.339.1 — 2027-01-02 — Apprendre : pages blanches, retours et boutons
+
+- Pages de conjugaison signalées blanches (boss des irréguliers, fiches de temps, tous les verbes) : leur style est désormais chargé avec l'app ; si une page ne se charge pas, l'app recharge une fois puis l'explique au lieu de rester blanche. Cause exacte non reproduite hors du téléphone.
+- Retour : leçon ouverte depuis le Mémo → Mémo ; Mémo ouvert depuis une leçon → la leçon ; Mémo ouvert depuis Conjugaison → Conjugaison ; flèche d'une leçon → liste des leçons.
+- Grammaire : les leçons de « Ton programme » sont des cartes à toucher numérotées ; celle en cours est bordée de rouge.
+- Apprendre : les trois raccourcis du bas sont retirés ; « Voir les leçons » et « Voir les temps et les verbes » deviennent des boutons.
+
 ## 0.339.0 — 2027-01-02 — Niveau « Jamais pratiqué », bilan honnête, bouton d'écoute centré
 
 - Nouveau premier choix au niveau ressenti : « Je n'ai jamais pratiqué {langue} ». Il saute le test de niveau et le bilan, enregistre A1 palier 1 comme point de départ (marqué sans test), puis mène aux priorités et à l'accueil. Les niveaux ressentis 1 à 5 enregistrés gardent leur sens.

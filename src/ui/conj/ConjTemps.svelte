@@ -13,7 +13,6 @@
   import { go, replace } from '../router.svelte'
   import { canSpeak, speakTarget } from '../speech'
   import { conjSession } from './state.svelte'
-  import './conj.css'
 
   /** formation/emplois (HTML) : ancienne fiche, affichée seulement si la version pas à pas manque. */
   interface Fiche {

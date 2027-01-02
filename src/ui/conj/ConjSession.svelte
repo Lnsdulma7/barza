@@ -52,7 +52,6 @@
   import CoeursCompte from '../coeurs/CoeursCompte.svelte'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
-  import './conj.css'
   import { lossTrophee, winTrophee, type TropheeUp } from '../../db/trophees-data'
   import TropheeGagne from '../trophees/TropheeGagne.svelte'
   import { eclatPourTon } from '../../engine/verdict-fx'
